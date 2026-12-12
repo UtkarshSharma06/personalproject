@@ -13,7 +13,7 @@ export default function PWExamCategories() {
             icon: <Stethoscope className="w-12 h-12 text-[#ff4b4b]" />,
             bgColor: "bg-[#fff0f0]",
             artColor: "#ff4b4b",
-            link: "/imat-exam-ultimate-guide-2026"
+            link: "/imat-exam-ultimate-guide-2027"
         },
         {
             title: t('about.exams.cents.title', "CEnT-S"),
@@ -29,7 +29,7 @@ export default function PWExamCategories() {
             icon: <BookOpen className="w-12 h-12 text-[#4b7cff]" />,
             bgColor: "bg-[#f0f4ff]",
             artColor: "#4b7cff",
-            link: "/tolc-exam-ultimate-guide-2026"
+            link: "/tolc-exam-ultimate-guide-2027"
         }
     ];
 

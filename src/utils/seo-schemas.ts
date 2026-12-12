@@ -33,15 +33,10 @@ export const getEducationalOrganizationSchema = () => ({
       {
         "@type": "Course",
         "name": "IMAT Exam Preparation",
-        "url": "https://italostudy.com/imat-exam-ultimate-guide-2026",
+        "url": "https://italostudy.com/imat-exam-ultimate-guide-2027",
         "description": "Complete IMAT preparation with 100+ mock exams, proctored simulations and past papers."
       }
     ]
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "5000"
   },
   "address": {
     "@type": "PostalAddress",
@@ -116,11 +111,6 @@ export const getWebApplicationSchema = () => ({
     "@type": "Offer",
     "price": "0",
     "priceCurrency": "EUR"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "5000"
   }
 });
 
@@ -153,7 +143,7 @@ export const getEventSchema = (
   startDate: string,
   endDate: string,
   locationName: string = "Global Test Centers & Universitaly",
-  url: string = "https://italostudy.com/imat-exam-dates-2026"
+  url: string = "https://italostudy.com/imat-exam-dates-2027"
 ) => ({
   "@context": "https://schema.org",
   "@type": "Event",

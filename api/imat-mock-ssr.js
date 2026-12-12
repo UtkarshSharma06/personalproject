@@ -56,7 +56,7 @@ function buildMockListSchema(sessions) {
   return {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    "name": "IMAT Official Mock Tests 2026 | ItaloStudy",
+    "name": "IMAT Official Mock Tests 2027 | ItaloStudy",
     "url": "https://italostudy.com/imat-mock",
     "numberOfItems": sessions.length,
     "itemListElement": sessions.slice(0, 10).map((s, i) => ({
@@ -102,7 +102,7 @@ export default async function handler(req, res) {
       ssrHtml = `
         <div class="py-24 text-center">
           <h3 class="text-2xl font-black text-slate-400 uppercase tracking-tighter">No IMAT Simulations Scheduled Yet</h3>
-          <p class="text-slate-400 mt-2 font-medium">Check back soon for upcoming IMAT 2026 mock tests.</p>
+          <p class="text-slate-400 mt-2 font-medium">Check back soon for upcoming IMAT 2027 mock tests.</p>
         </div>`;
     } else {
       if (upcoming.length > 0) {

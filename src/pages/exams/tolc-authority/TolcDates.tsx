@@ -84,8 +84,8 @@ export default function TolcDates() {
                     keywords="TOLC exam dates, TOLC 2027 calendar, TOLC booking deadline, TOLC@HOME dates, CISIA attempt limit, book TOLC test"
                     schemas={[getBreadcrumbSchema([
                         { name: 'Home', item: '/' },
-                        { name: 'TOLC Guide', item: '/tolc-exam-ultimate-guide-2026' },
-                        { name: 'TOLC Exam Dates 2027', item: '/tolc-exam-dates-2026' }
+                        { name: 'TOLC Guide', item: '/tolc-exam-ultimate-guide-2027' },
+                        { name: 'TOLC Exam Dates 2027', item: '/tolc-exam-dates-2027' }
                     ])]}
                     />
 

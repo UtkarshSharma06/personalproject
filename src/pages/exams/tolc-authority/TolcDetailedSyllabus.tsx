@@ -94,8 +94,8 @@ export default function TolcDetailedSyllabus() {
                     keywords="TOLC syllabus 2027, TOLC-I syllabus, TOLC-E topics, TOLC-MED biology, TOLC-F chemistry, TOLC logical reasoning, CISIA test topics"
                     schemas={[getBreadcrumbSchema([
                         { name: 'Home', item: '/' },
-                        { name: 'TOLC Guide', item: '/tolc-exam-ultimate-guide-2026' },
-                        { name: 'TOLC Syllabus 2027', item: '/tolc-syllabus-2026' }
+                        { name: 'TOLC Guide', item: '/tolc-exam-ultimate-guide-2027' },
+                        { name: 'TOLC Syllabus 2027', item: '/tolc-syllabus-2027' }
                     ])]}
                     />
 

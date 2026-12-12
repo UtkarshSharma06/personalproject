@@ -13,8 +13,8 @@ export const CORE_KEYWORDS =
     "cent-s exam, cent-s, cent s, cent exam italy, cent-s exam italy, cent s exam italy, " +
     "cents exam, cent-s exam preparation, cent s exam preparation, cents exam preparation, " +
     "cent-s preparation, cent s preparation, cents preparation, cent-s prep, cents prep, cent s prep, " +
-    "cent-s exam dates, cent s exam dates, cents exam dates, cent exam dates, cent exam date 2027, cent exam date 2026, cents available dates, cent test dates, cents exam date 2027, " +
-    "cent-s 2027, cents 2027, cent-s exam 2027, cents exam 2027, cent-s 2026-27, cent-s syllabus 2027, cents mock test 2027, " +
+    "cent-s exam dates, cent s exam dates, cents exam dates, cent exam dates, cent exam date 2027, cent exam date 2027, cents available dates, cent test dates, cents exam date 2027, " +
+    "cent-s 2027, cents 2027, cent-s exam 2027, cents exam 2027, cent-s 2027, cent-s syllabus 2027, cents mock test 2027, " +
     "cent-s exam registration, cents exam registration, cent-s exam registration, " +
     "cent-s exam fee, cents exam fee, cents exam fees, cent s test fee, cent exam fees, cent-s exam fees, " +
     "cent-s exam syllabus, cent s exam syllabus, cents exam syllabus, cent test syllabus, cent s syllabus, cent syllabus, cents syllabus, cents topics, cents structure, " +
@@ -34,23 +34,23 @@ export const CORE_KEYWORDS =
     "sapienza cent-s, cent-s italy, cent s italy, cent s university, cent s macro period, " +
 
     // IMAT
-    "imat, imat 2027, imat exam 2027, imat syllabus 2027, imat 2027 syllabus, imat 2026-27, imat 2027 registration, imat 2027 dates, imat exam date 2027, imat 2026 results, imat 2026 cutoff, imat 2026 score analysis, " +
-    "imat 2026, imat exam 2026, imat syllabus 2026, imat 2026 syllabus, imat syllabus, imat test syllabus, imat exam syllabus 2026, imat exam syllabus, imat test syllabus 2026, " +
-    "imat syllabus 2026 pdf free download, imat syllabus pdf free download, imat 2026 syllabus pdf, imat syllabus 2026 pdf, " +
-    "imat 2026 biology chemistry physics mathematics, imat 2026 date, imat date 2026, imat exam date 2026, imat dates 2026, imat exam dates 2026, imat 2026 dates, data imat 2026, " +
-    "imat registration 2026, imat 2026 registration, imat application 2026, imat 2026 registration date, imat exam 2026 registration date, imat 2026 iscrizione, imat 2026 deadline, universitaly imat 2026, " +
-    "imat test centers 2026, when is imat 2026, when is imat exam 2026, when is the imat exam 2026, expect the imat test in the first half of september 2026, " +
-    "imat exam fee 2026, imat exam fees, imat italy 2026, imat exam italy, imat test 2026, " +
-    "imat vs neet, is imat easier than neet, is imat difficult than neet, imat stands for, inat 2026 syllabus, " +
+    "imat, imat 2027, imat exam 2027, imat syllabus 2027, imat 2027 syllabus, imat 2027, imat 2027 registration, imat 2027 dates, imat exam date 2027, imat 2027 results, imat 2027 cutoff, imat 2027 score analysis, " +
+    "imat 2027, imat exam 2027, imat syllabus 2027, imat 2027 syllabus, imat syllabus, imat test syllabus, imat exam syllabus 2027, imat exam syllabus, imat test syllabus 2027, " +
+    "imat syllabus 2027 pdf free download, imat syllabus pdf free download, imat 2027 syllabus pdf, imat syllabus 2027 pdf, " +
+    "imat 2027 biology chemistry physics mathematics, imat 2027 date, imat date 2027, imat exam date 2027, imat dates 2027, imat exam dates 2027, imat 2027 dates, data imat 2027, " +
+    "imat registration 2027, imat 2027 registration, imat application 2027, imat 2027 registration date, imat exam 2027 registration date, imat 2027 iscrizione, imat 2027 deadline, universitaly imat 2027, " +
+    "imat test centers 2027, when is imat 2027, when is imat exam 2027, when is the imat exam 2027, expect the imat test in the first half of september 2026, " +
+    "imat exam fee 2027, imat exam fees, imat italy 2027, imat exam italy, imat test 2027, " +
+    "imat vs neet, is imat easier than neet, is imat difficult than neet, imat stands for, inat 2027 syllabus, " +
     "imat critical thinking, imat study plan, imat preparation course rome, imat preparation course milan, " +
 
     // TIL-I / TOLC
     "til-i, til i, til i syllabus, til exam syllabus, til-i exam, til-i polimi, politecnico di milano entrance, tolc preparation, tolc-e, tolc-i, tolc-f, tolc exam dates, tolc registration, tolc italy, " +
-    "tolc 2027, tolc exam dates 2027, tolc-i 2027, tolc-e 2027, til-i 2027, tolc 2026-27, " +
+    "tolc 2027, tolc exam dates 2027, tolc-i 2027, tolc-e 2027, til-i 2027, tolc 2027, " +
 
     // Universities in Italy
     "italian universities for international students, top italian universities for international students, " +
-    "best universities in italy for international students, best universities in italy for international students 2025 2026, best universities in italy for international students 2026, " +
+    "best universities in italy for international students, best universities in italy for international students 2025 2027, best universities in italy for international students 2027, " +
     "universities in italy for international students, top universities in italy for international students, italy universities for international students, " +
     "italian colleges for international students, colleges in italy for international students, " +
     "top 10 universities in italy for international students, top italian universities, top universities in italy, best universities in italy, " +
@@ -62,19 +62,19 @@ export const CORE_KEYWORDS =
     "top universities for ms in computer science in italy, top universities in italy for computer science in english, " +
 
     // Study in Italy
-    "study in italy, study in italy without ielts, study in italy 2027, study in italy without ielts 2027, study in italy 2026-27, " +
-    "study in italy without ielts 2026, " +
-    "universities in italy without ielts requirement for international students 2026, masters in italy without ielts, " +
+    "study in italy, study in italy without ielts, study in italy 2027, study in italy without ielts 2027, study in italy 2027, " +
+    "study in italy without ielts 2027, " +
+    "universities in italy without ielts requirement for international students 2027, masters in italy without ielts, " +
     "italy university without ielts, italy university admission without ielts, admission in italy university without ielts, " +
     "is ielts required for italy, do i need ielts to study in italy, is ielts mandatory for italy student visa, does italy require ielts, can i study in italy without ielts, without ielts study in italy, " +
     "study in italy for indian students, how to apply for italy visa from india, italy student visa without ielts, " +
-    "italy university admission for international students 2026, italy ke paper kab khulenge 2026, " +
-    "tuition fees public universities italy international students 2026, is studying in milan expensive, " +
+    "italy university admission for international students 2027, italy ke paper kab khulenge 2027, " +
+    "tuition fees public universities italy international students 2027, is studying in milan expensive, " +
     "italy scholarship, dsu scholarship italy, regional scholarship italy, isee calculator, italy tuition fee waiver, italy university, list of colleges in italy, university italy, italy international universities, " +
-    "italy paper click date 2026, italy data science masters, master data science, cisia exam registration, universitaly application 2026, " +
+    "italy paper click date 2027, italy data science masters, master data science, cisia exam registration, universitaly application 2027, " +
 
     // Exams General
-    "iscrizione medicina 2026 2027, medecine, medical, medicine, " +
+    "iscrizione medicina 2027 2027, medecine, medical, medicine, " +
     "imat vs neet, study mbbs abroad, neet alternative, study medicine in italy, study medicine europe, " +
     "italian language course in delhi, can i study in italy if i don't speak italian, " +
 
@@ -87,16 +87,16 @@ export const CORE_KEYWORDS =
     // Misc searched queries
     "indian students turn to eu as us teaches new lessons, source no eu, " +
     "calculator allowed, cents exam structure, what's moi, moi, sentrance, toimat, " +
-    "imat 2026 registration dates, italy top universities for international students";
+    "imat 2027 registration dates, italy top universities for international students";
 
 /**
  * Compact keyword string for use in secondary pages
  * (blogs, resources — not homepage). Shorter to avoid tag bloat.
  */
 export const SECONDARY_KEYWORDS =
-    "italostudy, cent-s exam, cents exam, imat 2027, imat syllabus 2027, imat 2026-27, cent-s 2027, cent-s preparation, " +
+    "italostudy, cent-s exam, cents exam, imat 2027, imat syllabus 2027, imat 2027, cent-s 2027, cent-s preparation, " +
     "cent-s mock test, cent-s exam italy, imat exam italy, study in italy, study in italy without ielts, " +
     "italian universities for international students, moi accepted university italy, " +
-    "imat registration 2026, imat exam date 2026, cent-s exam dates, cent-s exam preparation book, " +
+    "imat registration 2027, imat exam date 2027, cent-s exam dates, cent-s exam preparation book, " +
     "free cent-s mock test, free imat practice, study medicine italy, imat vs neet, cents mock exam, " +
     "cent exam italy, til-i, tolc preparation, tolc-e, tolc-i, dsu scholarship italy, best universities italy international students";

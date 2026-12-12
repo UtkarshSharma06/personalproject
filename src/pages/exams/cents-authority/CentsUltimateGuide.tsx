@@ -125,16 +125,16 @@ export default function CentsUltimateGuide() {
                 }
             >
                 <SEOHead
-                    title="CEnT-S Exam 2026–2027: Syllabus, Exam Dates, Fees (€35) & Free Mocks | ItaloStudy"
-                    description="Master the Italian CEnT-S 2026–2027 entrance exam. Download official CISIA syllabus, check registration dates, exam fee (€35), and take free full-length simulated mocks."
-                    keywords="cent-s exam, cents exam 2026, cent-s syllabus, cents exam fee, cent-s registration, cisia english test science, cent-s mock test, cent-s past papers, italostudy"
+                    title="CEnT-S Exam 2027: Syllabus, Exam Dates, Fees (€35) & Free Mocks | ItaloStudy"
+                    description="Master the Italian CEnT-S 2027 entrance exam. Download official CISIA syllabus, check registration dates, exam fee (€35), and take free full-length simulated mocks."
+                    keywords="cent-s exam, cents exam 2027, cent-s syllabus, cents exam fee, cent-s registration, cisia english test science, cent-s mock test, cent-s past papers, italostudy"
                     faqs={faqs}
                     schemas={[
                         getCourseSchema('cents'),
                         getBreadcrumbSchema([
                             { name: 'Home', item: '/' },
                             { name: 'Guides', item: '/cent-s-exam-preparation-book-pdf' },
-                            { name: 'CEnT-S 2026–2027', item: '/cent-s-exam-ultimate-guide' }
+                            { name: 'CEnT-S 2027', item: '/cent-s-exam-ultimate-guide' }
                         ])
                     ]}
                 />
@@ -194,7 +194,7 @@ export default function CentsUltimateGuide() {
                                             {getField('overview_p2', "This guide breaks down every aspect of the CENT-S, from its five core sections to the complex normalization system used by CISIA. Whether you're aiming for STEM programs at Bologna, Sapienza, or Padova, understanding the balance between high-weightage Logic/Math and specialized Science modules is key to securing admission.")}
                                         </EditableText>
                                         <p className="p-4 bg-indigo-50 rounded-xl border border-indigo-100 text-indigo-900 font-medium text-base">
-                                            <span className="font-bold">💡 Note:</span> If you are applying for Medicine and Surgery, you must take the <Link to="/imat-exam-ultimate-guide" className="text-indigo-600 font-bold hover:underline">IMAT Exam</Link>. Unsure which one is for you? Read our full <Link to="/imat-vs-cents-2026" className="text-indigo-600 font-bold hover:underline">IMAT vs CEnT-S Comparison</Link>.
+                                            <span className="font-bold">💡 Note:</span> If you are applying for Medicine and Surgery, you must take the <Link to="/imat-exam-ultimate-guide" className="text-indigo-600 font-bold hover:underline">IMAT Exam</Link>. Unsure which one is for you? Read our full <Link to="/imat-vs-cents-2027" className="text-indigo-600 font-bold hover:underline">IMAT vs CEnT-S Comparison</Link>.
                                         </p>
                                         <p className="p-4 bg-emerald-50 rounded-xl border border-emerald-100 text-emerald-900 font-medium text-base mt-4">
                                             <span className="font-bold">📚 Free Study Materials:</span> Looking for the CEnT-S preparation book PDF? Access our <a href="/cent-s-exam-preparation-book-pdf" className="text-emerald-700 font-black hover:underline">Free CEnT-S Resources & PDF Hub</a> for official books, past papers, and study guides.
@@ -475,7 +475,7 @@ export default function CentsUltimateGuide() {
                                         </Card>
                                     </div>
 
-                                    <Link to="/cent-s-cutoff-2026" className="inline-flex items-center mt-8 text-indigo-600 font-black hover:underline gap-2">
+                                    <Link to="/cent-s-cutoff-2027" className="inline-flex items-center mt-8 text-indigo-600 font-black hover:underline gap-2">
                                         <EditableText fieldKey="link_cutoff_graphs" as="span">
                                             {getField('link_cutoff_graphs', 'Check Expected Normalized Score Requirements')}
                                         </EditableText>

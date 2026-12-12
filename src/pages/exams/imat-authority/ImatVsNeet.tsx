@@ -24,7 +24,7 @@ const ImatVsNeet: React.FC = () => {
         <Layout variant="public">
         <div className="bg-gray-50 min-h-screen">
             <SEOHead 
-                title="IMAT vs NEET 2026–2027: Difficulty, Fees, Syllabus & MBBS in Italy Compared"
+                title="IMAT vs NEET 2027: Difficulty, Fees, Syllabus & MBBS in Italy Compared"
                 description="Is IMAT easier than NEET? Comprehensive comparison of difficulty, syllabus, negative marking, tuition fees (€150–€3,000/yr), and European medical degree validity."
                 keywords="imat vs neet, imat for indian students, is imat easier than neet, imat syllabus vs neet syllabus, imat biology vs neet biology, mbbs in italy vs neet, study medicine in italy"
             />
@@ -150,7 +150,7 @@ const ImatVsNeet: React.FC = () => {
                                 Biology is the most critical subject in both exams. In NEET, it accounts for 50% of the paper (90 questions). In the IMAT, it accounts for ~38% (23 questions).
                             </p>
                             <p><strong>The NEET Approach:</strong> NEET Biology is an exercise in photographic memory. You must know the exact examples of morphology of flowering plants, the specific dates of ecological movements, and the exact taxonomy classifications. It is dense, vast, and unforgiving.</p>
-                            <p><strong>The IMAT Approach:</strong> The <Link to="/imat-biology-syllabus-2026" className="text-blue-600 hover:underline">IMAT Biology Syllabus</Link> focuses on human physiology, cell biology, genetics, and bioenergetics. It completely ignores vast sections of the NEET syllabus, such as detailed plant morphology, animal husbandry, and specific Indian ecological data. However, IMAT genetics questions can sometimes be more analytical, asking you to interpret pedigrees or experimental data rather than just recalling a ratio.</p>
+                            <p><strong>The IMAT Approach:</strong> The <Link to="/imat-biology-syllabus-2027" className="text-blue-600 hover:underline">IMAT Biology Syllabus</Link> focuses on human physiology, cell biology, genetics, and bioenergetics. It completely ignores vast sections of the NEET syllabus, such as detailed plant morphology, animal husbandry, and specific Indian ecological data. However, IMAT genetics questions can sometimes be more analytical, asking you to interpret pedigrees or experimental data rather than just recalling a ratio.</p>
                             <div className="bg-green-50 border-l-4 border-green-500 p-4 my-6">
                                 <p className="text-green-800 m-0"><strong>Advantage:</strong> Indian students with NEET preparation are massively over-prepared for IMAT Biology. If you know NCERT Biology, you will breeze through 90% of the IMAT Biology section.</p>
                             </div>
@@ -176,7 +176,7 @@ const ImatVsNeet: React.FC = () => {
                                 This is the section that filters out NEET students. In 2023, the Italian Ministry of University and Research (MUR) changed the format of this section, moving away from Cambridge Assessment. 
                             </p>
                             <p>
-                                Currently, the IMAT features 9 questions dedicated to General Knowledge, Reading Skills, and Logical Problem Solving. For a deep dive into this new format, check out our <Link to="/imat-logical-reasoning-guide-2026" className="text-blue-600 hover:underline">IMAT Logical Reasoning Strategy Guide</Link>.
+                                Currently, the IMAT features 9 questions dedicated to General Knowledge, Reading Skills, and Logical Problem Solving. For a deep dive into this new format, check out our <Link to="/imat-logical-reasoning-guide-2027" className="text-blue-600 hover:underline">IMAT Logical Reasoning Strategy Guide</Link>.
                             </p>
                             <p>
                                 <strong>Why NEET Students Struggle Here:</strong> The Indian education system, up to Class 12, heavily prioritizes rote learning. We are taught to memorize the textbook, not to analyze the argument of an author or calculate the probability of a complex real-world scenario. The English comprehension passages in the IMAT require an IELTS/TOEFL level of reading speed and inferential logic. 

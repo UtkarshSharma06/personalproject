@@ -91,7 +91,7 @@ export default function CentsMockLanding() {
 
     const handleStartAction = (session: any) => {
         if (!user) {
-            window.location.href = `https://app.italostudy.com/auth?redirect=cent-s-mock-test-free-2026`;
+            window.location.href = `https://app.italostudy.com/auth?redirect=cent-s-mock-test-free-2027`;
             return;
         }
 

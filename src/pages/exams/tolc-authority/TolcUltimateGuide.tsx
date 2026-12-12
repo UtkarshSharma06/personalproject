@@ -119,7 +119,7 @@ export default function TolcUltimateGuide() {
                         getBreadcrumbSchema([
                             { name: 'Home', item: '/' },
                             { name: 'Exams', item: '/exams' },
-                            { name: 'TOLC Guide 2027', item: '/tolc-exam-ultimate-guide-2026' }
+                            { name: 'TOLC Guide 2027', item: '/tolc-exam-ultimate-guide-2027' }
                         ])
                     ]}
                 />

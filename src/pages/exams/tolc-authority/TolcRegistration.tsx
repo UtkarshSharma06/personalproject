@@ -84,8 +84,8 @@ export default function TolcRegistration() {
                     keywords="TOLC registration, how to book TOLC, CISIA reserved area, TOLC payment, TOLC Codice Fiscale, book TOLC@HOME"
                     schemas={[getBreadcrumbSchema([
                         { name: 'Home', item: '/' },
-                        { name: 'TOLC Guide', item: '/tolc-exam-ultimate-guide-2026' },
-                        { name: 'TOLC Registration 2027', item: '/tolc-registration-2026' }
+                        { name: 'TOLC Guide', item: '/tolc-exam-ultimate-guide-2027' },
+                        { name: 'TOLC Registration 2027', item: '/tolc-registration-2027' }
                     ])]}
                     />
 

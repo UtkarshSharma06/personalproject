@@ -84,8 +84,8 @@ export default function TolcEligibility() {
                     keywords="TOLC eligibility, who can take TOLC, TOLC requirements non-EU, 12 years schooling Italy, DOV Italy, TOLC age limit"
                     schemas={[getBreadcrumbSchema([
                         { name: 'Home', item: '/' },
-                        { name: 'TOLC Guide', item: '/tolc-exam-ultimate-guide-2026' },
-                        { name: 'TOLC Eligibility 2027', item: '/tolc-eligibility-criteria-2026' }
+                        { name: 'TOLC Guide', item: '/tolc-exam-ultimate-guide-2027' },
+                        { name: 'TOLC Eligibility 2027', item: '/tolc-eligibility-criteria-2027' }
                     ])]}
                     />
 

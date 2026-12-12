@@ -88,7 +88,7 @@ export default function ImatRegistration() {
                 <SEOHead
                     title="IMAT Registration 2027 & Universitaly Pre-Enrollment Guide"
                     description="Step-by-step IMAT 2027 registration guide: Universitaly portal walkthrough, pre-enrollment deadlines for Non-EU students, exam fees (€130), test center selection, and university preferences."
-                    keywords="imat registration 2027, universitaly pre enrollment 2026/2027, universitaly pre enrollment 2026, universitaly pre enrollment 2027, how to register for imat 2027, imat pre enrollment deadline, universitaly imat registration 2026, universitaly imat registration, imat application 2027, imat registration date 2027"
+                    keywords="imat registration 2027, universitaly pre enrollment 2027, universitaly pre enrollment 2027, universitaly pre enrollment 2027, how to register for imat 2027, imat pre enrollment deadline, universitaly imat registration 2027, universitaly imat registration, imat application 2027, imat registration date 2027"
                 />
 
                 <FAQSchema items={faqs} />

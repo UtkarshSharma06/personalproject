@@ -36,11 +36,11 @@ export default function PublicNavbar({ subNavigation }: { subNavigation?: React.
         location.pathname.startsWith('/answers/') ||
         (location.pathname.startsWith('/qa/') && location.pathname !== '/qa') || 
         [
-            '/cent-s-exam-ultimate-guide', '/cent-s-syllabus-2026', '/cent-s-exam-pattern-2026', 
-            '/cent-s-cutoff-2026', '/cent-s-preparation-strategy-2026', '/cent-s-mock-test-free-2026',
-            '/imat-exam-ultimate-guide-2026', '/imat-syllabus-2026', '/imat-exam-pattern-2026',
-            '/imat-cutoff-trends-2026', '/imat-preparation-strategy-2026', '/imat-mock-test-free-2026',
-            '/imat-vs-cents-2026'
+            '/cent-s-exam-ultimate-guide', '/cent-s-syllabus-2027', '/cent-s-exam-pattern-2027', 
+            '/cent-s-cutoff-2027', '/cent-s-preparation-strategy-2027', '/cent-s-mock-test-free-2027',
+            '/imat-exam-ultimate-guide-2027', '/imat-syllabus-2027', '/imat-exam-pattern-2027',
+            '/imat-cutoff-trends-2027', '/imat-preparation-strategy-2027', '/imat-mock-test-free-2027',
+            '/imat-vs-cents-2027'
         ].includes(location.pathname);
 
     useEffect(() => {
@@ -70,7 +70,7 @@ export default function PublicNavbar({ subNavigation }: { subNavigation?: React.
             path: '/exams',
             isDropdown: true,
             items: [
-                { name: 'IMAT 2027', path: '/imat-exam-ultimate-guide-2026' },
+                { name: 'IMAT 2027', path: '/imat-exam-ultimate-guide-2027' },
                 { name: 'CEnT-S 2027', path: '/cent-s-exam-ultimate-guide' }
             ]
         },

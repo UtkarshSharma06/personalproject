@@ -15,11 +15,11 @@ export async function GET() {
     { url: '/blog', priority: '0.8', changefreq: 'daily' },
     { url: '/pricing', priority: '0.7', changefreq: 'weekly' },
     // IMAT / CEnT-S authority cluster
-    { url: '/imat-exam-ultimate-guide-2026', priority: '0.9', changefreq: 'monthly' },
-    { url: '/imat-syllabus-2026', priority: '0.8', changefreq: 'monthly' },
+    { url: '/imat-exam-ultimate-guide-2027', priority: '0.9', changefreq: 'monthly' },
+    { url: '/imat-syllabus-2027', priority: '0.8', changefreq: 'monthly' },
     { url: '/cent-s-exam-ultimate-guide', priority: '0.9', changefreq: 'monthly' },
-    { url: '/cent-s-syllabus-2026', priority: '0.8', changefreq: 'monthly' },
-    { url: '/study-in-italy-guide-2026', priority: '0.8', changefreq: 'monthly' },
+    { url: '/cent-s-syllabus-2027', priority: '0.8', changefreq: 'monthly' },
+    { url: '/study-in-italy-guide-2027', priority: '0.8', changefreq: 'monthly' },
     { url: '/about', priority: '0.5', changefreq: 'monthly' },
     { url: '/contact', priority: '0.5', changefreq: 'monthly' },
   ];

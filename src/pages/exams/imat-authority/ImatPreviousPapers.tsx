@@ -156,7 +156,7 @@ export default function ImatPreviousPapers() {
                                     </div>
                                     <div className="space-y-4">
                                         {[
-                                            { year: '2026', status: 'Latest MUR Session (Sept 2026)', delta: 'Focus: Modern Molecular Biology & Data Interpretation', icon: Activity },
+                                            { year: '2027', status: 'Latest MUR Session (Sept 2027)', delta: 'Focus: Modern Molecular Biology & Data Interpretation', icon: Activity },
                                             { year: '2024-2025', status: 'Ministerial (MUR) Format', delta: 'Focus: Chemistry/Bio Depth', icon: Activity },
                                             { year: '2014-2023', status: 'Cambridge Assessment Era', delta: 'Focus: Critical Logic (BMAT Style)', icon: BookOpen },
                                             { year: '2011-2013', status: 'Pilot & Early Cycles', delta: 'Focus: General Foundations', icon: GraduationCap }

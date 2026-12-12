@@ -58,7 +58,7 @@ function buildMockListSchema(sessions, examName) {
   return {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    "name": `${examName} Mock Tests 2026 | ItaloStudy`,
+    "name": `${examName} Mock Tests 2027 | ItaloStudy`,
     "url": `https://italostudy.com/cent-s-mock`,
     "numberOfItems": sessions.length,
     "itemListElement": sessions.slice(0, 10).map((s, i) => ({

@@ -30,7 +30,7 @@ export default function PWHeroSlider() {
             title: "TIL-I Prep Now Live - Politecnico di Torino",
             imageMobile: "/mobile-2-til-i.webp",
             imageDesktop: "/desktop-2-til-i.webp",
-            link: "/til-i-exam-guide-2026"
+            link: "/til-i-exam-guide-2027"
         },
         {
             id: 4,

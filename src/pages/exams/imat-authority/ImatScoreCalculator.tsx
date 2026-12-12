@@ -231,7 +231,7 @@ const ImatScoreCalculator: React.FC = () => {
                                 Using this calculator is just the first step. You should be taking full-length, timed mock exams every single week. After you calculate your score, analyze your errors. Did you lose points because of lack of knowledge, or because you made "blind guesses" that penalized you -0.4 points?
                             </p>
                             <p>
-                                To maximize your score, check out our deep dive into the <Link to="/imat-biology-syllabus-2026" className="text-emerald-600 hover:underline">IMAT Biology Syllabus</Link> and our guide on beating the new <Link to="/imat-logical-reasoning-guide-2026" className="text-emerald-600 hover:underline">IMAT Logical Reasoning format</Link>.
+                                To maximize your score, check out our deep dive into the <Link to="/imat-biology-syllabus-2027" className="text-emerald-600 hover:underline">IMAT Biology Syllabus</Link> and our guide on beating the new <Link to="/imat-logical-reasoning-guide-2027" className="text-emerald-600 hover:underline">IMAT Logical Reasoning format</Link>.
                             </p>
 
                         </article>

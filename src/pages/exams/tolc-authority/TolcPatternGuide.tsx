@@ -89,8 +89,8 @@ export default function TolcPatternGuide() {
                     keywords="TOLC exam pattern, TOLC scoring system, TOLC negative marking, TOLC-MED equalized score, CISIA test structure, TOLC time limit"
                     schemas={[getBreadcrumbSchema([
                         { name: 'Home', item: '/' },
-                        { name: 'TOLC Guide', item: '/tolc-exam-ultimate-guide-2026' },
-                        { name: 'TOLC Exam Pattern 2027', item: '/tolc-exam-pattern-2026' }
+                        { name: 'TOLC Guide', item: '/tolc-exam-ultimate-guide-2027' },
+                        { name: 'TOLC Exam Pattern 2027', item: '/tolc-exam-pattern-2027' }
                     ])]}
                     />
 

@@ -94,8 +94,8 @@ export default function StudyItalyTuition() {
                     keywords="study in italy cost, Italy university tuition fees 2027, cost of studying in Italy, cheap universities in Italy, DSU Italy"
                     schemas={[getBreadcrumbSchema([
                         { name: 'Home', item: '/' },
-                        { name: 'Study in Italy Guide', item: '/study-in-italy-guide-2026' },
-                        { name: 'Italy Tuition Fees 2027', item: '/study-in-italy/tuition-fees-2026' }
+                        { name: 'Study in Italy Guide', item: '/study-in-italy-guide-2027' },
+                        { name: 'Italy Tuition Fees 2027', item: '/study-in-italy/tuition-fees-2027' }
                     ])]}
                     />
                 <FAQSchema items={faqs} />

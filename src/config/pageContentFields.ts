@@ -42,7 +42,7 @@ export const PAGE_CONTENT_DEFINITIONS: PageDefinition[] = [
     {
         slug: 'cent-s-syllabus-2026',
         title: 'Detailed Syllabus 2026',
-        path: '/cent-s-syllabus-2026',
+        path: '/cent-s-syllabus-2027',
         fields: [
             { key: 'hero_headline', label: 'Page Headline', type: 'text' },
             { key: 'hero_subheadline', label: 'Page Sub-headline', type: 'textarea' },
@@ -70,7 +70,7 @@ export const PAGE_CONTENT_DEFINITIONS: PageDefinition[] = [
     {
         slug: 'cent-s-exam-pattern-2026',
         title: 'Exam Pattern & Scoring',
-        path: '/cent-s-exam-pattern-2026',
+        path: '/cent-s-exam-pattern-2027',
         fields: [
             { key: 'hero_headline', label: 'Page Headline', type: 'text' },
             { key: 'hero_subheadline', label: 'Page Sub-headline', type: 'textarea' },
@@ -84,7 +84,7 @@ export const PAGE_CONTENT_DEFINITIONS: PageDefinition[] = [
     {
         slug: 'cent-s-cutoff-2026',
         title: 'Cutoff Trends',
-        path: '/cent-s-cutoff-2026',
+        path: '/cent-s-cutoff-2027',
         fields: [
             { key: 'hero_headline', label: 'Page Headline', type: 'text' },
             { key: 'hero_subheadline', label: 'Page Sub-headline', type: 'textarea' },
@@ -99,7 +99,7 @@ export const PAGE_CONTENT_DEFINITIONS: PageDefinition[] = [
     {
         slug: 'cent-s-mock-test-free-2026',
         title: 'Free Mock Test',
-        path: '/cent-s-mock-test-free-2026',
+        path: '/cent-s-mock-test-free-2027',
         fields: [
             { key: 'hero_headline', label: 'Page Headline', type: 'text' },
             { key: 'hero_subheadline', label: 'Page Sub-headline', type: 'textarea' },
@@ -110,7 +110,7 @@ export const PAGE_CONTENT_DEFINITIONS: PageDefinition[] = [
     {
         slug: 'cent-s-preparation-strategy-2026',
         title: 'Preparation Strategy',
-        path: '/cent-s-preparation-strategy-2026',
+        path: '/cent-s-preparation-strategy-2027',
         fields: [
             { key: 'hero_headline', label: 'Page Headline', type: 'text' },
             { key: 'hero_subheadline', label: 'Page Sub-headline', type: 'textarea' },
@@ -125,7 +125,7 @@ export const PAGE_CONTENT_DEFINITIONS: PageDefinition[] = [
     {
         slug: 'best-books-for-cent-s-2026',
         title: 'Best Books For CEnT-S 2026',
-        path: '/best-books-for-cent-s-2026',
+        path: '/best-books-for-cent-s-2027',
         fields: [
             { key: 'hero_headline', label: 'Page Headline', type: 'text' },
             { key: 'hero_desc', label: 'Page Description', type: 'textarea' },
@@ -179,7 +179,7 @@ export const PAGE_CONTENT_DEFINITIONS: PageDefinition[] = [
     {
         slug: 'imat-best-books-2026',
         title: 'Best Books For IMAT 2026',
-        path: '/imat-best-books-2026',
+        path: '/imat-best-books-2027',
         fields: [
             { key: 'hero_headline', label: 'Page Headline', type: 'text' },
             { key: 'hero_desc', label: 'Page Description', type: 'textarea' },
@@ -244,7 +244,7 @@ export const PAGE_CONTENT_DEFINITIONS: PageDefinition[] = [
     {
         slug: 'cent-s-registration-process-2026',
         title: 'Registration Process',
-        path: '/cent-s-registration-process-2026',
+        path: '/cent-s-registration-process-2027',
         fields: [
             { key: 'hero_headline', label: 'Page Headline', type: 'text' },
             { key: 'hero_subheadline', label: 'Page Sub-headline', type: 'textarea' },
@@ -259,7 +259,7 @@ export const PAGE_CONTENT_DEFINITIONS: PageDefinition[] = [
     {
         slug: 'cent-s-important-dates-2026',
         title: 'Important Dates',
-        path: '/cent-s-important-dates-2026',
+        path: '/cent-s-important-dates-2027',
         fields: [
             { key: 'hero_headline', label: 'Page Headline', type: 'text' },
             { key: 'hero_subheadline', label: 'Page Sub-headline', type: 'textarea' },

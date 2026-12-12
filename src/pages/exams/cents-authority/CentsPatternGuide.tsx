@@ -85,7 +85,7 @@ export default function CentsPatternGuide() {
                     schemas={[getBreadcrumbSchema([
                         { name: 'Home', item: '/' },
                         { name: 'CEnT-S Guide', item: '/cent-s-exam-ultimate-guide' },
-                        { name: 'CEnT-S Exam Pattern 2027', item: '/cent-s-exam-pattern-2026' }
+                        { name: 'CEnT-S Exam Pattern 2027', item: '/cent-s-exam-pattern-2027' }
                     ])]}
                 />
 

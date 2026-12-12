@@ -93,10 +93,10 @@ export default function StudyItalyWithoutIelts() {
                 <SEOHead
                     title="Study in Italy Without IELTS 2027 – Requirements & Visa Guide"
                     description="Can you study in Italy without IELTS? Yes! Discover how to get admission and a study visa in Italy using MOI certificates, Duolingo, or native speaker exemptions in 2027."
-                    keywords="study in italy without ielts 2027, study in italy without ielts 2026, moi accepted university in italy, moi accepted universities in italy, which italian university accept moi, italy student visa without ielts, cheap universities in italy for international students without ielts, study in italy without ielts, can i study in italy without ielts, italian universities without ielts, study in italy requirements 2027"
+                    keywords="study in italy without ielts 2027, study in italy without ielts 2027, moi accepted university in italy, moi accepted universities in italy, which italian university accept moi, italy student visa without ielts, cheap universities in italy for international students without ielts, study in italy without ielts, can i study in italy without ielts, italian universities without ielts, study in italy requirements 2027"
                     schemas={[getBreadcrumbSchema([
                         { name: 'Home', item: '/' },
-                        { name: 'Study in Italy Guide', item: '/study-in-italy-guide-2026' },
+                        { name: 'Study in Italy Guide', item: '/study-in-italy-guide-2027' },
                         { name: 'Study in Italy Without IELTS', item: '/study-in-italy/without-ielts' }
                     ])]}
                     />

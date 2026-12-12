@@ -29,43 +29,43 @@ export default async function middleware(request: Request) {
   // Static SEO Dictionary for Cluster Pages
   const staticSeoMap: Record<string, { title: string, description: string }> = {
     'doubtster-ai-video-explanations': { title: 'ItaloStudy x Doubtster: Watch Any Doubt Explained, Free with Global', description: 'ItaloStudy now includes Doubtster. Ask any question, get a clear answer, and turn it into a short explanation video. Global plan members get 10 free Doubtster credits.' },
-    'cent-s-exam-ultimate-guide': { title: 'CEnT-S Exam 2026 Ultimate Guide', description: 'Everything you need to know about the CEnT-S exam for studying in Italy.' },
-    'cent-s-syllabus-2026': { title: 'CEnT-S Syllabus 2026 | Full Breakdown', description: 'Detailed breakdown of the CEnT-S 2026 exam syllabus.' },
-    'cent-s-exam-pattern-2026': { title: 'CEnT-S Exam Pattern 2026', description: 'Understand the CEnT-S exam structure, scoring, and format.' },
-    'cent-s-cutoff-2026': { title: 'CEnT-S Cutoff Trends 2026', description: 'Analyze past cutoff scores and predict 2026 CEnT-S cutoffs.' },
-    'cent-s-mock-test-free-2026': { title: 'Free CEnT-S Mock Test 2026', description: 'Take a free, full-length CEnT-S mock exam to test your preparation.' },
+    'cent-s-exam-ultimate-guide': { title: 'CEnT-S Exam 2027 Ultimate Guide', description: 'Everything you need to know about the CEnT-S exam for studying in Italy.' },
+    'cent-s-syllabus-2027': { title: 'CEnT-S Syllabus 2027 | Full Breakdown', description: 'Detailed breakdown of the CEnT-S 2027 exam syllabus.' },
+    'cent-s-exam-pattern-2027': { title: 'CEnT-S Exam Pattern 2027', description: 'Understand the CEnT-S exam structure, scoring, and format.' },
+    'cent-s-cutoff-2027': { title: 'CEnT-S Cutoff Trends 2027', description: 'Analyze past cutoff scores and predict 2027 CEnT-S cutoffs.' },
+    'cent-s-mock-test-free-2027': { title: 'Free CEnT-S Mock Test 2027', description: 'Take a free, full-length CEnT-S mock exam to test your preparation.' },
     'cent-s-previous-year-papers-pdf': { title: 'CEnT-S Previous Year Papers PDF', description: 'Download official CEnT-S past papers and practice questions.' },
-    'cent-s-preparation-strategy-2026': { title: 'CEnT-S Preparation Strategy 2026', description: 'Proven tips and study plans to ace the CEnT-S exam.' },
-    'best-books-for-cent-s-2026': { title: 'Best Books for CEnT-S 2026', description: 'Recommended study materials and books for CEnT-S preparation.' },
+    'cent-s-preparation-strategy-2027': { title: 'CEnT-S Preparation Strategy 2027', description: 'Proven tips and study plans to ace the CEnT-S exam.' },
+    'best-books-for-cent-s-2027': { title: 'Best Books for CEnT-S 2027', description: 'Recommended study materials and books for CEnT-S preparation.' },
     'cent-s-eligibility-criteria': { title: 'CEnT-S Eligibility Criteria', description: 'Check if you are eligible to take the CEnT-S exam.' },
-    'cent-s-registration-process-2026': { title: 'CEnT-S Registration Process 2026', description: 'Step-by-step guide to registering for the CEnT-S exam.' },
-    'cent-s-important-dates-2026': { title: 'CEnT-S Important Dates 2026', description: 'Key deadlines, exam dates, and registration windows for CEnT-S.' },
+    'cent-s-registration-process-2027': { title: 'CEnT-S Registration Process 2027', description: 'Step-by-step guide to registering for the CEnT-S exam.' },
+    'cent-s-important-dates-2027': { title: 'CEnT-S Important Dates 2027', description: 'Key deadlines, exam dates, and registration windows for CEnT-S.' },
     'cent-s-difficulty-level-analysis': { title: 'CEnT-S Difficulty Level Analysis', description: 'In-depth analysis of the CEnT-S exam difficulty compared to other exams.' },
     'cent-s-passing-score-explained': { title: 'CEnT-S Passing Score Explained', description: 'What is a good score in CEnT-S? Understanding the scoring system.' },
     'cent-s-mock-landing': { title: 'CEnT-S Mock Exams Simulator', description: 'Practice with our realistic CEnT-S exam simulator.' },
 
-    'imat-exam-ultimate-guide-2026': { title: 'IMAT Exam 2026 Ultimate Guide', description: 'Your complete guide to passing the IMAT and studying medicine in Italy.' },
-    'imat-syllabus-2026': { title: 'IMAT Syllabus 2026 | Detailed Breakdown', description: 'Comprehensive subject-by-subject breakdown of the IMAT 2026 syllabus.' },
-    'imat-exam-dates-2026': { title: 'IMAT Exam Dates 2026', description: 'Important dates, deadlines, and timeline for the IMAT 2026 exam.' },
-    'imat-registration-2026': { title: 'IMAT Registration 2026 Guide', description: 'How to register for the IMAT exam: Universitaly and payment process.' },
-    'imat-exam-pattern-2026': { title: 'IMAT Exam Pattern 2026', description: 'Understand the question format, time limits, and negative marking in IMAT.' },
-    'imat-cutoff-trends-2026': { title: 'IMAT Cutoff Trends 2026', description: 'Historical data and cutoff score predictions for Italian medical universities.' },
-    'imat-mock-test-free-2026': { title: 'Free IMAT Mock Test 2026', description: 'Practice with a full-length, timed IMAT mock exam for free.' },
+    'imat-exam-ultimate-guide-2027': { title: 'IMAT Exam 2027 Ultimate Guide', description: 'Your complete guide to passing the IMAT and studying medicine in Italy.' },
+    'imat-syllabus-2027': { title: 'IMAT Syllabus 2027 | Detailed Breakdown', description: 'Comprehensive subject-by-subject breakdown of the IMAT 2027 syllabus.' },
+    'imat-exam-dates-2027': { title: 'IMAT Exam Dates 2027', description: 'Important dates, deadlines, and timeline for the IMAT 2027 exam.' },
+    'imat-registration-2027': { title: 'IMAT Registration 2027 Guide', description: 'How to register for the IMAT exam: Universitaly and payment process.' },
+    'imat-exam-pattern-2027': { title: 'IMAT Exam Pattern 2027', description: 'Understand the question format, time limits, and negative marking in IMAT.' },
+    'imat-cutoff-trends-2027': { title: 'IMAT Cutoff Trends 2027', description: 'Historical data and cutoff score predictions for Italian medical universities.' },
+    'imat-mock-test-free-2027': { title: 'Free IMAT Mock Test 2027', description: 'Practice with a full-length, timed IMAT mock exam for free.' },
     'imat-previous-year-papers-pdf': { title: 'IMAT Previous Year Papers PDF', description: 'Download official IMAT past papers to boost your preparation.' },
-    'imat-preparation-strategy-2026': { title: 'IMAT Preparation Strategy 2026', description: 'Expert advice, study plans, and tips to score high on the IMAT.' },
-    'imat-best-books-2026': { title: 'Best Books for IMAT 2026', description: 'Top recommended books and resources for IMAT preparation.' },
-    'imat-eligibility-criteria-2026': { title: 'IMAT Eligibility Criteria 2026', description: 'Educational requirements and documentation needed for the IMAT exam.' },
-    'imat-passing-score-explained-2026': { title: 'IMAT Passing Score Explained', description: 'Understanding how IMAT is scored and what constitutes a competitive score.' },
-    'imat-difficulty-analysis-2026': { title: 'IMAT Difficulty Level Analysis', description: 'How hard is the IMAT? A detailed subject-wise difficulty breakdown.' },
-    'imat-vs-cents-2026': { title: 'IMAT vs CEnT-S: Which one to choose?', description: 'A detailed comparison between the IMAT and CEnT-S exams.' },
+    'imat-preparation-strategy-2027': { title: 'IMAT Preparation Strategy 2027', description: 'Expert advice, study plans, and tips to score high on the IMAT.' },
+    'imat-best-books-2027': { title: 'Best Books for IMAT 2027', description: 'Top recommended books and resources for IMAT preparation.' },
+    'imat-eligibility-criteria-2027': { title: 'IMAT Eligibility Criteria 2027', description: 'Educational requirements and documentation needed for the IMAT exam.' },
+    'imat-passing-score-explained-2027': { title: 'IMAT Passing Score Explained', description: 'Understanding how IMAT is scored and what constitutes a competitive score.' },
+    'imat-difficulty-analysis-2027': { title: 'IMAT Difficulty Level Analysis', description: 'How hard is the IMAT? A detailed subject-wise difficulty breakdown.' },
+    'imat-vs-cents-2027': { title: 'IMAT vs CEnT-S: Which one to choose?', description: 'A detailed comparison between the IMAT and CEnT-S exams.' },
 
-    'tolc-exam-ultimate-guide-2026': { title: 'TOLC Exam 2026 Ultimate Guide', description: 'Everything you need to know about TOLC-E, TOLC-I, and other TOLC exams.' },
-    'til-i-exam-guide-2026': { title: 'TIL-I Exam Guide 2026', description: 'Complete preparation guide for the Politecnico di Torino TIL-I engineering exam.' },
-    'study-in-italy-guide-2026': { title: 'Study in Italy 2026 Ultimate Guide', description: 'Your roadmap to studying at top Italian universities.' },
+    'tolc-exam-ultimate-guide-2027': { title: 'TOLC Exam 2027 Ultimate Guide', description: 'Everything you need to know about TOLC-E, TOLC-I, and other TOLC exams.' },
+    'til-i-exam-guide-2027': { title: 'TIL-I Exam Guide 2027', description: 'Complete preparation guide for the Politecnico di Torino TIL-I engineering exam.' },
+    'study-in-italy-guide-2027': { title: 'Study in Italy 2027 Ultimate Guide', description: 'Your roadmap to studying at top Italian universities.' },
     
-    'study-in-italy/universities-2026': { title: 'Top English-Taught Universities in Italy 2026', description: 'Discover the best public and private universities in Italy for international students.' },
+    'study-in-italy/universities-2027': { title: 'Top English-Taught Universities in Italy 2027', description: 'Discover the best public and private universities in Italy for international students.' },
     'study-in-italy/without-ielts': { title: 'Study in Italy Without IELTS', description: 'How to get admission in Italy without taking the IELTS or TOEFL exams.' },
-    'study-in-italy/tuition-fees-2026': { title: 'Tuition Fees & Scholarships in Italy 2026', description: 'A complete breakdown of university fees and DSU scholarships in Italy.' },
+    'study-in-italy/tuition-fees-2027': { title: 'Tuition Fees & Scholarships in Italy 2027', description: 'A complete breakdown of university fees and DSU scholarships in Italy.' },
     'study-in-italy/how-to-apply': { title: 'How to Apply to Italian Universities', description: 'Step-by-step application guide, pre-enrollment, and visa process for Italy.' },
     
     '': { title: 'ItaloStudy | Free CEnT-S, IMAT, TOLC & Italian University Prep Platform', description: 'Free preparation for CEnT-S, IMAT, TOLC, TIL-I, SAT & IELTS. Unlimited simulated mock tests, past papers with solutions, cutoff score analyzers & direct admission support for Italian universities.' },
@@ -164,8 +164,8 @@ export default async function middleware(request: Request) {
     <a href="https://italostudy.com/">ItaloStudy</a>
     <nav>
       <a href="https://italostudy.com/cent-s-exam-ultimate-guide">CEnT-S Guide</a>
-      <a href="https://italostudy.com/imat-exam-ultimate-guide-2026">IMAT Guide</a>
-      <a href="https://italostudy.com/tolc-exam-ultimate-guide-2026">TOLC Guide</a>
+      <a href="https://italostudy.com/imat-exam-ultimate-guide-2027">IMAT Guide</a>
+      <a href="https://italostudy.com/tolc-exam-ultimate-guide-2027">TOLC Guide</a>
       <a href="https://italostudy.com/courses">Courses</a>
       <a href="https://italostudy.com/resources">Free Resources</a>
     </nav>

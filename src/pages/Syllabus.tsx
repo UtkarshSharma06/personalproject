@@ -87,7 +87,7 @@ const Syllabus = () => {
                     
                     <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-16">
                         {/* IMAT Card */}
-                        <Link to="/imat-exam-ultimate-guide-2026" className="block group">
+                        <Link to="/imat-exam-ultimate-guide-2027" className="block group">
                             <div className="flex flex-col bg-white border border-slate-100 rounded-[2rem] overflow-hidden shadow-2xl shadow-indigo-500/5 group-hover:border-indigo-200 group-hover:shadow-indigo-500/10 transition-all duration-300 h-full">
                                 <div className="h-2 bg-indigo-600" />
                                 <div className="p-6 md:p-8 flex flex-col flex-1">

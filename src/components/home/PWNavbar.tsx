@@ -92,7 +92,7 @@ export default function PWNavbar({ subNavigation }: { subNavigation?: React.Reac
             name: t('nav.exam_items.imat', 'IMAT (Medicine)'),
             icon: <Stethoscope className="w-5 h-5" />,
             links: imatLinks,
-            path: '/imat-exam-ultimate-guide-2026'
+            path: '/imat-exam-ultimate-guide-2027'
         },
         {
             id: 'cents',
@@ -106,7 +106,7 @@ export default function PWNavbar({ subNavigation }: { subNavigation?: React.Reac
             name: t('nav.exam_items.tolc', 'TOLC (CISIA)'),
             icon: <GraduationCap className="w-5 h-5" />,
             links: tolcLinks,
-            path: '/tolc-exam-ultimate-guide-2026'
+            path: '/tolc-exam-ultimate-guide-2027'
         }
     ];
 

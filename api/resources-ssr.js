@@ -6,8 +6,8 @@ const SUPABASE_URL = process.env.VITE_SUPABASE_URL || 'https://jyjhpqtqbwtxxgijx
 const SUPABASE_KEY = process.env.VITE_SUPABASE_PUBLISHABLE_KEY || 'sb_publishable_LZduUlJ96GYtgyo0l-iTzw_P-8Glk_v';
 
 const categoryMap = {
-  'imat-prep': 'IMAT 2026',
-  'cent-s-prep': 'CEnT-S 2026',
+  'imat-prep': 'IMAT 2027',
+  'cent-s-prep': 'CEnT-S 2027',
   'guide': 'Official Guide',
   'paper': 'Past Paper',
 };
@@ -119,7 +119,7 @@ export default async function handler(req, res) {
       const ogTags = `
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://italostudy.com/resources">
-  <meta property="og:title" content="Free Study Resources for IMAT &amp; CEnT-S 2026 | ItaloStudy">
+  <meta property="og:title" content="Free Study Resources for IMAT &amp; CEnT-S 2027 | ItaloStudy">
   <meta property="og:description" content="Access free IMAT and CEnT-S past papers, syllabus guides, and preparation materials.">
   <meta property="og:image" content="https://italostudy.com/logo.webp">
   <meta name="twitter:card" content="summary_large_image">

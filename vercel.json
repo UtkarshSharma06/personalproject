@@ -9,17 +9,17 @@
         },
         {
             "source": "/imat-ultimate-guide",
-            "destination": "/imat-exam-ultimate-guide-2026",
+            "destination": "/imat-exam-ultimate-guide-2027",
             "permanent": true
         },
         {
             "source": "/imat-cutoff-scores",
-            "destination": "/imat-cutoff-trends-2026",
+            "destination": "/imat-cutoff-trends-2027",
             "permanent": true
         },
         {
             "source": "/top-universities-italy",
-            "destination": "/study-in-italy/universities-2026",
+            "destination": "/study-in-italy/universities-2027",
             "permanent": true
         },
         {
@@ -39,7 +39,7 @@
         },
         {
             "source": "/get-admission",
-            "destination": "/study-in-italy-guide-2026",
+            "destination": "/study-in-italy-guide-2027",
             "permanent": true
         },
         {
@@ -85,6 +85,221 @@
         {
             "source": "/blog/italostudy-doubtster-collaboration",
             "destination": "/doubtster-ai-video-explanations",
+            "permanent": true
+        },
+        {
+            "source": "/best-books-for-cent-s-2026",
+            "destination": "/best-books-for-cent-s-2027",
+            "permanent": true
+        },
+        {
+            "source": "/cent-s-cutoff-2026",
+            "destination": "/cent-s-cutoff-2027",
+            "permanent": true
+        },
+        {
+            "source": "/cent-s-exam-pattern-2026",
+            "destination": "/cent-s-exam-pattern-2027",
+            "permanent": true
+        },
+        {
+            "source": "/cent-s-important-dates-2026",
+            "destination": "/cent-s-important-dates-2027",
+            "permanent": true
+        },
+        {
+            "source": "/cent-s-mock-test-free-2026",
+            "destination": "/cent-s-mock-test-free-2027",
+            "permanent": true
+        },
+        {
+            "source": "/cent-s-preparation-strategy-2026",
+            "destination": "/cent-s-preparation-strategy-2027",
+            "permanent": true
+        },
+        {
+            "source": "/cent-s-registration-process-2026",
+            "destination": "/cent-s-registration-process-2027",
+            "permanent": true
+        },
+        {
+            "source": "/cent-s-syllabus-2026",
+            "destination": "/cent-s-syllabus-2027",
+            "permanent": true
+        },
+        {
+            "source": "/imat-best-books-2026",
+            "destination": "/imat-best-books-2027",
+            "permanent": true
+        },
+        {
+            "source": "/imat-biology-syllabus-2026",
+            "destination": "/imat-biology-syllabus-2027",
+            "permanent": true
+        },
+        {
+            "source": "/imat-cutoff-trends-2026",
+            "destination": "/imat-cutoff-trends-2027",
+            "permanent": true
+        },
+        {
+            "source": "/imat-dates-2026",
+            "destination": "/imat-dates-2027",
+            "permanent": true
+        },
+        {
+            "source": "/imat-difficulty-analysis-2026",
+            "destination": "/imat-difficulty-analysis-2027",
+            "permanent": true
+        },
+        {
+            "source": "/imat-eligibility-criteria-2026",
+            "destination": "/imat-eligibility-criteria-2027",
+            "permanent": true
+        },
+        {
+            "source": "/imat-exam-dates-2026",
+            "destination": "/imat-exam-dates-2027",
+            "permanent": true
+        },
+        {
+            "source": "/imat-exam-pattern-2026",
+            "destination": "/imat-exam-pattern-2027",
+            "permanent": true
+        },
+        {
+            "source": "/imat-exam-ultimate-guide-2026",
+            "destination": "/imat-exam-ultimate-guide-2027",
+            "permanent": true
+        },
+        {
+            "source": "/imat-logical-reasoning-guide-2026",
+            "destination": "/imat-logical-reasoning-guide-2027",
+            "permanent": true
+        },
+        {
+            "source": "/imat-mock-test-free-2026",
+            "destination": "/imat-mock-test-free-2027",
+            "permanent": true
+        },
+        {
+            "source": "/imat-passing-score-explained-2026",
+            "destination": "/imat-passing-score-explained-2027",
+            "permanent": true
+        },
+        {
+            "source": "/imat-preparation-strategy-2026",
+            "destination": "/imat-preparation-strategy-2027",
+            "permanent": true
+        },
+        {
+            "source": "/imat-registration-2026",
+            "destination": "/imat-registration-2027",
+            "permanent": true
+        },
+        {
+            "source": "/imat-syllabus-2026",
+            "destination": "/imat-syllabus-2027",
+            "permanent": true
+        },
+        {
+            "source": "/imat-vs-cents-2026",
+            "destination": "/imat-vs-cents-2027",
+            "permanent": true
+        },
+        {
+            "source": "/imat-vs-neet-2026",
+            "destination": "/imat-vs-neet-2027",
+            "permanent": true
+        },
+        {
+            "source": "/study-in-italy-guide-2026",
+            "destination": "/study-in-italy-guide-2027",
+            "permanent": true
+        },
+        {
+            "source": "/study-in-italy/tuition-fees-2026",
+            "destination": "/study-in-italy/tuition-fees-2027",
+            "permanent": true
+        },
+        {
+            "source": "/study-in-italy/universities-2026",
+            "destination": "/study-in-italy/universities-2027",
+            "permanent": true
+        },
+        {
+            "source": "/til-i-exam-guide-2026",
+            "destination": "/til-i-exam-guide-2027",
+            "permanent": true
+        },
+        {
+            "source": "/tolc-best-books-2026",
+            "destination": "/tolc-best-books-2027",
+            "permanent": true
+        },
+        {
+            "source": "/tolc-cutoff-trends-2026",
+            "destination": "/tolc-cutoff-trends-2027",
+            "permanent": true
+        },
+        {
+            "source": "/tolc-difficulty-analysis-2026",
+            "destination": "/tolc-difficulty-analysis-2027",
+            "permanent": true
+        },
+        {
+            "source": "/tolc-eligibility-criteria-2026",
+            "destination": "/tolc-eligibility-criteria-2027",
+            "permanent": true
+        },
+        {
+            "source": "/tolc-exam-dates-2026",
+            "destination": "/tolc-exam-dates-2027",
+            "permanent": true
+        },
+        {
+            "source": "/tolc-exam-pattern-2026",
+            "destination": "/tolc-exam-pattern-2027",
+            "permanent": true
+        },
+        {
+            "source": "/tolc-exam-ultimate-guide-2026",
+            "destination": "/tolc-exam-ultimate-guide-2027",
+            "permanent": true
+        },
+        {
+            "source": "/tolc-mock-test-free-2026",
+            "destination": "/tolc-mock-test-free-2027",
+            "permanent": true
+        },
+        {
+            "source": "/tolc-passing-score-explained-2026",
+            "destination": "/tolc-passing-score-explained-2027",
+            "permanent": true
+        },
+        {
+            "source": "/tolc-preparation-strategy-2026",
+            "destination": "/tolc-preparation-strategy-2027",
+            "permanent": true
+        },
+        {
+            "source": "/tolc-registration-2026",
+            "destination": "/tolc-registration-2027",
+            "permanent": true
+        },
+        {
+            "source": "/tolc-syllabus-2026",
+            "destination": "/tolc-syllabus-2027",
+            "permanent": true
+        },
+        {
+            "source": "/tolc-vs-imat-2026",
+            "destination": "/tolc-vs-imat-2027",
+            "permanent": true
+        },
+        {
+            "source": "/universitaly-pre-enrollment-2026",
+            "destination": "/universitaly-pre-enrollment-2027",
             "permanent": true
         }
     ],

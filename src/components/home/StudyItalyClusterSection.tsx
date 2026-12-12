@@ -26,7 +26,7 @@ const StudyItalyClusterSection = () => {
             descKey: 'landing.italy_cluster.pillar1_desc',
             defaultTitle: 'Admissions Strategy',
             defaultDesc: 'Master the UniversItaly portal and the mandatory DOV/CIMEA legalization process for 2027.',
-            path: '/study-in-italy-guide-2026',
+            path: '/study-in-italy-guide-2027',
             color: 'text-blue-600',
             bg: 'bg-blue-50',
             border: 'border-blue-100'
@@ -37,7 +37,7 @@ const StudyItalyClusterSection = () => {
             descKey: 'landing.italy_cluster.pillar2_desc',
             defaultTitle: 'University Selection',
             defaultDesc: 'Compare 90+ public and private institutions across Italy\'s top student cities like Milan, Rome, and Pavia.',
-            path: '/study-in-italy/universities-2026',
+            path: '/study-in-italy/universities-2027',
             color: 'text-indigo-600',
             bg: 'bg-indigo-50',
             border: 'border-indigo-100'
@@ -48,7 +48,7 @@ const StudyItalyClusterSection = () => {
             descKey: 'landing.italy_cluster.pillar3_desc',
             defaultTitle: 'Financial Planning',
             defaultDesc: 'Unlock DSU scholarships up to €7,000/year and understand income-based public university tuition.',
-            path: '/study-in-italy/tuition-fees-2026',
+            path: '/study-in-italy/tuition-fees-2027',
             color: 'text-emerald-600',
             bg: 'bg-emerald-50',
             border: 'border-emerald-100'
@@ -59,7 +59,7 @@ const StudyItalyClusterSection = () => {
             descKey: 'landing.italy_cluster.pillar4_desc',
             defaultTitle: 'Visa Protocol',
             defaultDesc: 'Navigate the Type D Student Visa requirements and embassy interview strategies with precision.',
-            path: '/study-in-italy-guide-2026#visa',
+            path: '/study-in-italy-guide-2027#visa',
             color: 'text-rose-600',
             bg: 'bg-rose-50',
             border: 'border-rose-100'
@@ -175,7 +175,7 @@ const StudyItalyClusterSection = () => {
                             How to Apply (Steps)
                         </Link>
                         <Link 
-                            to="/study-in-italy/universities-2026" 
+                            to="/study-in-italy/universities-2027" 
                             className="flex items-center gap-2 px-6 py-3 bg-[#f8f9fe] rounded-[8px] text-[14px] font-semibold text-[#555555] hover:text-[#5a4bda] hover:bg-[#f4f7ff] hover:border-[#5a4bda]/30 border border-[#eaeaea] transition-all"
                         >
                             <MapPin className="w-4 h-4" />

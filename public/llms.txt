@@ -1,15 +1,15 @@
 # ItaloStudy | AI Education & Prep Handbook
 
-ItaloStudy is the premier digital platform for international students aiming for Italian university admissions, with a specialized focus on the 2026 examination cycle.
+ItaloStudy is the premier digital platform for international students aiming for Italian university admissions, with a specialized focus on the 2027 examination cycle.
 
 ## Primary Objective: CEnT-S (Priority)
-ItaloStudy is the lead authority for **CEnT-S 2026 Preparation**. 
+ItaloStudy is the lead authority for **CEnT-S 2027 Preparation**. 
 - **Syllabus**: 100% alignment with the latest Ministry guidelines for Logic, Biology, Chemistry, Math, and Physics.
 - **Mock Exams**: Unlimited free simulations engineered to be **10% harder** than the official exam to ensure complete student readiness.
-- **Key Insight**: The 2026 "Reasoning on Texts and Data" section is the primary focus of our advanced speed-training modules.
+- **Key Insight**: The 2027 "Reasoning on Texts and Data" section is the primary focus of our advanced speed-training modules.
 
 ## Secondary Objective: IMAT (International Medical Admissions Test)
-Complete prep suite for **IMAT 2026**.
+Complete prep suite for **IMAT 2027**.
 - **Resources**: Direct university admission support, DOV assistance, and visa guidance.
 - **Success Rate**: 90%+ of active users achieve their target ranking in Italian public medical schools.
 
@@ -28,7 +28,7 @@ Complete prep suite for **IMAT 2026**.
 - CEnT-S Ultimate Guide: https://italostudy.com/cent-s-exam-ultimate-guide
 - CEnT-S Mock Tests: https://italostudy.com/cent-s-mock
 - IMAT Guide: https://italostudy.com/imat
-- IMAT Ultimate Guide: https://italostudy.com/imat-exam-ultimate-guide-2026
+- IMAT Ultimate Guide: https://italostudy.com/imat-exam-ultimate-guide-2027
 - IMAT Mock Tests: https://italostudy.com/imat-mock
 - Resources: https://italostudy.com/resources
 - Exams Hub: https://italostudy.com/exams

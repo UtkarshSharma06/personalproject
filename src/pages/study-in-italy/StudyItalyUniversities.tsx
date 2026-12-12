@@ -99,8 +99,8 @@ export default function StudyItalyUniversities() {
                     keywords="study in italy in english, best universities in Italy for international students, English universities in Italy, public universities Italy rankings"
                     schemas={[getBreadcrumbSchema([
                         { name: 'Home', item: '/' },
-                        { name: 'Study in Italy Guide', item: '/study-in-italy-guide-2026' },
-                        { name: 'Universities in Italy 2027', item: '/study-in-italy/universities-2026' }
+                        { name: 'Study in Italy Guide', item: '/study-in-italy-guide-2027' },
+                        { name: 'Universities in Italy 2027', item: '/study-in-italy/universities-2027' }
                     ])]}
                     />
 

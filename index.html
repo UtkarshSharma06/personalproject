@@ -198,72 +198,66 @@
       animation: sk-shimmer 1.4s ease-in-out infinite;
     }
     .ssr-page-shell {
-      max-width: 960px;
-      margin: 80px auto 40px;
-      padding: 24px;
-      color: #1e293b;
-      line-height: 1.6;
+      max-width: 1120px;
+      margin: 88px auto 56px;
+      padding: 32px 24px;
+      font-family: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      color: #334155;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
     }
     .ssr-page-shell h1 {
-      font-size: 28px;
-      font-weight: 700;
-      color: #0f172a;
-      margin-bottom: 16px;
+      font-size: clamp(1.875rem, 3.5vw, 2.75rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+      color: #050e38;
+      margin-bottom: 18px;
     }
     .ssr-page-shell h2 {
-      font-size: 22px;
-      font-weight: 600;
-      color: #0f172a;
-      margin: 28px 0 12px;
-    }
-    .ssr-page-shell h3 {
-      font-size: 18px;
-      font-weight: 600;
-      color: #1e293b;
-      margin: 20px 0 8px;
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: #050e38;
+      margin: 36px 0 14px;
     }
     .ssr-page-shell p {
-      margin-bottom: 16px;
-      font-size: 16px;
+      margin-bottom: 18px;
+      font-size: 1.0625rem;
+      color: #475569;
+      max-width: 72ch;
     }
-    .ssr-page-shell ul {
-      margin: 16px 0 24px 20px;
-      list-style-type: disc;
+    .ssr-related-pages {
+      margin-top: 32px;
+      padding-top: 24px;
+      border-top: 1px solid #e2e8f0;
     }
-    .ssr-page-shell li {
-      margin-bottom: 8px;
+    .ssr-related-pages ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 10px 16px;
+      margin: 14px 0 0;
+      padding: 0;
+      list-style: none;
     }
-    .ssr-page-shell dl {
-      margin: 16px 0 24px;
+    .ssr-related-pages li {
+      margin: 0;
     }
-    .ssr-page-shell dt {
-      font-weight: 600;
-      margin-top: 14px;
-      color: #0f172a;
-    }
-    .ssr-page-shell dd {
-      margin-left: 0;
-      margin-top: 4px;
-      margin-bottom: 12px;
-      color: #334155;
-    }
-    .ssr-page-shell table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 20px 0;
-    }
-    .ssr-page-shell th, .ssr-page-shell td {
-      border: 1px solid #e2e8f0;
+    .ssr-related-pages a {
+      display: block;
       padding: 10px 14px;
-      text-align: left;
-    }
-    .ssr-page-shell th {
+      border-radius: 12px;
+      border: 1px solid #e2e8f0;
       background: #f8fafc;
-      font-weight: 600;
-    }
-    .ssr-page-shell a {
       color: #4f46e5;
-      text-decoration: underline;
+      font-size: 0.9375rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+    .ssr-related-pages a:hover {
+      border-color: #6366f1;
+      background: #eef2ff;
     }
 
     /* Hide skeleton once React mounts */
@@ -308,12 +302,6 @@
         "https://x.com/italostudy"
       ],
       "teaches": ["CEnT-S", "IMAT", "TOLC", "TIL-I", "SAT", "IELTS"],
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "5000",
-        "bestRating": "5"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressCountry": "IT"

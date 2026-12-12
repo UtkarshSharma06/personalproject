@@ -56,7 +56,7 @@ const ImatBiologySyllabus: React.FC = () => {
                                 The IMAT consists of 60 questions. Out of these, <strong>23 questions</strong> are dedicated solely to Biology. That is 38.3% of the exam. If you score perfectly in Biology, you secure 34.5 points out of the 90 available. Historically, scoring 34.5 points puts you halfway to the cutoff for top-tier universities like Milan or Rome, without even touching Chemistry or Physics.
                             </p>
                             <p>
-                                Unlike the <Link to="/imat-vs-neet-2026" className="text-rose-600 hover:underline">NEET exam in India</Link>, the IMAT biology section is not an encyclopedic memory test. It is highly analytical. The Italian Ministry of University and Research (MUR) groups the biology syllabus into distinct, highly logical categories.
+                                Unlike the <Link to="/imat-vs-neet-2027" className="text-rose-600 hover:underline">NEET exam in India</Link>, the IMAT biology section is not an encyclopedic memory test. It is highly analytical. The Italian Ministry of University and Research (MUR) groups the biology syllabus into distinct, highly logical categories.
                             </p>
 
                             <hr />
@@ -120,7 +120,7 @@ const ImatBiologySyllabus: React.FC = () => {
 
                             <h2>4. Reproduction and Inheritance</h2>
                             <p>
-                                This section combines classical Mendelian genetics with modern molecular genetics. Expect complex pedigree analysis and probability questions here, which often overlap with the <Link to="/imat-logical-reasoning-guide-2026" className="text-rose-600 hover:underline">Logical Problem Solving</Link> section.
+                                This section combines classical Mendelian genetics with modern molecular genetics. Expect complex pedigree analysis and probability questions here, which often overlap with the <Link to="/imat-logical-reasoning-guide-2027" className="text-rose-600 hover:underline">Logical Problem Solving</Link> section.
                             </p>
                             <ul>
                                 <li><strong>The Cell Cycle:</strong> G1, S (DNA replication), G2, and M phases. Checkpoints and the role of cyclins.</li>

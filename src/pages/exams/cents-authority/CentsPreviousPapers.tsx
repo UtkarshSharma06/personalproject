@@ -71,7 +71,7 @@ export default function CentsPreviousPapers() {
     const papers = [
         { title: "Official CISIA CENT-S English Sample Paper", year: "2027 Edition", type: "Diagnostic Set", fieldKey: "paper_1" },
         { title: "CENT-S 600+ Questions Prep Book (PDF)", year: "2027 Edition", type: "Complete Guide", fieldKey: "paper_2" },
-        { title: "TOLC-I & TOLC-E Scientific Question Archive", year: "2023–2026 Archive", type: "High Yield", fieldKey: "paper_3" },
+        { title: "TOLC-I & TOLC-E Scientific Question Archive", year: "2023–2027 Archive", type: "High Yield", fieldKey: "paper_3" },
         { title: "Mathematics & Logic Focus Pack (PDF)", year: "2027 Prep", type: "Sectional Mastery", fieldKey: "paper_4" },
         { title: "Biology, Chemistry & Physics Practice Pack", year: "2027 Science", type: "Science Drill", fieldKey: "paper_5" },
         { title: "CENT-S Previous Year Exam Questions PDF", year: "Solved Collection", type: "Past Questions", fieldKey: "paper_6" }

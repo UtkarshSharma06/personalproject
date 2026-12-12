@@ -81,8 +81,8 @@ export default function TolcCutoffTrends() {
                     keywords="TOLC cutoff score, TOLC-I politecnico di milano cutoff, TOLC-MED minimum score, what is a good TOLC score, TOLC ranking graduatoria, TOLC Non-EU cutoff"
                     schemas={[getBreadcrumbSchema([
                         { name: 'Home', item: '/' },
-                        { name: 'TOLC Guide', item: '/tolc-exam-ultimate-guide-2026' },
-                        { name: 'TOLC Cutoff Trends', item: '/tolc-cutoff-trends-2026' }
+                        { name: 'TOLC Guide', item: '/tolc-exam-ultimate-guide-2027' },
+                        { name: 'TOLC Cutoff Trends', item: '/tolc-cutoff-trends-2027' }
                     ])]}
                     />
 

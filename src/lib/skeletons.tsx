@@ -145,9 +145,9 @@ export const getSkeletonForPath = (path: string) => {
     // Authority Cluster & Syllabus (Detailed heavy pages)
     if (
         normalizedPath.includes('ultimate-guide') ||
-        normalizedPath.includes('syllabus-2026') ||
+        normalizedPath.includes('syllabus-2027') ||
         normalizedPath.includes('exam-dates') ||
-        normalizedPath.includes('registration-2026') ||
+        normalizedPath.includes('registration-2027') ||
         normalizedPath.includes('preparation-strategy') ||
         normalizedPath.includes('cutoff-trends') ||
         normalizedPath.includes('previous-year-papers') ||

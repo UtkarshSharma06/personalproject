@@ -17,21 +17,21 @@ const KnowledgeHubSidebar: React.FC<KnowledgeHubSidebarProps> = ({ examType }) =
 
     // Determine paths for fast links
     const getDatesPath = () => {
-        if (examType === 'imat') return "/imat-exam-dates-2026";
-        if (examType === 'cents') return "/cent-s-important-dates-2026";
+        if (examType === 'imat') return "/imat-exam-dates-2027";
+        if (examType === 'cents') return "/cent-s-important-dates-2027";
         return "/study-in-italy/how-to-apply"; // Default for study-italy
     };
 
     const getPapersPath = () => {
         if (examType === 'imat') return "/imat-previous-year-papers-pdf";
         if (examType === 'cents') return "/cent-s-previous-year-papers-pdf";
-        return "/study-in-italy/guide-2026"; // Default for study-italy
+        return "/study-in-italy-guide-2027"; // Default for study-italy
     };
 
     const getStrategyPath = () => {
-        if (examType === 'imat') return "/imat-preparation-strategy-2026";
-        if (examType === 'cents') return "/cent-s-preparation-strategy-2026";
-        return "/study-in-italy/guide-2026"; // Default for study-italy
+        if (examType === 'imat') return "/imat-preparation-strategy-2027";
+        if (examType === 'cents') return "/cent-s-preparation-strategy-2027";
+        return "/study-in-italy-guide-2027"; // Default for study-italy
     };
 
     if (examType === 'cents') {
@@ -64,28 +64,28 @@ const KnowledgeHubSidebar: React.FC<KnowledgeHubSidebarProps> = ({ examType }) =
     const getCrossClusterLinks = () => {
         if (examType === 'imat') {
             return [
-                { path: '/universitaly-pre-enrollment-2026', label: 'Universitaly Pre-Enrollment Guide' },
-                { path: '/study-in-italy/tuition-fees-2026', label: 'Tuition Fees & DSU Scholarships' },
-                { path: '/imat-vs-neet-2026', label: 'IMAT vs NEET Comparison Guide' },
-                { path: '/study-in-italy/universities-2026', label: 'Top Italian Medical Universities' },
+                { path: '/universitaly-pre-enrollment-2027', label: 'Universitaly Pre-Enrollment Guide' },
+                { path: '/study-in-italy/tuition-fees-2027', label: 'Tuition Fees & DSU Scholarships' },
+                { path: '/imat-vs-neet-2027', label: 'IMAT vs NEET Comparison Guide' },
+                { path: '/study-in-italy/universities-2027', label: 'Top Italian Medical Universities' },
                 { path: '/cent-s-exam-ultimate-guide', label: 'CEnT-S English STEM Entrance' },
             ];
         }
         if (examType === 'cents') {
             return [
-                { path: '/universitaly-pre-enrollment-2026', label: 'Universitaly Pre-Enrollment Guide' },
-                { path: '/study-in-italy/tuition-fees-2026', label: 'Tuition Fees & DSU Scholarships' },
+                { path: '/universitaly-pre-enrollment-2027', label: 'Universitaly Pre-Enrollment Guide' },
+                { path: '/study-in-italy/tuition-fees-2027', label: 'Tuition Fees & DSU Scholarships' },
                 { path: '/cents-exam-fee', label: 'CEnT-S Exam Fee (€35) & CISIA Guide' },
-                { path: '/study-in-italy-guide-2026', label: 'Study Engineering & STEM in Italy' },
-                { path: '/imat-vs-cents-2026', label: 'IMAT vs CEnT-S Comparison' },
+                { path: '/study-in-italy-guide-2027', label: 'Study Engineering & STEM in Italy' },
+                { path: '/imat-vs-cents-2027', label: 'IMAT vs CEnT-S Comparison' },
             ];
         }
         if (examType === 'tolc') {
             return [
-                { path: '/universitaly-pre-enrollment-2026', label: 'Universitaly Pre-Enrollment Guide' },
+                { path: '/universitaly-pre-enrollment-2027', label: 'Universitaly Pre-Enrollment Guide' },
                 { path: '/study-in-italy/without-ielts', label: 'Study in Italy Without IELTS' },
-                { path: '/til-i-exam-guide-2026', label: 'Politecnico di Torino TIL-I' },
-                { path: '/tolc-vs-imat-2026', label: 'TOLC vs IMAT Comparison' },
+                { path: '/til-i-exam-guide-2027', label: 'Politecnico di Torino TIL-I' },
+                { path: '/tolc-vs-imat-2027', label: 'TOLC vs IMAT Comparison' },
                 { path: '/cent-s-exam-ultimate-guide', label: 'CEnT-S Science & STEM Guide' },
             ];
         }
@@ -93,8 +93,8 @@ const KnowledgeHubSidebar: React.FC<KnowledgeHubSidebarProps> = ({ examType }) =
             { path: '/imat', label: 'IMAT Medicine Entrance Guide' },
             { path: '/cent-s', label: 'CEnT-S Science Entrance Guide' },
             { path: '/tolc', label: 'TOLC Engineering & Economics' },
-            { path: '/universitaly-pre-enrollment-2026', label: 'Universitaly Pre-Enrollment 2026–2027' },
-            { path: '/study-in-italy/tuition-fees-2026', label: 'DSU Scholarships (€8,000/yr)' },
+            { path: '/universitaly-pre-enrollment-2027', label: 'Universitaly Pre-Enrollment 2027' },
+            { path: '/study-in-italy/tuition-fees-2027', label: 'DSU Scholarships (€8,000/yr)' },
         ];
     };
 
@@ -160,10 +160,10 @@ const KnowledgeHubSidebar: React.FC<KnowledgeHubSidebarProps> = ({ examType }) =
                 <div className="relative z-10">
                     <h4 className="text-base font-black text-indigo-900 mb-2">Ready to see your real score?</h4>
                     <p className="text-[11px] text-indigo-700/80 font-medium leading-relaxed mb-4">
-                        Free full-length 2026–2027 mock exam. Find your weak spots before test day.
+                        Free full-length 2027 mock exam. Find your weak spots before test day.
                     </p>
                     {renderLink(
-                        examType === 'cents' ? '/cent-s-mock' : examType === 'tolc' ? '/tolc-mock-test-free-2026' : '/imat-mock',
+                        examType === 'cents' ? '/cent-s-mock' : examType === 'tolc' ? '/tolc-mock-test-free-2027' : '/imat-mock',
                         <>
                             <span>Take Free Mock Test</span>
                             <ChevronRight size={14} />
@@ -177,10 +177,10 @@ const KnowledgeHubSidebar: React.FC<KnowledgeHubSidebarProps> = ({ examType }) =
             <Card className="p-6 border-slate-100 shadow-sm bg-white rounded-3xl">
                 <h4 className="text-sm font-black text-slate-900 mb-2">Expert Study Picks</h4>
                 <p className="text-[11px] text-slate-500 font-medium leading-relaxed mb-4">
-                    Vetted study materials for the 2026–2027 cycle.
+                    Vetted study materials for the 2027 cycle.
                 </p>
                 {renderLink(
-                    examType === 'cents' ? '/best-books-for-cent-s-2026' : examType === 'tolc' ? '/tolc-best-books-2026' : '/imat-best-books-2026',
+                    examType === 'cents' ? '/best-books-for-cent-s-2027' : examType === 'tolc' ? '/tolc-best-books-2027' : '/imat-best-books-2027',
                     <>
                         <span className="border-b-2 border-indigo-600 pb-0.5">View Recommended Books</span>
                     </>,

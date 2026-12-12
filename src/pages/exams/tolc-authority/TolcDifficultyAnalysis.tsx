@@ -81,8 +81,8 @@ export default function TolcDifficultyAnalysis() {
                     keywords="TOLC difficulty, is TOLC hard, TOLC vs IMAT difficulty, TOLC-I math difficulty, TOLC negative marking, how hard is TOLC"
                     schemas={[getBreadcrumbSchema([
                         { name: 'Home', item: '/' },
-                        { name: 'TOLC Guide', item: '/tolc-exam-ultimate-guide-2026' },
-                        { name: 'TOLC Difficulty Analysis', item: '/tolc-difficulty-analysis-2026' }
+                        { name: 'TOLC Guide', item: '/tolc-exam-ultimate-guide-2027' },
+                        { name: 'TOLC Difficulty Analysis', item: '/tolc-difficulty-analysis-2027' }
                     ])]}
                     />
 

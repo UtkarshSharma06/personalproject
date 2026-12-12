@@ -86,8 +86,8 @@ export default function StudyItalyGuide() {
                         keywords="study in italy for international students, study in Italy 2027, Italian university admission, scholarships in Italy, Italy student visa"
                 schemas={[getBreadcrumbSchema([
                     { name: 'Home', item: '/' },
-                    { name: 'Study in Italy Guide', item: '/study-in-italy-guide-2026' },
-                    { name: 'Study in Italy Guide 2027', item: '/study-in-italy-guide-2026' }
+                    { name: 'Study in Italy Guide', item: '/study-in-italy-guide-2027' },
+                    { name: 'Study in Italy Guide 2027', item: '/study-in-italy-guide-2027' }
                 ])]}
                 />
 

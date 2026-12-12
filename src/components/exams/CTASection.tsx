@@ -40,7 +40,7 @@ const CTASection = ({
             return;
         }
         if (path.includes('tolc')) {
-            navigate('/tolc-mock-test-free-2026');
+            navigate('/tolc-mock-test-free-2027');
             return;
         }
         if (path.includes('cent-s') || path.includes('cents')) {

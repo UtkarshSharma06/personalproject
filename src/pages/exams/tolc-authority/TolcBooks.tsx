@@ -88,8 +88,8 @@ export default function TolcBooks() {
                     keywords="TOLC preparation books, best books for TOLC, Alpha Test TOLC, EdiTEST TOLC-MED, Hoepli TOLC-I, study materials for TOLC"
                     schemas={[getBreadcrumbSchema([
                         { name: 'Home', item: '/' },
-                        { name: 'TOLC Guide', item: '/tolc-exam-ultimate-guide-2026' },
-                        { name: 'Best TOLC Books', item: '/tolc-best-books-2026' }
+                        { name: 'TOLC Guide', item: '/tolc-exam-ultimate-guide-2027' },
+                        { name: 'Best TOLC Books', item: '/tolc-best-books-2027' }
                     ])]}
                     />
 

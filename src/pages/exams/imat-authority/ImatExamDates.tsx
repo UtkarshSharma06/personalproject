@@ -95,22 +95,22 @@ export default function ImatExamDates() {
                 }
             >
                 <SEOHead
-                    title="IMAT Exam Dates 2026–2027: Official Schedule, Deadlines & Test Centres | ItaloStudy"
-                    description="Official IMAT 2026–2027 exam dates released by MUR. Registration schedule on Universitaly, global test center locations, results announcement & enrollment timeline."
-                    keywords="imat dates 2026, imat dates, imat exam date 2026, imat exam date 2027, when is the imat exam 2026, imat 2026 date, imat registration dates, universitaly registration window, mur imat"
+                    title="IMAT Exam Dates 2027: Official Schedule, Deadlines & Test Centres | ItaloStudy"
+                    description="Official IMAT 2027 exam dates released by MUR. Registration schedule on Universitaly, global test center locations, results announcement & enrollment timeline."
+                    keywords="imat dates 2027, imat dates, imat exam date 2027, imat exam date 2027, when is the imat exam 2027, imat 2027 date, imat registration dates, universitaly registration window, mur imat"
                     schemas={[
                         getBreadcrumbSchema([
                             { name: 'Home', item: '/' },
                             { name: 'IMAT Guide', item: '/imat' },
-                            { name: 'IMAT Exam Dates', item: '/imat-exam-dates-2026' }
+                            { name: 'IMAT Exam Dates', item: '/imat-exam-dates-2027' }
                         ]),
                         getEventSchema(
-                            "IMAT 2026-2027 Entrance Examination",
+                            "IMAT 2027 Entrance Examination",
                             "Official Italian Ministry (MUR) International Medical Admissions Test for English-taught Medicine and Surgery programs in Italy.",
                             "2026-09-17T12:00:00+02:00",
                             "2026-09-17T13:40:00+02:00",
                             "Global Test Centers & Universitaly",
-                            "https://italostudy.com/imat-exam-dates-2026"
+                            "https://italostudy.com/imat-exam-dates-2027"
                         )
                     ]}
                 />

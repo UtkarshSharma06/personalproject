@@ -156,67 +156,67 @@ const PublicRouter = () => (
     <Route path="/cent-s" element={<CentsUltimateGuide />} />
     <Route path="/cent-s-exam-ultimate-guide" element={<CentsUltimateGuide />} />
     <Route path="/cent-s-syllabus" element={<CentsDetailedSyllabus />} />
-    <Route path="/cent-s-syllabus-2026" element={<CentsDetailedSyllabus />} />
-    <Route path="/cent-s-exam-pattern-2026" element={<CentsPatternGuide />} />
-    <Route path="/cent-s-cutoff-2026" element={<CentsCutoffTrends />} />
-    <Route path="/cent-s-mock-test-free-2026" element={<CentsFreeMockTest />} />
+    <Route path="/cent-s-syllabus-2027" element={<CentsDetailedSyllabus />} />
+    <Route path="/cent-s-exam-pattern-2027" element={<CentsPatternGuide />} />
+    <Route path="/cent-s-cutoff-2027" element={<CentsCutoffTrends />} />
+    <Route path="/cent-s-mock-test-free-2027" element={<CentsFreeMockTest />} />
     <Route path="/cent-s-previous-year-papers-pdf" element={<CentsPreviousPapers />} />
-    <Route path="/cent-s-preparation-strategy-2026" element={<CentsPrepStrategy />} />
-    <Route path="/best-books-for-cent-s-2026" element={<CentsBooks />} />
+    <Route path="/cent-s-preparation-strategy-2027" element={<CentsPrepStrategy />} />
+    <Route path="/best-books-for-cent-s-2027" element={<CentsBooks />} />
     <Route path="/cent-s-eligibility-criteria" element={<CentsEligibility />} />
-    <Route path="/cent-s-registration-process-2026" element={<CentsRegistration />} />
+    <Route path="/cent-s-registration-process-2027" element={<CentsRegistration />} />
     <Route path="/cent-s-exam-fee" element={<CentsRegistration />} />
     <Route path="/cents-exam-fee" element={<CentsRegistration />} />
-    <Route path="/cent-s-important-dates-2026" element={<CentsDates />} />
+    <Route path="/cent-s-important-dates-2027" element={<CentsDates />} />
     <Route path="/cent-s-difficulty-level-analysis" element={<CentsDifficultyAnalysis />} />
     <Route path="/cent-s-passing-score-explained" element={<CentsPassingScore />} />
     <Route path="/cent-s-mock-landing" element={<CentsMockLanding />} />
 
     <Route path="/imat" element={<ImatUltimateGuide />} />
-    <Route path="/imat-exam-ultimate-guide-2026" element={<ImatUltimateGuide />} />
-    <Route path="/imat-syllabus-2026" element={<ImatDetailedSyllabus />} />
+    <Route path="/imat-exam-ultimate-guide-2027" element={<ImatUltimateGuide />} />
+    <Route path="/imat-syllabus-2027" element={<ImatDetailedSyllabus />} />
     <Route path="/imat-dates" element={<ImatExamDates />} />
-    <Route path="/imat-dates-2026" element={<ImatExamDates />} />
-    <Route path="/imat-exam-dates-2026" element={<ImatExamDates />} />
-    <Route path="/imat-registration-2026" element={<ImatRegistration />} />
-    <Route path="/imat-exam-pattern-2026" element={<ImatPatternGuide />} />
-    <Route path="/imat-cutoff-trends-2026" element={<ImatCutoffTrends />} />
-    <Route path="/imat-mock-test-free-2026" element={<ImatMockTest />} />
+    <Route path="/imat-dates-2027" element={<ImatExamDates />} />
+    <Route path="/imat-exam-dates-2027" element={<ImatExamDates />} />
+    <Route path="/imat-registration-2027" element={<ImatRegistration />} />
+    <Route path="/imat-exam-pattern-2027" element={<ImatPatternGuide />} />
+    <Route path="/imat-cutoff-trends-2027" element={<ImatCutoffTrends />} />
+    <Route path="/imat-mock-test-free-2027" element={<ImatMockTest />} />
         <Route path="/imat-previous-year-papers-pdf" element={<ImatPreviousPapers />} />
-    <Route path="/imat-preparation-strategy-2026" element={<ImatPrepStrategy />} />
-    <Route path="/imat-best-books-2026" element={<ImatBooks />} />
-    <Route path="/imat-eligibility-criteria-2026" element={<ImatEligibility />} />
-    <Route path="/imat-passing-score-explained-2026" element={<ImatPassingScore />} />
-    <Route path="/imat-difficulty-analysis-2026" element={<ImatDifficultyAnalysis />} />
-    <Route path="/imat-vs-cents-2026" element={<ImatVsCents />} />
-        <Route path="/imat-vs-neet-2026" element={<ImatVsNeet />} />
-        <Route path="/imat-biology-syllabus-2026" element={<ImatBiologySyllabus />} />
-    <Route path="/imat-logical-reasoning-guide-2026" element={<ImatLogicalReasoning />} />
+    <Route path="/imat-preparation-strategy-2027" element={<ImatPrepStrategy />} />
+    <Route path="/imat-best-books-2027" element={<ImatBooks />} />
+    <Route path="/imat-eligibility-criteria-2027" element={<ImatEligibility />} />
+    <Route path="/imat-passing-score-explained-2027" element={<ImatPassingScore />} />
+    <Route path="/imat-difficulty-analysis-2027" element={<ImatDifficultyAnalysis />} />
+    <Route path="/imat-vs-cents-2027" element={<ImatVsCents />} />
+        <Route path="/imat-vs-neet-2027" element={<ImatVsNeet />} />
+        <Route path="/imat-biology-syllabus-2027" element={<ImatBiologySyllabus />} />
+    <Route path="/imat-logical-reasoning-guide-2027" element={<ImatLogicalReasoning />} />
     <Route path="/imat-exam-for-indian-students" element={<ImatForIndianStudents />} />
 
     <Route path="/tolc" element={<TolcUltimateGuide />} />
-    <Route path="/tolc-exam-ultimate-guide-2026" element={<TolcUltimateGuide />} />
-    <Route path="/tolc-syllabus-2026" element={<TolcDetailedSyllabus />} />
-    <Route path="/tolc-best-books-2026" element={<TolcBooks />} />
-    <Route path="/tolc-exam-dates-2026" element={<TolcDates />} />
-    <Route path="/tolc-exam-pattern-2026" element={<TolcPatternGuide />} />
-    <Route path="/tolc-eligibility-criteria-2026" element={<TolcEligibility />} />
-    <Route path="/tolc-registration-2026" element={<TolcRegistration />} />
-    <Route path="/tolc-mock-test-free-2026" element={<TolcMockTest />} />
+    <Route path="/tolc-exam-ultimate-guide-2027" element={<TolcUltimateGuide />} />
+    <Route path="/tolc-syllabus-2027" element={<TolcDetailedSyllabus />} />
+    <Route path="/tolc-best-books-2027" element={<TolcBooks />} />
+    <Route path="/tolc-exam-dates-2027" element={<TolcDates />} />
+    <Route path="/tolc-exam-pattern-2027" element={<TolcPatternGuide />} />
+    <Route path="/tolc-eligibility-criteria-2027" element={<TolcEligibility />} />
+    <Route path="/tolc-registration-2027" element={<TolcRegistration />} />
+    <Route path="/tolc-mock-test-free-2027" element={<TolcMockTest />} />
     <Route path="/tolc-previous-year-papers-pdf" element={<TolcPreviousPapers />} />
-    <Route path="/tolc-passing-score-explained-2026" element={<TolcPassingScore />} />
-    <Route path="/tolc-cutoff-trends-2026" element={<TolcCutoffTrends />} />
-    <Route path="/tolc-difficulty-analysis-2026" element={<TolcDifficultyAnalysis />} />
-    <Route path="/tolc-preparation-strategy-2026" element={<TolcPrepStrategy />} />
-    <Route path="/tolc-vs-imat-2026" element={<TolcVsImat />} />
-    <Route path="/til-i-exam-guide-2026" element={<TiliUltimateGuide />} />
+    <Route path="/tolc-passing-score-explained-2027" element={<TolcPassingScore />} />
+    <Route path="/tolc-cutoff-trends-2027" element={<TolcCutoffTrends />} />
+    <Route path="/tolc-difficulty-analysis-2027" element={<TolcDifficultyAnalysis />} />
+    <Route path="/tolc-preparation-strategy-2027" element={<TolcPrepStrategy />} />
+    <Route path="/tolc-vs-imat-2027" element={<TolcVsImat />} />
+    <Route path="/til-i-exam-guide-2027" element={<TiliUltimateGuide />} />
 
-    <Route path="/study-in-italy-guide-2026" element={<StudyItalyGuide />} />
-    <Route path="/study-in-italy/universities-2026" element={<StudyItalyUniversities />} />
+    <Route path="/study-in-italy-guide-2027" element={<StudyItalyGuide />} />
+    <Route path="/study-in-italy/universities-2027" element={<StudyItalyUniversities />} />
     <Route path="/study-in-italy/without-ielts" element={<StudyItalyWithoutIelts />} />
-    <Route path="/study-in-italy/tuition-fees-2026" element={<StudyItalyTuition />} />
+    <Route path="/study-in-italy/tuition-fees-2027" element={<StudyItalyTuition />} />
     <Route path="/study-in-italy/how-to-apply" element={<StudyItalyApply />} />
-    <Route path="/universitaly-pre-enrollment-2026" element={<StudyItalyApply />} />
+    <Route path="/universitaly-pre-enrollment-2027" element={<StudyItalyApply />} />
         <Route path="/resources/:slug" element={<ResourceDetail />} />
 
         {/* 16 Static HTML Authority Routes - Served directly by Vercel */}

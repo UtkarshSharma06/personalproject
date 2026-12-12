@@ -92,12 +92,12 @@ export default function StudyItalyApply() {
                 }
             >
                 <SEOHead
-                    title="Universitaly Pre-Enrollment 2026–2027: Step-by-Step Guide, Documents & Deadlines"
-                    description="Complete official Universitaly pre-enrollment guide for 2026–2027. Step-by-step tutorial: portal registration, CIMEA comparability, summary A/B form, visa & deadlines."
-                    keywords="universitaly pre enrollment 2026, universitaly pre enrollment, universitaly guide, universitaly portal registration, cimea statement of comparability, italy study visa requirements, how to apply to Italian university, Italian university application process 2026, Italy student visa"
+                    title="Universitaly Pre-Enrollment 2027: Step-by-Step Guide, Documents & Deadlines"
+                    description="Complete official Universitaly pre-enrollment guide for 2027. Step-by-step tutorial: portal registration, CIMEA comparability, summary A/B form, visa & deadlines."
+                    keywords="universitaly pre enrollment 2027, universitaly pre enrollment, universitaly guide, universitaly portal registration, cimea statement of comparability, italy study visa requirements, how to apply to Italian university, Italian university application process 2027, Italy student visa"
                     schemas={[getBreadcrumbSchema([
                         { name: 'Home', item: '/' },
-                        { name: 'Study in Italy Guide', item: '/study-in-italy-guide-2026' },
+                        { name: 'Study in Italy Guide', item: '/study-in-italy-guide-2027' },
                         { name: 'Universitaly Pre-Enrollment', item: '/study-in-italy/how-to-apply' }
                     ])]}
                     />
@@ -120,10 +120,10 @@ export default function StudyItalyApply() {
                                 <section id="overview" className="scroll-mt-40">
                                     <div className="inline-flex items-center gap-2 px-3 py-1 bg-white border border-indigo-100 rounded-full text-indigo-600 text-[10px] font-black uppercase tracking-widest mb-6 shadow-sm">
                                         <Sparkles size={12} className="animate-pulse" />
-                                        Official 2026–2027 Pre-Enrollment Roadmap
+                                        Official 2027 Pre-Enrollment Roadmap
                                     </div>
                                     <EditableText fieldKey="hero_headline" as="h1" className="text-3xl md:text-5xl lg:text-6xl font-black text-slate-900 leading-[1.15] mb-6">
-                                        {getField('hero_headline', 'Universitaly Pre-Enrollment & How to Apply to Italian Universities (2026–2027)')}
+                                        {getField('hero_headline', 'Universitaly Pre-Enrollment & How to Apply to Italian Universities (2027)')}
                                     </EditableText>
                                     <EditableText fieldKey="hero_subheadline" multiline as="p" className="text-lg md:text-xl text-slate-600 leading-relaxed font-normal mb-10 max-w-3xl">
                                         {getField('hero_subheadline', 'The complete official pre-enrollment and visa roadmap for international students. Step-by-step guidance on Universitaly.it registration, CIMEA comparability, Summary Form A/B, and embassy visa approval.')}
@@ -184,7 +184,7 @@ export default function StudyItalyApply() {
                                     </div>
                                     <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
                                         {[
-                                            { key: 'research', title: 'Research Phase', weight: 'Sep – Nov 2026', focus: 'Shortlist universities and programs. Research entrance exams (IMAT, TOLC). Prepare a list of required documents.', color: 'bg-blue-50 text-blue-700 border-blue-100' },
+                                            { key: 'research', title: 'Research Phase', weight: 'Sep – Nov 2027', focus: 'Shortlist universities and programs. Research entrance exams (IMAT, TOLC). Prepare a list of required documents.', color: 'bg-blue-50 text-blue-700 border-blue-100' },
                                             { key: 'apply', title: 'Application Phase', weight: 'Jan – May 2027', focus: 'Submit applications to universities. Prepare and legalize academic documents. UniversItaly pre-enrollment opens in January.', color: 'bg-indigo-50 text-indigo-700 border-indigo-100' },
                                             { key: 'visa', title: 'Visa Phase', weight: 'Mar – Aug 2027', focus: 'Book consulate appointment. Submit Type D visa application. Wait 60-90 days. Convert to Permesso di Soggiorno on arrival.', color: 'bg-emerald-50 text-emerald-700 border-emerald-100' }
                                         ].map((item, i) => (

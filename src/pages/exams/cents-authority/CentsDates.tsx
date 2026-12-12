@@ -88,11 +88,11 @@ export default function CentsDates() {
                 <SEOHead
                     title="CENT-S Exam Dates 2027: CISIA Calendar, Available Sessions & Deadlines"
                     description="When is the CENT-S 2027? Official CISIA calendar for Spring (Feb-May) and Summer (July-Aug) macro-periods, monthly registration deadlines, and university bando submission dates."
-                    keywords="cent-s exam dates 2027, cents exam dates 2027, cent-s dates 2027, cent-s calendar, cisia cent-s, cent exam date 2026, cent exam date 2027, cent s exam dates, cent-s registration deadline, cisia exam dates, study italy stem deadlines"
+                    keywords="cent-s exam dates 2027, cents exam dates 2027, cent-s dates 2027, cent-s calendar, cisia cent-s, cent exam date 2027, cent exam date 2027, cent s exam dates, cent-s registration deadline, cisia exam dates, study italy stem deadlines"
                     schemas={[getBreadcrumbSchema([
                         { name: 'Home', item: '/' },
                         { name: 'CEnT-S Guide', item: '/cent-s-exam-ultimate-guide' },
-                        { name: 'CEnT-S Exam Dates 2027', item: '/cent-s-important-dates-2026' }
+                        { name: 'CEnT-S Exam Dates 2027', item: '/cent-s-important-dates-2027' }
                     ])]}
                 />
 

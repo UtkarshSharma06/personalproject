@@ -90,9 +90,9 @@ export default function CentsRegistration() {
                 }
             >
                 <SEOHead
-                    title="CEnT-S Registration & Exam Fee 2026–2027: €35 Fee, CISIA Portal & Dates"
+                    title="CEnT-S Registration & Exam Fee 2027: €35 Fee, CISIA Portal & Dates"
                     description="Official CEnT-S exam fee is €35 per test. Complete step-by-step registration guide on the CISIA portal, payment methods (Credit Card / PagoPA), and deadlines."
-                    keywords="cents exam fee, cent-s fee, cent-s exam cost, cent-s registration 2026, cent-s registration 2027, cisia portal registration, cent-s fee payment, study italy registration guide, tolc-s registration"
+                    keywords="cents exam fee, cent-s fee, cent-s exam cost, cent-s registration 2027, cent-s registration 2027, cisia portal registration, cent-s fee payment, study italy registration guide, tolc-s registration"
                 />
 
                 <FAQSchema items={faqs} />

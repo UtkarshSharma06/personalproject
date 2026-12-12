@@ -94,9 +94,9 @@ export default function ImatUltimateGuide() {
             >
                 <div className="bg-slate-50 dark:bg-slate-950 min-h-screen">
                     <SEOHead
-                        title="IMAT Exam 2026–2027: Complete Medical Entrance Guide, Dates & Free Mocks | ItaloStudy"
-                        description="Ace the Italian IMAT exam 2026–2027. Official MUR syllabus, past papers with solutions (2011–2025), university cutoffs, and free full-length simulated mocks."
-                        keywords="imat exam, imat, imat 2026, imat 2027, imat past papers, imat exam date, imat cutoff, study medicine in italy in english, universitaly imat, italostudy"
+                        title="IMAT Exam 2027: Complete Medical Entrance Guide, Dates & Free Mocks | ItaloStudy"
+                        description="Ace the Italian IMAT exam 2027. Official MUR syllabus, past papers with solutions (2011–2025), university cutoffs, and free full-length simulated mocks."
+                        keywords="imat exam, imat, imat 2027, imat 2027, imat past papers, imat exam date, imat cutoff, study medicine in italy in english, universitaly imat, italostudy"
                         faqs={faqs}
                         schemas={[
                             getCourseSchema('imat'),

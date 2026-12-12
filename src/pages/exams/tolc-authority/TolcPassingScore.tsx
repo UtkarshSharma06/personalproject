@@ -83,8 +83,8 @@ export default function TolcPassingScore() {
                     keywords="TOLC passing score, what is a good TOLC score, TOLC OFA meaning, TOLC-I average score, CISIA graduatoria, university admission Italy"
                     schemas={[getBreadcrumbSchema([
                         { name: 'Home', item: '/' },
-                        { name: 'TOLC Guide', item: '/tolc-exam-ultimate-guide-2026' },
-                        { name: 'TOLC Passing Score', item: '/tolc-passing-score-explained-2026' }
+                        { name: 'TOLC Guide', item: '/tolc-exam-ultimate-guide-2027' },
+                        { name: 'TOLC Passing Score', item: '/tolc-passing-score-explained-2027' }
                     ])]}
                     />
 

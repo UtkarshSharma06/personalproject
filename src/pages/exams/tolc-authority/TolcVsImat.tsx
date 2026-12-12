@@ -82,8 +82,8 @@ export default function TolcVsImat() {
                     keywords="TOLC vs IMAT, TOLC-MED vs IMAT, difference between TOLC and IMAT, study medicine in Italy exam, IMAT alternative"
                     schemas={[getBreadcrumbSchema([
                         { name: 'Home', item: '/' },
-                        { name: 'TOLC Guide', item: '/tolc-exam-ultimate-guide-2026' },
-                        { name: 'TOLC vs IMAT 2027', item: '/tolc-vs-imat-2026' }
+                        { name: 'TOLC Guide', item: '/tolc-exam-ultimate-guide-2027' },
+                        { name: 'TOLC vs IMAT 2027', item: '/tolc-vs-imat-2027' }
                     ])]}
                     />
 

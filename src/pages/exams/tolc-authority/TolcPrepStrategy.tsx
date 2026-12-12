@@ -81,8 +81,8 @@ export default function TolcPrepStrategy() {
                     keywords="TOLC preparation, how to pass TOLC, TOLC study plan, TOLC-I study strategy, TOLC-MED preparation 90 days, CISIA CBT training"
                     schemas={[getBreadcrumbSchema([
                         { name: 'Home', item: '/' },
-                        { name: 'TOLC Guide', item: '/tolc-exam-ultimate-guide-2026' },
-                        { name: 'TOLC Prep Strategy', item: '/tolc-preparation-strategy-2026' }
+                        { name: 'TOLC Guide', item: '/tolc-exam-ultimate-guide-2027' },
+                        { name: 'TOLC Prep Strategy', item: '/tolc-preparation-strategy-2027' }
                     ])]}
                     />
 

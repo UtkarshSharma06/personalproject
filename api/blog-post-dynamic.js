@@ -4,8 +4,7 @@ import path from 'path';
 
 /**
  * Returns a list of related authority page links based on blog slug keywords.
- * These are injected as a hidden nav block in SSR HTML for Google to crawl.
- * Completely invisible to users — aria-hidden + opacity:0 + height:0.
+ * Rendered as visible navigation in the SSR shell before React hydration.
  */
 function getRelatedLinks(slug) {
   const s = (slug || '').toLowerCase();
@@ -13,58 +12,58 @@ function getRelatedLinks(slug) {
 
   // CEnT-S cluster
   if (s.includes('cent-s') || s.includes('cents') || s.includes('cent_s')) {
-    links.push({ href: '/cent-s-exam-ultimate-guide', label: 'CEnT-S Exam Ultimate Guide 2026' });
-    links.push({ href: '/cent-s-syllabus-2026', label: 'CEnT-S Syllabus 2026' });
-    links.push({ href: '/cent-s-mock-test-free-2026', label: 'Free CEnT-S Mock Test 2026' });
-    links.push({ href: '/cent-s-cutoff-2026', label: 'CEnT-S Cutoff Scores 2026' });
+    links.push({ href: '/cent-s-exam-ultimate-guide', label: 'CEnT-S Exam Ultimate Guide 2027' });
+    links.push({ href: '/cent-s-syllabus-2027', label: 'CEnT-S Syllabus 2027' });
+    links.push({ href: '/cent-s-mock-test-free-2027', label: 'Free CEnT-S Mock Test 2027' });
+    links.push({ href: '/cent-s-cutoff-2027', label: 'CEnT-S Cutoff Scores 2027' });
     if (s.includes('syllabus') || s.includes('subject')) {
-      links.push({ href: '/cent-s-exam-pattern-2026', label: 'CEnT-S Exam Pattern 2026' });
+      links.push({ href: '/cent-s-exam-pattern-2027', label: 'CEnT-S Exam Pattern 2027' });
     }
     if (s.includes('mock') || s.includes('practice') || s.includes('test')) {
       links.push({ href: '/cent-s-previous-year-papers-pdf', label: 'CEnT-S Previous Year Papers PDF' });
     }
     if (s.includes('registr') || s.includes('date') || s.includes('deadline')) {
-      links.push({ href: '/cent-s-registration-process-2026', label: 'CEnT-S Registration Process 2026' });
-      links.push({ href: '/cent-s-important-dates-2026', label: 'CEnT-S Important Dates 2026' });
+      links.push({ href: '/cent-s-registration-process-2027', label: 'CEnT-S Registration Process 2027' });
+      links.push({ href: '/cent-s-important-dates-2027', label: 'CEnT-S Important Dates 2027' });
     }
     if (s.includes('book') || s.includes('resource') || s.includes('material')) {
-      links.push({ href: '/best-books-for-cent-s-2026', label: 'Best Books for CEnT-S 2026' });
+      links.push({ href: '/best-books-for-cent-s-2027', label: 'Best Books for CEnT-S 2027' });
     }
     if (s.includes('strategy') || s.includes('prep') || s.includes('guide') || s.includes('how')) {
-      links.push({ href: '/cent-s-preparation-strategy-2026', label: 'CEnT-S Preparation Strategy 2026' });
+      links.push({ href: '/cent-s-preparation-strategy-2027', label: 'CEnT-S Preparation Strategy 2027' });
     }
   }
 
   // IMAT cluster
   if (s.includes('imat')) {
-    links.push({ href: '/imat-exam-ultimate-guide-2026', label: 'IMAT Exam Ultimate Guide 2026' });
-    links.push({ href: '/imat-syllabus-2026', label: 'IMAT Syllabus 2026' });
-    links.push({ href: '/imat-mock-test-free-2026', label: 'Free IMAT Mock Test 2026' });
-    links.push({ href: '/imat-cutoff-trends-2026', label: 'IMAT Cutoff Scores 2026' });
+    links.push({ href: '/imat-exam-ultimate-guide-2027', label: 'IMAT Exam Ultimate Guide 2027' });
+    links.push({ href: '/imat-syllabus-2027', label: 'IMAT Syllabus 2027' });
+    links.push({ href: '/imat-mock-test-free-2027', label: 'Free IMAT Mock Test 2027' });
+    links.push({ href: '/imat-cutoff-trends-2027', label: 'IMAT Cutoff Scores 2027' });
     if (s.includes('registr') || s.includes('date') || s.includes('deadline')) {
-      links.push({ href: '/imat-registration-2026', label: 'IMAT Registration Guide 2026' });
-      links.push({ href: '/imat-exam-dates-2026', label: 'IMAT Exam Dates 2026' });
+      links.push({ href: '/imat-registration-2027', label: 'IMAT Registration Guide 2027' });
+      links.push({ href: '/imat-exam-dates-2027', label: 'IMAT Exam Dates 2027' });
     }
     if (s.includes('strategy') || s.includes('prep') || s.includes('guide') || s.includes('how')) {
-      links.push({ href: '/imat-preparation-strategy-2026', label: 'IMAT Preparation Strategy 2026' });
+      links.push({ href: '/imat-preparation-strategy-2027', label: 'IMAT Preparation Strategy 2027' });
     }
     if (s.includes('book') || s.includes('resource') || s.includes('material')) {
-      links.push({ href: '/imat-best-books-2026', label: 'Best Books for IMAT 2026' });
+      links.push({ href: '/imat-best-books-2027', label: 'Best Books for IMAT 2027' });
     }
     if (s.includes('neet') || s.includes('vs') || s.includes('compar')) {
-      links.push({ href: '/imat-vs-cents-2026', label: 'IMAT vs CEnT-S Comparison' });
+      links.push({ href: '/imat-vs-cents-2027', label: 'IMAT vs CEnT-S Comparison' });
     }
   }
 
   // Study in Italy cluster
   if (s.includes('italy') || s.includes('italian') || s.includes('universit') || s.includes('abroad') || s.includes('europe')) {
-    links.push({ href: '/study-in-italy-guide-2026', label: 'Study in Italy 2026 Guide' });
-    links.push({ href: '/study-in-italy/universities-2026', label: 'Top Universities in Italy 2026' });
+    links.push({ href: '/study-in-italy-guide-2027', label: 'Study in Italy 2027 Guide' });
+    links.push({ href: '/study-in-italy/universities-2027', label: 'Top Universities in Italy 2027' });
     if (s.includes('ielts') || s.includes('toefl') || s.includes('language') || s.includes('english')) {
       links.push({ href: '/study-in-italy/without-ielts', label: 'Study in Italy Without IELTS' });
     }
     if (s.includes('fee') || s.includes('cost') || s.includes('scholarship') || s.includes('dsu') || s.includes('budget')) {
-      links.push({ href: '/study-in-italy/tuition-fees-2026', label: 'Tuition Fees & Scholarships in Italy 2026' });
+      links.push({ href: '/study-in-italy/tuition-fees-2027', label: 'Tuition Fees & Scholarships in Italy 2027' });
     }
     if (s.includes('apply') || s.includes('admission') || s.includes('visa') || s.includes('enroll')) {
       links.push({ href: '/study-in-italy/how-to-apply', label: 'How to Apply to Italian Universities' });
@@ -73,8 +72,8 @@ function getRelatedLinks(slug) {
 
   // Always add these as baseline links
   if (!s.includes('imat') && !s.includes('cent-s')) {
-    links.push({ href: '/imat-exam-ultimate-guide-2026', label: 'IMAT Exam Ultimate Guide 2026' });
-    links.push({ href: '/cent-s-exam-ultimate-guide', label: 'CEnT-S Exam Ultimate Guide 2026' });
+    links.push({ href: '/imat-exam-ultimate-guide-2027', label: 'IMAT Exam Ultimate Guide 2027' });
+    links.push({ href: '/cent-s-exam-ultimate-guide', label: 'CEnT-S Exam Ultimate Guide 2027' });
   }
   links.push({ href: '/resources', label: 'Free Study Resources - ItaloStudy' });
   links.push({ href: '/blog', label: 'ItaloStudy Blog' });
@@ -212,8 +211,7 @@ export default async function handler(req, res) {
       html = html.replace('</head>', faqSchemaTag + '\n</head>');
     }
 
-    // 7. Inject hidden SSR content for Google to read before React mounts.
-    // This is invisible to users (opacity:0, height:0) but fully readable by crawlers.
+    // 7. Inject visible SSR content inside #root before React mounts.
     const featuredImgTag = featuredImage
       ? '<img src="' + featuredImage + '" alt="' + title.replace(/"/g, '&quot;') + '" />'
       : '';
@@ -221,20 +219,20 @@ export default async function handler(req, res) {
     // Build related internal links for this blog post
     const relatedLinks = getRelatedLinks(slug);
     const relatedLinksHtml = relatedLinks.length > 0
-      ? '<nav aria-label="related-pages">\n      <ul>\n' +
+      ? '<section class="ssr-related-pages">\n      <h2>Related Pages</h2>\n      <ul>\n' +
         relatedLinks.map(l => '        <li><a href="https://italostudy.com' + l.href + '">' + l.label + '</a></li>').join('\n') +
-        '\n      </ul>\n    </nav>'
+        '\n      </ul>\n    </section>'
       : '';
 
     const ssrContent =
       '<div id="root">\n' +
-      '  <div id="ssr-blog-content" style="opacity:0;height:0;overflow:hidden;position:absolute;pointer-events:none;" aria-hidden="true">\n' +
+      '  <article id="ssr-blog-content" class="ssr-page-shell">\n' +
       '    <h1>' + title + '</h1>\n' +
       '    <p>By ItaloStudy Team &bull; ' + publishDate + ' &bull; ' + readTime + ' min read &bull; ' + categoryName + '</p>\n' +
       '    ' + featuredImgTag + '\n' +
-      '    <article>' + processedContent + '</article>\n' +
+      '    <div>' + processedContent + '</div>\n' +
       '    ' + relatedLinksHtml + '\n' +
-      '  </div>\n' +
+      '  </article>\n' +
       '</div>';
 
 
