@@ -95,6 +95,7 @@ export default function StudyItalyApply() {
                     title="Universitaly Pre-Enrollment 2027: Step-by-Step Guide, Documents & Deadlines"
                     description="Complete official Universitaly pre-enrollment guide for 2027. Step-by-step tutorial: portal registration, CIMEA comparability, summary A/B form, visa & deadlines."
                     keywords="universitaly pre enrollment 2027, universitaly pre enrollment, universitaly guide, universitaly portal registration, cimea statement of comparability, italy study visa requirements, how to apply to Italian university, Italian university application process 2027, Italy student visa"
+                    canonicalUrl="https://italostudy.com/study-in-italy/how-to-apply"
                     schemas={[getBreadcrumbSchema([
                         { name: 'Home', item: '/' },
                         { name: 'Study in Italy Guide', item: '/study-in-italy-guide-2027' },

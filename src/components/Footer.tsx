@@ -14,7 +14,7 @@ export default function Footer() {
             links: [
                 { label: 'About Us', path: '/about' },
                 { label: 'Blog & News', path: '/blog' },
-                { label: 'Marketplace', path: 'https://store.italostudy.com' },
+                { label: 'ItaloStudy Store', path: 'https://store.italostudy.com' },
                 { label: 'Pricing Plans', path: '/pricing' },
                 { label: 'Contact Us', path: '/contact' },
                 { label: 'Status', path: '/status' }

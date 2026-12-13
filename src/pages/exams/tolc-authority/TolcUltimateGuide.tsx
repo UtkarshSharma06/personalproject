@@ -113,6 +113,7 @@ export default function TolcUltimateGuide() {
                     title="TOLC Exam Ultimate Guide 2027 | CISIA English & Italian Tests"
                     description="The complete 2027 guide to the CISIA TOLC exams (TOLC-I, TOLC-E, TOLC-MED). Learn about syllabus, scoring, negative marking, OFA, and how to register for Italian universities."
                     keywords="TOLC exam, CISIA TOLC, TOLC-I, TOLC-E, TOLC-MED, English TOLC, study in Italy, TOLC preparation, what is TOLC, TOLC OFA"
+                    canonicalUrl="https://italostudy.com/tolc-exam-ultimate-guide-2027"
                     faqs={faqs}
                     schemas={[
                         getCourseSchema('tolc'),

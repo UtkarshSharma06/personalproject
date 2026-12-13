@@ -1,4 +1,4 @@
-﻿import React from 'react';
+import React from 'react';
 import Layout from '@/components/Layout';
 import SEOHead from '@/components/seo/SEOHead';
 import { Card } from '@/components/ui/card';
@@ -39,7 +39,7 @@ const faqs = [
     { question: 'How do I improve my speed for the Reasoning section?', answer: 'Read scientific journals (like Nature or Scientific American) in English. Focus on identifying the main argument and underlying data quickly.' },
     { question: 'Is a prep course necessary for CENT-S?', answer: 'While self-study is possible with the right resources, a structured course helps you focus on high-yield topics and provides a competitive community.' },
     { question: 'What is the "smart skipping" strategy?', answer: 'Since wrong answers deduct 0.25, you should skip questions if you cannot eliminate at least two options. Blind guessing will likely lower your normalized score.' },
-    { question: 'Which books are best for the CENT-S science core?', answer: 'Cambridge A-Level Biology and Chemistry books are excellent because they align with the level of technical English used in the exam.' },
+    { question: 'Which books are best for the CENT-S science core?', answer: 'The ItaloStudy CEnT-S 2027 Theory Books in Biology (169 pages, 21 chapters), Chemistry (137 pages, 21 chapters), and Physics (114 pages, 16 chapters) align 100% with the official CISIA syllabus and technical English used in the exam.' },
     { question: 'How many mocks should I take?', answer: 'Aim for at least 15-20 full-length mocks. The key is analyzing every error to prevent repeating it on exam day.' },
     { question: 'Can I study for IMAT and CENT-S together?', answer: 'Yes! About 80% of the Biology and Chemistry syllabus overlaps. However, CENT-S requires much deeper focus on advanced Mathematics.' },
     { question: 'When should I start taking full-length mocks?', answer: 'Start full mocks about 2 months before your test date, after you have completed at least 70% of the theoretical syllabus review.' }
@@ -49,7 +49,7 @@ const strategySteps = [
     {
         phase: 'Phase 1: Foundation (5–4 Months Before)',
         focus: 'Mathematics & Reasoning Mastery — 60% Focus',
-        detail: 'CENT-S is logic-heavy. Start with algebraic functions, probability, and complex data interpretation. Use GMAT or scientific reasoning resources to build a solid foundation in analyzing text and data in English.'
+        detail: 'CENT-S is logic-heavy. Start with algebraic functions, probability, and complex data interpretation using the ItaloStudy CEnT-S Mathematics Textbook 2027 and Reasoning on Texts and Data Textbook 2027 (76 pages, 75 explained questions).'
     },
     {
         phase: 'Phase 2: Scientific Core (3–2 Months Before)',

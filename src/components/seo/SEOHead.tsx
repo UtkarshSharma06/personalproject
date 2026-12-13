@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import { Helmet } from "react-helmet-async";
 import { CORE_KEYWORDS } from '@/lib/seo-keywords';
 
@@ -109,6 +110,27 @@ const SEOHead = ({
             "item": item.url
         }))
     } : null;
+
+    /* Remove matching SSR-injected JSON-LD scripts once React Helmet mounts them */
+    const hasClientFaq = Boolean(
+        faqSchema ||
+        schema?.['@type'] === 'FAQPage' ||
+        schemas?.some((s) => s?.['@type'] === 'FAQPage')
+    );
+    const hasClientBreadcrumb = Boolean(
+        breadcrumbSchema ||
+        schema?.['@type'] === 'BreadcrumbList' ||
+        schemas?.some((s) => s?.['@type'] === 'BreadcrumbList')
+    );
+
+    useEffect(() => {
+        if (hasClientFaq) {
+            document.querySelectorAll('script[data-ssr-schema="faq"]').forEach((el) => el.remove());
+        }
+        if (hasClientBreadcrumb) {
+            document.querySelectorAll('script[data-ssr-schema="breadcrumb"]').forEach((el) => el.remove());
+        }
+    }, [hasClientFaq, hasClientBreadcrumb]);
 
     return (
         <Helmet>

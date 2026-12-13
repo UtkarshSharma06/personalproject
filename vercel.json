@@ -299,7 +299,42 @@
         },
         {
             "source": "/universitaly-pre-enrollment-2026",
-            "destination": "/universitaly-pre-enrollment-2027",
+            "destination": "/study-in-italy/how-to-apply",
+            "permanent": true
+        },
+        {
+            "source": "/universitaly-pre-enrollment-2027",
+            "destination": "/study-in-italy/how-to-apply",
+            "permanent": true
+        },
+        {
+            "source": "/cent-s-syllabus",
+            "destination": "/cent-s-syllabus-2027",
+            "permanent": true
+        },
+        {
+            "source": "/cent-s-exam-fee",
+            "destination": "/cent-s-exam-fees",
+            "permanent": true
+        },
+        {
+            "source": "/cents-exam-fee",
+            "destination": "/cent-s-exam-fees",
+            "permanent": true
+        },
+        {
+            "source": "/imat-dates",
+            "destination": "/imat-exam-dates-2027",
+            "permanent": true
+        },
+        {
+            "source": "/imat-dates-2027",
+            "destination": "/imat-exam-dates-2027",
+            "permanent": true
+        },
+        {
+            "source": "/tolc",
+            "destination": "/tolc-exam-ultimate-guide-2027",
             "permanent": true
         }
     ],
@@ -426,14 +461,6 @@
         },
         {
             "source": "/tr/:path*",
-            "destination": "/api/static-seo-router"
-        },
-        {
-            "source": "/imat",
-            "destination": "/api/static-seo-router"
-        },
-        {
-            "source": "/tolc",
             "destination": "/api/static-seo-router"
         },
         {

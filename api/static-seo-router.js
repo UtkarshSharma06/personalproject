@@ -24,6 +24,7 @@ const PAGE_SEO = {
       { href: '/study-in-italy-guide-2027', label: 'Study in Italy Complete Guide' },
       { href: '/study-in-italy/universities-2027', label: 'Top Italian Universities for International Students' },
       { href: '/study-in-italy/tuition-fees-2027', label: 'Tuition Fees & DSU Scholarships in Italy' },
+      { href: 'https://store.italostudy.com/', label: 'ItaloStudy Store — CEnT-S & IMAT 2027 Books & Mock Packs' },
       { href: '/resources', label: 'Free Study Materials & Exam Resources' },
       { href: '/pricing', label: 'ItaloStudy Platform Pricing & Free Tier' },
       { href: '/blog', label: 'ItaloStudy Admissions & Preparation Blog' },
@@ -540,25 +541,24 @@ const PAGE_SEO = {
     ],
   },
   'best-books-for-cent-s-2027': {
-    title: 'Best Books for CEnT-S 2027 | Top Study Materials | ItaloStudy',
-    description: 'Top recommended books and study resources for CEnT-S 2027 preparation. Subject-wise book list with pros and cons.',
+    title: 'Best CEnT-S Preparation Books 2027: 6 Theory Books & 20 Mock Tests | ItaloStudy',
+    description: 'Official ItaloStudy CEnT-S 2027 preparation books in English. Shop all 6 CISIA syllabus textbooks (707 pages, 465+ questions) plus Pulse & International mock test series.',
     canonical: 'https://italostudy.com/best-books-for-cent-s-2027',
-    h1: 'Best Books for CEnT-S 2027 — Subject-Wise Recommendations',
-    intro: 'Choosing the right study materials is critical for CEnT-S preparation. Here are the top recommended books and resources used by high-scorers.',
+    h1: 'Best Books for CEnT-S 2027: Official ItaloStudy Theory Library & Mock Series',
+    intro: 'Every ItaloStudy 2027 textbook and mock test series is written natively in English for the official CISIA CEnT-S syllabus—covering all 6 subject theory textbooks (707 pages, 465+ explained questions) and up to 20 exam-length Pulse & International mock tests with QR step-by-step solutions.',
     relatedLinks: [
       { href: '/cent-s-exam-ultimate-guide', label: 'CEnT-S Exam Ultimate Guide 2027' },
       { href: '/cent-s-preparation-strategy-2027', label: 'CEnT-S Preparation Strategy 2027' },
       { href: '/cent-s-syllabus-2027', label: 'CEnT-S Syllabus 2027' },
-      { href: '/cent-s-previous-year-papers-pdf', label: 'CEnT-S Previous Year Papers PDF' },
+      { href: '/cent-s-mock-test-free-2027', label: 'Free CEnT-S Mock Test 2027' },
       { href: '/resources', label: 'Free Study Resources — ItaloStudy' },
     ],
     keyPoints: [
-      'Biology: Campbell Biology (Pearson) — the gold standard for CEnT-S Bio',
-      'Chemistry: Clayden\'s Organic Chemistry + Atkins for Physical Chemistry',
-      'Mathematics: CISIA Official Guides + Schaum\'s Mathematical Handbook',
-      'Physics: Serway & Vuille — College Physics for clear conceptual understanding',
-      'Past Papers: CISIA official publications (always use official materials)',
-      'ItaloStudy\'s free online question bank covers all subjects — no book needed for practice',
+      'Complete CEnT-S 2027 Theory Book Bundle: All 6 section books (707 pages, 95 chapters, 465+ practice questions)',
+      'Individual Subject Books: Reading & Comprehension (96p), Reasoning on Texts & Data (76p), Mathematics (115p), Biology (169p), Chemistry (137p), Physics (114p)',
+      'CEnT-S Ultimate Bundle: 20 Full Mock Tests (15 Pulse + 5 International, 1,000+ questions, QR step-by-step solutions)',
+      'Standalone Mock Series: International 5-Mock Series, Pulse Complete (15 mocks), Pulse Practice (10 mocks), Pulse Mini (5 mocks)',
+      '100% English-language syllabus alignment with no-calculator worked examples for Politecnico di Milano, Sapienza, Padova & Bologna',
     ],
   },
   'cent-s-eligibility-criteria': {
@@ -1670,7 +1670,7 @@ const PAGE_SEO = {
   // ─── TOLC & TIL-I Cluster ──────────────────────────────────────────
   'tolc': {
     title: 'TOLC Exam 2027: Ultimate Guide, Syllabus, Dates & Free Mocks | ItaloStudy',
-    description: 'Complete guide to CISIA TOLC exams (TOLC-I, TOLC-E, TOLC-F, English TOLC). Syllabus, dates, €35 registration fee, cutoffs & free simulated mock tests.',
+    description: 'Complete guide to CISIA TOLC exams (TOLC-I, TOLC-E, TOLC-F, English TOLC). Syllabus, dates, €30 registration fee, cutoffs & free simulated mock tests.',
     canonical: 'https://italostudy.com/tolc-exam-ultimate-guide-2027',
     h1: 'TOLC Exam 2027 — Complete Guide for All CISIA TOLC Types',
     intro: 'The TOLC (Test OnLine CISIA) is Italy\'s standardized computer-based entrance examination required for Engineering (TOLC-I), Economics (TOLC-E), Pharmacy (TOLC-F), and other undergraduate degrees across Italy. Prepare with authentic online mocks and complete topic breakdowns.',
@@ -1686,7 +1686,7 @@ const PAGE_SEO = {
       'TOLC-E: For Economics, Management, and Finance programs',
       'TOLC-F: For Pharmacy, Chemistry, and Pharmaceutical Technology (CTF)',
       'Delivered both @UNI (university computer labs) and @HOME (remote online proctoring)',
-      'Standardized exam fee of €35 per attempt on the official CISIA portal',
+      'Standardized exam fee of €30 per attempt on the official CISIA portal',
       'Scores valid across multiple Italian universities for 12–18 months',
     ],
     table: {
@@ -1750,7 +1750,7 @@ const PAGE_SEO = {
   },
   'tolc-exam-ultimate-guide-2027': {
     title: 'TOLC Exam 2027 Ultimate Guide | TOLC-E, TOLC-I & Free Mocks | ItaloStudy',
-    description: 'Complete TOLC 2027 guide: TOLC-I, TOLC-E, TOLC-F explained with registration steps, syllabus, €35 fee, cutoffs, and free full-length simulated mock tests.',
+    description: 'Complete TOLC 2027 guide: TOLC-I, TOLC-E, TOLC-F explained with registration steps, syllabus, €30 fee, cutoffs, and free full-length simulated mock tests.',
     canonical: 'https://italostudy.com/tolc-exam-ultimate-guide-2027',
     h1: 'TOLC Exam 2027 — Ultimate Guide for All TOLC Types',
     intro: 'TOLC (Test OnLine CISIA) is Italy\'s computer-based university entrance exam, available in multiple versions for different academic disciplines. This guide covers TOLC-I (Engineering), TOLC-E (Economics), TOLC-F (Pharmacy), and more.',
@@ -1766,7 +1766,7 @@ const PAGE_SEO = {
       'TOLC-I: Engineering, Computer Science & STEM degrees',
       'TOLC-E: Economics, Business Administration & Finance',
       'TOLC-F: Pharmacy, Biotechnology & Chemistry programs',
-      'Standardized €35 fee per session on the CISIA portal',
+      'Standardized €30 fee per session on the CISIA portal',
       'One score accepted by multiple universities across Italy',
       'Free practice tests and question banks on ItaloStudy',
     ],
@@ -2423,10 +2423,10 @@ const PAGE_SEO = {
       { href: '/study-in-italy-guide-2027', label: 'Study in Italy 2027 Guide' },
     ],
     keyPoints: [
-      'IMAT: Medicine in English — Cambridge Assessment exam, September',
-      'CEnT-S: Sciences in Italian — CISIA exam, September–October',
-      'TOLC-E: Engineering programs — year-round CISIA computer test',
-      'TOLC-I: Science and Technology — year-round CISIA computer test',
+      'IMAT: Medicine in English — MUR / Universitaly exam, September',
+      'CEnT-S: Sciences & STEM in English — CISIA computer-based exam across multiple macro-periods',
+      'TOLC-E: Economics & Business programs — year-round CISIA computer test',
+      'TOLC-I: Engineering, Computer Science & Technology — year-round CISIA computer test',
       'TIL-I: Politecnico di Torino engineering — online test',
       'All preparation resources and mock tests available free on ItaloStudy',
     ],
@@ -2583,7 +2583,7 @@ export default async function handler(req, res) {
           },
         ],
       };
-      let jsonLdScripts = `\n  <script type="application/ld+json">${JSON.stringify(breadcrumbsLd)}</script>`;
+      let jsonLdScripts = `\n  <script data-ssr-schema="breadcrumb" type="application/ld+json">${JSON.stringify(breadcrumbsLd)}</script>`;
 
       if (pageMeta.faqs && pageMeta.faqs.length > 0) {
         const faqLd = {
@@ -2598,21 +2598,48 @@ export default async function handler(req, res) {
             },
           })),
         };
-        jsonLdScripts += `\n  <script type="application/ld+json">${JSON.stringify(faqLd)}</script>`;
+        jsonLdScripts += `\n  <script data-ssr-schema="faq" type="application/ld+json">${JSON.stringify(faqLd)}</script>`;
       }
       html = html.replace('</head>', `${jsonLdScripts}\n</head>`);
 
       // Inject visible SSR content block inside #root before React hydration
-      const relatedLinksHtml = pageMeta.relatedLinks && pageMeta.relatedLinks.length > 0
-        ? `\n    <section class="ssr-related-pages">\n      <h2>Related Pages</h2>\n      <ul>\n${pageMeta.relatedLinks.map(l =>
-            `        <li><a href="https://italostudy.com${l.href}">${escapeHtml(l.label)}</a></li>`
+      const keyPointsHtml = pageMeta.keyPoints && pageMeta.keyPoints.length > 0
+        ? `\n    <section class="ssr-keypoints">\n      <h2>Key Highlights</h2>\n      <ul>\n${pageMeta.keyPoints.map(pt =>
+            `        <li>${escapeHtml(pt)}</li>`
           ).join('\n')}\n      </ul>\n    </section>`
+        : '';
+
+      const tableHtml = pageMeta.table && Array.isArray(pageMeta.table.headers) && Array.isArray(pageMeta.table.rows)
+        ? `\n    <section class="ssr-table-wrap">\n      <table>\n        ${pageMeta.table.caption ? `<caption>${escapeHtml(pageMeta.table.caption)}</caption>\n        ` : ''}<thead>\n          <tr>${pageMeta.table.headers.map(h => `<th>${escapeHtml(h)}</th>`).join('')}</tr>\n        </thead>\n        <tbody>\n${pageMeta.table.rows.map(row =>
+            `          <tr>${row.map(cell => `<td>${escapeHtml(cell)}</td>`).join('')}</tr>`
+          ).join('\n')}\n        </tbody>\n      </table>\n    </section>`
+        : '';
+
+      const sectionsHtml = pageMeta.sections && pageMeta.sections.length > 0
+        ? pageMeta.sections.map(sec =>
+            `\n    <section class="ssr-section">\n      <h2>${escapeHtml(sec.heading)}</h2>\n${(sec.paragraphs || []).map(p =>
+              `      <p>${escapeHtml(p)}</p>`
+            ).join('\n')}\n    </section>`
+          ).join('')
+        : '';
+
+      const faqsHtml = pageMeta.faqs && pageMeta.faqs.length > 0
+        ? `\n    <section class="ssr-faq-list">\n      <h2>Frequently Asked Questions</h2>\n      <dl>\n${pageMeta.faqs.map(f =>
+            `        <dt>${escapeHtml(f.question)}</dt>\n        <dd>${escapeHtml(f.answer)}</dd>`
+          ).join('\n')}\n      </dl>\n    </section>`
+        : '';
+
+      const relatedLinksHtml = pageMeta.relatedLinks && pageMeta.relatedLinks.length > 0
+        ? `\n    <section class="ssr-related-pages">\n      <h2>Related Pages</h2>\n      <ul>\n${pageMeta.relatedLinks.map(l => {
+            const href = l.href.startsWith('http') ? l.href : `https://italostudy.com${l.href}`;
+            return `        <li><a href="${escapeHtml(href)}">${escapeHtml(l.label)}</a></li>`;
+          }).join('\n')}\n      </ul>\n    </section>`
         : '';
 
       const ssrContent = `<div id="root">
   <article id="ssr-page-content" class="ssr-page-shell">
     <h1>${safeH1}</h1>
-    <p class="ssr-intro">${safeIntro}</p>${relatedLinksHtml}
+    <p class="ssr-intro">${safeIntro}</p>${keyPointsHtml}${tableHtml}${sectionsHtml}${faqsHtml}${relatedLinksHtml}
   </article>
 </div>`;
 

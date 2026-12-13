@@ -38,6 +38,11 @@ export const getEducationalOrganizationSchema = () => ({
       }
     ]
   },
+  "subOrganization": {
+    "@type": "OnlineStore",
+    "name": "ItaloStudy Store",
+    "url": "https://store.italostudy.com/"
+  },
   "address": {
     "@type": "PostalAddress",
     "addressCountry": "IT"

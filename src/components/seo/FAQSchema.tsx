@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { Helmet } from 'react-helmet-async';
 
 export interface FAQItem {
@@ -15,6 +15,12 @@ interface FAQSchemaProps {
  * This is crucial for Google to display rich snippets (FAQs) in search results.
  */
 const FAQSchema: React.FC<FAQSchemaProps> = ({ items }) => {
+    useEffect(() => {
+        if (items && items.length > 0) {
+            document.querySelectorAll('script[data-ssr-schema="faq"], #ssr-faq-schema').forEach((el) => el.remove());
+        }
+    }, [items]);
+
     if (!items || items.length === 0) return null;
 
     const schema = {

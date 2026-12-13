@@ -44,7 +44,7 @@ const faqs = [
     { question: 'Are calculators allowed in the Math section?', answer: 'No. Like all major Italian entrance exams, the CENT-S is strictly a no-calculator test.' },
     { question: 'Do I need to study all three sciences (Bio, Chem, Phys)?', answer: 'Yes, the "Sciences" section is usually a blend of all three, requiring a solid foundation in fundamental principles of each.' },
     { question: 'Is the syllabus standardized across all universities?', answer: 'Yes, the CISIA consortium ensures that the CENT-S syllabus remains consistent, regardless of which university you are applying to.' },
-    { question: 'What is the best study resource for CENT-S Math?', answer: 'We recommend using A-Level Math textbooks (specifically Pure Math) combined with Italian "AlphaTest" or specialized CENT-S simulators.' },
+    { question: 'What is the best study resource for CENT-S Math?', answer: 'We recommend the ItaloStudy CEnT-S Mathematics Textbook 2027 (115 pages, all 16 official CISIA chapters, and 100 step-by-step no-calculator questions) paired with our Pulse and International CEnT-S Mock Test Series.' },
     { question: 'How detailed is the Organic Chemistry requirement?', answer: 'You should be comfortable with functional groups, nomenclature, and the basics of reaction mechanisms (substitution, addition).' },
     { question: 'Does the exam include General Knowledge?', answer: 'The CENT-S focuses more on scientific literacy and logic than on "Trivia" style general knowledge, making it more technical than the IMAT Section 1.' }
 ];
@@ -90,7 +90,8 @@ export default function CentsDetailedSyllabus() {
                 <SEOHead
                     title="CEnT-S Syllabus 2027: Official CISIA Subject Breakdown & PDF Download"
                     description="Official CEnT-S exam syllabus 2027 by CISIA. Subject-wise topic breakdown for Math (15 Qs), Text & Data Reasoning (15 Qs), Biology, Chemistry & Physics + Free PDF."
-                    keywords="cent s syllabus, cent s exam syllabus, cent-s syllabus 2027, cent-s syllabus 2027, cent-s math topics, cent-s science requirements, cisia syllabus, cisia english test science syllabus"
+                    keywords="cent s syllabus, cent s exam syllabus, cent-s syllabus 2027, cent-s math topics, cent-s science requirements, cisia syllabus, cisia english test science syllabus"
+                    canonicalUrl="https://italostudy.com/cent-s-syllabus-2027"
                     schemas={[getBreadcrumbSchema([
                         { name: 'Home', item: '/' },
                         { name: 'CEnT-S Guide', item: '/cent-s-exam-ultimate-guide' },

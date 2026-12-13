@@ -98,6 +98,7 @@ export default function ImatExamDates() {
                     title="IMAT Exam Dates 2027: Official Schedule, Deadlines & Test Centres | ItaloStudy"
                     description="Official IMAT 2027 exam dates released by MUR. Registration schedule on Universitaly, global test center locations, results announcement & enrollment timeline."
                     keywords="imat dates 2027, imat dates, imat exam date 2027, imat exam date 2027, when is the imat exam 2027, imat 2027 date, imat registration dates, universitaly registration window, mur imat"
+                    canonicalUrl="https://italostudy.com/imat-exam-dates-2027"
                     schemas={[
                         getBreadcrumbSchema([
                             { name: 'Home', item: '/' },
@@ -107,8 +108,8 @@ export default function ImatExamDates() {
                         getEventSchema(
                             "IMAT 2027 Entrance Examination",
                             "Official Italian Ministry (MUR) International Medical Admissions Test for English-taught Medicine and Surgery programs in Italy.",
-                            "2026-09-17T12:00:00+02:00",
-                            "2026-09-17T13:40:00+02:00",
+                            "2027-09-16T12:00:00+02:00",
+                            "2027-09-16T13:40:00+02:00",
                             "Global Test Centers & Universitaly",
                             "https://italostudy.com/imat-exam-dates-2027"
                         )

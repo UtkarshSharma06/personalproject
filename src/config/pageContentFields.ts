@@ -124,7 +124,7 @@ export const PAGE_CONTENT_DEFINITIONS: PageDefinition[] = [
     },
     {
         slug: 'best-books-for-cent-s-2026',
-        title: 'Best Books For CEnT-S 2026',
+        title: 'Best Books For CEnT-S 2027',
         path: '/best-books-for-cent-s-2027',
         fields: [
             { key: 'hero_headline', label: 'Page Headline', type: 'text' },
@@ -144,32 +144,36 @@ export const PAGE_CONTENT_DEFINITIONS: PageDefinition[] = [
                 ],
                 defaultItems: [
                     {
-                        title: "AlphaTest Medicine (Italian Edition)",
-                        sub: "All-in-One",
-                        high: "The Gold Standard",
-                        desc: "The most comprehensive resource for Italian medical entrance. Essential for understanding the specific 'format logic' used in CISIA exams.",
-                        btn: "Check Price"
+                        title: "Complete CEnT-S 2027 Theory Book Library (All 6 Books)",
+                        sub: "707 Pages · 95 Chapters",
+                        high: "Full Syllabus Bundle",
+                        desc: "All 6 ItaloStudy CEnT-S 2027 Theory Books covering Reading & Comprehension, Reasoning on Texts & Data, Mathematics, Biology, Chemistry, and Physics with 465+ solved questions.",
+                        link: "https://store.italostudy.com/cent-s-2027-complete-theory-book-bundle",
+                        btn: "Get 6-Book Bundle"
                     },
                     {
-                        title: "Editest Preparation Manual",
-                        sub: "Concept Theory",
-                        high: "Deep Theory",
-                        desc: "Best for building a strong foundation in Biology and Organic Chemistry. Includes extensive diagrams and step-by-step mechanism explanations.",
-                        btn: "Check Price"
+                        title: "CEnT-S Ultimate Bundle: 20 Mock Tests 2027",
+                        sub: "15 Pulse + 5 International",
+                        high: "1,000+ Questions",
+                        desc: "20 exam-length CEnT-S mock tests with 55 questions each, answer keys, and QR step-by-step explanations.",
+                        link: "https://store.italostudy.com/cent-s-ultimate-20-mock-test-bundle-2027",
+                        btn: "Get 20-Mock Bundle"
                     },
                     {
-                        title: "Cambridge International AS & A Level Biology",
-                        sub: "Biology",
-                        high: "English Resource",
-                        desc: "Exceptional for non-Italian speakers. Covers 90% of the CENT-S biology syllabus with high-clarity English terminology.",
-                        btn: "Check Price"
+                        title: "CEnT-S 2027 Biology & Chemistry Theory Books",
+                        sub: "Sciences Core",
+                        high: "21 Chapters Each",
+                        desc: "Plain-English science theory textbooks with diagrams, worked examples, and 180+ explained practice questions across Biology (169p) and Chemistry (137p).",
+                        link: "https://store.italostudy.com/ItaloStudy-CEnT-S-Biology-Theory-Textbook",
+                        btn: "View Science Books"
                     },
                     {
-                        title: "Unitutor Medicine (Zanichelli)",
-                        sub: "Question Bank",
-                        high: "Practice King",
-                        desc: "Contains over 5000 simulation questions. Their online platform is excellent for tracking progress across different scientific domains.",
-                        btn: "Check Price"
+                        title: "CEnT-S Mathematics & Reasoning Textbooks 2027",
+                        sub: "Quant & Logic",
+                        high: "No-Calculator Methods",
+                        desc: "Complete coverage of Mathematics (115p, 100 questions) and Reasoning on Texts & Data (76p, 75 questions) built for strict CISIA timing.",
+                        link: "https://store.italostudy.com/ItaloStudy-CEnT-S-Mathematics-Theory-Textbook",
+                        btn: "View Math & Logic"
                     }
                 ]
             },

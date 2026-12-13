@@ -64,7 +64,7 @@ const KnowledgeHubSidebar: React.FC<KnowledgeHubSidebarProps> = ({ examType }) =
     const getCrossClusterLinks = () => {
         if (examType === 'imat') {
             return [
-                { path: '/universitaly-pre-enrollment-2027', label: 'Universitaly Pre-Enrollment Guide' },
+                { path: '/study-in-italy/how-to-apply', label: 'Universitaly Pre-Enrollment Guide' },
                 { path: '/study-in-italy/tuition-fees-2027', label: 'Tuition Fees & DSU Scholarships' },
                 { path: '/imat-vs-neet-2027', label: 'IMAT vs NEET Comparison Guide' },
                 { path: '/study-in-italy/universities-2027', label: 'Top Italian Medical Universities' },
@@ -73,16 +73,16 @@ const KnowledgeHubSidebar: React.FC<KnowledgeHubSidebarProps> = ({ examType }) =
         }
         if (examType === 'cents') {
             return [
-                { path: '/universitaly-pre-enrollment-2027', label: 'Universitaly Pre-Enrollment Guide' },
+                { path: '/study-in-italy/how-to-apply', label: 'Universitaly Pre-Enrollment Guide' },
                 { path: '/study-in-italy/tuition-fees-2027', label: 'Tuition Fees & DSU Scholarships' },
-                { path: '/cents-exam-fee', label: 'CEnT-S Exam Fee (€35) & CISIA Guide' },
+                { path: '/cent-s-exam-fees', label: 'CEnT-S Exam Fee (€35) & CISIA Guide' },
                 { path: '/study-in-italy-guide-2027', label: 'Study Engineering & STEM in Italy' },
                 { path: '/imat-vs-cents-2027', label: 'IMAT vs CEnT-S Comparison' },
             ];
         }
         if (examType === 'tolc') {
             return [
-                { path: '/universitaly-pre-enrollment-2027', label: 'Universitaly Pre-Enrollment Guide' },
+                { path: '/study-in-italy/how-to-apply', label: 'Universitaly Pre-Enrollment Guide' },
                 { path: '/study-in-italy/without-ielts', label: 'Study in Italy Without IELTS' },
                 { path: '/til-i-exam-guide-2027', label: 'Politecnico di Torino TIL-I' },
                 { path: '/tolc-vs-imat-2027', label: 'TOLC vs IMAT Comparison' },
@@ -92,8 +92,8 @@ const KnowledgeHubSidebar: React.FC<KnowledgeHubSidebarProps> = ({ examType }) =
         return [
             { path: '/imat', label: 'IMAT Medicine Entrance Guide' },
             { path: '/cent-s', label: 'CEnT-S Science Entrance Guide' },
-            { path: '/tolc', label: 'TOLC Engineering & Economics' },
-            { path: '/universitaly-pre-enrollment-2027', label: 'Universitaly Pre-Enrollment 2027' },
+            { path: '/tolc-exam-ultimate-guide-2027', label: 'TOLC Engineering & Economics' },
+            { path: '/study-in-italy/how-to-apply', label: 'Universitaly Pre-Enrollment 2027' },
             { path: '/study-in-italy/tuition-fees-2027', label: 'DSU Scholarships (€8,000/yr)' },
         ];
     };

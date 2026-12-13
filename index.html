@@ -22,7 +22,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
   <link rel="preconnect" href="https://jyjhpqtqbwtxxgijxetq.supabase.co" crossorigin>
   <link rel="preconnect" href="https://ik.imagekit.io" crossorigin>
+  <link rel="preconnect" href="https://res.cloudinary.com" crossorigin>
   <link rel="dns-prefetch" href="https://ik.imagekit.io">
+  <link rel="dns-prefetch" href="https://res.cloudinary.com">
   <link rel="dns-prefetch" href="https://ipapi.co">
   <link rel="dns-prefetch" href="https://www.googletagmanager.com">
   <!-- Prefetch store & app subdomains for fast navigation -->
@@ -259,6 +261,53 @@
       border-color: #6366f1;
       background: #eef2ff;
     }
+    .ssr-keypoints ul {
+      margin: 10px 0 20px;
+      padding-left: 20px;
+      color: #475569;
+    }
+    .ssr-keypoints li {
+      margin-bottom: 8px;
+    }
+    .ssr-table-wrap {
+      margin: 24px 0;
+      overflow-x: auto;
+    }
+    .ssr-table-wrap table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9375rem;
+      border: 1px solid #e2e8f0;
+    }
+    .ssr-table-wrap caption {
+      text-align: left;
+      font-weight: 700;
+      color: #050e38;
+      margin-bottom: 10px;
+    }
+    .ssr-table-wrap th,
+    .ssr-table-wrap td {
+      padding: 10px 14px;
+      border: 1px solid #e2e8f0;
+      text-align: left;
+    }
+    .ssr-table-wrap th {
+      background: #f8fafc;
+      color: #050e38;
+      font-weight: 700;
+    }
+    .ssr-faq-list dl {
+      margin: 12px 0 0;
+    }
+    .ssr-faq-list dt {
+      font-weight: 700;
+      color: #050e38;
+      margin-top: 14px;
+    }
+    .ssr-faq-list dd {
+      margin: 6px 0 0;
+      color: #475569;
+    }
 
     /* Hide skeleton once React mounts */
     #sk-shell { display: block; }
@@ -302,6 +351,11 @@
         "https://x.com/italostudy"
       ],
       "teaches": ["CEnT-S", "IMAT", "TOLC", "TIL-I", "SAT", "IELTS"],
+      "subOrganization": {
+        "@type": "OnlineStore",
+        "name": "ItaloStudy Store",
+        "url": "https://store.italostudy.com/"
+      },
       "address": {
         "@type": "PostalAddress",
         "addressCountry": "IT"

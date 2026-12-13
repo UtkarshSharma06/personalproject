@@ -503,7 +503,7 @@ export default function CentsUltimateGuide() {
 
                                         <div className="grid grid-cols-1 gap-6">
                                             {[
-                                                { key: 'phase1', icon: Star, title: "Phase 1: Math & Reasoning Mastery", desc: "Since these two sections make up the majority of the score, start early with technical Mathematics and data-driven reasoning. Focus on A-Level and SAT-level problem sets." },
+                                                { key: 'phase1', icon: Star, title: "Phase 1: Math & Reasoning Mastery", desc: "Since these two sections make up the majority of the score, start early with the ItaloStudy CEnT-S Mathematics Textbook 2027 (16 chapters, 100 questions) and Reasoning on Texts and Data Textbook 2027 (10 chapters, 75 questions)." },
                                                 { key: 'phase2', icon: BarChart3, title: "Phase 2: Scientific Core", desc: "Broaden your scope to Biology, Chemistry, and Physics. Use the CISIA syllabus to target specific topics like organic mechanisms and thermodynamics." },
                                                 { key: 'phase3', icon: Trophy, title: "Phase 3: Simulation & Normalization", desc: "Take timed mocks to build the 110-minute stamina. Focus on the raw-to-normalized conversion and optimize your 'smart skipping' strategy to minimize negative marks." }
                                             ].map((step, i) => (
