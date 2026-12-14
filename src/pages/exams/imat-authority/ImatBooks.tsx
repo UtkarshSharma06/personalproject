@@ -1,4 +1,4 @@
-﻿import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect } from 'react';
 import Layout from '@/components/Layout';
 import SEOHead from '@/components/seo/SEOHead';
 import { Button } from '@/components/ui/button';
@@ -23,6 +23,7 @@ import {
 } from 'lucide-react';
 import { LocalizedLink as Link } from '@/components/LocalizedLink';
 import CTASection from '@/components/exams/CTASection';
+import GlobalPlusPassPromo from '@/components/pricing/GlobalPlusPassPromo';
 import { usePageContent } from '@/hooks/usePageContent';
 import CmsPageWrapper from '@/components/cms/CmsPageWrapper';
 import EditableText from '@/components/cms/EditableText';
@@ -294,6 +295,11 @@ function ImatBooksContent() {
                                 </div>
                             </section>
 
+                            <GlobalPlusPassPromo
+                                variant="banner"
+                                className="my-8"
+                                subtitle="Get all IMAT study books, video batches, and 1 year of simulated exam mocks together."
+                            />
                             <CTASection fieldKeyPrefix="imat_books_cta" />
                         </div>
                     </div>

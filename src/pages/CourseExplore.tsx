@@ -13,6 +13,7 @@ import SEO from '@/components/SEO';
 import ReactMarkdown from 'react-markdown';
 import Footer from '@/components/Footer';
 import PWNavbar from '@/components/home/PWNavbar';
+import GlobalPlusPassPromo from '@/components/pricing/GlobalPlusPassPromo';
 
 function extractYouTubeId(url: string) {
     if (!url) return '';
@@ -415,6 +416,13 @@ export default function CourseExplore() {
                                             >
                                                 BUY NOW
                                             </a>
+                                        )}
+                                        {!isFree && (
+                                            <GlobalPlusPassPromo
+                                                variant="inline"
+                                                className="mt-3"
+                                                subtitle="Includes this course, upcoming batches, books & 1 year Pro."
+                                            />
                                         )}
                                         <button 
                                             onClick={handleShare}

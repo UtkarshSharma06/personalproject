@@ -20,6 +20,7 @@ import {
 } from 'lucide-react';
 import { LocalizedLink as Link } from '@/components/LocalizedLink';
 import CTASection from '@/components/exams/CTASection';
+import GlobalPlusPassPromo from '@/components/pricing/GlobalPlusPassPromo';
 import { usePageContent } from '@/hooks/usePageContent';
 import CmsPageWrapper from '@/components/cms/CmsPageWrapper';
 import EditableText from '@/components/cms/EditableText';
@@ -339,6 +340,11 @@ export default function TolcBooks() {
                                     </div>
                                 </section>
 
+                                <GlobalPlusPassPromo
+                                    variant="banner"
+                                    className="my-8"
+                                    subtitle="Access all exam preparation books, video courses, and 1 year of unlimited mocks together."
+                                />
                                 <CTASection fieldKeyPrefix="tolc_books_cta" />
                             </div>
                         </div>

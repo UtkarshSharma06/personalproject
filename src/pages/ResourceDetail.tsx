@@ -22,6 +22,7 @@ import { getProxiedUrl } from '@/lib/url';
 import ResourcePreview from '@/components/resources/ResourcePreview';
 import { ResourceDetailSkeleton } from '@/components/SkeletonLoader';
 import { useAuth } from '@/lib/auth';
+import GlobalPlusPassPromo from '@/components/pricing/GlobalPlusPassPromo';
 
 interface Resource {
     id: string;
@@ -192,6 +193,11 @@ export default function ResourceDetail() {
                                             Download Now
                                         </Button>
                                     </div>
+
+                                    <GlobalPlusPassPromo
+                                        variant="inline"
+                                        subtitle="Get solved Store books, video lectures & 24/7 seat tracker in one pass."
+                                    />
 
                                     <div className="bg-white border-2 border-slate-100 rounded-[2.5rem] p-8 shadow-xl shadow-slate-200/10">
                                         <h4 className="text-[10px] font-black uppercase text-slate-400 tracking-[0.2em] mb-6 text-center">Trust & Security</h4>

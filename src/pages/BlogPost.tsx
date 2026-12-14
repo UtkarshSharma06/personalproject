@@ -5,6 +5,7 @@ import { supabase } from '@/integrations/supabase/client';
 import Layout from '@/components/Layout';
 import PWNavbar from '@/components/home/PWNavbar';
 import SEO from '@/components/SEO';
+import GlobalPlusPassPromo from '@/components/pricing/GlobalPlusPassPromo';
 import { SECONDARY_KEYWORDS } from '@/lib/seo-keywords';
 import { Button } from '@/components/ui/button';
 import { format } from 'date-fns';
@@ -1109,27 +1110,13 @@ export default function BlogPostPage() {
                     </div>
                 </div>
                 
-                    {/* Default sticky CTA (yellow note) - shown only when no custom CTA is configured */}
+                {/* Clean Apple-style default CTA shown when no custom CTA is configured */}
                 {!ctas.length && (
-                    <div className="container mx-auto px-4 mt-20">
-                        <motion.div
-                            whileHover={{ rotate: 0, scale: 1.02 }}
-                            initial={{ rotate: 1 }}
-                            className="max-w-3xl mx-auto p-12 bg-yellow-400 rounded-[3rem] shadow-2xl shadow-yellow-500/10 text-center relative overflow-hidden group transition-all duration-500"
-                        >
-                            <div className="absolute top-0 right-0 w-24 h-24 bg-white/20 rounded-full -mr-12 -mt-12 group-hover:scale-150 transition-transform duration-700" />
-                            <h2 className="text-3xl lg:text-4xl font-black text-slate-900 mb-4">Ready to conquer Uni? 🚀</h2>
-                            <p className="text-slate-900 font-bold mb-8 text-lg opacity-80">
-                                Join thousands of students and start your prep today. It's free!
-                            </p>
-                            <div className="flex justify-center gap-4">
-                                <a href="https://app.italostudy.com/auth">
-                                    <Button className="bg-slate-900 text-white hover:bg-white hover:text-slate-900 rounded-2xl px-10 py-6 h-auto text-sm font-black uppercase tracking-widest transition-all shadow-xl">
-                                        Let's Start!
-                                    </Button>
-                                </a>
-                            </div>
-                        </motion.div>
+                    <div className="container mx-auto px-4 mt-14 max-w-4xl">
+                        <GlobalPlusPassPromo
+                            variant="banner"
+                            subtitle="Prepare faster with every Store book, video batch, and 1-year unlimited exam mocks."
+                        />
                     </div>
                 )}
             </div>

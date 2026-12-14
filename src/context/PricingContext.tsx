@@ -14,12 +14,16 @@ export interface Plan {
     isVisible: boolean;
     paddleId?: string; // Plan-level Paddle ID
     regionalPrices?: Record<string, number>; // New: Fixed regional prices (e.g. { "INR": 499, "TRY": 199 })
+    includedCourseIds?: string[];
+    includedProductIds?: string[];
+    autoIncludeAllCourses?: boolean;
     cycles?: {
         id: string;
         name: string;
         price: number;
         durationValue: number;
         durationUnit: 'days' | 'months' | 'years';
+        isOneTime?: boolean;
         paddleId?: string; // Cycle-specific Paddle ID (Price ID)
         razorpayId?: string; // Auto-Pay Plan ID for Razorpay
         paypalId?: string; // Auto-Pay Plan ID for PayPal
@@ -48,21 +52,106 @@ interface PricingContextType {
 
 const PricingContext = createContext<PricingContextType | undefined>(undefined);
 
+const PRICING_CACHE_KEY = 'is_pricing_plans_cache_v1';
+
 const DEFAULT_CONFIG: PricingConfig = {
-    plans: [],
+    plans: [
+        {
+            id: 'explorer',
+            name: 'Explorer',
+            description: 'Start free with daily practice questions, a trial learning module & 1 full mock simulation.',
+            monthlyPrice: 0,
+            quarterlyPrice: 0,
+            icon: 'compass',
+            color: '#64748b',
+            isPopular: false,
+            badge: '',
+            isVisible: true,
+        },
+        {
+            id: 'global',
+            name: 'Global',
+            description: 'Everything you need to crack the exam — unlimited practice, full mocks & admission support.',
+            monthlyPrice: 19,
+            quarterlyPrice: 39,
+            icon: 'globe',
+            color: '#7664FF',
+            isPopular: true,
+            badge: 'POPULAR',
+            isVisible: true,
+            regionalPrices: { INR: 899, USD: 21, PKR: 2499, BDT: 1099 },
+            cycles: [
+                {
+                    id: 'monthly',
+                    name: 'Monthly',
+                    price: 19,
+                    durationValue: 1,
+                    durationUnit: 'months',
+                    regionalPrices: { INR: 899, USD: 21, PKR: 2499, BDT: 1099 },
+                },
+                {
+                    id: 'quarterly',
+                    name: 'Quarterly',
+                    price: 39,
+                    durationValue: 3,
+                    durationUnit: 'months',
+                    regionalPrices: { INR: 1999, USD: 43, PKR: 5499, BDT: 2499 },
+                },
+            ],
+        },
+        {
+            id: 'global_plus',
+            name: 'Global Plus',
+            description: 'Everything in Global + all video courses, upcoming courses, Store books & mock packs for 1 year.',
+            monthlyPrice: 109,
+            quarterlyPrice: 109,
+            icon: 'crown',
+            color: '#f59e0b',
+            isPopular: false,
+            badge: 'ALL-ACCESS PASS',
+            isVisible: true,
+            autoIncludeAllCourses: true,
+            regionalPrices: { INR: 4999, USD: 119, PKR: 11999, BDT: 5299 },
+            cycles: [
+                {
+                    id: '1_year_pass',
+                    name: '1 Year Pass',
+                    price: 109,
+                    durationValue: 1,
+                    durationUnit: 'years',
+                    isOneTime: true,
+                    regionalPrices: { INR: 4999, USD: 119, PKR: 11999, BDT: 5299 },
+                },
+            ],
+        },
+    ],
     comparison: [],
-    mode: 'beta'
+    mode: 'live',
 };
 
+function readPricingCache(): PricingConfig {
+    try {
+        const raw = localStorage.getItem(PRICING_CACHE_KEY);
+        if (raw) {
+            const parsed = JSON.parse(raw);
+            if (parsed && Array.isArray(parsed.plans) && parsed.plans.length > 0) {
+                return parsed as PricingConfig;
+            }
+        }
+    } catch {
+        // ignore
+    }
+    return DEFAULT_CONFIG;
+}
+
 export const PricingProvider: React.FC<{ children: ReactNode }> = ({ children }) => {
-    const [config, setConfig] = useState<PricingConfig>(DEFAULT_CONFIG);
+    const [config, setConfig] = useState<PricingConfig>(() => readPricingCache());
     const [couponMessage, setCouponMessage] = useState<string | null>(null);
-    const [isLoading, setIsLoading] = useState(true);
+    const [isLoading, setIsLoading] = useState(false);
 
     const fetchPricing = async () => {
-        setIsLoading(true);
         try {
-            // Fetch pricing plans
+            // Fetch pricing plans silently in background without blocking initial paint
             const { data: plansData } = await supabase
                 .from('system_settings')
                 .select('value')
@@ -70,9 +159,13 @@ export const PricingProvider: React.FC<{ children: ReactNode }> = ({ children })
                 .maybeSingle();
 
             if (plansData && plansData.value) {
-                setConfig(plansData.value as unknown as PricingConfig);
-            } else {
-                setConfig(DEFAULT_CONFIG);
+                const liveCfg = plansData.value as unknown as PricingConfig;
+                setConfig(liveCfg);
+                try {
+                    localStorage.setItem(PRICING_CACHE_KEY, JSON.stringify(liveCfg));
+                } catch {
+                    // ignore
+                }
             }
 
             // Fetch coupon message
@@ -99,8 +192,8 @@ export const PricingProvider: React.FC<{ children: ReactNode }> = ({ children })
                 setCouponMessage(null);
             }
         } catch (err) {
-            // console.error('Error fetching pricing context:', err); // Removed console.error
-            setConfig(DEFAULT_CONFIG);
+            // Preserve cached or default config if live refresh fails
+            setConfig((prev) => prev || DEFAULT_CONFIG);
         } finally {
             setIsLoading(false);
         }

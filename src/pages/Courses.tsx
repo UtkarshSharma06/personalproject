@@ -9,6 +9,7 @@ import {
 import SEO from '@/components/SEO';
 import Footer from '@/components/Footer';
 import PWNavbar from '@/components/home/PWNavbar';
+import GlobalPlusPassPromo from '@/components/pricing/GlobalPlusPassPromo';
 import { supabase } from '@/integrations/supabase/client';
 // Ensure mock layout works, leaving TRUST and GUARANTEE intact
 const TRUST = [
@@ -507,39 +508,21 @@ export default function CoursesMarketplace() {
                     </div>
                 </section>
 
-                {/* ── Bundle upsell ────────────────────────────────────── */}
-                <section className="py-20 px-4">
-                    <div className="container mx-auto max-w-4xl">
-                        <motion.div
-                            initial={{ opacity: 0, y: 20 }}
-                            whileInView={{ opacity: 1, y: 0 }}
-                            viewport={{ once: true }}
-                            className="bg-gradient-to-br from-indigo-600 via-violet-600 to-purple-700 rounded-[2.5rem] p-10 md:p-14 text-center relative overflow-hidden"
-                        >
-                            <div className="absolute top-0 right-0 w-64 h-64 bg-white/5 rounded-full -translate-y-1/2 translate-x-1/4" />
-                            <div className="absolute bottom-0 left-0 w-48 h-48 bg-white/5 rounded-full translate-y-1/2 -translate-x-1/4" />
-                            <div className="relative z-10">
-                                <div className="inline-flex items-center gap-2 px-4 py-2 bg-white/15 rounded-full mb-6">
-                                    <Sparkles className="w-3.5 h-3.5 text-white" />
-                                    <span className="text-[10px] font-black uppercase tracking-widest text-white">Bundle Deal</span>
-                                </div>
-                                <h2 className="text-3xl md:text-4xl font-black text-white mb-4 leading-tight">
-                                    Course + Subscription.<br />The Ultimate Study Setup.
-                                </h2>
-                                <p className="text-white/70 text-base mb-8 max-w-xl mx-auto">
-                                    Get a course for structured learning <strong className="text-white">and</strong> a Pro subscription for daily practice. Pay for both in one checkout — two separate, secure payments.
-                                </p>
-                                <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-                                    <a href="https://app.italostudy.com/courses"
-                                        className="flex items-center gap-2 bg-white text-indigo-700 font-black text-sm uppercase tracking-widest px-8 py-3.5 rounded-xl hover:scale-105 transition-transform shadow-xl">
-                                        Get the Bundle <ChevronRight className="w-4 h-4" />
-                                    </a>
-                                    <a href="/pricing" className="text-white/70 text-sm font-bold hover:text-white transition-colors">
-                                        View plans first →
-                                    </a>
-                                </div>
-                            </div>
-                        </motion.div>
+                {/* ── All-Access Pass Section (Apple-minimal upgrade) ───────── */}
+                <section className="py-16 px-4 bg-[#F5F5F7]">
+                    <div className="container mx-auto max-w-5xl space-y-6">
+                        <div className="text-center max-w-2xl mx-auto">
+                            <p className="text-[11px] font-semibold uppercase tracking-widest text-[#6E6E73] mb-2">
+                                All-Access Pass
+                            </p>
+                            <h2 className="text-2xl sm:text-3xl font-semibold text-[#1D1D1F] tracking-tight">
+                                Buying more than one course or book?
+                            </h2>
+                            <p className="text-sm text-[#6E6E73] mt-2">
+                                One payment unlocks every active batch, future course launches, Store study manuals, and 1 year of exam mocks. No auto-renewal.
+                            </p>
+                        </div>
+                        <GlobalPlusPassPromo variant="banner" />
                     </div>
                 </section>
 

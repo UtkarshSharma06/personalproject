@@ -22,6 +22,7 @@ import {
 import { LocalizedLink as Link } from '@/components/LocalizedLink';
 import FAQSchema from '@/components/seo/FAQSchema';
 import CTASection from '@/components/exams/CTASection';
+import GlobalPlusPassPromo from '@/components/pricing/GlobalPlusPassPromo';
 import { usePageContent } from '@/hooks/usePageContent';
 import CmsPageWrapper from '@/components/cms/CmsPageWrapper';
 import EditableText from '@/components/cms/EditableText';
@@ -977,6 +978,11 @@ export default function CentsBooks() {
                                     </div>
                                 </section>
 
+                                <GlobalPlusPassPromo
+                                    variant="banner"
+                                    className="my-8"
+                                    subtitle="Unlock every CEnT-S theory book, mock pack, video batch, and 1-year test platform in one pass."
+                                />
                                 <CTASection fieldKeyPrefix="books_cta" />
                             </div>
                         </div>

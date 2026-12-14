@@ -23,6 +23,7 @@ import PWExamCategories from '@/components/home/PWExamCategories';
 import PWNavbar from '@/components/home/PWNavbar';
 import PWStudyResources from '@/components/home/PWStudyResources';
 import PWCourses from '@/components/home/PWCourses';
+import GlobalPlusPassPromo from '@/components/pricing/GlobalPlusPassPromo';
 import faqData from '@/data/italy-faqs-2026.json';
 import { getEducationalOrganizationSchema } from '@/utils/seo-schemas';
 
@@ -308,6 +309,13 @@ export default function Index() {
                 <GlobalChallenge onPracticeMore={() => window.open('https://app.italostudy.com/auth', '_blank', 'noopener,noreferrer')} />
             </Suspense>
 
+
+            {/* Minimal All-Access Global Plus Highlight */}
+            <section className="py-10 px-4 sm:px-6 bg-white">
+                <div className="max-w-6xl mx-auto">
+                    <GlobalPlusPassPromo variant="banner" />
+                </div>
+            </section>
 
             {/* FAQ Section with JSON-LD */}
             <Suspense fallback={null}>

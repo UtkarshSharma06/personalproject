@@ -1,16 +1,32 @@
-import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { Loader2 } from 'lucide-react';
 import { usePricing } from '@/context/PricingContext';
 import { useCurrency } from '@/hooks/useCurrency';
 import { supabase } from '@/integrations/supabase/client';
 import { LocalizedLink as Link } from '@/components/LocalizedLink';
-import CurrencySelector from '@/components/CurrencySelector';
 import PWNavbar from '@/components/home/PWNavbar';
+import PricingHubEmbed from '@/components/pricing/PricingHubEmbed';
 import Footer from '@/components/Footer';
 import SEO from '@/components/SEO';
 import './pricing.css';
 
 const EXAMS = ['CEnT-S', 'IMAT', 'TOLC', 'TIL-I', 'Bocconi', 'IELTS', 'SAT'] as const;
+const CATALOG_CACHE_KEY = 'is_pricing_catalog_cache_v1';
+
+function readCatalogCache(): { courses: any[]; storeProducts: any[] } | null {
+  try {
+    if (typeof window === 'undefined') return null;
+    const raw = window.localStorage.getItem(CATALOG_CACHE_KEY);
+    if (!raw) return null;
+    const parsed = JSON.parse(raw);
+    if (parsed && Array.isArray(parsed.courses) && Array.isArray(parsed.storeProducts)) {
+      return parsed;
+    }
+  } catch {
+    // ignore storage errors
+  }
+  return null;
+}
 
 const COURSE_GRADIENTS = [
   'linear-gradient(135deg,#0D9488,#14B8A6)',
@@ -65,14 +81,6 @@ function DoubtsterLogo({ uid }: { uid: string }) {
   );
 }
 
-function CheckMark() {
-  return (
-    <svg className="ip-chk" viewBox="0 0 20 20" aria-hidden="true">
-      <path d="M4.5 10.5l3.5 3.5 7.5-8" />
-    </svg>
-  );
-}
-
 function TableCheck() {
   return (
     <svg className="ip-y" viewBox="0 0 20 20" aria-hidden="true">
@@ -106,30 +114,35 @@ export default function Pricing() {
     return 'CEnT-S';
   });
 
-  const [bill, setBill] = useState<'monthly' | 'quarterly'>('monthly');
-  const [flipping, setFlipping] = useState(false);
+  const initialCatalogCache = useMemo(() => readCatalogCache(), []);
   const [showStickyBar, setShowStickyBar] = useState(false);
-  const [courses, setCourses] = useState<any[]>([]);
-  const [isCoursesLoading, setIsCoursesLoading] = useState(true);
+  const [courses, setCourses] = useState<any[]>(() => initialCatalogCache?.courses || []);
+  const [storeProducts, setStoreProducts] = useState<any[]>(() => initialCatalogCache?.storeProducts || []);
+  const [isCoursesLoading, setIsCoursesLoading] = useState(() => !(initialCatalogCache?.courses?.length));
   const [failedImages, setFailedImages] = useState<Record<string, boolean>>({});
 
-  const billRef = useRef<HTMLDivElement | null>(null);
-  const knobRef = useRef<HTMLSpanElement | null>(null);
-  const globalCardRef = useRef<HTMLElement | null>(null);
   const finalRef = useRef<HTMLDivElement | null>(null);
 
-  // Fetch real active courses + exam names from Supabase
+  // Fetch real active courses + exam names from Supabase (with 0ms localStorage warm cache)
   useEffect(() => {
     let active = true;
     async function loadCourses() {
-      setIsCoursesLoading(true);
+      if (!readCatalogCache()?.courses?.length) {
+        setIsCoursesLoading(true);
+      }
       try {
-        const [{ data: examsData }, { data: coursesData }] = await Promise.all([
+        const [{ data: examsData }, { data: coursesData }, { data: productsData }] = await Promise.all([
           supabase.from('exams' as any).select('slug, name'),
           supabase.from('courses' as any).select('*').eq('is_active', true).order('created_at', { ascending: false }),
+          (supabase as any)
+            .from('store_products')
+            .select('id, title, slug, price, discount_price, currency, type, images, is_bundle, bundle_items, is_active, metadata')
+            .order('title', { ascending: true }),
         ]);
 
         if (!active) return;
+        const freshProducts = productsData || [];
+        setStoreProducts(freshProducts);
         const examMap = (examsData || []).reduce((acc: Record<string, string>, e: any) => {
           acc[e.slug] = e.name;
           return acc;
@@ -156,6 +169,14 @@ export default function Pricing() {
           });
 
         setCourses(mapped);
+        try {
+          window.localStorage.setItem(
+            CATALOG_CACHE_KEY,
+            JSON.stringify({ courses: mapped, storeProducts: freshProducts, cachedAt: Date.now() })
+          );
+        } catch {
+          // ignore storage quota errors
+        }
       } catch (err) {
         console.error('Failed to load courses:', err);
       } finally {
@@ -174,14 +195,35 @@ export default function Pricing() {
     [config?.plans]
   );
 
-  const explorerPlan = useMemo(
-    () => visiblePlans.find((p) => p.id === 'explorer'),
+  const globalPlan = useMemo(
+    () => visiblePlans.find((p) => p.id === 'global') || visiblePlans.find((p) => p.id !== 'explorer' && p.id !== 'global_plus'),
     [visiblePlans]
   );
 
-  const globalPlan = useMemo(
-    () => visiblePlans.find((p) => p.id === 'global') || visiblePlans.find((p) => p.id !== 'explorer'),
+  const globalPlusPlan = useMemo(
+    () => visiblePlans.find((p) => p.id === 'global_plus') || null,
     [visiblePlans]
+  );
+
+  const plusCycle = useMemo(() => {
+    const cycles = globalPlusPlan?.cycles || [];
+    return (
+      cycles.find((c) => c.isOneTime) ||
+      cycles[0] || {
+        id: '1_year_pass',
+        name: '1 Year Pass',
+        price: 109,
+        durationValue: 1,
+        durationUnit: 'years' as const,
+        isOneTime: true,
+        regionalPrices: globalPlusPlan?.regionalPrices || { INR: 4999, PKR: 11999, BDT: 5299, USD: 119 },
+      }
+    );
+  }, [globalPlusPlan]);
+
+  const plusReg = useMemo(
+    () => getRegionalPrice(plusCycle.price, plusCycle.regionalPrices || globalPlusPlan?.regionalPrices),
+    [plusCycle, globalPlusPlan?.regionalPrices, getRegionalPrice]
   );
 
   const { monthlyCycle, quarterlyCycle } = useMemo(() => {
@@ -226,35 +268,8 @@ export default function Pricing() {
     [quarterlyCycle, globalPlan?.regionalPrices, getRegionalPrice]
   );
 
-  const savePct = useMemo(() => {
-    const fullQuarter = mReg.amount * 3;
-    if (fullQuarter <= 0 || qReg.amount >= fullQuarter) return 0;
-    return Math.round((1 - qReg.amount / fullQuarter) * 100);
-  }, [mReg.amount, qReg.amount]);
-
-  const activeReg = bill === 'monthly' ? mReg : qReg;
-  const monthlyEquivalent = bill === 'monthly' ? mReg.amount : qReg.amount / 3;
-
-  // Position sliding pill knob
-  useLayoutEffect(() => {
-    const placeKnob = () => {
-      const wrap = billRef.current;
-      const knob = knobRef.current;
-      if (!wrap || !knob) return;
-      const activeBtn = wrap.querySelector('button.on') as HTMLButtonElement | null;
-      if (!activeBtn) return;
-      knob.style.width = `${activeBtn.offsetWidth}px`;
-      knob.style.transform = `translateX(${activeBtn.offsetLeft - 4}px)`;
-    };
-    placeKnob();
-    const raf = requestAnimationFrame(placeKnob);
-    window.addEventListener('resize', placeKnob);
-    document.fonts?.ready?.then(placeKnob).catch(() => {});
-    return () => {
-      cancelAnimationFrame(raf);
-      window.removeEventListener('resize', placeKnob);
-    };
-  }, [bill, savePct, isConfigLoading]);
+  const activeReg = mReg;
+  const monthlyEquivalent = mReg.amount;
 
   // Scroll reveal observer
   useEffect(() => {
@@ -281,7 +296,7 @@ export default function Pricing() {
   // Mobile sticky bar visibility
   useEffect(() => {
     const onScroll = () => {
-      const g = globalCardRef.current;
+      const g = document.getElementById('plans');
       const f = finalRef.current;
       if (g && f) {
         const gr = g.getBoundingClientRect();
@@ -303,16 +318,7 @@ export default function Pricing() {
     }
   };
 
-  const handleBillToggle = (next: 'monthly' | 'quarterly') => {
-    if (next === bill) return;
-    setFlipping(true);
-    window.setTimeout(() => {
-      setBill(next);
-      setFlipping(false);
-    }, 150);
-  };
-
-  const appCheckoutUrl = `https://app.italostudy.com/auth?redirect=pricing&plan=${globalPlan?.id || 'global'}&billing=${bill}`;
+  const appCheckoutUrl = `https://app.italostudy.com/auth?redirect=pricing&plan=${globalPlan?.id || 'global'}&billing=monthly`;
   const appSignupExplorerUrl = 'https://app.italostudy.com/auth?redirect=pricing&plan=explorer';
 
   const locationTag =
@@ -324,8 +330,8 @@ export default function Pricing() {
     <div className="ip-root">
       <SEO
         title="Pricing & Membership Plans | ItaloStudy"
-        description="ItaloStudy plans for CEnT-S, IMAT, TOLC and TIL-I. Start free with Explorer, go further with Global, or join a Target Batch."
-        keywords="ItaloStudy pricing, membership, free IMAT prep, premium study tools, CEnT-S pro, Italy study abroad cost, IMAT course fee, TOLC preparation price, TIL-I course cost"
+        description="ItaloStudy plans for CEnT-S, IMAT, TOLC and TIL-I. Start free with Explorer, upgrade to Global, or unlock all courses & Store books with the 1-Year Global Plus Pass."
+        keywords="ItaloStudy pricing, Global Plus pass, membership, free IMAT prep, premium study tools, CEnT-S pro, Italy study abroad cost, IMAT course fee, TOLC preparation price, TIL-I course cost"
         schema={{
           '@context': 'https://schema.org',
           '@type': 'Product',
@@ -336,7 +342,7 @@ export default function Pricing() {
             '@type': 'AggregateOffer',
             priceCurrency: activeReg.currency,
             lowPrice: '0',
-            highPrice: String(Math.round(qReg.amount || 39)),
+            highPrice: String(Math.round(plusReg.amount || qReg.amount || 109)),
             offerCount: '3',
             offers: [
               {
@@ -351,6 +357,13 @@ export default function Pricing() {
                 name: 'Global',
                 price: String(Math.round(activeReg.amount || 19)),
                 priceCurrency: activeReg.currency,
+                availability: 'https://schema.org/InStock',
+              },
+              {
+                '@type': 'Offer',
+                name: globalPlusPlan?.name || 'Global Plus',
+                price: String(Math.round(plusReg.amount || 109)),
+                priceCurrency: plusReg.currency,
                 availability: 'https://schema.org/InStock',
               },
             ],
@@ -389,239 +402,17 @@ export default function Pricing() {
                 </button>
               ))}
             </div>
-
-            <div className="ip-oneplan ip-rv in">
-              <span className="ip-op-icon">&#10003;</span> One plan covers <b>every</b> exam. IMAT, CEnT-S, TIL-I,
-              Bocconi, IELTS, SAT and TOLC.
-            </div>
-
-            <div className="ip-bill" role="tablist" aria-label="Billing period" ref={billRef}>
-              <span className="ip-knob" ref={knobRef} />
-              <button
-                type="button"
-                role="tab"
-                aria-selected={bill === 'monthly'}
-                className={bill === 'monthly' ? 'on' : ''}
-                onClick={() => handleBillToggle('monthly')}
-              >
-                Monthly
-              </button>
-              <button
-                type="button"
-                role="tab"
-                aria-selected={bill === 'quarterly'}
-                className={bill === 'quarterly' ? 'on' : ''}
-                onClick={() => handleBillToggle('quarterly')}
-              >
-                Quarterly
-                {savePct > 0 && <span className="ip-save">Save {savePct}%</span>}
-              </button>
-            </div>
           </div>
         </header>
 
-        {/* 3-Column Subgrid Plan Cards */}
-        <div className="ip-plans ip-rv in" id="plans">
-          {/* Explorer */}
-          <article className="ip-card">
-            <div className="ip-hd">
-              <h3>{explorerPlan?.name || 'Explorer'}</h3>
-              <p>{explorerPlan?.description || 'Try ItaloStudy and build a daily habit.'}</p>
-            </div>
-            <div className="ip-price">
-              <b>Free</b>
-            </div>
-            <div className="ip-sub">Free forever</div>
-            <a className="ip-cta ghost" href={appSignupExplorerUrl}>
-              Start for free
-            </a>
-            <div className="ip-ai off">
-              <div className="ip-dlw">
-                <DoubtsterLogo uid="exp" />
-              </div>
-              <div>
-                <div className="ip-t1">Doubtster AI</div>
-                <div className="ip-t2">
-                  Coming soon. <a href="#global">Included with Global</a>
-                </div>
-              </div>
-            </div>
-            <div className="ip-fl">
-              <h4>What&apos;s included</h4>
-              <ul className="ip-list">
-                <li>
-                  <CheckMark />
-                  <span>
-                    <b>5</b> daily questions
-                  </span>
-                </li>
-                <li>
-                  <CheckMark />
-                  <span>
-                    A <b>trial</b> learning module
-                  </span>
-                </li>
-                <li>
-                  <CheckMark />
-                  <span>
-                    <b>1</b> mock simulation
-                  </span>
-                </li>
-                <li>
-                  <CheckMark />
-                  <span>Basic exam analytics</span>
-                </li>
-                <li>
-                  <CheckMark />
-                  <span>Phone, tablet and laptop</span>
-                </li>
-              </ul>
-            </div>
-            <div className="ip-foot">Upgrade anytime in one click.</div>
-          </article>
-
-          {/* Global */}
-          <article className="ip-card feat" id="global" ref={globalCardRef}>
-            <span className="ip-tag">{globalPlan?.badge || 'Most chosen'}</span>
-            <div className="ip-hd">
-              <h3>{globalPlan?.name || 'Global'}</h3>
-              <p>
-                Full <span>{selectedExam}</span> preparation, plus admission support.
-              </p>
-            </div>
-            <div className="ip-price">
-              <b>
-                <span className={`ip-num${flipping ? ' flip' : ''}`}>
-                  {config?.mode === 'beta' ? 'Free' : formatPrice(activeReg.amount, activeReg.currency)}
-                </span>
-              </b>
-              {config?.mode === 'beta' && activeReg.amount > 0 && (
-                <span className="ip-was">{formatPrice(activeReg.amount, activeReg.currency)}</span>
-              )}
-              {config?.mode !== 'beta' && bill === 'quarterly' && mReg.amount * 3 > qReg.amount && (
-                <span className="ip-was">{formatPrice(mReg.amount * 3, mReg.currency)}</span>
-              )}
-              {config?.mode !== 'beta' && (
-                <span className="ip-per">{bill === 'monthly' ? '/ month' : '/ 3 months'}</span>
-              )}
-            </div>
-            <div className="ip-sub">
-              {config?.mode === 'beta'
-                ? 'Early access beta pricing enabled'
-                : bill === 'monthly'
-                  ? `Billed monthly (${locationTag})`
-                  : `${formatPrice(monthlyEquivalent, activeReg.currency)} a month, billed every 3 months`}
-            </div>
-            <a className="ip-cta solid" href={appCheckoutUrl}>
-              Get Global{' '}
-              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                <path d="M4 10h12M11 5l5 5-5 5" />
-              </svg>
-            </a>
-            <div className="ip-ai on">
-              <div className="ip-dlw anim">
-                <DoubtsterLogo uid="glb" />
-              </div>
-              <div>
-                <div className="ip-t1">
-                  Doubtster AI <em>SOON</em>
-                </div>
-                <div className="ip-t2">
-                  <b>Included at launch.</b> Unlimited chat and 10 video explanations.
-                </div>
-              </div>
-            </div>
-            <div className="ip-fl">
-              <h4>Everything in Explorer, plus</h4>
-              <ul className="ip-list">
-                <li>
-                  <CheckMark />
-                  <span>
-                    <b>Every</b> daily question and <b>all</b> modules
-                  </span>
-                </li>
-                <li>
-                  <CheckMark />
-                  <span>
-                    Full <b>mock simulations</b>
-                  </span>
-                </li>
-                <li>
-                  <CheckMark />
-                  <span>Detailed explanations for every answer</span>
-                </li>
-                <li>
-                  <CheckMark />
-                  <span>Full exam analytics</span>
-                </li>
-                <li>
-                  <CheckMark />
-                  <span>
-                    <b>24/7 CEnT-S seat tracker</b> on{' '}
-                    <span className="ip-tgw">
-                      <span className="ip-tg-pulse">
-                        <TelegramIcon size={20} />
-                      </span>
-                      Telegram
-                    </span>{' '}
-                    and web
-                  </span>
-                </li>
-                <li>
-                  <CheckMark />
-                  <span>University selection support</span>
-                </li>
-              </ul>
-            </div>
-            <div className="ip-foot">Cancel anytime. Secure checkout.</div>
-          </article>
-
-          {/* Target Batches */}
-          <article className="ip-card">
-            <div className="ip-hd">
-              <h3>Target Batches</h3>
-              <p>Teacher-led courses with a fixed plan.</p>
-            </div>
-            <div className="ip-price">
-              <b>Per course</b>
-            </div>
-            <div className="ip-sub">Valid until your exam date</div>
-            <a className="ip-cta ghost" href="#batches">
-              Browse courses
-            </a>
-            <div className="ip-ai off">
-              <div className="ip-dlw">
-                <DoubtsterLogo uid="bat" />
-              </div>
-              <div>
-                <div className="ip-t1">Doubtster AI</div>
-                <div className="ip-t2">
-                  Not included. <a href="#global">Get it with Global</a>
-                </div>
-              </div>
-            </div>
-            <div className="ip-fl">
-              <h4>What&apos;s included</h4>
-              <ul className="ip-list">
-                <li>
-                  <CheckMark />
-                  <span>
-                    <b>Live and recorded</b> lectures
-                  </span>
-                </li>
-                <li>
-                  <CheckMark />
-                  <span>A structured batch that runs until your exam</span>
-                </li>
-                <li>
-                  <CheckMark />
-                  <span>Targeted exam strategies and notes</span>
-                </li>
-              </ul>
-            </div>
-            <div className="ip-foot">Pair with Global for daily practice and AI help.</div>
-          </article>
-        </div>
+        {/* Native Full-Page Pricing Hub (SEO/AEO-ready & instant-load) */}
+        <PricingHubEmbed
+          courses={courses}
+          storeProducts={storeProducts}
+          isCatalogLoading={isCoursesLoading}
+          selectedExam={selectedExam}
+          onBrowseCourses={() => document.getElementById('batches')?.scrollIntoView({ behavior: 'smooth' })}
+        />
 
         {/* Trust strip */}
         <div className="ip-trust ip-rv">
@@ -669,7 +460,6 @@ export default function Pricing() {
               </p>
             </div>
             <div className="ip-batches-right">
-              <CurrencySelector />
               <span className="ip-loc-chip">Prices in {locationTag}</span>
               <Link to="/courses" className="ip-all-link">
                 All courses &rarr;
@@ -895,7 +685,10 @@ export default function Pricing() {
                     Explorer<small>Free</small>
                   </th>
                   <th className="f">
-                    Global<small>{formatPrice(monthlyEquivalent, activeReg.currency)} / month</small>
+                    Global<small>{formatPrice(monthlyEquivalent, activeReg.currency)} / mo</small>
+                  </th>
+                  <th className="p">
+                    {globalPlusPlan?.name || 'Global Plus'}<small>{formatPrice(plusReg.amount, plusReg.currency)} / 1 yr once</small>
                   </th>
                   <th>
                     Batches<small>Per course</small>
@@ -904,12 +697,13 @@ export default function Pricing() {
               </thead>
               <tbody>
                 <tr className="g">
-                  <td colSpan={4}>Practice</td>
+                  <td colSpan={5}>Practice</td>
                 </tr>
                 <tr>
                   <td>Daily questions</td>
                   <td>5 / day</td>
                   <td className="f">All</td>
+                  <td className="p">All</td>
                   <td>
                     <span className="ip-n">—</span>
                   </td>
@@ -918,6 +712,7 @@ export default function Pricing() {
                   <td>Learning modules</td>
                   <td>Trial</td>
                   <td className="f">All</td>
+                  <td className="p">All</td>
                   <td>
                     <span className="ip-n">—</span>
                   </td>
@@ -930,6 +725,9 @@ export default function Pricing() {
                   <td className="f">
                     <TableCheck />
                   </td>
+                  <td className="p">
+                    <TableCheck />
+                  </td>
                   <td>
                     <span className="ip-n">—</span>
                   </td>
@@ -938,6 +736,9 @@ export default function Pricing() {
                   <td>Mock simulations</td>
                   <td>1 free</td>
                   <td className="f">
+                    <TableCheck />
+                  </td>
+                  <td className="p">
                     <TableCheck />
                   </td>
                   <td>
@@ -952,6 +753,9 @@ export default function Pricing() {
                   <td className="f">
                     <TableCheck />
                   </td>
+                  <td className="p">
+                    <TableCheck />
+                  </td>
                   <td>
                     <span className="ip-n">—</span>
                   </td>
@@ -960,12 +764,44 @@ export default function Pricing() {
                   <td>Exam analytics</td>
                   <td>Basic</td>
                   <td className="f">Full</td>
+                  <td className="p">Full</td>
                   <td>
                     <span className="ip-n">—</span>
                   </td>
                 </tr>
                 <tr className="g">
-                  <td colSpan={4}>Doubtster AI (Launching soon)</td>
+                  <td colSpan={5}>Courses &amp; Store Books</td>
+                </tr>
+                <tr>
+                  <td>All Video Courses (+ upcoming)</td>
+                  <td>
+                    <span className="ip-n">—</span>
+                  </td>
+                  <td className="f">
+                    <span className="ip-n">—</span>
+                  </td>
+                  <td className="p">
+                    <TableCheck />
+                  </td>
+                  <td>Single batch</td>
+                </tr>
+                <tr>
+                  <td>Included Store Books &amp; Mock Packs</td>
+                  <td>
+                    <span className="ip-n">—</span>
+                  </td>
+                  <td className="f">
+                    <span className="ip-n">—</span>
+                  </td>
+                  <td className="p">
+                    <TableCheck />
+                  </td>
+                  <td>
+                    <span className="ip-n">—</span>
+                  </td>
+                </tr>
+                <tr className="g">
+                  <td colSpan={5}>Doubtster AI (Launching soon)</td>
                 </tr>
                 <tr>
                   <td>AI tutor chat</td>
@@ -973,6 +809,7 @@ export default function Pricing() {
                     <span className="ip-n">—</span>
                   </td>
                   <td className="f">Unlimited</td>
+                  <td className="p">Unlimited</td>
                   <td>
                     <span className="ip-n">—</span>
                   </td>
@@ -983,12 +820,13 @@ export default function Pricing() {
                     <span className="ip-n">—</span>
                   </td>
                   <td className="f">10 credits</td>
+                  <td className="p">Included</td>
                   <td>
                     <span className="ip-n">—</span>
                   </td>
                 </tr>
                 <tr className="g">
-                  <td colSpan={4}>Admission</td>
+                  <td colSpan={5}>Admission &amp; Billing</td>
                 </tr>
                 <tr>
                   <td>
@@ -1003,6 +841,9 @@ export default function Pricing() {
                   <td className="f">
                     <TableCheck />
                   </td>
+                  <td className="p">
+                    <TableCheck />
+                  </td>
                   <td>
                     <span className="ip-n">—</span>
                   </td>
@@ -1015,12 +856,28 @@ export default function Pricing() {
                   <td className="f">
                     <TableCheck />
                   </td>
+                  <td className="p">
+                    <TableCheck />
+                  </td>
                   <td>
                     <span className="ip-n">—</span>
                   </td>
                 </tr>
+                <tr>
+                  <td>One-time payment (no renewal)</td>
+                  <td>Free</td>
+                  <td className="f">
+                    <span className="ip-n">—</span>
+                  </td>
+                  <td className="p">
+                    1-Year Pass
+                  </td>
+                  <td>
+                    <TableCheck />
+                  </td>
+                </tr>
                 <tr className="g">
-                  <td colSpan={4}>Teaching</td>
+                  <td colSpan={5}>Teaching</td>
                 </tr>
                 <tr>
                   <td>Live and recorded lectures</td>
@@ -1030,17 +887,8 @@ export default function Pricing() {
                   <td className="f">
                     <span className="ip-n">—</span>
                   </td>
-                  <td>
+                  <td className="p">
                     <TableCheck />
-                  </td>
-                </tr>
-                <tr>
-                  <td>Batch valid until exam date</td>
-                  <td>
-                    <span className="ip-n">—</span>
-                  </td>
-                  <td className="f">
-                    <span className="ip-n">—</span>
                   </td>
                   <td>
                     <TableCheck />
@@ -1053,6 +901,9 @@ export default function Pricing() {
                   </td>
                   <td className="f">
                     <span className="ip-n">—</span>
+                  </td>
+                  <td className="p">
+                    <TableCheck />
                   </td>
                   <td>
                     <TableCheck />
@@ -1105,6 +956,16 @@ export default function Pricing() {
                 <p>
                   You can keep chatting with Doubtster for free. If you want more videos, you can get more credits on
                   Doubtster.
+                </p>
+              </details>
+              <details>
+                <summary>
+                  What is Global Plus, and is it a one-time payment?
+                  <i />
+                </summary>
+                <p>
+                  Global Plus is a 1-year all-access pass paid once with zero auto-renewal. It unlocks everything in
+                  Global plus all active and upcoming video courses and included Store books &amp; mock packs.
                 </p>
               </details>
               <details>

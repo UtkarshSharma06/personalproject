@@ -34,68 +34,80 @@ export const SUPPORTED_CURRENCIES = [
     { code: 'BDT', symbol: '৳', name: 'Bangladeshi Taka' }
 ];
 
+const GEO_CACHE_KEY = 'userCurrency_geo_v1';
+const GEO_CACHE_TTL_MS = 6 * 60 * 60 * 1000;
+
+function getTimezoneCurrency(): CurrencyInfo {
+    try {
+        const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
+        if (tz === 'Asia/Kolkata' || tz === 'Asia/Calcutta') {
+            return { code: 'INR', symbol: '₹', country: 'IN' };
+        }
+        if (tz === 'Asia/Karachi') {
+            return { code: 'PKR', symbol: '₨', country: 'PK' };
+        }
+        if (tz === 'Asia/Dhaka' || tz === 'Asia/Dacca') {
+            return { code: 'BDT', symbol: '৳', country: 'BD' };
+        }
+    } catch {
+        // ignore Intl errors
+    }
+    return DEFAULT_CURRENCY;
+}
+
+function readGeoCache(): CurrencyInfo | null {
+    try {
+        if (typeof window === 'undefined') return null;
+        const raw = sessionStorage.getItem(GEO_CACHE_KEY) || localStorage.getItem(GEO_CACHE_KEY);
+        if (!raw) return null;
+        const parsed = JSON.parse(raw);
+        if (
+            parsed?.data?.code &&
+            parsed?.timestamp &&
+            Date.now() - parsed.timestamp < GEO_CACHE_TTL_MS &&
+            ['INR', 'PKR', 'BDT', 'EUR'].includes(parsed.data.code)
+        ) {
+            return parsed.data;
+        }
+    } catch {
+        // ignore cache parse errors
+    }
+    return null;
+}
+
 export function useCurrency() {
-    const [currency, setCurrency] = useState<CurrencyInfo>(DEFAULT_CURRENCY);
-    const [isLoading, setIsLoading] = useState(true);
+    const [currency, setCurrency] = useState<CurrencyInfo>(() => readGeoCache() || getTimezoneCurrency());
+    const [isLoading, setIsLoading] = useState(() => !readGeoCache());
     const [rates, setRates] = useState<Record<string, number>>({});
 
-    // Manual Override
-    const setManualCurrency = useCallback((code: string) => {
-        const found = SUPPORTED_CURRENCIES.find(c => c.code === code);
-        const newCurrency: CurrencyInfo = {
-            code,
-            symbol: found?.symbol || SYMBOL_MAP[code] || '',
-            country: 'MANUAL'
-        };
-        setCurrency(newCurrency);
-        const payload = JSON.stringify({
-            data: newCurrency,
-            timestamp: Date.now(),
-            isManual: true
-        });
-        localStorage.setItem('userCurrency_v3', payload);
-        sessionStorage.setItem('userCurrency_v3', payload);
+    // Kept for backwards compatibility; site pricing strictly follows visitor geo-location
+    const setManualCurrency = useCallback((_code: string) => {
+        // No-op: manual currency overrides disabled in favor of automatic geo-pricing
     }, []);
 
     useEffect(() => {
         const detectCurrency = async () => {
             try {
-                // 1. Check sessionStorage cache first
-                const sessionCached = sessionStorage.getItem('userCurrency_v3');
-                if (sessionCached) {
-                    try {
-                        const parsed = JSON.parse(sessionCached);
-                        if (parsed?.data) {
-                            setCurrency(parsed.data);
-                            setIsLoading(false);
-                            return;
-                        }
-                    } catch {
-                        // ignore malformed session cache
-                    }
+                // Clear any legacy manual currency overrides so geo-detection always applies
+                try {
+                    localStorage.removeItem('userCurrency_v3');
+                    sessionStorage.removeItem('userCurrency_v3');
+                } catch {
+                    // ignore
                 }
 
-                // 2. Check localStorage cache (24h TTL)
-                const cached = localStorage.getItem('userCurrency_v3');
-                if (cached) {
-                    try {
-                        const parsedCache = JSON.parse(cached);
-                        const cacheAge = Date.now() - parsedCache.timestamp;
-                        if (parsedCache.data && cacheAge < 24 * 60 * 60 * 1000) {
-                            setCurrency(parsedCache.data);
-                            sessionStorage.setItem('userCurrency_v3', JSON.stringify(parsedCache));
-                            setIsLoading(false);
-                            return;
-                        }
-                    } catch {
-                        console.warn('Failed to parse cached currency');
-                    }
+                // 1. Use fresh IP-verified geo cache if present
+                const cachedGeo = readGeoCache();
+                if (cachedGeo) {
+                    setCurrency(cachedGeo);
+                    setIsLoading(false);
+                    return;
                 }
 
-                // 3. IP geolocation API waterfall with individual 4s timeouts
+                // 2. IP geolocation API waterfall with fast timeouts
                 const fetchWithTimeout = async (url: string): Promise<any> => {
                     const controller = new AbortController();
-                    const timer = setTimeout(() => controller.abort(), 4000);
+                    const timer = setTimeout(() => controller.abort(), 2500);
                     try {
                         const res = await fetch(url, { signal: controller.signal });
                         if (!res.ok) throw new Error(`HTTP ${res.status}`);
@@ -107,8 +119,9 @@ export function useCurrency() {
 
                 const apis: Array<{ url: string; getCode: (d: any) => string | undefined }> = [
                     { url: 'https://api.country.is/', getCode: (d) => d?.country },
+                    { url: 'https://ipwho.is/', getCode: (d) => (d?.success === false ? undefined : d?.country_code) },
                     { url: 'https://ipapi.co/json/', getCode: (d) => d?.country_code },
-                    { url: 'https://ipwhois.app/json/', getCode: (d) => d?.country_code },
+                    { url: 'https://get.geojs.io/v1/ip/country.json', getCode: (d) => d?.country },
                 ];
 
                 let countryCode: string | undefined;
@@ -134,25 +147,29 @@ export function useCurrency() {
                     };
                     const cachePayload = JSON.stringify({
                         data: currencyInfo,
-                        timestamp: Date.now(),
-                        isManual: false
+                        timestamp: Date.now()
                     });
-                    localStorage.setItem('userCurrency_v3', cachePayload);
-                    sessionStorage.setItem('userCurrency_v3', cachePayload);
+                    localStorage.setItem(GEO_CACHE_KEY, cachePayload);
+                    sessionStorage.setItem(GEO_CACHE_KEY, cachePayload);
                     setCurrency(currencyInfo);
                 } else {
-                    const language = navigator.language || '';
-                    const region = language.split('-')[1];
-                    const currencyCode = (region && COUNTRY_TO_CURRENCY[region.toUpperCase()]) || 'EUR';
-                    setCurrency({
-                        code: currencyCode,
-                        symbol: SYMBOL_MAP[currencyCode] || currencyCode,
-                        country: region || 'XX'
-                    });
+                    const tzGuess = getTimezoneCurrency();
+                    if (tzGuess.code !== 'EUR') {
+                        setCurrency(tzGuess);
+                    } else {
+                        const language = navigator.language || '';
+                        const region = language.split('-')[1]?.toUpperCase();
+                        const currencyCode = (region && COUNTRY_TO_CURRENCY[region]) || 'EUR';
+                        setCurrency({
+                            code: currencyCode,
+                            symbol: SYMBOL_MAP[currencyCode] || currencyCode,
+                            country: region || 'EU'
+                        });
+                    }
                 }
             } catch (error) {
                 console.error('Currency detection totally failed:', error);
-                setCurrency(DEFAULT_CURRENCY);
+                setCurrency(getTimezoneCurrency());
             } finally {
                 setIsLoading(false);
             }
