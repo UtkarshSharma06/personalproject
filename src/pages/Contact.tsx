@@ -1,233 +1,281 @@
 import { useState } from 'react';
-import { motion } from 'framer-motion';
-import { Mail, MessageCircle, MapPin, Send, Loader2, Building2 } from 'lucide-react';
+import { Loader2, Check } from 'lucide-react';
 import PWNavbar from '@/components/home/PWNavbar';
 import Footer from '@/components/Footer';
 import SEO from '@/components/SEO';
 
+const TOPICS = [
+    'Global Plus & Billing',
+    'Exams & Admissions',
+    'Video Courses',
+    'Store Books & Orders',
+    'Technical Support',
+    'Institutional / Press',
+];
+
 export default function Contact() {
     const [isSubmitting, setIsSubmitting] = useState(false);
     const [isSubmitted, setIsSubmitted] = useState(false);
+    const [errorMessage, setErrorMessage] = useState<string | null>(null);
+    const [topic, setTopic] = useState<string>(TOPICS[0]);
+    const [copied, setCopied] = useState(false);
+
+    const handleCopyEmail = async () => {
+        try {
+            await navigator.clipboard.writeText('info@italostudy.com');
+            setCopied(true);
+            setTimeout(() => setCopied(false), 1800);
+        } catch {
+            // mailto link remains available
+        }
+    };
 
     const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
         e.preventDefault();
         setIsSubmitting(true);
-        
+        setErrorMessage(null);
+
         const formData = new FormData(e.currentTarget);
-        // Add your Web3Forms Access Key here. You can get one for free at https://web3forms.com/
-        formData.append("access_key", "233e892d-050a-4d81-86cd-c72cd92934d5");
-        // Optional: Subject for the email notification
-        formData.append("subject", "New Contact Submission from ItaloStudy");
+        formData.append('access_key', '233e892d-050a-4d81-86cd-c72cd92934d5');
+        formData.append('subject', `[ItaloStudy] ${topic}`);
 
         try {
-            const response = await fetch("https://api.web3forms.com/submit", {
-                method: "POST",
-                body: formData
+            const response = await fetch('https://api.web3forms.com/submit', {
+                method: 'POST',
+                body: formData,
             });
-
             const data = await response.json();
 
             if (data.success) {
                 setIsSubmitting(false);
                 setIsSubmitted(true);
             } else {
-                console.error("Form submission failed", data);
                 setIsSubmitting(false);
-                alert("Something went wrong. Please try emailing us directly.");
+                setErrorMessage('Unable to send message right now. Please email info@italostudy.com.');
             }
-        } catch (error) {
-            console.error("Error submitting form", error);
+        } catch {
             setIsSubmitting(false);
-            alert("Something went wrong. Please try emailing us directly.");
+            setErrorMessage('Network error while sending. Please email info@italostudy.com.');
         }
     };
 
     return (
-        <div className="min-h-screen bg-slate-50 flex flex-col font-sans">
-            <SEO 
-                title="Contact Us | ItaloStudy" 
-                description="Get in touch with the ItaloStudy team. We're here to help you with your Italian university entrance exam preparation."
+        <div className="min-h-screen bg-white text-[#1D1D1F] flex flex-col font-sans antialiased">
+            <SEO
+                title="Contact Us | ItaloStudy"
+                description="Contact the ItaloStudy support and admissions team for IMAT, CEnT-S, TOLC, courses, Store books, and Global Plus inquiries."
             />
-            
+
             <PWNavbar />
 
-            {/* Main Content */}
-            <main className="flex-1 pt-24 pb-16 lg:pt-32 lg:pb-24">
-                <div className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
-                    
-                    {/* Header Section */}
-                    <div className="text-center max-w-2xl mx-auto mb-16">
-                        <motion.h1 
-                            initial={{ opacity: 0, y: 20 }}
-                            animate={{ opacity: 1, y: 0 }}
-                            className="text-4xl lg:text-5xl font-bold text-slate-900 mb-4 tracking-tight"
-                        >
-                            Get in Touch
-                        </motion.h1>
-                        <motion.p 
-                            initial={{ opacity: 0, y: 20 }}
-                            animate={{ opacity: 1, y: 0 }}
-                            transition={{ delay: 0.1 }}
-                            className="text-lg text-slate-600"
-                        >
-                            Have questions about our courses or studying in Italy? Our team is here to help you every step of the way.
-                        </motion.p>
-                    </div>
+            <main className="flex-1 pt-28 pb-24 lg:pt-36 lg:pb-32">
+                <div className="max-w-[980px] mx-auto px-5 sm:px-8">
+                    {/* Header */}
+                    <header className="pb-12 border-b border-[#D2D2D7]/70">
+                        <h1 className="text-[40px] sm:text-[52px] font-semibold text-[#1D1D1F] tracking-[-0.03em] leading-[1.08]">
+                            Contact ItaloStudy
+                        </h1>
+                        <p className="mt-4 text-[19px] sm:text-[21px] text-[#6E6E73] font-normal leading-[1.4] max-w-2xl">
+                            Questions about exam preparation, courses, or your account? Get in touch with our team directly.
+                        </p>
+                    </header>
 
-                    <div className="grid lg:grid-cols-5 gap-12 lg:gap-8 items-start">
-                        
-                        {/* Contact Info Cards - Takes up 2 columns */}
-                        <motion.div 
-                            initial={{ opacity: 0, x: -20 }}
-                            animate={{ opacity: 1, x: 0 }}
-                            transition={{ delay: 0.2 }}
-                            className="lg:col-span-2 space-y-6"
-                        >
-                            <a 
-                                href="mailto:info@italostudy.com"
-                                className="group flex items-start gap-4 p-6 bg-white rounded-2xl border border-slate-200 hover:border-[#5A4BDA] hover:shadow-lg hover:-translate-y-1 transition-all duration-300"
-                            >
-                                <div className="w-12 h-12 rounded-xl bg-purple-50 flex items-center justify-center flex-shrink-0 group-hover:bg-[#5A4BDA] transition-colors">
-                                    <Mail className="w-6 h-6 text-[#5A4BDA] group-hover:text-white transition-colors" />
-                                </div>
-                                <div>
-                                    <h3 className="text-lg font-bold text-slate-900 mb-1">Email Us</h3>
-                                    <p className="text-slate-600 mb-2">Our friendly team is here to help.</p>
-                                    <span className="text-[#5A4BDA] font-medium">info@italostudy.com</span>
-                                </div>
-                            </a>
-
-                            <a 
-                                href="https://chat.whatsapp.com/JZxQCS4A4ZO8k7bOEMYtTz"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="group flex items-start gap-4 p-6 bg-white rounded-2xl border border-slate-200 hover:border-[#25D366] hover:shadow-lg hover:-translate-y-1 transition-all duration-300"
-                            >
-                                <div className="w-12 h-12 rounded-xl bg-green-50 flex items-center justify-center flex-shrink-0 group-hover:bg-[#25D366] transition-colors">
-                                    <MessageCircle className="w-6 h-6 text-[#25D366] group-hover:text-white transition-colors" />
-                                </div>
-                                <div>
-                                    <h3 className="text-lg font-bold text-slate-900 mb-1">WhatsApp Community</h3>
-                                    <p className="text-slate-600 mb-2">Join our active student group.</p>
-                                    <span className="text-[#25D366] font-medium">Join Group Invite</span>
-                                </div>
-                            </a>
-
-                            <div className="flex items-start gap-4 p-6 bg-white rounded-2xl border border-slate-200">
-                                <div className="w-12 h-12 rounded-xl bg-indigo-50 flex items-center justify-center flex-shrink-0">
-                                    <Building2 className="w-6 h-6 text-indigo-600" />
-                                </div>
-                                <div>
-                                    <h3 className="text-lg font-bold text-slate-900 mb-1">Corporate Entity</h3>
-                                    <p className="text-sm font-bold text-slate-800">ITALOSTUDY PRIVATE LIMITED</p>
-                                    <p className="text-xs text-slate-500 mt-1">
-                                        Registered educational technology company supporting students globally with expert admissions and preparation.
-                                    </p>
+                    {/* Content Split */}
+                    <div className="pt-12 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+                        {/* Left Column: Clean Editorial Directory (No card boxes, no icons) */}
+                        <div className="lg:col-span-5 space-y-8">
+                            <div>
+                                <h2 className="text-[17px] font-semibold text-[#1D1D1F] tracking-tight">
+                                    Email Support
+                                </h2>
+                                <p className="mt-1.5 text-[14px] text-[#6E6E73] leading-relaxed">
+                                    For billing, invoices, Global Plus, and general help. Replies within 24 hours, Monday to Saturday.
+                                </p>
+                                <div className="mt-2.5 flex items-center gap-4 text-[15px]">
+                                    <a
+                                        href="mailto:info@italostudy.com"
+                                        className="text-[#0066CC] hover:underline font-medium"
+                                    >
+                                        info@italostudy.com
+                                    </a>
+                                    <button
+                                        type="button"
+                                        onClick={handleCopyEmail}
+                                        className="text-[13px] text-[#6E6E73] hover:text-[#1D1D1F] transition-colors cursor-pointer"
+                                    >
+                                        {copied ? 'Copied' : 'Copy'}
+                                    </button>
                                 </div>
                             </div>
-                        </motion.div>
 
-                        {/* Contact Form - Takes up 3 columns */}
-                        <motion.div 
-                            initial={{ opacity: 0, x: 20 }}
-                            animate={{ opacity: 1, x: 0 }}
-                            transition={{ delay: 0.3 }}
-                            className="lg:col-span-3"
-                        >
-                            <div className="bg-white rounded-3xl border border-slate-200 shadow-sm p-8 lg:p-10 relative overflow-hidden">
-                                
-                                {/* Decorative elements */}
-                                <div className="absolute top-0 right-0 w-64 h-64 bg-gradient-to-br from-purple-100 to-indigo-50 rounded-full blur-3xl opacity-50 -mr-20 -mt-20"></div>
-                                
-                                <h2 className="text-2xl font-bold text-slate-900 mb-8 relative z-10">Send us a message</h2>
-                                
-                                {isSubmitted ? (
-                                    <motion.div 
-                                        initial={{ opacity: 0, scale: 0.95 }}
-                                        animate={{ opacity: 1, scale: 1 }}
-                                        className="relative z-10 flex flex-col items-center justify-center py-12 text-center h-full min-h-[400px]"
+                            <div className="pt-7 border-t border-[#D2D2D7]/70">
+                                <h2 className="text-[17px] font-semibold text-[#1D1D1F] tracking-tight">
+                                    Student Community
+                                </h2>
+                                <p className="mt-1.5 text-[14px] text-[#6E6E73] leading-relaxed">
+                                    Join fellow IMAT, CEnT-S, and TOLC applicants for live exam updates and discussions.
+                                </p>
+                                <div className="mt-2.5">
+                                    <a
+                                        href="https://chat.whatsapp.com/JZxQCS4A4ZO8k7bOEMYtTz"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="text-[15px] text-[#0066CC] hover:underline font-medium"
                                     >
-                                        <div className="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mb-6">
-                                            <Send className="w-10 h-10 text-green-500" />
+                                        Join WhatsApp Community ›
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div className="pt-7 border-t border-[#D2D2D7]/70">
+                                <h2 className="text-[17px] font-semibold text-[#1D1D1F] tracking-tight">
+                                    Helpful Links
+                                </h2>
+                                <ul className="mt-2.5 space-y-2 text-[14px]">
+                                    <li>
+                                        <a href="/pricing" className="text-[#0066CC] hover:underline">
+                                            Compare Global &amp; Global Plus plans ›
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="https://store.italostudy.com/orders" className="text-[#0066CC] hover:underline">
+                                            Access Store orders &amp; invoices ›
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="/refund" className="text-[#0066CC] hover:underline">
+                                            Refund &amp; cancellation policy ›
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div className="pt-7 border-t border-[#D2D2D7]/70">
+                                <h2 className="text-[13px] font-semibold text-[#1D1D1F]">
+                                    ITALOSTUDY PRIVATE LIMITED
+                                </h2>
+                                <p className="mt-1 text-[13px] text-[#6E6E73] leading-relaxed">
+                                    Registered educational technology company operating ItaloStudy, app.italostudy.com, and store.italostudy.com.
+                                </p>
+                            </div>
+                        </div>
+
+                        {/* Right Column: Clean Apple-style Form Surface */}
+                        <div className="lg:col-span-7">
+                            <div className="bg-[#F5F5F7] rounded-[18px] p-6 sm:p-9">
+                                {isSubmitted ? (
+                                    <div className="py-12 text-center">
+                                        <div className="w-11 h-11 rounded-full bg-[#0071E3] text-white flex items-center justify-center mx-auto mb-5">
+                                            <Check className="w-5 h-5" strokeWidth={2.4} />
                                         </div>
-                                        <h3 className="text-3xl font-bold text-slate-900 mb-4">Thanks for contacting us!</h3>
-                                        <p className="text-lg text-slate-600 max-w-sm">
-                                            Our team will respond to you via email within 24 hours.
+                                        <h2 className="text-[24px] font-semibold text-[#1D1D1F] tracking-tight">
+                                            We received your message.
+                                        </h2>
+                                        <p className="mt-2 text-[15px] text-[#6E6E73] max-w-sm mx-auto leading-relaxed">
+                                            Our team will reply to your email within 24 hours.
                                         </p>
-                                    </motion.div>
+                                        <button
+                                            type="button"
+                                            onClick={() => setIsSubmitted(false)}
+                                            className="mt-7 text-[15px] font-medium text-[#0066CC] hover:underline cursor-pointer"
+                                        >
+                                            Send another message
+                                        </button>
+                                    </div>
                                 ) : (
-                                    <form onSubmit={handleSubmit} className="space-y-6 relative z-10">
-                                        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                                            <div className="space-y-2">
-                                                <label htmlFor="name" className="text-sm font-medium text-slate-700">Full Name</label>
-                                                <input 
-                                                    type="text" 
-                                                    id="name" 
+                                    <form onSubmit={handleSubmit} className="space-y-4">
+                                        <h2 className="text-[21px] font-semibold text-[#1D1D1F] tracking-tight mb-2">
+                                            Send us a message
+                                        </h2>
+
+                                        <div>
+                                            <label htmlFor="topic" className="block text-[12px] font-medium text-[#6E6E73] mb-1.5">
+                                                Topic
+                                            </label>
+                                            <select
+                                                id="topic"
+                                                name="topic"
+                                                value={topic}
+                                                onChange={(e) => setTopic(e.target.value)}
+                                                className="w-full h-12 px-4 rounded-[12px] bg-white border border-[#D2D2D7] text-[15px] text-[#1D1D1F] focus:outline-none focus:border-[#0071E3] focus:ring-2 focus:ring-[#0071E3]/20 transition-colors"
+                                            >
+                                                {TOPICS.map((item) => (
+                                                    <option key={item} value={item}>
+                                                        {item}
+                                                    </option>
+                                                ))}
+                                            </select>
+                                        </div>
+
+                                        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                            <div>
+                                                <label htmlFor="name" className="block text-[12px] font-medium text-[#6E6E73] mb-1.5">
+                                                    Name
+                                                </label>
+                                                <input
+                                                    type="text"
+                                                    id="name"
                                                     name="name"
                                                     required
-                                                    className="w-full px-4 py-3 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#5A4BDA] focus:border-transparent transition-all"
-                                                    placeholder="John Doe"
+                                                    placeholder="Full name"
+                                                    className="w-full h-12 px-4 rounded-[12px] bg-white border border-[#D2D2D7] text-[15px] text-[#1D1D1F] placeholder:text-[#86868B] focus:outline-none focus:border-[#0071E3] focus:ring-2 focus:ring-[#0071E3]/20 transition-colors"
                                                 />
                                             </div>
-                                            <div className="space-y-2">
-                                                <label htmlFor="email" className="text-sm font-medium text-slate-700">Email Address</label>
-                                                <input 
-                                                    type="email" 
-                                                    id="email" 
+                                            <div>
+                                                <label htmlFor="email" className="block text-[12px] font-medium text-[#6E6E73] mb-1.5">
+                                                    Email
+                                                </label>
+                                                <input
+                                                    type="email"
+                                                    id="email"
                                                     name="email"
                                                     required
-                                                    className="w-full px-4 py-3 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#5A4BDA] focus:border-transparent transition-all"
-                                                    placeholder="john@example.com"
+                                                    placeholder="name@example.com"
+                                                    className="w-full h-12 px-4 rounded-[12px] bg-white border border-[#D2D2D7] text-[15px] text-[#1D1D1F] placeholder:text-[#86868B] focus:outline-none focus:border-[#0071E3] focus:ring-2 focus:ring-[#0071E3]/20 transition-colors"
                                                 />
                                             </div>
                                         </div>
-                                        
-                                        <div className="space-y-2">
-                                            <label htmlFor="subject" className="text-sm font-medium text-slate-700">Subject</label>
-                                            <input 
-                                                type="text" 
-                                                id="subject" 
-                                                name="topic"
-                                                required
-                                                className="w-full px-4 py-3 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#5A4BDA] focus:border-transparent transition-all"
-                                                placeholder="How can we help you?"
-                                            />
-                                        </div>
 
-                                        <div className="space-y-2">
-                                            <label htmlFor="message" className="text-sm font-medium text-slate-700">Message</label>
-                                            <textarea 
-                                                id="message" 
+                                        <div>
+                                            <label htmlFor="message" className="block text-[12px] font-medium text-[#6E6E73] mb-1.5">
+                                                How can we help?
+                                            </label>
+                                            <textarea
+                                                id="message"
                                                 name="message"
                                                 rows={5}
                                                 required
-                                                className="w-full px-4 py-3 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#5A4BDA] focus:border-transparent transition-all resize-none"
-                                                placeholder="Tell us more about your inquiry..."
-                                            ></textarea>
+                                                placeholder="Include your account email, exam, or order reference if relevant."
+                                                className="w-full p-4 rounded-[12px] bg-white border border-[#D2D2D7] text-[15px] text-[#1D1D1F] placeholder:text-[#86868B] focus:outline-none focus:border-[#0071E3] focus:ring-2 focus:ring-[#0071E3]/20 transition-colors resize-none"
+                                            />
                                         </div>
 
-                                        <button 
-                                            type="submit" 
-                                            disabled={isSubmitting}
-                                            className="w-full py-4 px-6 rounded-xl text-white font-semibold text-lg flex items-center justify-center gap-2 transition-all duration-300 bg-[#5A4BDA] hover:bg-[#4a3bca] hover:shadow-md hover:-translate-y-0.5 disabled:opacity-70 disabled:hover:translate-y-0"
-                                        >
-                                            {isSubmitting ? (
-                                                <>
-                                                    <Loader2 className="w-5 h-5 animate-spin" />
-                                                    Sending...
-                                                </>
-                                            ) : (
-                                                <>
-                                                    <Send className="w-5 h-5" />
-                                                    Send Message
-                                                </>
-                                            )}
-                                        </button>
+                                        {errorMessage && (
+                                            <p className="text-[13px] text-[#C93400] font-medium">
+                                                {errorMessage}
+                                            </p>
+                                        )}
+
+                                        <div className="pt-2">
+                                            <button
+                                                type="submit"
+                                                disabled={isSubmitting}
+                                                className="h-11 px-6 rounded-full bg-[#0071E3] hover:bg-[#0077ED] text-white text-[15px] font-medium inline-flex items-center justify-center gap-2 transition-colors disabled:opacity-60 cursor-pointer"
+                                            >
+                                                {isSubmitting ? (
+                                                    <>
+                                                        <Loader2 className="w-4 h-4 animate-spin" />
+                                                        <span>Sending…</span>
+                                                    </>
+                                                ) : (
+                                                    <span>Submit</span>
+                                                )}
+                                            </button>
+                                        </div>
                                     </form>
                                 )}
                             </div>
-                        </motion.div>
-
+                        </div>
                     </div>
                 </div>
             </main>

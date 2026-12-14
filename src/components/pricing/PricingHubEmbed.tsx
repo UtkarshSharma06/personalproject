@@ -1278,7 +1278,7 @@ export default function PricingHubEmbed({
                       {examBooks.map((prod: any) => {
                         const imgSrc = !failedImages[`book_${prod.id}`] ? prod.images?.[0] : '';
                         const isIncludedInPlus = plusProductIds.has(prod.id);
-                        const storePrice = Number(prod.discount_price || prod.price || 0);
+                        const storePrice = Number(prod.price || 0);
                         const localStorePrice = getRegionalPrice(storePrice);
                         const bundleChildren =
                           prod.is_bundle && Array.isArray(prod.bundle_items)

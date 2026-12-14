@@ -455,8 +455,12 @@ const StoreAdsMobile = ({ adProducts, adCourses }: { adProducts: any[], adCourse
                         <div className="flex items-baseline gap-2">
                             {c.price_eur ? (
                                 <>
-                                    <span className="text-base font-black text-indigo-600">€{c.discount_price_eur || c.price_eur}</span>
-                                    {c.discount_price_eur && <span className="text-sm font-bold text-slate-400 line-through">€{c.price_eur}</span>}
+                                    <span className="text-base font-black text-indigo-600">
+                                        €{c.discount_price_eur && Number(c.discount_price_eur) > 0 && Number(c.discount_price_eur) < Number(c.price_eur) ? c.discount_price_eur : c.price_eur}
+                                    </span>
+                                    {c.discount_price_eur && Number(c.discount_price_eur) > 0 && Number(c.discount_price_eur) < Number(c.price_eur) && (
+                                        <span className="text-sm font-bold text-slate-400 line-through">€{c.price_eur}</span>
+                                    )}
                                 </>
                             ) : (
                                 <span className="text-sm font-black text-indigo-600">View Course</span>
@@ -480,8 +484,10 @@ const StoreAdsMobile = ({ adProducts, adCourses }: { adProducts: any[], adCourse
                         </div>
                         <h4 className="font-bold text-slate-900 text-sm line-clamp-2 mb-2 group-hover:text-indigo-600 transition-colors">{p.title}</h4>
                         <div className="flex items-baseline gap-2">
-                            <span className="text-base font-black text-indigo-600">€{p.discount_price || p.price}</span>
-                            {p.discount_price && <span className="text-sm font-bold text-slate-400 line-through">€{p.price}</span>}
+                            <span className="text-base font-black text-indigo-600">€{p.price}</span>
+                            {p.discount_price && Number(p.discount_price) > Number(p.price) && (
+                                <span className="text-sm font-bold text-slate-400 line-through">€{p.discount_price}</span>
+                            )}
                         </div>
                     </a>
                 ))}
@@ -520,8 +526,12 @@ const StoreAdsDesktop = ({ adProducts, adCourses }: { adProducts: any[], adCours
                             <div className="flex items-baseline gap-2">
                                 {c.price_eur ? (
                                     <>
-                                        <span className="text-base font-black text-indigo-600">€{c.discount_price_eur || c.price_eur}</span>
-                                        {c.discount_price_eur && <span className="text-xs font-bold text-slate-400 line-through">€{c.price_eur}</span>}
+                                        <span className="text-base font-black text-indigo-600">
+                                            €{c.discount_price_eur && Number(c.discount_price_eur) > 0 && Number(c.discount_price_eur) < Number(c.price_eur) ? c.discount_price_eur : c.price_eur}
+                                        </span>
+                                        {c.discount_price_eur && Number(c.discount_price_eur) > 0 && Number(c.discount_price_eur) < Number(c.price_eur) && (
+                                            <span className="text-xs font-bold text-slate-400 line-through">€{c.price_eur}</span>
+                                        )}
                                     </>
                                 ) : (
                                     <span className="text-sm font-black text-indigo-600">View Course</span>
@@ -545,8 +555,10 @@ const StoreAdsDesktop = ({ adProducts, adCourses }: { adProducts: any[], adCours
                             </div>
                             <h4 className="font-bold text-slate-900 text-sm line-clamp-2 mb-1 group-hover:text-indigo-600">{p.title}</h4>
                             <div className="flex items-baseline gap-2">
-                                <span className="text-base font-black text-indigo-600">€{p.discount_price || p.price}</span>
-                                {p.discount_price && <span className="text-xs font-bold text-slate-400 line-through">€{p.price}</span>}
+                                <span className="text-base font-black text-indigo-600">€{p.price}</span>
+                                {p.discount_price && Number(p.discount_price) > Number(p.price) && (
+                                    <span className="text-xs font-bold text-slate-400 line-through">€{p.discount_price}</span>
+                                )}
                             </div>
                         </a>
                     ))}
@@ -866,7 +878,7 @@ export default function BlogPostPage() {
             "@type": "Offer",
             "url": `https://store.italostudy.com/${p.slug}`,
             "priceCurrency": "EUR",
-            "price": p.discount_price || p.price,
+            "price": p.price,
             "availability": "https://schema.org/InStock"
         }
     }));
