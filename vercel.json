@@ -88,11 +88,6 @@
             "permanent": true
         },
         {
-            "source": "/best-books-for-cent-s-2026",
-            "destination": "/best-books-for-cent-s-2027",
-            "permanent": true
-        },
-        {
             "source": "/cent-s-cutoff-2026",
             "destination": "/cent-s-cutoff-2027",
             "permanent": true

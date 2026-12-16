@@ -43,6 +43,7 @@ const ALL_URLS: string[] = [
   'https://italostudy.com/cent-s-mock-test-free-2027',
   'https://italostudy.com/cent-s-previous-year-papers-pdf',
   'https://italostudy.com/cent-s-preparation-strategy-2027',
+  'https://italostudy.com/best-books-for-cent-s-2026',
   'https://italostudy.com/best-books-for-cent-s-2027',
   'https://italostudy.com/cent-s-eligibility-criteria',
   'https://italostudy.com/cent-s-registration-process-2027',

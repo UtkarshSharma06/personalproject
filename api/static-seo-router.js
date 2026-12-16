@@ -541,6 +541,27 @@ const PAGE_SEO = {
       'Aim for at least 10 full mock tests before your exam date',
     ],
   },
+  'best-books-for-cent-s-2026': {
+    title: 'Best CEnT-S Preparation Books 2027: 6 Theory Books & 20 Mock Tests | ItaloStudy',
+    description: 'Official ItaloStudy CEnT-S 2027 preparation books in English. Shop all 6 CISIA syllabus textbooks (707 pages, 465+ questions) plus Pulse & International mock test series.',
+    canonical: 'https://italostudy.com/best-books-for-cent-s-2026',
+    h1: 'Best Books for CEnT-S 2027: Official ItaloStudy Theory Library & Mock Series',
+    intro: 'Every ItaloStudy 2027 textbook and mock test series is written natively in English for the official CISIA CEnT-S syllabus—covering all 6 subject theory textbooks (707 pages, 465+ explained questions) and up to 20 exam-length Pulse & International mock tests with QR step-by-step solutions.',
+    relatedLinks: [
+      { href: '/cent-s-exam-ultimate-guide', label: 'CEnT-S Exam Ultimate Guide 2027' },
+      { href: '/cent-s-preparation-strategy-2027', label: 'CEnT-S Preparation Strategy 2027' },
+      { href: '/cent-s-syllabus-2027', label: 'CEnT-S Syllabus 2027' },
+      { href: '/cent-s-mock-test-free-2027', label: 'Free CEnT-S Mock Test 2027' },
+      { href: '/resources', label: 'Free Study Resources — ItaloStudy' },
+    ],
+    keyPoints: [
+      'Complete CEnT-S 2027 Theory Book Bundle: All 6 section books (707 pages, 95 chapters, 465+ practice questions)',
+      'Individual Subject Books: Reading & Comprehension (96p), Reasoning on Texts & Data (76p), Mathematics (115p), Biology (169p), Chemistry (137p), Physics (114p)',
+      'CEnT-S Ultimate Bundle: 20 Full Mock Tests (15 Pulse + 5 International, 1,000+ questions, QR step-by-step solutions)',
+      'Standalone Mock Series: International 5-Mock Series, Pulse Complete (15 mocks), Pulse Practice (10 mocks), Pulse Mini (5 mocks)',
+      '100% English-language syllabus alignment with no-calculator worked examples for Politecnico di Milano, Sapienza, Padova & Bologna',
+    ],
+  },
   'best-books-for-cent-s-2027': {
     title: 'Best CEnT-S Preparation Books 2027: 6 Theory Books & 20 Mock Tests | ItaloStudy',
     description: 'Official ItaloStudy CEnT-S 2027 preparation books in English. Shop all 6 CISIA syllabus textbooks (707 pages, 465+ questions) plus Pulse & International mock test series.',

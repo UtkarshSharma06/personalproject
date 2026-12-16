@@ -20,6 +20,7 @@ import {
     Check
 } from 'lucide-react';
 import { LocalizedLink as Link } from '@/components/LocalizedLink';
+import { useLocation } from 'react-router-dom';
 import FAQSchema from '@/components/seo/FAQSchema';
 import CTASection from '@/components/exams/CTASection';
 import GlobalPlusPassPromo from '@/components/pricing/GlobalPlusPassPromo';
@@ -94,9 +95,11 @@ const faqs = [
     }
 ];
 
-    const getProductLive = (slug: string) => liveProducts[normalizeCentsSlug(slug)] || {};
-
 export default function CentsBooks() {
+    const location = useLocation();
+    const is2026Url = location.pathname.replace(/\/+$/, '') === '/best-books-for-cent-s-2026';
+    const currentPath = is2026Url ? '/best-books-for-cent-s-2026' : '/best-books-for-cent-s-2027';
+    const canonicalUrl = `https://italostudy.com${currentPath}`;
     const { getField } = usePageContent('cent-s-books-2027');
     const [activeSection, setActiveSection] = useState('overview');
     const [liveProducts, setLiveProducts] = useState<Record<string, { price?: number; image?: string }>>({});
@@ -153,7 +156,7 @@ export default function CentsBooks() {
     const breadcrumbSchema = getBreadcrumbSchema([
         { name: 'Home', item: '/' },
         { name: 'CEnT-S 2027', item: '/cent-s-exam-ultimate-guide' },
-        { name: 'Best Books for CEnT-S 2027', item: '/best-books-for-cent-s-2027' }
+        { name: 'Best Books for CEnT-S 2027', item: currentPath }
     ]);
 
     const itemListSchema = {
@@ -170,7 +173,7 @@ export default function CentsBooks() {
         }))
     };
 
-    const getProductLive = (slug: string) => liveProducts[normalizeSlug(slug)] || {};
+    const getProductLive = (slug: string) => liveProducts[normalizeCentsSlug(slug)] || {};
 
     return (
         <CmsPageWrapper slug="cent-s-books-2027">
@@ -188,7 +191,7 @@ export default function CentsBooks() {
                     title="Best CEnT-S Preparation Books 2027: 6 Theory Books & 20 Mock Tests | ItaloStudy"
                     description="Official ItaloStudy CEnT-S 2027 preparation books in English. Get all 6 CISIA syllabus textbooks (707 pages, 465+ solved questions) plus Pulse & International mock bundles (up to 20 mocks, 1,000+ questions & QR solutions)."
                     keywords="best books for cent-s 2027, cent-s exam preparation books 2027 pdf, cisia english test sciences preparation books, italostudy cent-s complete theory book bundle, cent-s 2027 biology theory book, cent-s 2027 chemistry book theory and practice, cent-s mathematics textbook 2027 no calculator, cent-s 2027 physics theory book, cent-s reasoning on texts and data textbook 2027, cent-s reading and comprehension book 2027, cent-s pulse mock series 15 mock tests, cent-s international mock tests 2027, cent-s ultimate bundle 20 mock tests, cent-s study material english international students italy"
-                    canonicalUrl="https://italostudy.com/best-books-for-cent-s-2027"
+                    canonicalUrl={canonicalUrl}
                     schemas={[breadcrumbSchema, itemListSchema]}
                 />
 

@@ -162,6 +162,7 @@ const PublicRouter = () => (
     <Route path="/cent-s-mock-test-free-2027" element={<CentsFreeMockTest />} />
     <Route path="/cent-s-previous-year-papers-pdf" element={<CentsPreviousPapers />} />
     <Route path="/cent-s-preparation-strategy-2027" element={<CentsPrepStrategy />} />
+    <Route path="/best-books-for-cent-s-2026" element={<CentsBooks />} />
     <Route path="/best-books-for-cent-s-2027" element={<CentsBooks />} />
     <Route path="/cent-s-eligibility-criteria" element={<CentsEligibility />} />
     <Route path="/cent-s-registration-process-2027" element={<CentsRegistration />} />

@@ -36,6 +36,7 @@ export default async function middleware(request: Request) {
     'cent-s-mock-test-free-2027': { title: 'Free CEnT-S Mock Test 2027', description: 'Take a free, full-length CEnT-S mock exam to test your preparation.' },
     'cent-s-previous-year-papers-pdf': { title: 'CEnT-S Previous Year Papers PDF', description: 'Download official CEnT-S past papers and practice questions.' },
     'cent-s-preparation-strategy-2027': { title: 'CEnT-S Preparation Strategy 2027', description: 'Proven tips and study plans to ace the CEnT-S exam.' },
+    'best-books-for-cent-s-2026': { title: 'Best CEnT-S Preparation Books 2027: 6 Theory Books & 20 Mock Tests | ItaloStudy', description: 'Official ItaloStudy CEnT-S 2027 theory textbooks (707 pages, 465+ practice questions) and Pulse + International mock test series with QR solutions.' },
     'best-books-for-cent-s-2027': { title: 'Best CEnT-S Preparation Books 2027: 6 Theory Books & 20 Mock Tests | ItaloStudy', description: 'Official ItaloStudy CEnT-S 2027 theory textbooks (707 pages, 465+ practice questions) and Pulse + International mock test series with QR solutions.' },
     'cent-s-eligibility-criteria': { title: 'CEnT-S Eligibility Criteria', description: 'Check if you are eligible to take the CEnT-S exam.' },
     'cent-s-registration-process-2027': { title: 'CEnT-S Registration Process 2027', description: 'Step-by-step guide to registering for the CEnT-S exam.' },
