@@ -14,8 +14,8 @@ export default function PWHeroSlider() {
         {
             id: 1,
             title: "ItaloStudy × Doubtster - Every Doubt Answered Right Where You Study",
-            imageMobile: "/italostudy-doubtster-slider-mobile.png",
-            imageDesktop: "/italostudy-doubtster-slider-desktop.png",
+            imageMobile: "/italostudy-doubtster-slider-mobile.webp",
+            imageDesktop: "/italostudy-doubtster-slider-desktop.webp",
             link: "https://doubtster.com/"
         },
         {
@@ -103,14 +103,20 @@ export default function PWHeroSlider() {
                         const content = (
                             <div className="w-full bg-slate-100 flex items-center justify-center cursor-pointer select-none">
                                 <picture className="w-full">
-                                    <source media="(max-width: 767px)" srcSet={banner.imageMobile} />
+                                    <source
+                                        media="(max-width: 767px)"
+                                        srcSet={banner.imageMobile}
+                                        width={index === 0 ? 900 : 1080}
+                                        height={index === 0 ? 399 : 479}
+                                    />
                                     <img 
                                         src={banner.imageDesktop} 
-                                        width="2560"
-                                        height="483"
+                                        width={index === 0 ? 1920 : 2560}
+                                        height={index === 0 ? 362 : 483}
                                         className="w-full h-auto object-contain block transition-transform duration-300 group-hover:scale-[1.002]"
                                         fetchPriority={index === 0 ? "high" : "auto"}
                                         loading={index === 0 ? "eager" : "lazy"}
+                                        decoding={index === 0 ? "sync" : "async"}
                                         alt={banner.title} 
                                     />
                                 </picture>

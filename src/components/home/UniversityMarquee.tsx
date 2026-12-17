@@ -20,18 +20,21 @@ const UniversityMarquee = () => {
                             {[...Array(3)].map((_, i) => (
                                 <div key={i} className="flex items-center gap-12 md:gap-32 px-6 md:px-16">
                                     {[
-                                        { name: "Sapienza Rome", src: "/Spienza.webp" },
-                                        { name: "Uni of Milan", src: "/milano.webp" },
-                                        { name: "Uni of Bologna", src: "/bologana.webp" },
-                                        { name: "Uni of Pavia", src: "/Pavia.webp" },
-                                        { name: "Uni of Padua", src: "/Padua.webp" }
+                                        { name: "Sapienza Rome", src: "/Spienza.webp", w: 400, h: 119 },
+                                        { name: "Uni of Milan", src: "/milano.webp", w: 400, h: 148 },
+                                        { name: "Uni of Bologna", src: "/bologana.webp", w: 400, h: 106 },
+                                        { name: "Uni of Pavia", src: "/Pavia.webp", w: 400, h: 145 },
+                                        { name: "Uni of Padua", src: "/Padua.webp", w: 400, h: 173 }
                                     ].map((uni, j) => (
                                         <div key={`${i}-${j}`} className="flex-shrink-0 transition-all duration-300 cursor-default">
                                             <img 
                                                 src={uni.src} 
                                                 alt={uni.name} 
+                                                width={uni.w}
+                                                height={uni.h}
                                                 className="h-12 md:h-16 w-auto object-contain pointer-events-none select-none filter grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all duration-300" 
                                                 loading="lazy"
+                                                decoding="async"
                                                 draggable={false}
                                                 onContextMenu={(e) => e.preventDefault()}
                                             />

@@ -21,9 +21,9 @@ import PWHeroSlider from '@/components/home/PWHeroSlider';
 import PWTrustedSection from '@/components/home/PWTrustedSection';
 import PWExamCategories from '@/components/home/PWExamCategories';
 import PWNavbar from '@/components/home/PWNavbar';
-import PWStudyResources from '@/components/home/PWStudyResources';
-import PWCourses from '@/components/home/PWCourses';
-import GlobalPlusPassPromo from '@/components/pricing/GlobalPlusPassPromo';
+const PWStudyResources = lazy(() => import('@/components/home/PWStudyResources'));
+const PWCourses = lazy(() => import('@/components/home/PWCourses'));
+const GlobalPlusPassPromo = lazy(() => import('@/components/pricing/GlobalPlusPassPromo'));
 import faqData from '@/data/italy-faqs-2026.json';
 import { getEducationalOrganizationSchema } from '@/utils/seo-schemas';
 
@@ -253,7 +253,9 @@ export default function Index() {
             <PWExamCategories />
 
             {/* 1.6 PW Courses */}
-            <PWCourses />
+            <Suspense fallback={<div className="h-96" />}>
+                <PWCourses />
+            </Suspense>
 
             {/* University Branding - Global Presence */}
             <Suspense fallback={null}>
@@ -266,7 +268,9 @@ export default function Index() {
             </Suspense>
 
             {/* Study Resources */}
-            <PWStudyResources />
+            <Suspense fallback={<div className="h-96" />}>
+                <PWStudyResources />
+            </Suspense>
 
             {/* Trustpilot Proof - Premium Carousel */}
             <Suspense fallback={null}>
@@ -313,7 +317,9 @@ export default function Index() {
             {/* Minimal All-Access Global Plus Highlight */}
             <section className="py-10 px-4 sm:px-6 bg-white">
                 <div className="max-w-6xl mx-auto">
-                    <GlobalPlusPassPromo variant="banner" />
+                    <Suspense fallback={null}>
+                        <GlobalPlusPassPromo variant="banner" />
+                    </Suspense>
                 </div>
             </section>
 

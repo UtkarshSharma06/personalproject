@@ -63,6 +63,9 @@ export default function PWTrustedSection() {
                         <img 
                             src="/pwtrust.webp" 
                             alt="ItaloStudy Trusted Platform" 
+                            width="1024"
+                            height="571"
+                            decoding="async"
                             className="w-full h-[200px] md:h-[280px] xl:h-[350px] object-contain"
                         />
                     </div>

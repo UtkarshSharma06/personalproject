@@ -113,10 +113,10 @@ export default function PWCourses() {
                                     </div>
                                     
                                     {course.banner_url ? (
-                                        <img src={course.banner_url} alt={course.title} className="w-full h-full object-cover z-10 opacity-90 group-hover:scale-105 transition-transform duration-500" />
+                                        <img src={course.banner_url} alt={course.title} width="640" height="360" loading="lazy" decoding="async" className="w-full h-full object-cover z-10 opacity-90 group-hover:scale-105 transition-transform duration-500" />
                                     ) : (
                                         <>
-                                            <img src={fallbackArt} alt="Abstract Art" className="w-full h-full object-cover absolute inset-0 opacity-60 mix-blend-overlay group-hover:scale-105 transition-transform duration-500" />
+                                            <img src={fallbackArt} alt="Abstract Art" width="640" height="360" loading="lazy" decoding="async" className="w-full h-full object-cover absolute inset-0 opacity-60 mix-blend-overlay group-hover:scale-105 transition-transform duration-500" />
                                             <div className="absolute inset-0 bg-gradient-to-tr from-[#1b2124]/90 to-[#5A4BDA]/40 pointer-events-none z-10" />
                                             <div className="z-20 text-white flex flex-col items-center p-4 text-center">
                                                 <h3 className="text-[20px] font-black uppercase tracking-tight drop-shadow-lg">{course.title}</h3>

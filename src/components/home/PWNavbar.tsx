@@ -174,6 +174,9 @@ export default function PWNavbar({ subNavigation }: { subNavigation?: React.Reac
                 {/* Left Side: Hamburger, Logo, All Exams, Links */}
                 <div className="flex items-center gap-4 lg:gap-8">
                     <button
+                        type="button"
+                        aria-label={isMobileMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
+                        aria-expanded={isMobileMenuOpen}
                         onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
                         className="lg:hidden text-slate-900 hover:text-slate-900 transition-colors"
                     >
@@ -184,6 +187,8 @@ export default function PWNavbar({ subNavigation }: { subNavigation?: React.Reac
                         <img
                             src="/logo.webp"
                             alt="ItaloStudy Logo"
+                            width="136"
+                            height="32"
                             className="h-8 md:h-10 w-auto object-contain notranslate"
                             translate="no"
                         />

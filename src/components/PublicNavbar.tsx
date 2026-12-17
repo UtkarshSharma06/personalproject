@@ -242,6 +242,9 @@ export default function PublicNavbar({ subNavigation }: { subNavigation?: React.
                     </div>
 
                     <button
+                        type="button"
+                        aria-label={isMobileMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
+                        aria-expanded={isMobileMenuOpen}
                         onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
                         className={cn(
                             "lg:hidden p-3 rounded-2xl border transition-colors",

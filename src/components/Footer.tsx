@@ -59,6 +59,9 @@ export default function Footer() {
                                 whileHover={{ scale: 1.05, y: -2 }}
                                 whileTap={{ scale: 0.95 }}
                                 href="https://www.instagram.com/italostudycom"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="Follow ItaloStudy on Instagram"
                                 className="w-10 h-10 rounded-[4px] bg-white flex items-center justify-center text-[#555555] hover:text-[#5a4bda] transition-all border border-[#eaeaea] shadow-sm hover:border-[#5a4bda]/30"
                             >
                                 <Instagram className="w-5 h-5" />
@@ -67,6 +70,9 @@ export default function Footer() {
                                 whileHover={{ scale: 1.05, y: -2 }}
                                 whileTap={{ scale: 0.95 }}
                                 href="https://chat.whatsapp.com/JZxQCS4A4ZO8k7bOEMYtTz"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="Join the ItaloStudy WhatsApp Community"
                                 className="w-10 h-10 rounded-[4px] bg-white flex items-center justify-center text-[#555555] hover:text-[#25D366] transition-all border border-[#eaeaea] shadow-sm hover:border-[#25D366]/30"
                             >
                                 <MessageCircle className="w-5 h-5" />
@@ -75,6 +81,9 @@ export default function Footer() {
                                 whileHover={{ scale: 1.05, y: -2 }}
                                 whileTap={{ scale: 0.95 }}
                                 href="https://www.linkedin.com/company/italostudy"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="Follow ItaloStudy on LinkedIn"
                                 className="w-10 h-10 rounded-[4px] bg-white flex items-center justify-center text-[#555555] hover:text-[#0077b5] transition-all border border-[#eaeaea] shadow-sm hover:border-[#0077b5]/30"
                             >
                                 <Linkedin className="w-5 h-5" />

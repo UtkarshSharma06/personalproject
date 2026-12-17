@@ -13,8 +13,8 @@ export default function PWStudyResources() {
             title: t('about.pw_resources.prep_books.title', "Preparation Books"),
             description: t('about.pw_resources.prep_books.desc', "Our academic experts have authored comprehensive study materials that distil complex concepts into easily digestible content."),
             bgColor: "bg-[#f4fbff]",
-            image: "/images/prep_books.png",
-            mobileImage: "/images/prep_books_mobile.png",
+            image: "/images/prep_books.webp",
+            mobileImage: "/images/prep_books_mobile.webp",
             link: "https://store.italostudy.com",
             showExploreBtn: true
         },
@@ -22,8 +22,8 @@ export default function PWStudyResources() {
             title: t('about.pw_resources.past_papers.title', "Past Papers & Solutions"),
             description: t('about.pw_resources.past_papers.desc', "Achieve academic excellence with ItaloStudy's official past papers, providing you with detailed, step-by-step solutions."),
             bgColor: "bg-[#fffaf0]",
-            image: "/images/past_papers.png",
-            mobileImage: "/images/past_papers_mobile.png",
+            image: "/images/past_papers.webp",
+            mobileImage: "/images/past_papers_mobile.webp",
             link: "https://italostudy.com/resources",
             showExploreBtn: false
         },
@@ -31,8 +31,8 @@ export default function PWStudyResources() {
             title: t('about.pw_resources.revision_notes.title', "Revision Notes"),
             description: t('about.pw_resources.revision_notes.desc', "Utilise ItaloStudy's detailed revision notes designed to simplify complex theories into clear, accessible language."),
             bgColor: "bg-[#f2fdf7]",
-            image: "/images/revision_notes.png",
-            mobileImage: "/images/revision_notes_mobile.png",
+            image: "/images/revision_notes.webp",
+            mobileImage: "/images/revision_notes_mobile.webp",
             link: "https://italostudy.com/resources",
             showExploreBtn: false
         }
@@ -100,12 +100,20 @@ export default function PWStudyResources() {
                                         <img 
                                             src={resource.image} 
                                             alt={resource.title} 
+                                            width="512"
+                                            height="512"
+                                            loading="lazy"
+                                            decoding="async"
                                             className="hidden md:block w-[55%] max-h-[200px] object-contain transform group-hover:scale-105 transition-transform duration-500 mix-blend-multiply"
                                         />
                                         {/* Mobile Image */}
                                         <img 
                                             src={resource.mobileImage} 
                                             alt={resource.title} 
+                                            width="360"
+                                            height="360"
+                                            loading="lazy"
+                                            decoding="async"
                                             className="block md:hidden w-[80%] max-h-[140px] object-contain transform group-hover:scale-105 transition-transform duration-500 mix-blend-multiply"
                                         />
                                         

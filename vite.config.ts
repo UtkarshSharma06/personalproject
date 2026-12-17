@@ -184,7 +184,7 @@ export default defineConfig(({ mode }) => ({
     cssCodeSplit: true,
     sourcemap: false,
     reportCompressedSize: false,
-    target: ['es2020', 'chrome96', 'safari15', 'firefox95'],
+    target: ['es2022', 'chrome108', 'safari16', 'firefox108'],
     cssMinify: true,
   },
   optimizeDeps: {
