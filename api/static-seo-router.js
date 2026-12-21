@@ -11,12 +11,12 @@ const PAGE_SEO = {
     h1: 'ItaloStudy — Europe\'s Trusted Platform for Italian University Admissions & Exam Prep',
     intro: 'ItaloStudy is the official, comprehensive study platform trusted by over 5,000+ international and Italian students preparing for Italian university entrance exams, including CEnT-S, IMAT, TOLC, and TIL-I. Practice with 100+ full-length simulated mocks, over 50,000+ solved questions, past papers, syllabus breakdowns, and cutoff calculators.',
     relatedLinks: [
-      { href: '/cent-s-exam-ultimate-guide', label: 'CEnT-S Exam Ultimate Guide' },
-      { href: '/cent-s-mock-test-free-2027', label: 'Free CEnT-S Mock Test Simulator' },
+      { href: '/cent-s', label: 'CEnT-S Exam Ultimate Guide' },
+      { href: '/cent-s-mock', label: 'Free CEnT-S Mock Test Simulator' },
       { href: '/cent-s-syllabus-2027', label: 'CEnT-S Syllabus Breakdown' },
-      { href: '/imat-exam-ultimate-guide-2027', label: 'IMAT Exam Ultimate Guide' },
-      { href: '/imat-mock-test-free-2027', label: 'Free IMAT Mock Exam Simulator' },
-      { href: '/imat-previous-year-papers-pdf', label: 'IMAT Past Papers with Answers' },
+      { href: '/imat', label: 'IMAT Exam Ultimate Guide' },
+      { href: '/imat-mock', label: 'Free IMAT Mock Exam Simulator' },
+      { href: '/imat-past-papers', label: 'IMAT Past Papers with Answers' },
       { href: '/imat-cutoff-trends-2027', label: 'IMAT Cutoff Trends & Analysis' },
       { href: '/tolc-exam-ultimate-guide-2027', label: 'TOLC Exam Ultimate Guide' },
       { href: '/til-i-exam-guide-2027', label: 'Politecnico di Torino TIL-I Guide' },
@@ -34,7 +34,7 @@ const PAGE_SEO = {
       'Realistic computer-based testing (CBT) simulator with authentic CISIA and MUR timing and negative marking',
       '100+ simulated mock tests and question bank with 50,000+ verified questions and step-by-step solutions',
       'Historical cutoff score database covering Bologna, Milan, Sapienza, Pavia, Padua, and Tor Vergata',
-      'Over 5,000+ enrolled students worldwide with a 98% satisfaction rating',
+      'Used by thousands of international students preparing for Italian university entrance exams',
       'Step-by-step guidance for Universitaly pre-enrollment, CIMEA comparability, and Italian student visas',
     ],
   },
@@ -45,8 +45,8 @@ const PAGE_SEO = {
     h1: 'ItaloStudy — La Piattaforma Leader per l\'Ammissione Universitaria in Italia',
     intro: 'ItaloStudy aiuta migliaia di studenti a superare con successo i test di ammissione universitari come CEnT-S, IMAT e TOLC. Accedi a simulazioni realistiche, graduatorie storiche e corsi dedicati.',
     relatedLinks: [
-      { href: '/cent-s-exam-ultimate-guide', label: 'Guida Completa Esame CEnT-S' },
-      { href: '/imat-exam-ultimate-guide-2027', label: 'Guida Completa Esame IMAT' },
+      { href: '/cent-s', label: 'Guida Completa Esame CEnT-S' },
+      { href: '/imat', label: 'Guida Completa Esame IMAT' },
       { href: '/courses', label: 'Corsi di Preparazione' },
       { href: '/pricing', label: 'Piani e Tariffe' },
     ],
@@ -63,8 +63,8 @@ const PAGE_SEO = {
     h1: 'ItaloStudy — İtalya Üniversite Giriş Sınavları Hazırlık Platformu',
     intro: 'ItaloStudy, İtalya\'da tıp, mühendislik ve fen bilimleri okumak isteyen öğrenciler için CEnT-S, IMAT ve TOLC sınavlarına eksiksiz hazırlık sunar.',
     relatedLinks: [
-      { href: '/imat-exam-ultimate-guide-2027', label: 'IMAT Sınavı Kapsamlı Rehberi' },
-      { href: '/cent-s-exam-ultimate-guide', label: 'CEnT-S Sınavı Kapsamlı Rehberi' },
+      { href: '/imat', label: 'IMAT Sınavı Kapsamlı Rehberi' },
+      { href: '/cent-s', label: 'CEnT-S Sınavı Kapsamlı Rehberi' },
       { href: '/study-in-italy-guide-2027', label: 'İtalya\'da Üniversite Eğitimi Rehberi' },
     ],
     keyPoints: [
@@ -83,14 +83,14 @@ const PAGE_SEO = {
     relatedLinks: [
       { href: '/cent-s-syllabus-2027', label: 'CEnT-S Syllabus Breakdown & PDF' },
       { href: '/cent-s-registration-process-2027', label: 'CEnT-S Registration & €35 Fee Guide' },
-      { href: '/cent-s-mock-test-free-2027', label: 'Free CEnT-S Mock Test Simulator' },
+      { href: '/cent-s-mock', label: 'Free CEnT-S Mock Test Simulator' },
       { href: '/cent-s-cutoff-2027', label: 'CEnT-S Cutoff Scores & Rankings' },
       { href: '/cent-s-important-dates-2027', label: 'CEnT-S Exam Dates & Deadlines' },
       { href: '/cent-s-exam-pattern-2027', label: 'CEnT-S Exam Pattern & Marking' },
       { href: '/imat-vs-cents-2027', label: 'IMAT vs CEnT-S Comparison' },
     
       { href: '/cent-s-exam-fees', label: 'CEnT-S Exam Fees (€35 Guide)' },
-      { href: '/cent-s-free-practice-test', label: 'Free CEnT-S Practice Test' },
+      { href: '/cent-s-mock', label: 'Free CEnT-S Practice Test' },
       { href: '/cent-s-for-turkish-students', label: 'CEnT-S Guide for Turkish Students' },
     ],
     keyPoints: [
@@ -196,7 +196,7 @@ const PAGE_SEO = {
     relatedLinks: [
       { href: '/cent-s-syllabus-2027', label: 'CEnT-S Syllabus 2027 — Full Breakdown' },
       { href: '/cent-s-exam-pattern-2027', label: 'CEnT-S Exam Pattern & Marking Scheme' },
-      { href: '/cent-s-mock-test-free-2027', label: 'Free CEnT-S Mock Test 2027' },
+      { href: '/cent-s-mock', label: 'Free CEnT-S Mock Test 2027' },
       { href: '/cent-s-cutoff-2027', label: 'CEnT-S Cutoff Scores 2027' },
       { href: '/cent-s-registration-process-2027', label: 'CEnT-S Registration & Fee Guide (€35)' },
       { href: '/cent-s-important-dates-2027', label: 'CEnT-S Important Dates 2027' },
@@ -204,7 +204,7 @@ const PAGE_SEO = {
       { href: '/study-in-italy-guide-2027', label: 'Study in Italy 2027 Ultimate Guide' },
     
       { href: '/cent-s-exam-fees', label: 'CEnT-S Exam Fees (€35 Guide)' },
-      { href: '/cent-s-free-practice-test', label: 'Free CEnT-S Practice Test' },
+      { href: '/cent-s-mock', label: 'Free CEnT-S Practice Test' },
       { href: '/cent-s-for-turkish-students', label: 'CEnT-S Guide for Turkish Students' },
     ],
     keyPoints: [
@@ -288,12 +288,12 @@ const PAGE_SEO = {
     h1: 'CEnT-S Syllabus 2027 — Complete Subject Breakdown & PDF',
     intro: 'The official CEnT-S syllabus covers five core modules designed by CISIA for English-taught STEM and Science degrees. Master the exact topic weightages, sample questions, and essential formulas.',
     relatedLinks: [
-      { href: '/cent-s-exam-ultimate-guide', label: 'CEnT-S Exam Ultimate Guide 2027' },
+      { href: '/cent-s', label: 'CEnT-S Exam Ultimate Guide 2027' },
       { href: '/cent-s-exam-pattern-2027', label: 'CEnT-S Exam Pattern & Format' },
       { href: '/best-books-for-cent-s-2027', label: 'Best Books for CEnT-S 2027' },
       { href: '/cent-s-preparation-strategy-2027', label: 'CEnT-S Preparation Strategy 2027' },
       { href: '/cent-s-difficulty-level-analysis', label: 'CEnT-S Difficulty Level Analysis' },
-      { href: '/cent-s-mock-test-free-2027', label: 'Free CEnT-S Mock Test 2027' },
+      { href: '/cent-s-mock', label: 'Free CEnT-S Mock Test 2027' },
     ],
     keyPoints: [
       'Mathematics (15 questions): Algebra, functions, coordinate geometry, trigonometry, logarithms, probability and calculus fundamentals',
@@ -366,8 +366,8 @@ const PAGE_SEO = {
     h1: 'CEnT-S Syllabus 2027 — Complete Subject Breakdown & PDF',
     intro: 'The official CEnT-S syllabus covers five core modules designed by CISIA for English-taught STEM and Science degrees. Master the exact topic weightages, sample questions, and essential formulas.',
     relatedLinks: [
-      { href: '/cent-s-exam-ultimate-guide', label: 'CEnT-S Exam Ultimate Guide' },
-      { href: '/cent-s-mock-test-free-2027', label: 'Free CEnT-S Mock Test Simulator' },
+      { href: '/cent-s', label: 'CEnT-S Exam Ultimate Guide' },
+      { href: '/cent-s-mock', label: 'Free CEnT-S Mock Test Simulator' },
       { href: '/cent-s-registration-process-2027', label: 'CEnT-S Registration & Fee Guide' },
     ],
     keyPoints: [
@@ -434,10 +434,10 @@ const PAGE_SEO = {
     h1: 'CEnT-S Exam Pattern 2027 — Format, Structure & Marking Scheme',
     intro: 'Knowing the CEnT-S exam pattern before you begin preparation saves time and improves strategy. Here is an exact breakdown of the 2027 format.',
     relatedLinks: [
-      { href: '/cent-s-exam-ultimate-guide', label: 'CEnT-S Exam Ultimate Guide 2027' },
+      { href: '/cent-s', label: 'CEnT-S Exam Ultimate Guide 2027' },
       { href: '/cent-s-syllabus-2027', label: 'CEnT-S Syllabus 2027 — Full Breakdown' },
       { href: '/cent-s-difficulty-level-analysis', label: 'CEnT-S Difficulty Level Analysis' },
-      { href: '/cent-s-mock-test-free-2027', label: 'Free CEnT-S Mock Test 2027' },
+      { href: '/cent-s-mock', label: 'Free CEnT-S Mock Test 2027' },
       { href: '/cent-s-passing-score-explained', label: 'CEnT-S Passing Score Explained' },
     ],
     keyPoints: [
@@ -456,11 +456,11 @@ const PAGE_SEO = {
     h1: 'CEnT-S Cutoff Scores 2027 — University-Wise Analysis & Trends',
     intro: 'The CEnT-S cutoff scores vary by university and program. This page provides historical cutoff data, analysis of score trends, and what you need to target for 2027.',
     relatedLinks: [
-      { href: '/cent-s-exam-ultimate-guide', label: 'CEnT-S Exam Ultimate Guide 2027' },
+      { href: '/cent-s', label: 'CEnT-S Exam Ultimate Guide 2027' },
       { href: '/cent-s-registration-process-2027', label: 'CEnT-S Registration Process 2027' },
       { href: '/cent-s-important-dates-2027', label: 'CEnT-S Important Dates 2027' },
       { href: '/cent-s-passing-score-explained', label: 'CEnT-S Passing Score Explained' },
-      { href: '/cent-s-mock-test-free-2027', label: 'Free CEnT-S Mock Test 2027' },
+      { href: '/cent-s-mock', label: 'Free CEnT-S Mock Test 2027' },
       { href: '/study-in-italy/universities-2027', label: 'Top Universities in Italy 2027' },
     ],
     keyPoints: [
@@ -479,11 +479,11 @@ const PAGE_SEO = {
     h1: 'Free CEnT-S Mock Test 2027 — Online Exam Simulator',
     intro: 'ItaloStudy offers free, full-length CEnT-S 2027 mock tests that replicate the real exam experience. Practice under timed conditions and get instant performance analysis.',
     relatedLinks: [
-      { href: '/cent-s-exam-ultimate-guide', label: 'CEnT-S Exam Ultimate Guide 2027' },
+      { href: '/cent-s', label: 'CEnT-S Exam Ultimate Guide 2027' },
       { href: '/cent-s-cutoff-2027', label: 'CEnT-S Cutoff Scores 2027' },
       { href: '/cent-s-previous-year-papers-pdf', label: 'CEnT-S Previous Year Papers PDF' },
       { href: '/cent-s-preparation-strategy-2027', label: 'CEnT-S Preparation Strategy 2027' },
-      { href: '/imat-mock-test-free-2027', label: 'Free IMAT Mock Test 2027' },
+      { href: '/imat-mock', label: 'Free IMAT Mock Test 2027' },
       { href: '/resources', label: 'Free Study Resources — ItaloStudy' },
     ],
     keyPoints: [
@@ -505,7 +505,7 @@ const PAGE_SEO = {
       { href: '/cent-s-mock', label: 'Free Online CEnT-S Mock Simulation' },
       { href: '/best-books-for-cent-s-2027', label: 'Best Books for CEnT-S 2027 (6 Theory Books + 20 Mocks)' },
       { href: 'https://store.italostudy.com/cent-s-ultimate-20-mock-test-bundle-2027', label: 'CEnT-S Ultimate 20-Mock Test Bundle' },
-      { href: '/cent-s-exam-ultimate-guide', label: 'CEnT-S Exam Ultimate Guide 2027' },
+      { href: '/cent-s', label: 'CEnT-S Exam Ultimate Guide 2027' },
       { href: '/cent-s-syllabus-2027', label: 'CEnT-S Syllabus 2027' },
       { href: '/pricing', label: 'Global Plus All-Access Pass' },
     ],
@@ -525,10 +525,10 @@ const PAGE_SEO = {
     h1: 'CEnT-S Preparation Strategy 2027 — Study Plan & Expert Tips',
     intro: 'A smart CEnT-S preparation strategy can be the difference between getting your first-choice university or not. Here is a proven, structured plan to maximize your score.',
     relatedLinks: [
-      { href: '/cent-s-exam-ultimate-guide', label: 'CEnT-S Exam Ultimate Guide 2027' },
+      { href: '/cent-s', label: 'CEnT-S Exam Ultimate Guide 2027' },
       { href: '/cent-s-syllabus-2027', label: 'CEnT-S Syllabus 2027 — Full Breakdown' },
       { href: '/best-books-for-cent-s-2027', label: 'Best Books for CEnT-S 2027' },
-      { href: '/cent-s-mock-test-free-2027', label: 'Free CEnT-S Mock Test 2027' },
+      { href: '/cent-s-mock', label: 'Free CEnT-S Mock Test 2027' },
       { href: '/cent-s-difficulty-level-analysis', label: 'CEnT-S Difficulty Level Analysis' },
       { href: '/cent-s-cutoff-2027', label: 'CEnT-S Cutoff Scores 2027' },
     ],
@@ -548,10 +548,10 @@ const PAGE_SEO = {
     h1: 'Best Books for CEnT-S 2027: Official ItaloStudy Theory Library & Mock Series',
     intro: 'Every ItaloStudy 2027 textbook and mock test series is written natively in English for the official CISIA CEnT-S syllabus—covering all 6 subject theory textbooks (707 pages, 465+ explained questions) and up to 20 exam-length Pulse & International mock tests with QR step-by-step solutions.',
     relatedLinks: [
-      { href: '/cent-s-exam-ultimate-guide', label: 'CEnT-S Exam Ultimate Guide 2027' },
+      { href: '/cent-s', label: 'CEnT-S Exam Ultimate Guide 2027' },
       { href: '/cent-s-preparation-strategy-2027', label: 'CEnT-S Preparation Strategy 2027' },
       { href: '/cent-s-syllabus-2027', label: 'CEnT-S Syllabus 2027' },
-      { href: '/cent-s-mock-test-free-2027', label: 'Free CEnT-S Mock Test 2027' },
+      { href: '/cent-s-mock', label: 'Free CEnT-S Mock Test 2027' },
       { href: '/resources', label: 'Free Study Resources — ItaloStudy' },
     ],
     keyPoints: [
@@ -569,10 +569,10 @@ const PAGE_SEO = {
     h1: 'Best Books for CEnT-S 2027: Official ItaloStudy Theory Library & Mock Series',
     intro: 'Every ItaloStudy 2027 textbook and mock test series is written natively in English for the official CISIA CEnT-S syllabus—covering all 6 subject theory textbooks (707 pages, 465+ explained questions) and up to 20 exam-length Pulse & International mock tests with QR step-by-step solutions.',
     relatedLinks: [
-      { href: '/cent-s-exam-ultimate-guide', label: 'CEnT-S Exam Ultimate Guide 2027' },
+      { href: '/cent-s', label: 'CEnT-S Exam Ultimate Guide 2027' },
       { href: '/cent-s-preparation-strategy-2027', label: 'CEnT-S Preparation Strategy 2027' },
       { href: '/cent-s-syllabus-2027', label: 'CEnT-S Syllabus 2027' },
-      { href: '/cent-s-mock-test-free-2027', label: 'Free CEnT-S Mock Test 2027' },
+      { href: '/cent-s-mock', label: 'Free CEnT-S Mock Test 2027' },
       { href: '/resources', label: 'Free Study Resources — ItaloStudy' },
     ],
     keyPoints: [
@@ -592,7 +592,7 @@ const PAGE_SEO = {
     relatedLinks: [
       { href: '/cent-s-registration-process-2027', label: 'CEnT-S Registration Process 2027' },
       { href: '/cent-s-important-dates-2027', label: 'CEnT-S Important Dates 2027' },
-      { href: '/cent-s-exam-ultimate-guide', label: 'CEnT-S Exam Ultimate Guide 2027' },
+      { href: '/cent-s', label: 'CEnT-S Exam Ultimate Guide 2027' },
       { href: '/study-in-italy-guide-2027', label: 'Study in Italy 2027 Guide' },
       { href: '/study-in-italy/how-to-apply', label: 'How to Apply to Italian Universities' },
     ],
@@ -614,7 +614,7 @@ const PAGE_SEO = {
     relatedLinks: [
       { href: '/cent-s-important-dates-2027', label: 'CEnT-S Important Dates & Deadlines' },
       { href: '/cent-s-eligibility-criteria', label: 'CEnT-S Eligibility Criteria' },
-      { href: '/cent-s-exam-ultimate-guide', label: 'CEnT-S Exam Ultimate Guide 2027' },
+      { href: '/cent-s', label: 'CEnT-S Exam Ultimate Guide 2027' },
       { href: '/study-in-italy/how-to-apply', label: 'Universitaly Pre-Enrollment Guide' },
       { href: '/cent-s-cutoff-2027', label: 'CEnT-S Cutoff Scores 2027' },
     ],
@@ -681,7 +681,7 @@ const PAGE_SEO = {
     relatedLinks: [
       { href: '/cent-s-registration-process-2027', label: 'CEnT-S Full Registration Process' },
       { href: '/cent-s-important-dates-2027', label: 'CEnT-S Exam Dates & Deadlines' },
-      { href: '/cent-s-mock-test-free-2027', label: 'Free CEnT-S Mock Test Simulator' },
+      { href: '/cent-s-mock', label: 'Free CEnT-S Mock Test Simulator' },
     ],
     keyPoints: [
       'Cost: Fixed at €35.00 per attempt for both @HOME and @UNI modalities',
@@ -734,7 +734,7 @@ const PAGE_SEO = {
     relatedLinks: [
       { href: '/cent-s-registration-process-2027', label: 'CEnT-S Full Registration Process' },
       { href: '/cent-s-important-dates-2027', label: 'CEnT-S Exam Dates & Deadlines' },
-      { href: '/cent-s-mock-test-free-2027', label: 'Free CEnT-S Mock Test Simulator' },
+      { href: '/cent-s-mock', label: 'Free CEnT-S Mock Test Simulator' },
     ],
     keyPoints: [
       'Cost: Fixed at €35.00 per attempt for both @HOME and @UNI modalities',
@@ -788,7 +788,7 @@ const PAGE_SEO = {
       { href: '/cent-s-registration-process-2027', label: 'CEnT-S Registration Step-by-Step' },
       { href: '/cent-s-eligibility-criteria', label: 'CEnT-S Eligibility Criteria' },
       { href: '/cent-s-preparation-strategy-2027', label: 'CEnT-S Preparation Strategy 2027' },
-      { href: '/cent-s-exam-ultimate-guide', label: 'CEnT-S Exam Ultimate Guide 2027' },
+      { href: '/cent-s', label: 'CEnT-S Exam Ultimate Guide 2027' },
       { href: '/study-in-italy/how-to-apply', label: 'How to Apply to Italian Universities' },
     ],
     keyPoints: [
@@ -807,7 +807,7 @@ const PAGE_SEO = {
     h1: 'CEnT-S Difficulty Level Analysis — How Hard Is the Exam?',
     intro: 'The CEnT-S is considered moderately difficult — harder than typical high school exams but less demanding than IMAT. Here\'s a data-driven breakdown.',
     relatedLinks: [
-      { href: '/cent-s-exam-ultimate-guide', label: 'CEnT-S Exam Ultimate Guide 2027' },
+      { href: '/cent-s', label: 'CEnT-S Exam Ultimate Guide 2027' },
       { href: '/cent-s-syllabus-2027', label: 'CEnT-S Syllabus 2027' },
       { href: '/cent-s-preparation-strategy-2027', label: 'CEnT-S Preparation Strategy 2027' },
       { href: '/imat-difficulty-analysis-2027', label: 'IMAT Difficulty Level Analysis' },
@@ -831,8 +831,8 @@ const PAGE_SEO = {
     relatedLinks: [
       { href: '/cent-s-cutoff-2027', label: 'CEnT-S Cutoff Scores 2027' },
       { href: '/cent-s-exam-pattern-2027', label: 'CEnT-S Exam Pattern & Marking Scheme' },
-      { href: '/cent-s-mock-test-free-2027', label: 'Free CEnT-S Mock Test 2027' },
-      { href: '/cent-s-exam-ultimate-guide', label: 'CEnT-S Exam Ultimate Guide 2027' },
+      { href: '/cent-s-mock', label: 'Free CEnT-S Mock Test 2027' },
+      { href: '/cent-s', label: 'CEnT-S Exam Ultimate Guide 2027' },
       { href: '/study-in-italy/universities-2027', label: 'Top Universities in Italy 2027' },
     ],
     keyPoints: [
@@ -853,16 +853,16 @@ const PAGE_SEO = {
     h1: 'IMAT Exam 2027 — Medical Entrance Guide, Dates & Free Mocks',
     intro: 'The International Medical Admissions Test (IMAT) is the mandatory entrance exam for studying Medicine and Surgery (MBBS) in English at top Italian public universities. Prepare with verified past papers, realistic full-length computer simulations, ministerial scoring analytics, and university cutoff benchmarks.',
     relatedLinks: [
-      { href: '/imat-previous-year-papers-pdf', label: 'IMAT Past Papers with Worked Solutions (2011–2025)' },
-      { href: '/imat-mock-test-free-2027', label: 'Free IMAT Mock Exam Simulator' },
+      { href: '/imat-past-papers', label: 'IMAT Past Papers with Worked Solutions (2011–2025)' },
+      { href: '/imat-mock', label: 'Free IMAT Mock Exam Simulator' },
       { href: '/imat-exam-dates-2027', label: 'IMAT Exam Dates & Universitaly Deadlines' },
       { href: '/imat-syllabus-2027', label: 'Official IMAT Syllabus Breakdown' },
       { href: '/imat-cutoff-trends-2027', label: 'IMAT Cutoffs & Historical Rankings' },
-      { href: '/imat-vs-neet-2027', label: 'IMAT vs NEET Comparison Guide' },
+      { href: '/imat-vs-neet', label: 'IMAT vs NEET Comparison Guide' },
       { href: '/study-in-italy/how-to-apply', label: 'Universitaly Pre-Enrollment Guide' },
     
       { href: '/imat-past-papers', label: 'IMAT Past Papers (2016–2026)' },
-      { href: '/imat-free-practice-test', label: 'Free IMAT Practice Test (15 Questions)' },
+      { href: '/imat-mock', label: 'Free IMAT Practice Test (15 Questions)' },
       { href: '/imat-score-calculator', label: 'IMAT Score Calculator' },
       { href: '/imat-cutoff-estimator', label: 'IMAT Cutoff Estimator' },
       { href: '/imat-question-bank', label: 'IMAT Question Bank (2000+ Qs)' },
@@ -977,13 +977,13 @@ const PAGE_SEO = {
       { href: '/imat-syllabus-2027', label: 'IMAT Syllabus — Full Breakdown' },
       { href: '/imat-exam-dates-2027', label: 'IMAT Exam Dates & Timeline' },
       { href: '/imat-registration-2027', label: 'IMAT Registration Guide' },
-      { href: '/imat-mock-test-free-2027', label: 'Free IMAT Mock Test Simulator' },
-      { href: '/imat-previous-year-papers-pdf', label: 'IMAT Past Papers PDF with Solutions' },
+      { href: '/imat-mock', label: 'Free IMAT Mock Test Simulator' },
+      { href: '/imat-past-papers', label: 'IMAT Past Papers PDF with Solutions' },
       { href: '/imat-cutoff-trends-2027', label: 'IMAT Cutoff Scores by University' },
-      { href: '/imat-vs-neet-2027', label: 'IMAT vs NEET Comparison' },
+      { href: '/imat-vs-neet', label: 'IMAT vs NEET Comparison' },
     
       { href: '/imat-past-papers', label: 'IMAT Past Papers (2016–2026)' },
-      { href: '/imat-free-practice-test', label: 'Free IMAT Practice Test (15 Questions)' },
+      { href: '/imat-mock', label: 'Free IMAT Practice Test (15 Questions)' },
       { href: '/imat-score-calculator', label: 'IMAT Score Calculator' },
       { href: '/imat-cutoff-estimator', label: 'IMAT Cutoff Estimator' },
       { href: '/imat-question-bank', label: 'IMAT Question Bank (2000+ Qs)' },
@@ -1075,12 +1075,12 @@ const PAGE_SEO = {
     h1: 'IMAT Syllabus 2027 — Complete Subject-Wise Topic List',
     intro: 'The official IMAT syllabus is published by Cambridge Assessment and the Italian MUR. Understanding every topic is essential for targeted preparation.',
     relatedLinks: [
-      { href: '/imat-exam-ultimate-guide-2027', label: 'IMAT Exam Ultimate Guide 2027' },
+      { href: '/imat', label: 'IMAT Exam Ultimate Guide 2027' },
       { href: '/imat-exam-pattern-2027', label: 'IMAT Exam Pattern & Format' },
-      { href: '/imat-best-books-2027', label: 'Best Books for IMAT 2027' },
+      { href: '/imat-preparation-books', label: 'Best Books for IMAT 2027' },
       { href: '/imat-preparation-strategy-2027', label: 'IMAT Preparation Strategy 2027' },
       { href: '/imat-difficulty-analysis-2027', label: 'IMAT Difficulty Level Analysis' },
-      { href: '/imat-mock-test-free-2027', label: 'Free IMAT Mock Test 2027' },
+      { href: '/imat-mock', label: 'Free IMAT Mock Test 2027' },
     ],
     keyPoints: [
       'Biology: cell biology, genetics, metabolic pathways, the nervous system, ecology',
@@ -1098,11 +1098,11 @@ const PAGE_SEO = {
     h1: 'IMAT Exam Dates 2027 — Official MUR Schedule & Deadlines',
     intro: 'The official IMAT examination is scheduled annually by the Italian Ministry of University and Research (MUR) in mid-September. Check the complete timeline from Universitaly pre-enrollment to exam day, results release, and university rankings.',
     relatedLinks: [
-      { href: '/imat-exam-ultimate-guide-2027', label: 'IMAT Exam Ultimate Guide 2027' },
+      { href: '/imat', label: 'IMAT Exam Ultimate Guide 2027' },
       { href: '/imat-registration-2027', label: 'IMAT Registration Step-by-Step' },
       { href: '/study-in-italy/how-to-apply', label: 'Universitaly Pre-Enrollment Guide' },
       { href: '/imat-cutoff-trends-2027', label: 'IMAT Cutoff Scores by University' },
-      { href: '/imat-mock-test-free-2027', label: 'Free IMAT Mock Exam Simulator' },
+      { href: '/imat-mock', label: 'Free IMAT Mock Exam Simulator' },
     ],
     keyPoints: [
       'IMAT Exam Date: Scheduled for mid-September across all global test locations simultaneously',
@@ -1120,7 +1120,7 @@ const PAGE_SEO = {
     intro: 'The official IMAT examination is scheduled annually by the Italian Ministry of University and Research (MUR) in mid-September.',
     relatedLinks: [
       { href: '/imat-exam-dates-2027', label: 'IMAT Exam Dates Calendar' },
-      { href: '/imat-exam-ultimate-guide-2027', label: 'IMAT Exam Ultimate Guide' },
+      { href: '/imat', label: 'IMAT Exam Ultimate Guide' },
     ],
     keyPoints: [
       'Exam held mid-September annually',
@@ -1136,7 +1136,7 @@ const PAGE_SEO = {
     intro: 'The official IMAT examination is scheduled annually by the Italian Ministry of University and Research (MUR) in mid-September.',
     relatedLinks: [
       { href: '/imat-exam-dates-2027', label: 'IMAT Exam Dates Calendar' },
-      { href: '/imat-exam-ultimate-guide-2027', label: 'IMAT Exam Ultimate Guide' },
+      { href: '/imat', label: 'IMAT Exam Ultimate Guide' },
       { href: '/study-in-italy/how-to-apply', label: 'How to Apply to Italian Universities' },
       { href: '/imat-preparation-strategy-2027', label: 'IMAT Preparation Strategy 2027' },
     ],
@@ -1158,7 +1158,7 @@ const PAGE_SEO = {
     relatedLinks: [
       { href: '/imat-exam-dates-2027', label: 'IMAT Exam Dates & Deadlines 2027' },
       { href: '/imat-eligibility-criteria-2027', label: 'IMAT Eligibility Criteria 2027' },
-      { href: '/imat-exam-ultimate-guide-2027', label: 'IMAT Exam Ultimate Guide 2027' },
+      { href: '/imat', label: 'IMAT Exam Ultimate Guide 2027' },
       { href: '/study-in-italy/how-to-apply', label: 'How to Apply to Italian Universities' },
       { href: '/imat-cutoff-trends-2027', label: 'IMAT Cutoff Scores by University' },
     ],
@@ -1178,11 +1178,11 @@ const PAGE_SEO = {
     h1: 'IMAT Exam Pattern 2027 — Format, Structure & Marking Scheme',
     intro: 'Understanding the IMAT exam pattern before you sit the test is critical. Here is a precise breakdown of the 2027 format.',
     relatedLinks: [
-      { href: '/imat-exam-ultimate-guide-2027', label: 'IMAT Exam Ultimate Guide 2027' },
+      { href: '/imat', label: 'IMAT Exam Ultimate Guide 2027' },
       { href: '/imat-syllabus-2027', label: 'IMAT Syllabus 2027 — Detailed Topics' },
       { href: '/imat-difficulty-analysis-2027', label: 'IMAT Difficulty Level Analysis' },
       { href: '/imat-passing-score-explained-2027', label: 'IMAT Passing Score Explained' },
-      { href: '/imat-mock-test-free-2027', label: 'Free IMAT Mock Test 2027' },
+      { href: '/imat-mock', label: 'Free IMAT Mock Test 2027' },
     ],
     keyPoints: [
       'Total Questions: 60 multiple choice questions (5 options each)',
@@ -1200,11 +1200,11 @@ const PAGE_SEO = {
     h1: 'IMAT Cutoff Scores 2027 — University-Wise Historical Analysis',
     intro: 'IMAT cutoff scores vary significantly between universities and change each year based on applicant pool size and exam difficulty. Use historical data to set your target score.',
     relatedLinks: [
-      { href: '/imat-exam-ultimate-guide-2027', label: 'IMAT Exam Ultimate Guide 2027' },
+      { href: '/imat', label: 'IMAT Exam Ultimate Guide 2027' },
       { href: '/imat-passing-score-explained-2027', label: 'IMAT Passing Score Explained' },
       { href: '/imat-registration-2027', label: 'IMAT Registration Guide 2027' },
       { href: '/study-in-italy/universities-2027', label: 'Top Universities in Italy 2027' },
-      { href: '/imat-mock-test-free-2027', label: 'Free IMAT Mock Test 2027' },
+      { href: '/imat-mock', label: 'Free IMAT Mock Test 2027' },
     ],
     keyPoints: [
       'University of Milan: historically highest cutoff, typically 38–45+ out of 90',
@@ -1222,10 +1222,10 @@ const PAGE_SEO = {
     h1: 'Free IMAT Mock Test 2027 — Online Exam Simulator',
     intro: 'ItaloStudy provides free, full-length IMAT mock tests that replicate the real Cambridge Assessment exam environment. Practice under real exam conditions and track your progress.',
     relatedLinks: [
-      { href: '/imat-exam-ultimate-guide-2027', label: 'IMAT Exam Ultimate Guide 2027' },
-      { href: '/imat-previous-year-papers-pdf', label: 'IMAT Previous Year Papers PDF' },
+      { href: '/imat', label: 'IMAT Exam Ultimate Guide 2027' },
+      { href: '/imat-past-papers', label: 'IMAT Previous Year Papers PDF' },
       { href: '/imat-preparation-strategy-2027', label: 'IMAT Preparation Strategy 2027' },
-      { href: '/cent-s-mock-test-free-2027', label: 'Free CEnT-S Mock Test 2027' },
+      { href: '/cent-s-mock', label: 'Free CEnT-S Mock Test 2027' },
       { href: '/resources', label: 'Free Study Resources — ItaloStudy' },
     ],
     keyPoints: [
@@ -1244,8 +1244,8 @@ const PAGE_SEO = {
     h1: 'IMAT Past Papers PDF (2011–2025) — Free Download with Worked Solutions',
     intro: 'Master the IMAT with official question booklets and answer keys from 2011 to 2025. Access free PDF downloads for printing and practice with our interactive online exam simulator that replicates real MUR timing and scoring.',
     relatedLinks: [
-      { href: '/imat-exam-ultimate-guide-2027', label: 'IMAT Exam Ultimate Guide 2027' },
-      { href: '/imat-mock-test-free-2027', label: 'Free Online IMAT Mock Simulator' },
+      { href: '/imat', label: 'IMAT Exam Ultimate Guide 2027' },
+      { href: '/imat-mock', label: 'Free Online IMAT Mock Simulator' },
       { href: '/imat-syllabus-2027', label: 'Official IMAT Syllabus Breakdown' },
       { href: '/imat-cutoff-trends-2027', label: 'IMAT University Cutoff Trends' },
       { href: '/resources', label: 'Free Study Materials & Question Bank' },
@@ -1322,9 +1322,9 @@ const PAGE_SEO = {
     h1: 'IMAT Past Papers PDF (2011–2025) — Free Download with Worked Solutions',
     intro: 'Master the IMAT with official question booklets and answer keys from 2011 to 2025. Access free PDF downloads for printing and practice with our interactive online exam simulator that replicates real MUR timing and scoring.',
     relatedLinks: [
-      { href: '/imat-previous-year-papers-pdf', label: 'IMAT Previous Year Papers Master Archive' },
-      { href: '/imat-mock-test-free-2027', label: 'Free Online IMAT Mock Simulator' },
-      { href: '/imat-exam-ultimate-guide-2027', label: 'IMAT Exam Ultimate Guide 2027' },
+      { href: '/imat-past-papers', label: 'IMAT Previous Year Papers Master Archive' },
+      { href: '/imat-mock', label: 'Free Online IMAT Mock Simulator' },
+      { href: '/imat', label: 'IMAT Exam Ultimate Guide 2027' },
     ],
     keyPoints: [
       'Official papers from 2011 to 2025 with official answer keys',
@@ -1396,10 +1396,10 @@ const PAGE_SEO = {
     h1: 'IMAT Preparation Strategy 2027 — Expert Study Plan & Tips',
     intro: 'Cracking IMAT requires more than hard work — it requires the right strategy. Here\'s a proven preparation plan based on data from thousands of ItaloStudy students.',
     relatedLinks: [
-      { href: '/imat-exam-ultimate-guide-2027', label: 'IMAT Exam Ultimate Guide 2027' },
+      { href: '/imat', label: 'IMAT Exam Ultimate Guide 2027' },
       { href: '/imat-syllabus-2027', label: 'IMAT Syllabus 2027 — Full Breakdown' },
-      { href: '/imat-best-books-2027', label: 'Best Books for IMAT 2027' },
-      { href: '/imat-mock-test-free-2027', label: 'Free IMAT Mock Test 2027' },
+      { href: '/imat-preparation-books', label: 'Best Books for IMAT 2027' },
+      { href: '/imat-mock', label: 'Free IMAT Mock Test 2027' },
       { href: '/imat-difficulty-analysis-2027', label: 'IMAT Difficulty Level Analysis' },
       { href: '/imat-cutoff-trends-2027', label: 'IMAT Cutoff Scores 2027' },
     ],
@@ -1419,10 +1419,10 @@ const PAGE_SEO = {
     h1: 'Best Books for IMAT 2027 — Subject-Wise Recommendations',
     intro: 'The right books can cut months off your preparation time. Here\'s what high-scoring IMAT students actually use — not generic advice.',
     relatedLinks: [
-      { href: '/imat-exam-ultimate-guide-2027', label: 'IMAT Exam Ultimate Guide 2027' },
+      { href: '/imat', label: 'IMAT Exam Ultimate Guide 2027' },
       { href: '/imat-preparation-strategy-2027', label: 'IMAT Preparation Strategy 2027' },
       { href: '/imat-syllabus-2027', label: 'IMAT Syllabus 2027' },
-      { href: '/imat-previous-year-papers-pdf', label: 'IMAT Previous Year Papers PDF' },
+      { href: '/imat-past-papers', label: 'IMAT Previous Year Papers PDF' },
       { href: '/resources', label: 'Free Study Resources — ItaloStudy' },
     ],
     keyPoints: [
@@ -1443,7 +1443,7 @@ const PAGE_SEO = {
     relatedLinks: [
       { href: '/imat-registration-2027', label: 'IMAT Registration Step-by-Step' },
       { href: '/imat-exam-dates-2027', label: 'IMAT Exam Dates & Deadlines' },
-      { href: '/imat-exam-ultimate-guide-2027', label: 'IMAT Exam Ultimate Guide 2027' },
+      { href: '/imat', label: 'IMAT Exam Ultimate Guide 2027' },
       { href: '/study-in-italy-guide-2027', label: 'Study in Italy 2027 Guide' },
       { href: '/study-in-italy/how-to-apply', label: 'How to Apply to Italian Universities' },
     ],
@@ -1465,8 +1465,8 @@ const PAGE_SEO = {
     relatedLinks: [
       { href: '/imat-cutoff-trends-2027', label: 'IMAT Cutoff Scores by University' },
       { href: '/imat-exam-pattern-2027', label: 'IMAT Exam Pattern & Marking Scheme' },
-      { href: '/imat-mock-test-free-2027', label: 'Free IMAT Mock Test 2027' },
-      { href: '/imat-exam-ultimate-guide-2027', label: 'IMAT Exam Ultimate Guide 2027' },
+      { href: '/imat-mock', label: 'Free IMAT Mock Test 2027' },
+      { href: '/imat', label: 'IMAT Exam Ultimate Guide 2027' },
       { href: '/study-in-italy/universities-2027', label: 'Top Universities in Italy 2027' },
     ],
     keyPoints: [
@@ -1485,7 +1485,7 @@ const PAGE_SEO = {
     h1: 'IMAT Difficulty Analysis 2027 — How Hard Is the Exam, Really?',
     intro: 'The IMAT is widely considered one of the harder medical entrance exams globally. Here is a data-driven difficulty breakdown by subject.',
     relatedLinks: [
-      { href: '/imat-exam-ultimate-guide-2027', label: 'IMAT Exam Ultimate Guide 2027' },
+      { href: '/imat', label: 'IMAT Exam Ultimate Guide 2027' },
       { href: '/imat-syllabus-2027', label: 'IMAT Syllabus 2027' },
       { href: '/imat-preparation-strategy-2027', label: 'IMAT Preparation Strategy 2027' },
       { href: '/cent-s-difficulty-level-analysis', label: 'CEnT-S Difficulty Level Analysis' },
@@ -1507,12 +1507,12 @@ const PAGE_SEO = {
     h1: 'IMAT vs CEnT-S 2027 — Which Italian University Entrance Exam Is Right for You?',
     intro: 'IMAT and CEnT-S are both Italian university entrance exams conducted in English, but for different disciplines. Choosing between Medicine (IMAT) and STEM/Sciences (CEnT-S) determines your preparation pathway.',
     relatedLinks: [
-      { href: '/imat-exam-ultimate-guide-2027', label: 'IMAT Exam Ultimate Guide 2027' },
-      { href: '/cent-s-exam-ultimate-guide', label: 'CEnT-S Exam Ultimate Guide 2027' },
+      { href: '/imat', label: 'IMAT Exam Ultimate Guide 2027' },
+      { href: '/cent-s', label: 'CEnT-S Exam Ultimate Guide 2027' },
       { href: '/study-in-italy-guide-2027', label: 'Study in Italy 2027 Guide' },
       { href: '/study-in-italy/universities-2027', label: 'Top Universities in Italy 2027' },
-      { href: '/imat-mock-test-free-2027', label: 'Free IMAT Mock Test 2027' },
-      { href: '/cent-s-mock-test-free-2027', label: 'Free CEnT-S Mock Test 2027' },
+      { href: '/imat-mock', label: 'Free IMAT Mock Test 2027' },
+      { href: '/cent-s-mock', label: 'Free CEnT-S Mock Test 2027' },
     ],
     keyPoints: [
       'IMAT: Entrance exam for Medicine & Surgery (MBBS) taught in English at Italian public universities',
@@ -1530,11 +1530,11 @@ const PAGE_SEO = {
     h1: 'IMAT vs NEET 2027: The Definitive Comparison for Indian Students',
     intro: 'With over 2.4 million candidates competing for limited government medical seats in India, the Italian IMAT has emerged as a premier, affordable gateway to a world-class European medical degree (MD/MBBS). Here is a data-driven breakdown of difficulty, syllabus differences, tuition costs, and international degree recognition.',
     relatedLinks: [
-      { href: '/imat-exam-ultimate-guide-2027', label: 'IMAT Exam Ultimate Guide 2027' },
-      { href: '/imat-previous-year-papers-pdf', label: 'IMAT Past Papers with Worked Solutions' },
+      { href: '/imat', label: 'IMAT Exam Ultimate Guide 2027' },
+      { href: '/imat-past-papers', label: 'IMAT Past Papers with Worked Solutions' },
       { href: '/study-in-italy/tuition-fees-2027', label: 'Italy Medical Tuition Fees & DSU Scholarships' },
       { href: '/study-in-italy/how-to-apply', label: 'Universitaly Pre-Enrollment Guide' },
-      { href: '/imat-mock-test-free-2027', label: 'Free IMAT Mock Exam Simulator' },
+      { href: '/imat-mock', label: 'Free IMAT Mock Exam Simulator' },
     ],
     keyPoints: [
       'Competition Ratio: NEET has 2,400,000+ applicants for ~55,000 government seats; IMAT offers direct English-taught public seats at Milan, Bologna, Rome, and Pavia',
@@ -1610,8 +1610,8 @@ const PAGE_SEO = {
     h1: 'IMAT vs NEET 2027: The Definitive Comparison for Indian Students',
     intro: 'With over 2.4 million candidates competing for limited government medical seats in India, the Italian IMAT has emerged as a premier, affordable gateway to a world-class European medical degree (MD/MBBS).',
     relatedLinks: [
-      { href: '/imat-vs-neet-2027', label: 'IMAT vs NEET Complete In-Depth Guide' },
-      { href: '/imat-exam-ultimate-guide-2027', label: 'IMAT Exam Ultimate Guide' },
+      { href: '/imat-vs-neet', label: 'IMAT vs NEET Complete In-Depth Guide' },
+      { href: '/imat', label: 'IMAT Exam Ultimate Guide' },
       { href: '/study-in-italy/how-to-apply', label: 'Universitaly Pre-Enrollment Guide' },
     ],
     keyPoints: [
@@ -1686,6 +1686,43 @@ const PAGE_SEO = {
                 "question": "Do I need NEET qualification to study Medicine in Italy?",
                 "answer": "Yes, Indian regulations require Indian citizens to qualify in NEET to be eligible for foreign medical recognition upon return, in addition to passing the IMAT for admission in Italy."
           }
+    ],
+  },
+
+  'imat-biology-syllabus-2027': {
+    title: 'IMAT Biology Syllabus 2027: Topics, Weightage & Study Guide | ItaloStudy',
+    description: 'Complete IMAT 2027 Biology syllabus: cell biology, genetics, anatomy, physiology and ecology topics with weightage analysis and recommended study resources.',
+    canonical: 'https://italostudy.com/imat-biology-syllabus-2027',
+    h1: 'IMAT Biology Syllabus 2027 — Complete Topic List & Study Guide',
+    intro: 'Biology carries the highest weightage in the IMAT, with 23 questions out of 60. This guide covers every topic on the official MUR syllabus, from cell biology and genetics to human physiology and ecology, with strategic preparation tips.',
+    relatedLinks: [
+      { href: '/imat-syllabus-2027', label: 'Full IMAT Syllabus 2027' },
+      { href: '/imat-preparation-strategy-2027', label: 'IMAT Preparation Strategy' },
+      { href: '/imat-preparation-books', label: 'Best IMAT Books 2027' },
+      { href: '/imat-mock', label: 'Free IMAT Mock Test' },
+    ],
+    keyPoints: [
+      '23 Biology questions out of 60 total — the single most important section',
+      'Key topics: Cell Biology, Genetics, Molecular Biology, Human Anatomy & Physiology, Ecology',
+      'Focus on conceptual understanding over rote memorization',
+    ],
+  },
+  'imat-logical-reasoning-guide-2027': {
+    title: 'IMAT Logical Reasoning Guide 2027: Question Types & Strategies | ItaloStudy',
+    description: 'Master IMAT 2027 Logical Reasoning and General Knowledge: question types, strategies, practice tips and free resources for the 22-question critical thinking section.',
+    canonical: 'https://italostudy.com/imat-logical-reasoning-guide-2027',
+    h1: 'IMAT Logical Reasoning Guide 2027 — Question Types & Strategies',
+    intro: 'The Logical Reasoning and General Knowledge section accounts for 22 out of 60 IMAT questions. This guide breaks down every question type — from critical thinking and problem solving to reading comprehension — with proven strategies to maximise your score.',
+    relatedLinks: [
+      { href: '/imat-syllabus-2027', label: 'Full IMAT Syllabus 2027' },
+      { href: '/imat-difficulty-analysis-2027', label: 'IMAT Difficulty Analysis' },
+      { href: '/imat-mock', label: 'Free IMAT Mock Test' },
+      { href: '/imat-preparation-strategy-2027', label: 'IMAT Preparation Strategy' },
+    ],
+    keyPoints: [
+      '22 questions covering Critical Thinking, Problem Solving, Reading Comprehension and General Knowledge',
+      'Most underestimated section — many students lose marks here',
+      'Practice with timed drills to build speed and pattern recognition',
     ],
   },
 
@@ -1781,8 +1818,8 @@ const PAGE_SEO = {
       { href: '/tolc-mock-test-free-2027', label: 'Free TOLC Mock Test' },
       { href: '/tolc-exam-dates-2027', label: 'TOLC Exam Dates & Schedule' },
       { href: '/tolc-registration-2027', label: 'TOLC Registration Guide' },
-      { href: '/imat-exam-ultimate-guide-2027', label: 'IMAT Exam Ultimate Guide' },
-      { href: '/cent-s-exam-ultimate-guide', label: 'CEnT-S Exam Ultimate Guide' },
+      { href: '/imat', label: 'IMAT Exam Ultimate Guide' },
+      { href: '/cent-s', label: 'CEnT-S Exam Ultimate Guide' },
     ],
     keyPoints: [
       'TOLC-I: Engineering, Computer Science & STEM degrees',
@@ -1867,6 +1904,40 @@ const PAGE_SEO = {
       'Instant raw and normalized scoring breakdown',
       'Step-by-step worked explanations for every question',
       'Unlimited practice attempts — 100% free',
+    ],
+  },
+  'tolc-exam-pattern-2027': {
+    title: 'TOLC Exam Pattern 2027: Sections, Questions, Time & Scoring | ItaloStudy',
+    description: 'Official TOLC 2027 exam pattern: number of questions, sections, time limits and scoring rules for TOLC-I, TOLC-E, TOLC-F and English TOLC variants.',
+    canonical: 'https://italostudy.com/tolc-exam-pattern-2027',
+    h1: 'TOLC Exam Pattern 2027 — Sections, Questions & Scoring Rules',
+    intro: 'The TOLC is a computer-based exam administered by CISIA. Each variant (TOLC-I, TOLC-E, TOLC-F) has a different structure. This guide covers the number of questions, sections, time allocation, and the scoring formula for each TOLC type.',
+    relatedLinks: [
+      { href: '/tolc-exam-ultimate-guide-2027', label: 'TOLC Exam Ultimate Guide' },
+      { href: '/tolc-syllabus-2027', label: 'TOLC Syllabus Breakdown' },
+      { href: '/tolc-mock-test-free-2027', label: 'Free TOLC Mock Test' },
+    ],
+    keyPoints: [
+      'TOLC-I: 50 questions in 110 minutes across Math, Logic, Science, Reading',
+      'TOLC-E: 36 questions in 90 minutes across Math, Logic, Reading',
+      'Scoring: +1 correct, -0.25 incorrect, 0 unanswered',
+    ],
+  },
+  'tolc-eligibility-criteria-2027': {
+    title: 'TOLC Eligibility Criteria 2027: Who Can Take the TOLC? | ItaloStudy',
+    description: 'TOLC 2027 eligibility: who can register, age requirements, international student rules, and which high school diplomas qualify for CISIA TOLC exams.',
+    canonical: 'https://italostudy.com/tolc-eligibility-criteria-2027',
+    h1: 'TOLC Eligibility Criteria 2027 — Who Can Take the Exam?',
+    intro: 'The TOLC is open to any student who has completed or is in the final year of secondary education. International students can sit the English TOLC or the standard Italian version. Here are the full eligibility requirements and registration prerequisites.',
+    relatedLinks: [
+      { href: '/tolc-registration-2027', label: 'TOLC Registration Guide' },
+      { href: '/tolc-exam-dates-2027', label: 'TOLC Exam Dates 2027' },
+      { href: '/tolc-exam-ultimate-guide-2027', label: 'TOLC Exam Ultimate Guide' },
+    ],
+    keyPoints: [
+      'Open to any student with a completed or in-progress high school diploma',
+      'International students can sit the English TOLC at participating universities',
+      'No age limit — registration requires a valid CISIA account and €30 fee',
     ],
   },
   'tolc-previous-year-papers-pdf': {
@@ -2003,13 +2074,101 @@ const PAGE_SEO = {
     h1: 'TOLC vs IMAT 2027 — Key Differences & Comparison',
     intro: 'Understand the differences between Italy\'s two major entrance exams: IMAT for Medicine and TOLC for Engineering, Economics, and Sciences.',
     relatedLinks: [
-      { href: '/imat-exam-ultimate-guide-2027', label: 'IMAT Exam Ultimate Guide' },
+      { href: '/imat', label: 'IMAT Exam Ultimate Guide' },
       { href: '/tolc-exam-ultimate-guide-2027', label: 'TOLC Exam Ultimate Guide' },
     ],
     keyPoints: [
       'IMAT is specifically for Medicine and Surgery (MD/MBBS)',
       'TOLC is for Bachelor degrees in Engineering, Economics, Pharmacy, and Sciences',
       'IMAT is annual in September; TOLC offers multiple sessions throughout the year',
+    ],
+  },
+  'imat-biology-syllabus-2027': {
+    title: 'IMAT Biology Syllabus 2027 | Complete Topic List | ItaloStudy',
+    description: 'Full IMAT 2027 Biology syllabus: cell biology, genetics, anatomy, ecology, and molecular biology topics with preparation tips.',
+    canonical: 'https://italostudy.com/imat-biology-syllabus-2027',
+    h1: 'IMAT Biology Syllabus 2027 — Complete Topic Breakdown',
+    intro: 'Biology carries the highest weight in the IMAT exam with 23 questions. Mastering the full syllabus is critical for a competitive score. This guide breaks down every Biology topic tested in IMAT 2027.',
+    relatedLinks: [
+      { href: '/imat-syllabus-2027', label: 'Full IMAT Syllabus 2027' },
+      { href: '/imat-exam-pattern-2027', label: 'IMAT Exam Pattern & Format' },
+      { href: '/imat-preparation-books', label: 'Best Books for IMAT 2027' },
+      { href: '/imat-preparation-strategy-2027', label: 'IMAT Preparation Strategy 2027' },
+      { href: '/imat-mock', label: 'Free IMAT Mock Test 2027' },
+    ],
+    keyPoints: [
+      '23 Biology questions out of 60 total — the single largest section',
+      'Cell Biology: organelles, membrane transport, cell cycle, mitosis and meiosis',
+      'Genetics: Mendelian inheritance, DNA replication, transcription, translation, mutations',
+      'Human Anatomy & Physiology: nervous system, cardiovascular, respiratory, digestive systems',
+      'Molecular Biology: enzymes, metabolic pathways, ATP production, protein synthesis',
+      'Ecology & Evolution: ecosystems, food chains, natural selection, speciation, biodiversity',
+    ],
+  },
+  'imat-logical-reasoning-guide-2027': {
+    title: 'IMAT Logical Reasoning Guide 2027 | Tips & Practice | ItaloStudy',
+    description: 'Master IMAT 2027 Logical Reasoning: question types, strategies, practice tips, and common traps to avoid in the General Knowledge section.',
+    canonical: 'https://italostudy.com/imat-logical-reasoning-guide-2027',
+    h1: 'IMAT Logical Reasoning Guide 2027 — Strategies & Practice Tips',
+    intro: 'The Logical Reasoning and General Knowledge section accounts for a significant portion of the IMAT exam. Many students underestimate this section, but strong logical reasoning skills can boost your overall score considerably.',
+    relatedLinks: [
+      { href: '/imat-syllabus-2027', label: 'Full IMAT Syllabus 2027' },
+      { href: '/imat-exam-pattern-2027', label: 'IMAT Exam Pattern & Format' },
+      { href: '/imat-difficulty-analysis-2027', label: 'IMAT Difficulty Analysis' },
+      { href: '/imat-preparation-strategy-2027', label: 'IMAT Preparation Strategy 2027' },
+      { href: '/imat-mock', label: 'Free IMAT Mock Test 2027' },
+    ],
+    keyPoints: [
+      'Logical Reasoning & General Knowledge: approximately 30 questions in the IMAT exam',
+      'Question types: argument analysis, deductive reasoning, data interpretation, verbal reasoning',
+      'General Knowledge covers: science and technology, humanities, current affairs, ethical reasoning',
+      'Time strategy: allocate roughly 1.5 minutes per question in this section',
+      'Practice tip: work through past IMAT papers to identify recurring patterns',
+      'Common trap: overthinking — the correct answer is usually the most logically direct one',
+    ],
+  },
+  'tolc-exam-pattern-2027': {
+    title: 'TOLC Exam Pattern 2027 | Format, Sections & Scoring | ItaloStudy',
+    description: 'TOLC 2027 exam pattern: sections, question count, duration, scoring system, and what to expect on test day for all TOLC variants.',
+    canonical: 'https://italostudy.com/tolc-exam-pattern-2027',
+    h1: 'TOLC Exam Pattern 2027 — Format, Sections & Scoring Guide',
+    intro: 'The TOLC (Test OnLine CISIA) is administered by CISIA and comes in several variants depending on your chosen degree program. Understanding the exact format and scoring is essential for effective preparation.',
+    relatedLinks: [
+      { href: '/tolc-exam-ultimate-guide-2027', label: 'TOLC Exam Ultimate Guide 2027' },
+      { href: '/tolc-syllabus-2027', label: 'TOLC Syllabus 2027' },
+      { href: '/tolc-preparation-strategy-2027', label: 'TOLC Preparation Strategy' },
+      { href: '/tolc-mock-test-free-2027', label: 'Free TOLC Mock Test 2027' },
+      { href: '/imat-vs-cents-2027', label: 'TOLC vs IMAT Comparison' },
+    ],
+    keyPoints: [
+      'TOLC-I (Engineering): 50 questions in 110 minutes — Math, Logic, Science, Reading Comprehension',
+      'TOLC-E (Economics): 36 questions in 90 minutes — Logic, Math, Reading Comprehension',
+      'TOLC-MED (Medicine, Italian-taught): 50 questions in 100 minutes — Biology, Chemistry, Math, Physics, Reading',
+      'Scoring: +1 correct, 0 unanswered, -0.25 incorrect across all variants',
+      'Computer-based test: taken at CISIA-authorized test centers or online (TOLC@CASA)',
+      'Multiple sessions available throughout the year — you can retake after a minimum waiting period',
+    ],
+  },
+  'tolc-eligibility-criteria-2027': {
+    title: 'TOLC Eligibility Criteria 2027 | Who Can Apply? | ItaloStudy',
+    description: 'TOLC 2027 eligibility: educational requirements, nationality rules, registration prerequisites, and documentation needed.',
+    canonical: 'https://italostudy.com/tolc-eligibility-criteria-2027',
+    h1: 'TOLC Eligibility Criteria 2027 — Complete Requirements Guide',
+    intro: 'The TOLC exam is open to a wide range of students, including those still completing their final year of secondary school. Here are the eligibility requirements for registering and taking the TOLC in 2027.',
+    relatedLinks: [
+      { href: '/tolc-exam-ultimate-guide-2027', label: 'TOLC Exam Ultimate Guide 2027' },
+      { href: '/tolc-registration-2027', label: 'TOLC Registration Guide' },
+      { href: '/tolc-exam-dates-2027', label: 'TOLC Exam Dates 2027' },
+      { href: '/study-in-italy-guide-2027', label: 'Study in Italy 2027 Guide' },
+      { href: '/study-in-italy/how-to-apply', label: 'How to Apply to Italian Universities' },
+    ],
+    keyPoints: [
+      'Open to current final-year secondary school students and graduates',
+      'No nationality restrictions — both EU and non-EU students can register',
+      'Registration through cisiaonline.it — requires a valid email and identity document',
+      'Fee: approximately €30 per attempt (may vary by test center)',
+      'No age limit — mature students and career changers are welcome',
+      'Non-EU students should also complete Universitaly pre-enrollment for university admission',
     ],
   },
   'til-i-exam-guide-2027': {
@@ -2046,8 +2205,8 @@ const PAGE_SEO = {
       { href: '/study-in-italy/without-ielts', label: 'Study in Italy Without IELTS' },
       { href: '/study-in-italy/tuition-fees-2027', label: 'Tuition Fees & Scholarships in Italy' },
       { href: '/study-in-italy/how-to-apply', label: 'How to Apply to Italian Universities' },
-      { href: '/imat-exam-ultimate-guide-2027', label: 'IMAT Exam Ultimate Guide 2027' },
-      { href: '/cent-s-exam-ultimate-guide', label: 'CEnT-S Exam Ultimate Guide 2027' },
+      { href: '/imat', label: 'IMAT Exam Ultimate Guide 2027' },
+      { href: '/cent-s', label: 'CEnT-S Exam Ultimate Guide 2027' },
     ],
     keyPoints: [
       'Italy has 3 universities in the QS World Top 200 (Bologna, Politecnico Milan, Sapienza)',
@@ -2068,8 +2227,8 @@ const PAGE_SEO = {
       { href: '/study-in-italy-guide-2027', label: 'Study in Italy 2027 Guide' },
       { href: '/study-in-italy/tuition-fees-2027', label: 'Tuition Fees & DSU Scholarships' },
       { href: '/study-in-italy/how-to-apply', label: 'How to Apply to Italian Universities' },
-      { href: '/imat-exam-ultimate-guide-2027', label: 'IMAT — Medicine in Italy' },
-      { href: '/cent-s-exam-ultimate-guide', label: 'CEnT-S — Sciences in Italy' },
+      { href: '/imat', label: 'IMAT — Medicine in Italy' },
+      { href: '/cent-s', label: 'CEnT-S — Sciences in Italy' },
     ],
     keyPoints: [
       'University of Bologna: Italy\'s oldest university, strong in Science and Medicine',
@@ -2089,7 +2248,7 @@ const PAGE_SEO = {
     relatedLinks: [
       { href: '/study-in-italy-guide-2027', label: 'Study in Italy 2027 Guide' },
       { href: '/study-in-italy/how-to-apply', label: 'How to Apply to Italian Universities' },
-      { href: '/imat-exam-ultimate-guide-2027', label: 'IMAT — Medicine in English in Italy' },
+      { href: '/imat', label: 'IMAT — Medicine in English in Italy' },
       { href: '/study-in-italy/universities-2027', label: 'Top Universities in Italy 2027' },
     ],
     keyPoints: [
@@ -2159,8 +2318,8 @@ const PAGE_SEO = {
     relatedLinks: [
       { href: '/study-in-italy/how-to-apply', label: 'Complete University Application & Visa Guide' },
       { href: '/study-in-italy/tuition-fees-2027', label: 'Tuition Fees & DSU Scholarship Guide' },
-      { href: '/imat-exam-ultimate-guide-2027', label: 'IMAT Exam Ultimate Guide' },
-      { href: '/cent-s-exam-ultimate-guide', label: 'CEnT-S Exam Ultimate Guide' },
+      { href: '/imat', label: 'IMAT Exam Ultimate Guide' },
+      { href: '/cent-s', label: 'CEnT-S Exam Ultimate Guide' },
     
       { href: '/universitaly-pre-enrollment-guide', label: 'Official Universitaly Pre-Enrollment Guide' },
       { href: '/study-medicine-italy-from-pakistan', label: 'Study Medicine from Pakistan' },
@@ -2319,8 +2478,8 @@ const PAGE_SEO = {
     intro: 'ItaloStudy, operated by ITALOSTUDY PRIVATE LIMITED, builds focused exam preparation, digital mock testing, and published books via the ItaloStudy Store for IMAT, CEnT-S, TOLC, TIL-I, Bocconi, IELTS, and SAT across 85+ countries.',
     relatedLinks: [
       { href: 'https://store.italostudy.com', label: 'ItaloStudy Store — Books & Mock Packs' },
-      { href: '/imat-exam-ultimate-guide-2027', label: 'IMAT Exam Ultimate Guide 2027' },
-      { href: '/cent-s-exam-ultimate-guide', label: 'CEnT-S Exam Ultimate Guide 2027' },
+      { href: '/imat', label: 'IMAT Exam Ultimate Guide 2027' },
+      { href: '/cent-s', label: 'CEnT-S Exam Ultimate Guide 2027' },
       { href: '/study-in-italy-guide-2027', label: 'Study in Italy & Europe 2027 Guide' },
       { href: '/pricing', label: 'ItaloStudy Pricing Plans' },
       { href: '/contact', label: 'Contact ItaloStudy' },
@@ -2341,8 +2500,8 @@ const PAGE_SEO = {
     relatedLinks: [
       { href: '/courses', label: 'Video Courses & Target Batches' },
       { href: 'https://store.italostudy.com/', label: 'ItaloStudy Store — Books & Mock Packs' },
-      { href: '/imat-mock-test-free-2027', label: 'Free IMAT Mock Test 2027' },
-      { href: '/cent-s-mock-test-free-2027', label: 'Free CEnT-S Mock Test 2027' },
+      { href: '/imat-mock', label: 'Free IMAT Mock Test 2027' },
+      { href: '/cent-s-mock', label: 'Free CEnT-S Mock Test 2027' },
       { href: '/study-in-italy-guide-2027', label: 'Study in Italy 2027 Guide' },
     ],
     keyPoints: [
@@ -2387,8 +2546,8 @@ const PAGE_SEO = {
     intro: 'Have questions about IMAT, CEnT-S, or your Italian university application? Our team is available to help you navigate every step.',
     relatedLinks: [
       { href: '/about', label: 'About ItaloStudy' },
-      { href: '/imat-exam-ultimate-guide-2027', label: 'IMAT Exam Ultimate Guide 2027' },
-      { href: '/cent-s-exam-ultimate-guide', label: 'CEnT-S Exam Ultimate Guide 2027' },
+      { href: '/imat', label: 'IMAT Exam Ultimate Guide 2027' },
+      { href: '/cent-s', label: 'CEnT-S Exam Ultimate Guide 2027' },
       { href: '/study-in-italy-guide-2027', label: 'Study in Italy 2027 Guide' },
     ],
     keyPoints: [
@@ -2430,7 +2589,7 @@ const PAGE_SEO = {
     description: 'ItaloStudy refund policy: eligibility, process, and timeline for refund requests on premium plans.',
     canonical: 'https://italostudy.com/refund',
     h1: 'ItaloStudy Refund Policy',
-    intro: 'We offer a straightforward refund policy. If you are not satisfied within 7 days of purchase, contact us for a full refund.',
+    intro: 'ItaloStudy provides digital educational services. Because these products are delivered instantly upon purchase, refunds are only issued when a verifiable technical or billing failure has occurred. All subscription and digital purchases are final.',
     relatedLinks: [
       { href: '/pricing', label: 'ItaloStudy Pricing Plans' },
       { href: '/privacy', label: 'Privacy Policy' },
@@ -2445,8 +2604,8 @@ const PAGE_SEO = {
     h1: 'ItaloStudy Blog — Expert Resources for International Students',
     intro: 'In-depth articles on IMAT, CEnT-S, studying in Italy, visa processes, university rankings, and student life in Italy.',
     relatedLinks: [
-      { href: '/imat-exam-ultimate-guide-2027', label: 'IMAT Exam Ultimate Guide 2027' },
-      { href: '/cent-s-exam-ultimate-guide', label: 'CEnT-S Exam Ultimate Guide 2027' },
+      { href: '/imat', label: 'IMAT Exam Ultimate Guide 2027' },
+      { href: '/cent-s', label: 'CEnT-S Exam Ultimate Guide 2027' },
       { href: '/study-in-italy-guide-2027', label: 'Study in Italy 2027 Guide' },
       { href: '/resources', label: 'Free Study Resources' },
     ],
@@ -2465,8 +2624,8 @@ const PAGE_SEO = {
     h1: 'Italian University Entrance Exams — Complete Guide',
     intro: 'Italy requires entrance exams for most university programs. This page covers every major exam: IMAT for medicine, CEnT-S for sciences, TOLC for engineering and more.',
     relatedLinks: [
-      { href: '/imat-exam-ultimate-guide-2027', label: 'IMAT — Medicine in Italy' },
-      { href: '/cent-s-exam-ultimate-guide', label: 'CEnT-S — Sciences in Italy' },
+      { href: '/imat', label: 'IMAT — Medicine in Italy' },
+      { href: '/cent-s', label: 'CEnT-S — Sciences in Italy' },
       { href: '/tolc-exam-ultimate-guide-2027', label: 'TOLC Exam Guide 2027' },
       { href: '/til-i-exam-guide-2027', label: 'TIL-I Exam Guide 2027' },
       { href: '/study-in-italy-guide-2027', label: 'Study in Italy 2027 Guide' },
@@ -2487,10 +2646,10 @@ const PAGE_SEO = {
     h1: 'Italian University Entrance Exam Prep Courses',
     intro: 'ItaloStudy offers structured, expert-led online courses for every major Italian university entrance exam. Each course includes comprehensive video lessons, topic-by-topic breakdowns, and practice resources to help you score higher.',
     relatedLinks: [
-      { href: '/imat-exam-ultimate-guide-2027', label: 'IMAT Exam Guide 2027' },
-      { href: '/cent-s-exam-ultimate-guide', label: 'CEnT-S Exam Guide 2027' },
+      { href: '/imat', label: 'IMAT Exam Guide 2027' },
+      { href: '/cent-s', label: 'CEnT-S Exam Guide 2027' },
       { href: '/pricing', label: 'ItaloStudy Pricing Plans' },
-      { href: '/imat-mock-test-free-2027', label: 'Free IMAT Mock Test' },
+      { href: '/imat-mock', label: 'Free IMAT Mock Test' },
       { href: '/study-in-italy-guide-2027', label: 'Study in Italy 2027 Guide' },
     ],
     keyPoints: [
@@ -2508,8 +2667,8 @@ const PAGE_SEO = {
     h1: 'The ItaloStudy Method — How We Help You Score Higher',
     intro: 'Our preparation method is built on three pillars: structured content, realistic practice, and data-driven improvement.',
     relatedLinks: [
-      { href: '/imat-mock-test-free-2027', label: 'Free IMAT Mock Test 2027' },
-      { href: '/cent-s-mock-test-free-2027', label: 'Free CEnT-S Mock Test 2027' },
+      { href: '/imat-mock', label: 'Free IMAT Mock Test 2027' },
+      { href: '/cent-s-mock', label: 'Free CEnT-S Mock Test 2027' },
       { href: '/about', label: 'About ItaloStudy' },
       { href: '/pricing', label: 'Pricing Plans' },
       { href: '/resources', label: 'Free Study Resources' },
@@ -2694,9 +2853,12 @@ export default async function handler(req, res) {
 
       html = html.replace('<div id="root"></div>', ssrContent);
     } else {
-      // Unknown page — replace og:image only (original behaviour) + use default canonical
-      const cleanUrl = `https://italostudy.com${reqUrl.pathname}`;
-      html = html.replace(/<link rel="canonical" href=".*?"\s*\/>/, `<link rel="canonical" href="${escapeHtml(cleanUrl)}" />`);
+      // Unknown page — return 404 so search engines don't index thin/empty content
+      html = html.replace(/<title>.*?<\/title>/, `<title>Page Not Found | ItaloStudy</title>`);
+      html = html.replace(/<meta name="robots" content=".*?"\s*\/>/, `<meta name="robots" content="noindex, nofollow" />`);
+      res.setHeader('Content-Type', 'text/html; charset=utf-8');
+      res.setHeader('Cache-Control', 'no-store, no-cache, must-revalidate, max-age=0');
+      return res.status(404).send(html);
     }
 
     const isRoot = reqUrl.pathname === '/' || reqUrl.pathname === '';

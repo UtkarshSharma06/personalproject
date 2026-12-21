@@ -50,7 +50,7 @@ const sections = [
 const faqs = [
     {
         question: "What exactly is the CENT-S Exam?",
-        answer: "The CENT-S (CISIA English Test – Science) is the standardized entrance exam for English-taught Bachelor's degrees in scientific, technological, and economic fields in Italy. It has replaced the English TOLC-I, TOLC-E, and TOLC-F for many universities."
+        answer: "The CENT-S (CISIA English Test – Science) is the standardized entrance exam for English-taught Bachelor's degrees in scientific, technological, and economic fields in Italy. It is administered by CISIA and is used by many universities for admission to English-taught STEM and Science programs."
     },
     {
         question: "Is CENT-S mandatory for international students?",
