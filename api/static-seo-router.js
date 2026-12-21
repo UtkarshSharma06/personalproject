@@ -441,12 +441,49 @@ const PAGE_SEO = {
       { href: '/cent-s-passing-score-explained', label: 'CEnT-S Passing Score Explained' },
     ],
     keyPoints: [
-      'Total Questions: 50 multiple choice questions (5 options each)',
-      'Duration: 100 minutes (2 minutes per question average)',
-      'Scoring: +1 correct, -0.25 wrong, 0 unanswered',
-      'Subject split: Biology 18, Chemistry 12, Mathematics 10, Physics 8, GK 2 (approximate)',
-      'Computer-based test (CBT) at designated CISIA centers in Italy',
-      'Score range: typically 0 to 50; competitive scores start at 32+',
+      'Total Questions: 65 multiple-choice questions across 6 sections (Nov 2026+ format)',
+      'Duration: 140 minutes (approximately 2.15 minutes per question)',
+      'Scoring: +1 correct, -0.25 wrong, 0 unanswered — max 65 points',
+      'Six sections: Reading Comprehension, Mathematics, Reasoning on Texts & Data, Biology, Chemistry, Physics',
+      'Computer-based test (CBT) via CISIA — available @UNI and @HOME (remote proctored)',
+      'Score range: 0 to 65; competitive scores for top universities start at 42+',
+    ],
+    sections: [
+      {
+        heading: 'CEnT-S 2027 Exam Structure (Updated Nov 2026 Format)',
+        paragraphs: [
+          'From November 2026, the CEnT-S uses a 65-question format completed in 140 minutes. The exam is divided into six sections: Reading Comprehension, Mathematics, Reasoning on Texts and Data, Biology, Chemistry, and Physics. Each question offers multiple choices with one correct answer. The exam is entirely in English and delivered on computer via the CISIA platform.',
+          'The scoring formula awards +1 point for each correct answer, deducts -0.25 points for each incorrect answer, and gives 0 points for unanswered questions. This means the theoretical maximum score is 65 and the minimum is -16.25. Blank answers carry no penalty, so leaving a question unanswered is safer than a blind guess unless you can eliminate at least one option.',
+        ],
+      },
+      {
+        heading: 'Section-by-Section Breakdown',
+        paragraphs: [
+          'Reading Comprehension tests your ability to extract information and draw conclusions from English-language academic passages. Mathematics covers algebra, geometry, trigonometry, functions, and basic statistics without a calculator. Reasoning on Texts and Data evaluates logical analysis, interpretation of charts and tables, and argument evaluation.',
+          'Biology covers cell biology, genetics, human anatomy and physiology, ecology, and molecular biology. Chemistry tests general and organic chemistry including stoichiometry, chemical bonding, and reactions. Physics covers mechanics, thermodynamics, electromagnetism, and optics. The science sections require solid conceptual understanding plus the ability to solve numerical problems under time pressure.',
+        ],
+      },
+      {
+        heading: 'Time Management Strategy',
+        paragraphs: [
+          'With 140 minutes for 65 questions, you have approximately 2 minutes and 9 seconds per question. However, Reading Comprehension and Reasoning questions often take longer due to passage analysis, while straightforward Biology recall questions can be answered in under a minute. Allocate your time based on section difficulty rather than spreading it evenly.',
+          'During the exam, you can navigate freely within the test. Mark uncertain questions and return to them after completing the sections you are confident in. This ensures you collect all the "easy points" first and spend remaining time on challenging questions where elimination strategies can improve your expected score.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Has the CEnT-S exam pattern changed recently?',
+        answer: 'Yes. From November 2026, the CEnT-S moved to a 65-question, 140-minute format with six sections. Earlier versions had fewer questions and shorter time limits. Always check the CISIA website for the latest format before your exam date.',
+      },
+      {
+        question: 'Are calculators allowed in the CEnT-S?',
+        answer: 'No. Calculators, phones, and any electronic devices are prohibited during the CEnT-S exam. All Mathematics and Physics questions are designed to be solvable with mental arithmetic, estimation, and pen-and-paper methods.',
+      },
+      {
+        question: 'Is the CEnT-S exam only available in English?',
+        answer: 'Yes. The CEnT-S (CISIA English Test for Sciences) is conducted entirely in English. All questions, instructions, and answer options are in English. This is different from the standard TOLC-I, which is in Italian.',
+      },
     ],
   },
   'cent-s-cutoff-2027': {
@@ -464,12 +501,42 @@ const PAGE_SEO = {
       { href: '/study-in-italy/universities-2027', label: 'Top Universities in Italy 2027' },
     ],
     keyPoints: [
-      'Top universities like Bologna and Pavia typically require 38–45+ out of 50',
-      'Less competitive programs may accept scores from 28–32',
+      'Top universities like Bologna and Pavia typically require 45–55+ out of 65',
+      'Less competitive programs may accept scores from 35–42',
       'Cutoffs are affected by the total number of applicants each year',
       'Non-EU applicants may have separate quotas and different cutoff levels',
       'ItaloStudy tracks historical cutoff data and updates predictions annually',
       'Practice 5+ full mocks on ItaloStudy to benchmark your current score',
+    ],
+    sections: [
+      {
+        heading: 'How CEnT-S Cutoff Scores Work',
+        paragraphs: [
+          'There is no universal pass/fail mark for the CEnT-S. Each Italian university sets its own admission criteria based on available seats and applicant demand. Universities rank all CEnT-S applicants by score and admit from the top of the ranking until all places are filled. The last admitted student\'s score becomes that year\'s effective cutoff.',
+          'Most universities publish their admission rules in an annual "bando" (call for applications). Some set a minimum qualifying score below which applications are not considered. Others use pure ranking with no minimum. EU and non-EU students are often ranked in separate quota pools, meaning the effective cutoff can differ by nationality.',
+        ],
+      },
+      {
+        heading: 'Indicative Cutoff Ranges by University',
+        paragraphs: [
+          'Politecnico di Milano and University of Bologna are among the most competitive, with effective cutoffs in the range of 45–55 out of 65 for popular English-taught STEM programs. Sapienza University of Rome and University of Padua have moderate cutoffs, typically 38–48 depending on the program and year.',
+          'Smaller or less oversubscribed universities may admit students with scores in the mid-30s. However, aiming for 45+ gives you a comfortable margin at most institutions. Remember that cutoffs fluctuate annually — a score that was sufficient last year may not be enough this year if more students apply or overall performance improves.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do CEnT-S cutoff scores change every year?',
+        answer: 'Yes. Cutoffs depend on the number of applicants, available seats, and the overall score distribution for that session. Historical data provides a useful benchmark, but the actual cutoff is only known after admissions close.',
+      },
+      {
+        question: 'Can I apply to multiple universities with one CEnT-S score?',
+        answer: 'Yes. Your CEnT-S score is accepted by all universities that use it for admission. You can apply to as many programs as you want using the same score, as long as it falls within the score\'s validity period (typically 18 months).',
+      },
+      {
+        question: 'Are cutoffs different for non-EU students?',
+        answer: 'Often yes. Many Italian universities allocate separate seat quotas for EU and non-EU applicants. Non-EU cutoffs may be lower (fewer applicants per seat) or higher (smaller quota) depending on the specific university and program.',
+      },
     ],
   },
   'cent-s-mock': {
@@ -493,6 +560,36 @@ const PAGE_SEO = {
       'Compare your score against other ItaloStudy test-takers nationally',
       'Detailed answer explanations for every question',
       'Available in both English and Italian',
+    ],
+    sections: [
+      {
+        heading: 'How the CEnT-S Mock Test Works',
+        paragraphs: [
+          'ItaloStudy\'s CEnT-S mock test replicates the official CISIA computer-based testing environment. Each mock features 65 questions across the six exam sections — Reading Comprehension, Mathematics, Reasoning on Texts and Data, Biology, Chemistry, and Physics — with a 140-minute countdown timer. The scoring follows the official formula: +1 correct, -0.25 incorrect, 0 unanswered.',
+          'After completing the mock, you receive an instant score report showing your total raw score, section-wise breakdown, time spent per question, and accuracy percentage. This diagnostic data helps you identify which sections need the most revision and whether time management is costing you points.',
+        ],
+      },
+      {
+        heading: 'Why Mock Tests Are Essential for CEnT-S Success',
+        paragraphs: [
+          'The CEnT-S rewards both knowledge and exam technique. Mock tests build the pacing instincts you need to manage 65 questions in 140 minutes. Students who take 5 or more full-length mocks before their real exam consistently outperform those who only study theory — because they learn when to skip, when to guess, and how to allocate time across sections.',
+          'Mock tests also help you develop a negative-marking strategy. Since incorrect answers cost 0.25 points, you need to learn the difference between an educated guess (eliminate 1+ options — positive expected value) and a blind guess (all options equally likely — zero expected value). ItaloStudy tracks your guessing accuracy so you can refine your approach over time.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Are the CEnT-S mock test questions the same as the real exam?',
+        answer: 'The questions are original but designed to match the difficulty, topic distribution, and format of real CISIA CEnT-S exams. CISIA does not publicly release past papers, so our questions are based on the official syllabus and question style guidelines.',
+      },
+      {
+        question: 'How many times can I take the free mock test?',
+        answer: 'Unlimited. You can retake the mock as many times as you want. Each attempt uses questions from a large bank, so you get varied practice every time.',
+      },
+      {
+        question: 'Do I need an account to take the CEnT-S mock test?',
+        answer: 'Basic access is free without any account. Creating a free ItaloStudy account lets you save your score history, track improvement over time, and compare your performance against other test-takers.',
+      },
     ],
   },
   'cent-s-mock-test-free-2027': {
@@ -540,6 +637,32 @@ const PAGE_SEO = {
       'Follows official +1 / -0.25 negative marking and timed section rules',
       'All CEnT-S books and mock packs are unlocked in the 1-Year Global Plus Pass',
     ],
+    sections: [
+      {
+        heading: 'Why CISIA Does Not Release CEnT-S Past Papers',
+        paragraphs: [
+          'Unlike exams such as the IMAT (which publishes official past papers through the Ministry of University), CISIA draws CEnT-S questions from a secure, rotating question bank. Every test session uses a different selection of questions, so no official "past papers" exist in the traditional sense. This design ensures fairness across multiple test sessions held throughout the year.',
+          'CISIA does provide free official practice tests on their platform after account creation. These follow the same format and difficulty level as the real exam and are the closest resource to official past papers. However, they are limited in number and cannot replace extensive mock practice.',
+        ],
+      },
+      {
+        heading: 'How to Prepare Without Past Papers',
+        paragraphs: [
+          'The most effective preparation combines CISIA\'s official practice tests with ItaloStudy\'s mock exam series. The ItaloStudy CEnT-S mocks use the updated 65-question, 140-minute format with authentic negative marking (+1/-0.25/0). The 20-Mock Test Bundle provides 15 Pulse mocks and 5 International mocks, each with QR-linked step-by-step video solutions.',
+          'Supplement mock practice with ItaloStudy\'s 6 subject textbooks covering all exam sections. The books contain 465+ solved practice questions mapped directly to the CISIA syllabus. Focus your practice on timed conditions — the CEnT-S is a speed test as much as a knowledge test, and regular timed practice builds the pacing skills that separate competitive scores from average ones.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Are there any official CEnT-S past papers available for download?',
+        answer: 'No. CISIA does not release previous CEnT-S exam papers because questions are drawn from a rotating bank used across multiple sessions. Official practice tests are available on cisiaonline.it after creating a free account, but these are sample sets, not actual administered exams.',
+      },
+      {
+        question: 'How are ItaloStudy mock tests different from official CISIA practice tests?',
+        answer: 'ItaloStudy mocks offer more variety (20 full-length tests vs a limited number of CISIA samples), detailed analytics with section-wise performance tracking, and step-by-step video solutions for every question. The format, timing, and scoring mirror the real exam exactly.',
+      },
+    ],
   },
   'cent-s-preparation-strategy-2027': {
     title: 'CEnT-S Preparation Strategy 2027 | Study Plan & Tips | ItaloStudy',
@@ -562,6 +685,43 @@ const PAGE_SEO = {
       'Month 4+: Full mock tests every week + weak area revision',
       'Use ItaloStudy\'s adaptive question bank to target weak topics',
       'Aim for at least 10 full mock tests before your exam date',
+    ],
+    sections: [
+      {
+        heading: '8-Week CEnT-S Study Plan',
+        paragraphs: [
+          'Weeks 1–2: Diagnostic and Foundation. Take a free mock test on ItaloStudy to identify your weakest sections across all six areas. Spend these two weeks reviewing Biology and Chemistry fundamentals — these sections carry significant weight and reward consistent study. Use ItaloStudy\'s subject textbooks for structured chapter-by-chapter revision.',
+          'Weeks 3–4: Mathematics, Physics, and Reasoning. Focus on building confidence in Mathematics (no calculator — practice mental arithmetic daily) and Physics problem-solving. For Reasoning on Texts and Data, practice interpreting charts, tables, and statistical passages. For Reading Comprehension, read English-language science articles and practice extracting key arguments under time pressure.',
+        ],
+      },
+      {
+        heading: 'Weeks 5–8: Mock Tests and Final Refinement',
+        paragraphs: [
+          'Weeks 5–6: Begin taking full-length timed mock tests (65 questions, 140 minutes) twice per week. After each mock, spend equal time reviewing every incorrect answer — understanding why you got it wrong is more valuable than answering more new questions. Track your time per section to identify where you are losing minutes.',
+          'Weeks 7–8: Final preparation sprint. Take 3–4 full mocks under strict exam conditions with no breaks. Focus on perfecting your negative-marking strategy: skip questions where you cannot eliminate any option, guess when you can eliminate at least one. Review your personal error log and do targeted revision on your top 5 weakest topics.',
+        ],
+      },
+      {
+        heading: 'Key Techniques for Scoring 45+ on CEnT-S',
+        paragraphs: [
+          'Prioritize accuracy over speed. It is better to answer 50 questions correctly and skip 15 than to rush through all 65 and make careless errors. Each incorrect answer costs 0.25 points, so five wrong guesses wipe out the value of one correct answer.',
+          'Build a question-type strategy. Reading Comprehension and Reasoning questions take longer but are very scoreable with practice. Biology questions tend to be recall-based and quick. Chemistry and Physics questions require calculation — budget extra time for these. Knowing your personal speed per section lets you allocate the 140 minutes optimally.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'How many months should I prepare for the CEnT-S?',
+        answer: 'For most students, 3–4 months of focused preparation is sufficient. Students with a strong science background from high school can prepare in 6–8 weeks. The key factor is consistent daily study (2–3 hours) rather than total months.',
+      },
+      {
+        question: 'Should I study all six sections equally?',
+        answer: 'No. After your diagnostic mock test, allocate more time to your weakest sections. However, do not neglect any section entirely — even Reading Comprehension and Reasoning contribute meaningfully to your total score and are highly improvable with practice.',
+      },
+      {
+        question: 'How many mock tests should I take before the real exam?',
+        answer: 'Aim for at least 8–10 full-length timed mocks. The first 3–4 build familiarity with the format and pacing. The last 4–6 refine your strategy and build confidence under exam conditions.',
+      },
     ],
   },
   'best-books-for-cent-s-2026': {
@@ -605,6 +765,32 @@ const PAGE_SEO = {
       'Standalone Mock Series: International 5-Mock Series, Pulse Complete (15 mocks), Pulse Practice (10 mocks), Pulse Mini (5 mocks)',
       '100% English-language syllabus alignment with no-calculator worked examples for Politecnico di Milano, Sapienza, Padova & Bologna',
     ],
+    sections: [
+      {
+        heading: 'Subject Theory Books: Section-by-Section Coverage',
+        paragraphs: [
+          'The ItaloStudy CEnT-S Theory Book Bundle includes six dedicated subject books covering every topic on the official CISIA syllabus. The Biology book (169 pages) is the most comprehensive, covering cell biology, genetics, anatomy, physiology, ecology, and molecular biology with worked examples. The Chemistry book (137 pages) covers general chemistry, organic chemistry, stoichiometry, and chemical reactions.',
+          'The Mathematics book (115 pages) focuses on algebra, geometry, trigonometry, functions, and statistics — all without calculator. The Physics book (114 pages) covers mechanics, thermodynamics, electromagnetism, and optics. The Reading & Comprehension book (96 pages) and Reasoning on Texts & Data book (76 pages) provide strategies and practice passages for the analytical sections of the exam.',
+        ],
+      },
+      {
+        heading: 'Mock Test Series: Pulse and International',
+        paragraphs: [
+          'The CEnT-S Ultimate Bundle contains 20 full-length mock tests split into two series. The Pulse Series (15 mocks) focuses on building speed and accuracy with progressively challenging question sets. The International Series (5 mocks) is designed specifically for non-EU applicants, emphasizing question types that international students typically find more difficult.',
+          'Every question in both series includes a QR code linking to a step-by-step video solution. This allows you to understand not just the correct answer but the optimal solving method — critical for improving your speed on similar questions. The mocks follow the official 65-question, 140-minute format with authentic negative marking.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Are ItaloStudy CEnT-S books available in English?',
+        answer: 'Yes. All six ItaloStudy CEnT-S textbooks and mock test series are written entirely in English, specifically for the English-language CEnT-S exam. This is one of the few comprehensive CEnT-S preparation resources available in English rather than Italian.',
+      },
+      {
+        question: 'Can I buy individual subject books or only the full bundle?',
+        answer: 'Both options are available. You can purchase individual subject books if you only need to strengthen specific areas, or the complete 6-book Theory Bundle for full coverage. The 1-Year Global Plus Pass unlocks all books and mock packs together.',
+      },
+    ],
   },
   'cent-s-eligibility-criteria': {
     title: 'CEnT-S Eligibility Criteria 2027 | Who Can Apply? | ItaloStudy',
@@ -626,6 +812,36 @@ const PAGE_SEO = {
       'Non-EU students must also complete pre-enrollment on Universitaly',
       'Valid passport or national ID required for exam day',
       'Academic transcripts and diploma must be submitted for university admission',
+    ],
+    sections: [
+      {
+        heading: 'Who Can Register for the CEnT-S',
+        paragraphs: [
+          'The CEnT-S is open to anyone who has completed secondary education (high school diploma or equivalent) or is currently in their final year of secondary school. There is no age limit and no nationality restriction. Both EU citizens and non-EU international students can register and take the exam.',
+          'Final-year students can take the CEnT-S before graduating. Their scores remain valid and can be used for university applications once they provide proof of their completed diploma. This allows students to secure their admission ranking early while still finishing their secondary education.',
+        ],
+      },
+      {
+        heading: 'Documentation and Registration Requirements',
+        paragraphs: [
+          'To register, you need a valid email address and a government-issued identity document (passport or national ID card). Create an account on the CISIA portal (cisiaonline.it), upload your identity document, select the CEnT-S exam, choose a test date and format (@UNI or @HOME), and pay the €55 registration fee online.',
+          'Non-EU students have an additional requirement: they must complete pre-enrollment through the Universitaly portal (universitaly.it) alongside their CISIA registration. This is a separate government process required for all non-EU nationals applying to Italian universities. Start the Universitaly process early as it involves document verification that can take several weeks.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can I take the CEnT-S if I am still in high school?',
+        answer: 'Yes. Students in their final year of secondary education can register for and take the CEnT-S. The score is valid for university applications once you provide your diploma upon graduation.',
+      },
+      {
+        question: 'Do I need an English language certificate (IELTS/TOEFL) to take the CEnT-S?',
+        answer: 'No. The CEnT-S is conducted in English and your performance on it demonstrates English proficiency for university admission. A separate IELTS or TOEFL score is not required by most universities that accept the CEnT-S.',
+      },
+      {
+        question: 'Is the CEnT-S available outside Italy?',
+        answer: 'Yes. The CEnT-S can be taken remotely via the @HOME (TOLC@CASA) format with webcam proctoring. This allows international students to take the exam from their home country without traveling to Italy.',
+      },
     ],
   },
   'cent-s-registration-process-2027': {
@@ -822,6 +1038,36 @@ const PAGE_SEO = {
       'University application deadlines vary: typically July–September for Italian institutions',
       'Visa application deadline for non-EU students: at least 3 months before course start',
     ],
+    sections: [
+      {
+        heading: 'CEnT-S Exam Session Schedule',
+        paragraphs: [
+          'Unlike the IMAT (which is held once per year), the CEnT-S offers multiple test sessions throughout the academic year. CISIA typically schedules sessions from April through November, with the highest concentration in September and October to align with the main Italian university admission cycle.',
+          'Each session is offered in two formats: @UNI (at a university computer lab under supervision) and @HOME (remote proctored from your own computer via CISIA\'s secure browser). Both formats use the same questions, scoring, and time limits. International students outside Italy typically use the @HOME option.',
+        ],
+      },
+      {
+        heading: 'Key Deadlines and Planning Timeline',
+        paragraphs: [
+          'Registration for each CEnT-S session typically opens 6–8 weeks before the exam date and closes approximately 7–10 days before. Booking closes earlier for popular sessions, so register as soon as dates are announced. Check the CISIA website (cisiaonline.it) regularly for the latest schedule.',
+          'Non-EU students should start the Universitaly pre-enrollment process in February–March, well before their planned exam date. The Italian visa application process takes a minimum of 3 months, so plan your timeline backward from the university\'s enrollment start date. If you are unsatisfied with your score, you can retake the CEnT-S in a later session — scores from different sessions are all equally valid.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'How many times per year can I take the CEnT-S?',
+        answer: 'CISIA offers multiple CEnT-S sessions throughout the year (typically April through November). You can take the exam once per macro-period (CISIA divides the year into several macro-periods). There is no limit on total attempts across different macro-periods.',
+      },
+      {
+        question: 'How long is a CEnT-S score valid?',
+        answer: 'CEnT-S scores are typically valid for 18 months from the test date. However, individual universities may have their own validity windows specified in their annual bando. Always check the specific requirements of each university you are applying to.',
+      },
+      {
+        question: 'When should I take the CEnT-S for September 2027 enrollment?',
+        answer: 'Aim to take the CEnT-S by July or August 2027 at the latest, to allow time for score release (typically 48 hours) and university application submission before September deadlines. Taking it earlier (April–June) gives you the option to retake if your score is not competitive enough.',
+      },
+    ],
   },
   'cent-s-difficulty-level-analysis': {
     title: 'CEnT-S Difficulty Level Analysis 2027 | Subject-Wise Breakdown | ItaloStudy',
@@ -844,6 +1090,36 @@ const PAGE_SEO = {
       'Physics: 6/10 — conceptual understanding plus equation-based problems',
       'Compared to IMAT: CEnT-S is broader but less deeply analytical',
     ],
+    sections: [
+      {
+        heading: 'Difficulty by Section',
+        paragraphs: [
+          'Reading Comprehension is generally the most accessible section — it tests your ability to extract information from English-language passages, which benefits students who regularly read in English. Reasoning on Texts and Data requires analytical thinking and chart/table interpretation, which many students initially find challenging but can improve quickly with practice.',
+          'Mathematics is the section students struggle with most, primarily because calculators are not allowed. You must be comfortable with mental arithmetic, algebraic manipulation, and geometric reasoning using pen and paper only. Biology and Chemistry test knowledge at a solid secondary school level — deeper than basic courses but not at university level. Physics questions combine conceptual understanding with quantitative problem-solving.',
+        ],
+      },
+      {
+        heading: 'CEnT-S vs IMAT vs TOLC: Difficulty Comparison',
+        paragraphs: [
+          'The CEnT-S is generally considered easier than the IMAT but harder than the standard TOLC-I. The IMAT tests Biology and Chemistry at near first-year university level, with complex questions on molecular biology and organic chemistry mechanisms. The CEnT-S stays closer to the secondary school curriculum but covers a broader range of subjects across six sections.',
+          'Compared to the TOLC-I, the CEnT-S has more questions (65 vs 50) and more time (140 vs 110 minutes), resulting in similar time pressure per question. The key difference is that the CEnT-S includes Biology and Chemistry sections that the TOLC-I does not, making the total content scope wider. Students who have taken both exams report that targeted preparation is the main factor — difficulty is manageable for anyone who studies consistently for 3–4 months.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'What is the hardest section of the CEnT-S?',
+        answer: 'Most students report Mathematics as the hardest section due to the no-calculator rule. Chemistry is a close second because it requires both memorization and numerical problem-solving. However, difficulty is subjective — students with strong science backgrounds may find Reading Comprehension harder than Biology.',
+      },
+      {
+        question: 'Is the CEnT-S harder than the SAT?',
+        answer: 'The CEnT-S is different rather than harder. It tests specific science subjects (Biology, Chemistry, Physics) that the SAT does not, while the SAT emphasizes reading comprehension and essay writing more heavily. Students preparing for both should allocate separate study time for the science components.',
+      },
+      {
+        question: 'How much preparation time is needed for someone with a weak science background?',
+        answer: 'Students with limited science coursework should allow 4–6 months of preparation, focusing on building Biology and Chemistry knowledge from scratch. Students with a strong science curriculum behind them can typically prepare in 2–3 months.',
+      },
+    ],
   },
   'cent-s-passing-score-explained': {
     title: 'CEnT-S Passing Score Explained 2027 | What Score Do You Need? | ItaloStudy',
@@ -861,10 +1137,47 @@ const PAGE_SEO = {
     keyPoints: [
       'No fixed passing threshold — it\'s a merit-based ranking system',
       'Your score is compared against other applicants for the same course',
-      'Competitive score for top universities (Bologna, Pavia): 38–45+ out of 50',
-      'Minimum practical score to get any admission: 28+ in most years',
+      'Competitive score for top universities (Bologna, Pavia): 45–55+ out of 65',
+      'Minimum practical score to get any admission: 35+ in most years',
       'EU and non-EU students are ranked separately for quota seats',
-      'Score of 35+ places you in the top 25% of test-takers historically',
+      'Score of 45+ places you in the top 25% of test-takers historically',
+    ],
+    sections: [
+      {
+        heading: 'How CEnT-S Scoring Works',
+        paragraphs: [
+          'The CEnT-S uses a straightforward scoring formula: +1 point for each correct answer, -0.25 points for each incorrect answer, and 0 points for unanswered questions. With 65 questions, the theoretical maximum score is 65 and the minimum is -16.25. In practice, most candidates score between 20 and 55.',
+          'Universities use your raw score to rank applicants for admission. Some universities may also apply normalization or equalization formulas to ensure scores from different test sessions are comparable. The specifics of any normalization are detailed in each university\'s annual bando.',
+        ],
+      },
+      {
+        heading: 'What Score Should You Aim For?',
+        paragraphs: [
+          'For the most competitive programs at top universities like Politecnico di Milano or University of Bologna, aim for 50+ out of 65 (approximately 77% or higher). This typically places you in the top tier of applicants. Mid-range universities generally have effective cutoffs in the 40–48 range.',
+          'If you are scoring below 40 on mock tests, you need more preparation time. Focus on eliminating errors in your strongest sections first (this yields the quickest score improvement), then build competence in weaker areas. Remember that the negative marking means five wrong answers cost you more than leaving five questions blank.',
+        ],
+      },
+      {
+        heading: 'OFA (Obblighi Formativi Aggiuntivi) Thresholds',
+        paragraphs: [
+          'Some universities set minimum section-level scores to avoid OFA — mandatory remedial courses during your first year. For example, a university might require a minimum of 5 out of the available Mathematics points to avoid a Mathematics OFA. If you score below this threshold, you are still admitted but must pass a remedial exam during your first year.',
+          'OFA thresholds are typically low and are designed to identify students who need additional support, not to prevent admission. However, failing to clear an OFA by the deadline (usually end of first year) can prevent you from registering for second-year courses. Check your target university\'s bando for specific OFA requirements.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Is there a minimum score needed to pass the CEnT-S?',
+        answer: 'There is no universal pass/fail score. Each university sets its own criteria. Some require a minimum score for consideration, while others rank all applicants purely by score. The effective "passing score" is whatever the last admitted student scored at your target university.',
+      },
+      {
+        question: 'What happens if I score lower than expected?',
+        answer: 'You can retake the CEnT-S in a later session (after the minimum waiting period between macro-periods). Universities generally consider your best score, so a retake cannot hurt your application. Use the time between attempts to focus on your weakest sections.',
+      },
+      {
+        question: 'Do universities see all my CEnT-S attempts or just the best score?',
+        answer: 'Most universities accept your best CEnT-S score from any valid session. Some may specify in their bando which sessions they accept. Always check the specific requirements of each university you are applying to.',
+      },
     ],
   },
 
@@ -1162,6 +1475,36 @@ const PAGE_SEO = {
       'Global Test Centers: Held in Italy, UK, USA, Canada, India, UAE, Saudi Arabia, Turkey, Germany, and more',
       'Results Timeline: Anonymized scores published within 14 days; final national ranking published in October',
     ],
+    sections: [
+      {
+        heading: 'IMAT 2027 Timeline: Month-by-Month Calendar',
+        paragraphs: [
+          'The IMAT follows the same annual cycle each year. In February–April, non-EU students begin the Universitaly pre-enrollment process, which is required for visa applications. The official MUR decree announcing the exam date, seat allocations, and registration procedure is typically published in June or early July.',
+          'Registration opens on the Universitaly portal in July for a 2–3 week window. The exam itself takes place in mid-September, held simultaneously at authorized test centers worldwide. Anonymized results are published on the Universitaly portal approximately two weeks after the exam, and the final national ranking list follows in October, triggering the enrollment period that runs through November.',
+        ],
+      },
+      {
+        heading: 'Test Centers and Global Availability',
+        paragraphs: [
+          'The IMAT is administered at test centers in over 20 countries, making it accessible to international students without needing to travel to Italy for the exam. Major test center locations include the UK (London, Manchester), USA (New York, Los Angeles), Canada (Toronto), India (New Delhi, Mumbai), UAE (Dubai), Saudi Arabia (Riyadh, Jeddah), Turkey (Istanbul, Ankara), and Germany (Berlin).',
+          'Within Italy, the exam is held at participating universities. Each university offers a set number of seats for EU and non-EU applicants. During registration, you select your preferred universities and test center. Your test center choice does not affect which universities you can apply to — scores are pooled nationally.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'When is the IMAT 2027 exam date?',
+        answer: 'The exact date has not been announced yet. Based on historical patterns, the IMAT 2027 is expected in mid-September 2027. The official MUR decree confirming the date is usually published in June or July. Check the Universitaly portal for the official announcement.',
+      },
+      {
+        question: 'Can I retake the IMAT if I fail?',
+        answer: 'Yes, but only the following year. The IMAT is administered once per year in September. There is no second session or retake within the same year. If you are unsatisfied with your score, you must wait until the next annual exam.',
+      },
+      {
+        question: 'Do I have to be in Italy to take the IMAT?',
+        answer: 'No. The IMAT is offered at authorized test centers in 20+ countries worldwide. You can take the exam in your home country and still apply to any Italian university that participates in the IMAT program.',
+      },
+    ],
   },
   'imat-dates': {
     title: 'IMAT Exam Dates 2027: Official Schedule, Deadlines & Test Centres | ItaloStudy',
@@ -1177,6 +1520,25 @@ const PAGE_SEO = {
       'Exam held mid-September annually',
       'July Universitaly registration window',
       'Global testing centers across 20+ countries',
+    ],
+    sections: [
+      {
+        heading: 'Key IMAT 2027 Dates',
+        paragraphs: [
+          'The IMAT follows a fixed annual schedule: MUR decree in June/July, registration on Universitaly in July (2–3 week window), the exam in mid-September, anonymized results within two weeks, and the national ranking list in October. Enrollment at universities runs through November.',
+          'Non-EU students must start the Universitaly pre-enrollment process months earlier (February–April) to allow time for visa processing. Missing the pre-enrollment window means you cannot take the IMAT that year, even if you meet all other eligibility requirements.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'When will the official IMAT 2027 date be announced?',
+        answer: 'The official MUR decree is expected in June or July 2027. It will confirm the exact exam date, registration window, and seat allocations. Monitor the Universitaly portal for the official announcement.',
+      },
+      {
+        question: 'How many times per year is the IMAT held?',
+        answer: 'Once. The IMAT is a single annual exam held in mid-September. There is no second session or retake opportunity within the same academic year.',
+      },
     ],
   },
   'imat-dates-2027': {
@@ -1344,6 +1706,36 @@ const PAGE_SEO = {
       'EU and non-EU applicants are ranked separately with different seat quotas',
       'Target score for safe admission: 40+ out of 90 for top universities',
     ],
+    sections: [
+      {
+        heading: 'Historical IMAT Cutoffs by University',
+        paragraphs: [
+          'The University of Milan (Statale) consistently has the highest IMAT cutoff in Italy, with effective admission scores typically ranging from 38 to 45+ out of 90 for EU applicants. The University of Bologna follows closely with cutoffs of 35–42. These two universities attract the most applicants due to city desirability and program reputation.',
+          'Mid-range universities like Sapienza (Rome), University of Pavia, and University of Padua see cutoffs in the 30–38 range. Universities in southern Italy — such as Naples Federico II, Bari, and Messina — generally have lower cutoffs, sometimes admitting with scores in the mid-20s to low 30s. However, cutoffs fluctuate yearly based on applicant numbers and exam difficulty.',
+        ],
+      },
+      {
+        heading: 'Factors That Influence IMAT Cutoff Scores',
+        paragraphs: [
+          'Three main factors drive cutoff variation each year. First, exam difficulty: a harder exam lowers average scores across the board, pushing cutoffs down. Second, the total number of applicants: more competition means higher cutoffs. Third, seat allocations: when MUR adjusts the number of English-taught Medicine seats at each university, cutoffs shift accordingly.',
+          'EU and non-EU applicants are ranked separately with different seat quotas. Non-EU cutoffs are typically lower because there are fewer non-EU applicants per seat. However, the non-EU application process (Universitaly pre-enrollment, visa, document legalization) adds significant administrative overhead.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'What IMAT score guarantees admission to any university?',
+        answer: 'No score guarantees admission because cutoffs change yearly. However, historically, a score of 45+ out of 90 has been sufficient for admission to virtually any university. A score of 40+ gives you strong chances at most universities outside Milan.',
+      },
+      {
+        question: 'Are IMAT cutoffs different for EU and non-EU students?',
+        answer: 'Yes. EU and non-EU applicants compete in separate pools with different seat quotas. Non-EU cutoffs are generally lower than EU cutoffs at the same university because the non-EU applicant pool is smaller relative to available seats.',
+      },
+      {
+        question: 'Can I change my university preference after seeing my IMAT score?',
+        answer: 'The ranking process assigns seats based on the preferences you listed during registration. After results, there are multiple "scorrimento" rounds (rolling reassignment rounds) where unaccepted seats are offered to lower-ranked candidates. You can accept or decline offers during these rounds.',
+      },
+    ],
   },
   'imat-mock': {
     title: 'Free IMAT Mock Test 2027 | Full-Length Online Practice | ItaloStudy',
@@ -1365,6 +1757,36 @@ const PAGE_SEO = {
       'Detailed explanations for every answer — learn from mistakes immediately',
       'Historical score comparison — see how you rank among other students',
       'Unlimited free mocks available — no credit card required',
+    ],
+    sections: [
+      {
+        heading: 'How the IMAT Mock Test Works',
+        paragraphs: [
+          'Each mock test presents 60 multiple-choice questions in the same subject distribution as the real IMAT: Biology (23), Chemistry (15), Physics & Mathematics (13), Logical Reasoning (5), and General Knowledge (4). A 100-minute countdown timer runs throughout, and you can navigate between questions freely.',
+          'Scoring follows the official IMAT formula: +1.5 for each correct answer, -0.4 for each incorrect answer, and 0 for unanswered questions. The maximum possible score is 90. After submission, you receive an instant score breakdown showing your performance by subject, time spent per question, and how your score compares to other test-takers on the platform.',
+        ],
+      },
+      {
+        heading: 'Why Mock Tests Are Essential for IMAT Success',
+        paragraphs: [
+          'The IMAT is a high-stakes, one-shot exam — there is no retake within the same year. Mock tests serve three critical functions: they build familiarity with the question format, train time management under pressure, and reveal weak areas that need targeted revision. Students who take 8+ full-length mocks before the real exam consistently score higher.',
+          'Pay special attention to your negative-marking strategy during mocks. With -0.4 per wrong answer, blind guessing among 5 options has a negative expected value (-0.08). But eliminating just one option makes guessing worthwhile (+0.175 expected value among 4 options). Track your guessing accuracy in mock results to refine your strategy.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Are the mock test questions as hard as the real IMAT?',
+        answer: 'The questions are designed to match the difficulty and style of real Cambridge Assessment IMAT questions. They are based on the official syllabus and past exam patterns. While no mock can perfectly replicate the real exam, consistent practice with our mocks builds the skills and confidence needed for exam day.',
+      },
+      {
+        question: 'Do I need an account to take the free IMAT mock test?',
+        answer: 'Basic access is free without registration. Creating a free ItaloStudy account enables score history tracking, percentile rankings, and personalized study recommendations based on your performance patterns.',
+      },
+      {
+        question: 'How many mock tests should I take before the real IMAT?',
+        answer: 'We recommend a minimum of 8–10 full-length mocks spread over the final 6–8 weeks of preparation. Take one mock per week in the early weeks, then increase to 2–3 per week in the final month. Always review every incorrect answer thoroughly before taking the next mock.',
+      },
     ],
   },
   'imat-mock-test-free-2027': {
@@ -1611,6 +2033,39 @@ const PAGE_SEO = {
       'Logical Reasoning: A Guide to the LNAT (logic section patterns are similar)',
       'ItaloStudy question bank replaces most books for practice — free and IMAT-specific',
     ],
+    sections: [
+      {
+        heading: 'Best Books for IMAT Biology (23 Questions)',
+        paragraphs: [
+          'Campbell Biology (12th Edition) is the gold standard for IMAT Biology preparation. It covers every topic in the official syllabus — from cell biology and genetics to ecology and evolution — at the depth required by Cambridge Assessment. Focus on chapters covering molecular biology, DNA replication, gene expression, human physiology (cardiovascular, nervous, respiratory systems), and evolution.',
+          'For more concise revision, Barron\'s AP Biology or the BMAT Biology guide provide exam-focused summaries. These books distill the essential content into manageable review chapters. Pair any theory book with ItaloStudy\'s Biology question bank for practice that matches the IMAT question style.',
+        ],
+      },
+      {
+        heading: 'Best Books for IMAT Chemistry & Physics (28 Questions Combined)',
+        paragraphs: [
+          'For Chemistry (15 questions), Silberberg\'s Principles of General Chemistry covers inorganic and physical chemistry fundamentals. For the organic chemistry questions, Morrison & Boyd\'s Organic Chemistry or Clayden\'s Organic Chemistry provides the depth needed. Focus on functional groups, reaction mechanisms, stoichiometry, and chemical equilibrium.',
+          'For Physics & Mathematics (13 questions), Serway & Jewett\'s Physics for Scientists and Engineers covers mechanics, thermodynamics, electromagnetism, and waves at the right level. For Mathematics, any resource covering algebra, geometry, trigonometry, logarithms, and basic probability is sufficient. The math questions on the IMAT are typically less challenging than the science sections.',
+        ],
+      },
+      {
+        heading: 'Logical Reasoning and General Knowledge Resources',
+        paragraphs: [
+          'Logical Reasoning (5 questions) is often the section students find hardest to prepare for with books alone. The LNAT preparation guide and UK Thinking Skills Assessment (TSA) workbooks provide similar question patterns. Daily practice with logic puzzles, syllogisms, and critical thinking exercises builds the skills needed.',
+          'General Knowledge (4 questions) covers current affairs, classical culture, history, and citizenship. There is no single book that covers this section reliably. Regular reading of international news, a basic understanding of EU politics, and knowledge of major historical events and scientific discoveries form the best preparation.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Is Campbell Biology enough for IMAT Biology preparation?',
+        answer: 'Yes, for content coverage. Campbell covers every biology topic on the IMAT syllabus in sufficient depth. However, you also need to practice with IMAT-style multiple-choice questions, which Campbell does not provide. Pair it with ItaloStudy\'s question bank or past IMAT papers for exam-format practice.',
+      },
+      {
+        question: 'Do I need to buy all these books?',
+        answer: 'No. Focus on your weakest subjects. If your Biology is strong from school, skip Campbell and invest time in Chemistry or Logical Reasoning resources. ItaloStudy\'s free question bank covers all subjects with detailed explanations and can substitute for most practice books.',
+      },
+    ],
   },
   'imat-eligibility-criteria-2027': {
     title: 'IMAT Eligibility Criteria 2027 | Who Can Apply? | ItaloStudy',
@@ -1632,6 +2087,36 @@ const PAGE_SEO = {
       'Non-EU students need pre-enrollment on Universitaly as an additional step',
       'Academic documents must be apostilled and translated into Italian',
       'English proficiency: IMAT is in English — no separate English certificate required',
+    ],
+    sections: [
+      {
+        heading: 'EU vs Non-EU Application Process',
+        paragraphs: [
+          'EU/EEA citizens can register directly on the Universitaly portal during the registration window (typically July). The process is straightforward: create an account, select your preferred universities, choose a test center, and pay the exam fee. After results, admitted students enroll directly at their assigned university.',
+          'Non-EU citizens have an additional layer of requirements. They must complete the Universitaly pre-enrollment process starting in spring (February–April), which involves submitting academic documents to the Italian embassy or consulate in their country. This process is necessary for obtaining a student visa and must be completed before the IMAT registration window opens. Late or incomplete pre-enrollment means you cannot sit the exam that year.',
+        ],
+      },
+      {
+        heading: 'Document Requirements and Legalization',
+        paragraphs: [
+          'All applicants need a completed secondary school diploma (or proof of final-year enrollment), a valid passport or identity document, and payment of the exam fee. Non-EU applicants additionally need apostilled and Italian-translated versions of their academic transcripts, diploma, and a "Dichiarazione di Valore" (Declaration of Value) from the Italian embassy.',
+          'The apostille process can take several weeks depending on your country. Start gathering and legalizing documents at least 3–4 months before the pre-enrollment deadline. Some countries require documents to go through a chain of authentication (school, education ministry, foreign affairs ministry, Italian embassy) that can take 6–8 weeks total.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Is there an age limit for the IMAT?',
+        answer: 'No. There is no minimum or maximum age requirement. Anyone who has completed secondary education (or is in their final year) can sit the IMAT regardless of age.',
+      },
+      {
+        question: 'Do I need IELTS or TOEFL to apply for English-taught Medicine in Italy?',
+        answer: 'The IMAT itself is conducted in English, and passing it demonstrates English proficiency for most Italian universities. Some universities may request a B2 English certificate separately, but this varies. Check the specific requirements in your target university\'s bando.',
+      },
+      {
+        question: 'Can final-year high school students take the IMAT?',
+        answer: 'Yes. Students in their final year of secondary education can register for and take the IMAT. If admitted, they must provide their completed diploma and final transcripts before enrollment. The exact deadline for document submission is specified in each university\'s bando.',
+      },
     ],
   },
   'imat-passing-score-explained-2027': {
@@ -1655,6 +2140,43 @@ const PAGE_SEO = {
       'Negative marks apply: -0.4 per wrong answer; strategic guessing matters',
       'Score of 35+ typically places you in the top 30% of all test-takers',
     ],
+    sections: [
+      {
+        heading: 'How IMAT Scoring Works',
+        paragraphs: [
+          'The IMAT uses a weighted scoring system: +1.5 points for each correct answer, -0.4 points for each incorrect answer, and 0 points for unanswered questions. With 60 questions, the maximum raw score is 90 (all correct) and the theoretical minimum is -24 (all wrong). In practice, most scores fall between 15 and 55.',
+          'This scoring system makes strategic guessing important. Blindly guessing among 5 options has a negative expected value (-0.08 per question), so it is better to leave a question blank if you cannot eliminate any options. However, if you can eliminate even one option, guessing among the remaining four has a positive expected value (+0.175).',
+        ],
+      },
+      {
+        heading: 'What Score Do You Need for Admission?',
+        paragraphs: [
+          'There is no universal passing score. Admission is competitive and merit-based: universities rank all applicants by score and admit from the top until seats are filled. The effective cutoff varies by university, year, and whether you are applying as an EU or non-EU student.',
+          'As a general benchmark: 40+ out of 90 gives strong chances at most universities. 45+ puts you in contention for the most competitive programs (Milan, Bologna). 35+ is usually sufficient for less competitive universities (southern Italy). Below 30, admission becomes unlikely at any university. The national average score historically hovers around 28–32.',
+        ],
+      },
+      {
+        heading: 'The Ranking and Scorrimento Process',
+        paragraphs: [
+          'After results are published, MUR creates a national ranking list. Each student is assigned to their highest-preference university where their score is competitive enough for admission. If you are not admitted in the first round, subsequent "scorrimento" (rolling) rounds reassign unaccepted seats.',
+          'There are typically 3–5 scorrimento rounds over October and November. In each round, students who declined their assigned seat or failed to enroll are removed, and those seats are offered to the next candidates in the ranking. It is not uncommon for students with scores in the 30–35 range to gain admission in later scorrimento rounds at certain universities.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'What is a good IMAT score?',
+        answer: 'A score of 40+ out of 90 is considered good and gives strong chances at most Italian universities. A score of 45+ is excellent and competitive even at the most selective programs (Milan, Bologna). The national average is around 28–32.',
+      },
+      {
+        question: 'Is there negative marking on the IMAT?',
+        answer: 'Yes. Each incorrect answer deducts 0.4 points from your score. Unanswered questions receive 0 points with no penalty. This means you should only guess when you can eliminate at least one option.',
+      },
+      {
+        question: 'Do I get ranked separately as an international student?',
+        answer: 'EU and non-EU students are ranked in separate pools with different seat quotas. EU students compete only against other EU applicants, and non-EU students compete only against other non-EU applicants. This means the effective cutoff score differs between the two groups.',
+      },
+    ],
   },
   'imat-difficulty-analysis-2027': {
     title: 'IMAT Difficulty Analysis 2027 | How Hard Is the IMAT? | ItaloStudy',
@@ -1676,6 +2198,43 @@ const PAGE_SEO = {
       'Logical Reasoning: 9/10 — the section most students underestimate',
       'Physics & Math: 7/10 — concept-heavy; requires strong fundamentals',
       'Harder than CEnT-S; comparable to BMAT; easier than UKCAT',
+    ],
+    sections: [
+      {
+        heading: 'Difficulty by Subject Section',
+        paragraphs: [
+          'Biology (23 questions, difficulty 7/10): The IMAT tests Biology at a first-year university level, well beyond standard high school curricula. Expect questions on molecular biology (DNA replication, transcription, translation), cell signaling, human physiology (cardiac cycle, nephron function, nerve impulse transmission), genetics (Hardy-Weinberg, pedigree analysis), and ecology. The depth of knowledge required is what makes Biology the highest-weight section.',
+          'Chemistry (15 questions, difficulty 8/10): Organic chemistry questions on the IMAT are notoriously challenging, covering reaction mechanisms, functional group transformations, and stereochemistry. Inorganic chemistry questions test stoichiometry, equilibrium calculations, and redox reactions. Many students with strong Biology foundations struggle with the Chemistry section due to its computational demands.',
+        ],
+      },
+      {
+        heading: 'The Underestimated Sections: Logic and General Knowledge',
+        paragraphs: [
+          'Logical Reasoning (5 questions, difficulty 9/10) is the section most students underestimate. The questions test abstract pattern recognition, verbal reasoning, and critical analysis of arguments. Unlike science sections where knowledge is the bottleneck, Logic requires a specific problem-solving mindset that takes dedicated practice to develop. Many high-scoring students lose points here.',
+          'General Knowledge (4 questions, difficulty variable) covers an unpredictable range of topics: EU politics, classical literature, history of science, art history, and current affairs. Because the scope is so broad, most students treat these questions as bonus points rather than preparing specifically for them. Getting 2 out of 4 correct is a realistic target.',
+        ],
+      },
+      {
+        heading: 'IMAT vs Other Medical Entrance Exams',
+        paragraphs: [
+          'Compared to India\'s NEET, the IMAT has fewer questions (60 vs 200) and a shorter time limit (100 vs 200 minutes), but tests deeper conceptual understanding rather than memorization. NEET Biology is broader but shallower; IMAT Biology questions often require applying knowledge to novel scenarios rather than recall.',
+          'Compared to the UK\'s BMAT (now discontinued) and UCAT, the IMAT falls in between. It is more knowledge-dependent than the UCAT (which tests aptitude), but less aptitude-focused than the former BMAT Section 1. The CEnT-S, by comparison, is significantly easier — it tests high-school-level content and allows multiple retakes, whereas the IMAT is a single annual exam at university-level depth.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Is the IMAT harder than NEET?',
+        answer: 'The IMAT tests fewer topics but at greater depth, particularly in Biology and Chemistry. NEET has more questions and broader coverage but many can be answered through memorization. The IMAT requires deeper conceptual understanding and analytical skills. Competition-wise, NEET is far more competitive (2.4 million applicants vs 12,000–15,000 for IMAT).',
+      },
+      {
+        question: 'Which IMAT section should I prioritize studying?',
+        answer: 'Biology (23 questions) and Chemistry (15 questions) together account for 38 out of 60 questions and carry 57 out of 90 possible points. Prioritize these two sections. Within Biology, molecular biology and human physiology are the highest-yield topics.',
+      },
+      {
+        question: 'Can I prepare for the IMAT in 3 months?',
+        answer: 'Three months is a minimum. Students with a strong science background (e.g., A-levels in Biology and Chemistry, or equivalent) can prepare adequately in 3–4 months of intensive study. Students starting from scratch should allow 6–12 months. Regardless of background, take at least 8 full-length mock tests in the final weeks.',
+      },
     ],
   },
   'imat-vs-cents-2027': {
@@ -2008,6 +2567,12 @@ const PAGE_SEO = {
       { href: '/tolc-exam-dates-2027', label: 'TOLC Exam Dates & Booking Calendar' },
       { href: '/tolc-registration-2027', label: 'CISIA TOLC Registration Guide' },
       { href: '/tolc-cutoff-trends-2027', label: 'TOLC University Cutoff Scores' },
+      { href: '/tolc-best-books-2027', label: 'Best Books for TOLC Preparation' },
+      { href: '/tolc-preparation-strategy-2027', label: 'TOLC Preparation Strategy & Study Plan' },
+      { href: '/tolc-difficulty-analysis-2027', label: 'TOLC Difficulty Analysis' },
+      { href: '/tolc-eligibility-criteria-2027', label: 'TOLC Eligibility Criteria' },
+      { href: '/tolc-previous-year-papers-pdf', label: 'TOLC Practice Papers & Questions' },
+      { href: '/tolc-vs-imat-2027', label: 'TOLC vs IMAT Comparison' },
     ],
     keyPoints: [
       'TOLC-I: For Engineering, Computer Science, and Mathematics programs',
@@ -2595,6 +3160,39 @@ const PAGE_SEO = {
       'Schaum\'s Outlines for Mathematics and Physics fundamentals',
       'ItaloStudy online question bank for English-language practice',
     ],
+    sections: [
+      {
+        heading: 'Best Books for TOLC-I (Engineering & STEM)',
+        paragraphs: [
+          'The AlphaTest TOLC-I preparation kit is the most widely used resource among Italian students. It includes a theory manual, an exercise book, and practice tests aligned with the CISIA format. The Mathematics sections cover algebra, geometry, trigonometry, and basic calculus at the depth required by the exam.',
+          'For international students studying in English, Schaum\'s Outline of College Mathematics and Schaum\'s Outline of Logic are excellent supplements. They provide hundreds of worked examples that build the problem-solving speed needed for the TOLC\'s time-constrained format. For the Science section, any standard high school Physics and Chemistry textbook covering mechanics, thermodynamics, and atomic structure is sufficient.',
+        ],
+      },
+      {
+        heading: 'Best Books for TOLC-E (Economics & Business)',
+        paragraphs: [
+          'The EdiTEST TOLC-E preparation book covers all three exam sections: Logic, Reading Comprehension, and Mathematics. Its Logic section is particularly useful, with exercises on syllogisms, verbal reasoning, and numerical patterns that closely mirror real CISIA questions.',
+          'Since the TOLC-E does not test science, students can focus entirely on mathematical reasoning and logical analysis. For Mathematics revision, any resource covering percentages, equations, inequalities, graphs, and basic statistics is appropriate. The key is practicing under timed conditions rather than deep theoretical study.',
+        ],
+      },
+      {
+        heading: 'Free Online Resources',
+        paragraphs: [
+          'CISIA offers free official practice tests (esercitazioni) on cisiaonline.it after account creation. These are the most authentic practice available since they use the same interface and question style as the real exam. ItaloStudy provides free TOLC mock tests in English with detailed explanations and performance analytics.',
+          'Khan Academy (khanacademy.org) is an excellent free resource for reviewing Mathematics and Physics fundamentals. For Logic preparation, online puzzle sites and IQ test practice resources help build pattern recognition skills that transfer directly to TOLC Logic questions.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Are TOLC preparation books available in English?',
+        answer: 'Most dedicated TOLC prep books (AlphaTest, EdiTEST) are in Italian. For English-language resources, use Schaum\'s Outlines for subject content and ItaloStudy\'s free online mock tests for exam-format practice. The combination covers both content knowledge and test strategy.',
+      },
+      {
+        question: 'Is AlphaTest or EdiTEST better for TOLC preparation?',
+        answer: 'Both are reputable. AlphaTest is more popular and has a wider range of practice questions, while EdiTEST provides more detailed theory explanations. Many students use AlphaTest for practice tests and supplement with EdiTEST theory sections where needed.',
+      },
+    ],
   },
   'tolc-preparation-strategy-2027': {
     title: 'TOLC Preparation Strategy 2027: Study Plan & Tips | ItaloStudy',
@@ -2609,6 +3207,43 @@ const PAGE_SEO = {
     keyPoints: [
       'Weeks 1–4: Core content revision and formula mastery',
       'Weeks 5–8: Timed section practice and full-length mock exams',
+    ],
+    sections: [
+      {
+        heading: '8-Week TOLC Study Plan',
+        paragraphs: [
+          'Weeks 1–2: Diagnostic and Foundation. Take a free mock test on ItaloStudy to identify your weakest sections. Spend these two weeks reviewing core Mathematics concepts — algebra, equations, geometry, and trigonometry. Use Schaum\'s Outlines or AlphaTest theory chapters for structured revision. Aim for 2–3 hours of study daily.',
+          'Weeks 3–4: Section Deep Dive. Focus on your weakest section (usually Mathematics or Logic). Complete 20–30 practice questions per day in that section. For Logic, practice pattern recognition, syllogisms, and verbal reasoning exercises. For Science sections (TOLC-I/TOLC-F), review Physics and Chemistry fundamentals at high school level.',
+        ],
+      },
+      {
+        heading: 'Weeks 5–8: Mock Tests and Refinement',
+        paragraphs: [
+          'Weeks 5–6: Begin taking full-length timed mock tests twice per week. After each mock, spend equal time reviewing every incorrect answer. Track your time per question — if you consistently exceed 2 minutes on any question type, practice speed drills for that category.',
+          'Weeks 7–8: Final preparation. Take 3–4 full mocks under strict exam conditions (no breaks, no calculator, timed sections). Focus on your negative-marking strategy: practice deciding when to guess vs skip. Review your most common error patterns from all previous mocks and do targeted revision on those specific topics.',
+        ],
+      },
+      {
+        heading: 'Key Study Techniques for TOLC Success',
+        paragraphs: [
+          'The TOLC rewards speed and accuracy equally. Practice mental arithmetic daily — multiply two-digit numbers, estimate square roots, convert fractions to decimals without a calculator. These micro-skills save seconds per question that compound into minutes across the full exam.',
+          'Use the elimination strategy on every multiple-choice question. Even eliminating one wrong option improves your expected score from 0 to +0.25 points per guess. Keep a personal error log tracking which topic areas and question types cause the most mistakes, and prioritize those in your revision.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'How many hours per day should I study for the TOLC?',
+        answer: 'During the 8-week plan, aim for 2–3 hours daily during weeks 1–4 (content revision) and 3–4 hours during weeks 5–8 (mock tests and review). Quality matters more than quantity — focused, timed practice is more effective than passive reading.',
+      },
+      {
+        question: 'Should I study for TOLC-I in Italian or English?',
+        answer: 'If you plan to take the English TOLC, study primarily in English. The exam questions will be in English, and switching languages mid-exam causes cognitive overhead. Use ItaloStudy\'s English mock tests for practice and supplement with English-language textbooks.',
+      },
+      {
+        question: 'What if I cannot finish the TOLC in time?',
+        answer: 'Time pressure is the most common challenge. Practice with a timer from week 5 onward. If you consistently run out of time, train yourself to skip questions that take more than 3 minutes and return to them later. Speed improves with practice — most students see significant improvement between their first and third mock test.',
+      },
     ],
   },
   'tolc-vs-imat-2027': {
@@ -2626,93 +3261,42 @@ const PAGE_SEO = {
       'TOLC is for Bachelor degrees in Engineering, Economics, Pharmacy, and Sciences',
       'IMAT is annual in September; TOLC offers multiple sessions throughout the year',
     ],
-  },
-  'imat-biology-syllabus-2027': {
-    title: 'IMAT Biology Syllabus 2027 | Complete Topic List | ItaloStudy',
-    description: 'Full IMAT 2027 Biology syllabus: cell biology, genetics, anatomy, ecology, and molecular biology topics with preparation tips.',
-    canonical: 'https://italostudy.com/imat-biology-syllabus-2027',
-    h1: 'IMAT Biology Syllabus 2027 — Complete Topic Breakdown',
-    intro: 'Biology carries the highest weight in the IMAT exam with 23 questions. Mastering the full syllabus is critical for a competitive score. This guide breaks down every Biology topic tested in IMAT 2027.',
-    relatedLinks: [
-      { href: '/imat-syllabus-2027', label: 'Full IMAT Syllabus 2027' },
-      { href: '/imat-exam-pattern-2027', label: 'IMAT Exam Pattern & Format' },
-      { href: '/imat-preparation-books', label: 'Best Books for IMAT 2027' },
-      { href: '/imat-preparation-strategy-2027', label: 'IMAT Preparation Strategy 2027' },
-      { href: '/imat-mock', label: 'Free IMAT Mock Test 2027' },
+    sections: [
+      {
+        heading: 'Exam Format Comparison',
+        paragraphs: [
+          'The IMAT consists of 60 multiple-choice questions in 100 minutes, administered as a paper-based exam once per year in September. It covers Biology (23 Qs), Chemistry (15 Qs), Physics & Mathematics (13 Qs), Logical Reasoning (5 Qs), and General Knowledge (4 Qs). Scoring is +1.5 for correct, -0.4 for wrong, and 0 for blank.',
+          'The TOLC-I (Engineering) has 50 questions in 110 minutes, computer-based, with multiple sessions throughout the year. It covers Mathematics (20 Qs), Logic (10 Qs), Science (10 Qs), and Reading (10 Qs). Scoring is +1 correct, -0.25 wrong, 0 blank. The TOLC can be retaken after a 30-day waiting period, while the IMAT is a single annual opportunity.',
+        ],
+      },
+      {
+        heading: 'Difficulty and Subject Depth',
+        paragraphs: [
+          'The IMAT is widely considered more difficult. Its Biology and Chemistry questions reach first-year university level, requiring deep understanding of molecular biology, organic chemistry, and human physiology. The competition is intense: approximately 12,000–15,000 candidates compete for roughly 1,000–1,500 English-taught Medicine seats across Italy.',
+          'The TOLC tests knowledge at a standard high school level. Mathematics is the most challenging section, but the content does not go beyond what is covered in a good secondary school curriculum. Competition varies significantly by university and program — popular programs at top universities (Politecnico di Milano) have effective cutoffs of 32+ out of 50, while less competitive programs may admit with mid-20s scores.',
+        ],
+      },
+      {
+        heading: 'Which Exam Should You Take?',
+        paragraphs: [
+          'If you want to study Medicine or Surgery (MBBS equivalent) at an Italian public university in English, you must take the IMAT. There is no alternative. If you want to study Engineering, Computer Science, Economics, Pharmacy, or Natural Sciences, you take the TOLC (the specific variant depends on your program).',
+          'Some students take both exams in the same year. Since the IMAT is in September and TOLC sessions run from February to November, there is no scheduling conflict. This gives you a backup path: if you do not get into Medicine, your TOLC score can be used for a STEM program instead.',
+        ],
+      },
     ],
-    keyPoints: [
-      '23 Biology questions out of 60 total — the single largest section',
-      'Cell Biology: organelles, membrane transport, cell cycle, mitosis and meiosis',
-      'Genetics: Mendelian inheritance, DNA replication, transcription, translation, mutations',
-      'Human Anatomy & Physiology: nervous system, cardiovascular, respiratory, digestive systems',
-      'Molecular Biology: enzymes, metabolic pathways, ATP production, protein synthesis',
-      'Ecology & Evolution: ecosystems, food chains, natural selection, speciation, biodiversity',
-    ],
-  },
-  'imat-logical-reasoning-guide-2027': {
-    title: 'IMAT Logical Reasoning Guide 2027 | Tips & Practice | ItaloStudy',
-    description: 'Master IMAT 2027 Logical Reasoning: question types, strategies, practice tips, and common traps to avoid in the General Knowledge section.',
-    canonical: 'https://italostudy.com/imat-logical-reasoning-guide-2027',
-    h1: 'IMAT Logical Reasoning Guide 2027 — Strategies & Practice Tips',
-    intro: 'The Logical Reasoning and General Knowledge section accounts for a significant portion of the IMAT exam. Many students underestimate this section, but strong logical reasoning skills can boost your overall score considerably.',
-    relatedLinks: [
-      { href: '/imat-syllabus-2027', label: 'Full IMAT Syllabus 2027' },
-      { href: '/imat-exam-pattern-2027', label: 'IMAT Exam Pattern & Format' },
-      { href: '/imat-difficulty-analysis-2027', label: 'IMAT Difficulty Analysis' },
-      { href: '/imat-preparation-strategy-2027', label: 'IMAT Preparation Strategy 2027' },
-      { href: '/imat-mock', label: 'Free IMAT Mock Test 2027' },
-    ],
-    keyPoints: [
-      'Logical Reasoning & General Knowledge: approximately 30 questions in the IMAT exam',
-      'Question types: argument analysis, deductive reasoning, data interpretation, verbal reasoning',
-      'General Knowledge covers: science and technology, humanities, current affairs, ethical reasoning',
-      'Time strategy: allocate roughly 1.5 minutes per question in this section',
-      'Practice tip: work through past IMAT papers to identify recurring patterns',
-      'Common trap: overthinking — the correct answer is usually the most logically direct one',
-    ],
-  },
-  'tolc-exam-pattern-2027': {
-    title: 'TOLC Exam Pattern 2027 | Format, Sections & Scoring | ItaloStudy',
-    description: 'TOLC 2027 exam pattern: sections, question count, duration, scoring system, and what to expect on test day for all TOLC variants.',
-    canonical: 'https://italostudy.com/tolc-exam-pattern-2027',
-    h1: 'TOLC Exam Pattern 2027 — Format, Sections & Scoring Guide',
-    intro: 'The TOLC (Test OnLine CISIA) is administered by CISIA and comes in several variants depending on your chosen degree program. Understanding the exact format and scoring is essential for effective preparation.',
-    relatedLinks: [
-      { href: '/tolc-exam-ultimate-guide-2027', label: 'TOLC Exam Ultimate Guide 2027' },
-      { href: '/tolc-syllabus-2027', label: 'TOLC Syllabus 2027' },
-      { href: '/tolc-preparation-strategy-2027', label: 'TOLC Preparation Strategy' },
-      { href: '/tolc-mock-test-free-2027', label: 'Free TOLC Mock Test 2027' },
-      { href: '/imat-vs-cents-2027', label: 'TOLC vs IMAT Comparison' },
-    ],
-    keyPoints: [
-      'TOLC-I (Engineering): 50 questions in 110 minutes — Math, Logic, Science, Reading Comprehension',
-      'TOLC-E (Economics): 36 questions in 90 minutes — Logic, Math, Reading Comprehension',
-      'TOLC-MED (Medicine, Italian-taught): 50 questions in 100 minutes — Biology, Chemistry, Math, Physics, Reading',
-      'Scoring: +1 correct, 0 unanswered, -0.25 incorrect across all variants',
-      'Computer-based test: taken at CISIA-authorized test centers or online (TOLC@CASA)',
-      'Multiple sessions available throughout the year — you can retake after a minimum waiting period',
-    ],
-  },
-  'tolc-eligibility-criteria-2027': {
-    title: 'TOLC Eligibility Criteria 2027 | Who Can Apply? | ItaloStudy',
-    description: 'TOLC 2027 eligibility: educational requirements, nationality rules, registration prerequisites, and documentation needed.',
-    canonical: 'https://italostudy.com/tolc-eligibility-criteria-2027',
-    h1: 'TOLC Eligibility Criteria 2027 — Complete Requirements Guide',
-    intro: 'The TOLC exam is open to a wide range of students, including those still completing their final year of secondary school. Here are the eligibility requirements for registering and taking the TOLC in 2027.',
-    relatedLinks: [
-      { href: '/tolc-exam-ultimate-guide-2027', label: 'TOLC Exam Ultimate Guide 2027' },
-      { href: '/tolc-registration-2027', label: 'TOLC Registration Guide' },
-      { href: '/tolc-exam-dates-2027', label: 'TOLC Exam Dates 2027' },
-      { href: '/study-in-italy-guide-2027', label: 'Study in Italy 2027 Guide' },
-      { href: '/study-in-italy/how-to-apply', label: 'How to Apply to Italian Universities' },
-    ],
-    keyPoints: [
-      'Open to current final-year secondary school students and graduates',
-      'No nationality restrictions — both EU and non-EU students can register',
-      'Registration through cisiaonline.it — requires a valid email and identity document',
-      'Fee: approximately €30 per attempt (may vary by test center)',
-      'No age limit — mature students and career changers are welcome',
-      'Non-EU students should also complete Universitaly pre-enrollment for university admission',
+    faqs: [
+      {
+        question: 'Can I use a TOLC score to apply for Medicine in Italy?',
+        answer: 'No. Medicine and Surgery programs in English at Italian public universities require the IMAT (or CEnT-S at certain universities for Science programs). The TOLC is not accepted for Medicine admissions.',
+      },
+      {
+        question: 'Is the TOLC easier than the IMAT?',
+        answer: 'Generally yes. The TOLC tests standard high school level content, while the IMAT includes university-level Biology and Chemistry. However, time pressure on the TOLC-F (72 minutes for 50 questions) and high cutoffs at top Engineering schools can make the TOLC challenging in its own way.',
+      },
+      {
+        question: 'Can international students take both exams?',
+        answer: 'Yes. Both the IMAT and TOLC are open to international students. The IMAT is administered at test centers in 20+ countries. The TOLC can be taken remotely via TOLC@CASA from anywhere in the world.',
+      },
     ],
   },
   'til-i-exam-guide-2027': {
@@ -2735,6 +3319,43 @@ const PAGE_SEO = {
       'Competitive cutoff: aim for 70%+ to be safe for most engineering programs',
       'ItaloStudy provides TIL-I specific practice resources and study materials',
     ],
+    sections: [
+      {
+        heading: 'TIL-I Exam Format and Structure',
+        paragraphs: [
+          'The TIL-I (Test di Ingresso in Lingua Inglese) is administered exclusively by Politecnico di Torino for admission to English-taught Bachelor programs in Engineering, Architecture, and Industrial Design. Unlike the TOLC (administered by CISIA) or the IMAT (administered by Cambridge), the TIL-I is a university-specific exam designed and managed by Politecnico di Torino itself.',
+          'The exam covers Mathematics, Physics, and Logical Reasoning in a multiple-choice format conducted entirely online. Students can take the test from their home country, making it accessible to international applicants worldwide. Results are typically available within a few days of the test date.',
+        ],
+      },
+      {
+        heading: 'TIL-I vs TOLC: Key Differences',
+        paragraphs: [
+          'The main difference between the TIL-I and the TOLC is scope. The TOLC is accepted by hundreds of Italian universities for a wide range of programs, while the TIL-I is valid only for Politecnico di Torino. If you are applying exclusively to Politecnico di Torino, the TIL-I is your required entrance exam.',
+          'If you are applying to multiple Italian engineering schools, consider also taking the TOLC-I, which is accepted at Politecnico di Milano, University of Bologna, Sapienza, and many others. Some students take both exams to maximize their options across different universities.',
+        ],
+      },
+      {
+        heading: 'Preparation Strategy for TIL-I',
+        paragraphs: [
+          'Focus your preparation on Mathematics and Physics at the high school level. The TIL-I tests standard curriculum topics: algebra, geometry, trigonometry, mechanics, thermodynamics, and electromagnetism. Politecnico di Torino provides sample questions on their admissions website.',
+          'Practice under timed conditions using ItaloStudy\'s mock tests. Even though the TIL-I has its own format, the mathematical and physical reasoning skills transfer directly from TOLC-I preparation materials. AlphaTest TOLC-I books are a good supplementary resource.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can I use my TIL-I score to apply to other Italian universities?',
+        answer: 'No. The TIL-I is accepted only by Politecnico di Torino. For other Italian universities, you will need to take the TOLC (for Engineering, Economics, Sciences) or the IMAT (for Medicine).',
+      },
+      {
+        question: 'Is the TIL-I harder than the TOLC-I?',
+        answer: 'The difficulty is comparable. Both test high school level Mathematics, Physics, and Logical Reasoning. The TIL-I may feel slightly different in question style since it is designed by a different institution, but the content depth is similar.',
+      },
+      {
+        question: 'When is the TIL-I exam held?',
+        answer: 'Politecnico di Torino typically offers multiple TIL-I sessions between February and July. Check the official Politecnico di Torino admissions page for the exact 2027 schedule and registration deadlines.',
+      },
+    ],
   },
 
   // ─── Study in Italy Cluster ────────────────────────────────────────
@@ -2751,6 +3372,8 @@ const PAGE_SEO = {
       { href: '/study-in-italy/how-to-apply', label: 'How to Apply to Italian Universities' },
       { href: '/imat', label: 'IMAT Exam Ultimate Guide 2027' },
       { href: '/cent-s', label: 'CEnT-S Exam Ultimate Guide 2027' },
+      { href: '/universitaly-pre-enrollment-guide', label: 'Universitaly Pre-Enrollment Guide' },
+      { href: '/til-i-exam-guide-2027', label: 'TIL-I Exam Guide (Politecnico Torino)' },
     ],
     keyPoints: [
       'Italy has 3 universities in the QS World Top 200 (Bologna, Politecnico Milan, Sapienza)',
@@ -2759,6 +3382,43 @@ const PAGE_SEO = {
       'Entrance exams required: IMAT (medicine), CEnT-S (sciences), TOLC (engineering)',
       'Non-EU students must complete pre-enrollment on Universitaly by April each year',
       'Student visa (Type D) required — apply through Italian consulate in your country',
+    ],
+    sections: [
+      {
+        heading: 'Why Study in Italy?',
+        paragraphs: [
+          'Italy is home to some of the oldest and most prestigious universities in the world. The University of Bologna (founded 1088), Sapienza University of Rome, and Politecnico di Milano consistently rank among Europe\'s best. Italian public universities charge income-based tuition fees ranging from just €150 to €4,000 per year — a fraction of what students pay in the UK, US, or Australia.',
+          'Italy offers over 500 English-taught degree programs across Medicine, Engineering, Economics, Architecture, and Natural Sciences. With its central Mediterranean location, Italy provides easy access to the rest of Europe. The student lifestyle is rich in culture, cuisine, and history, making it one of the most attractive study destinations worldwide.',
+        ],
+      },
+      {
+        heading: 'Admission Process for International Students',
+        paragraphs: [
+          'The admission process depends on your chosen program. Medicine and Surgery (MBBS) requires the IMAT exam (once per year in September). Engineering and Science programs typically require the TOLC or CEnT-S exam (multiple sessions per year). Some universities also accept SAT scores for select programs.',
+          'Non-EU students must complete pre-enrollment through the Universitaly portal, usually by April of each year. After receiving a university acceptance letter, you apply for a student visa (Type D) at the Italian consulate in your country. EU students can enroll directly without a visa.',
+        ],
+      },
+      {
+        heading: 'Costs and Scholarships',
+        paragraphs: [
+          'Public university tuition is determined by your family\'s ISEE (Equivalent Economic Situation Indicator). Students from low-income families (ISEE under €13,000) often pay zero tuition. Mid-range ISEE families pay €500–€2,000 per year. The maximum at public universities is around €4,000 per year.',
+          'DSU (Diritto allo Studio Universitario) scholarships cover full tuition, provide a €5,000–€6,000 annual stipend, free university meals, and campus housing. These are merit-and-income-based and administered by regional agencies. Additional scholarships are available from individual universities, the Italian government (via MAECI), and private foundations.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do I need to speak Italian to study in Italy?',
+        answer: 'No, if you enroll in an English-taught program. Over 500 degree programs are offered entirely in English. However, learning basic Italian improves your daily life, housing search, and social integration. Many universities offer free Italian language courses for international students.',
+      },
+      {
+        question: 'How much does it cost to live in Italy as a student?',
+        answer: 'Living costs vary by city. Milan and Rome are the most expensive (€800–€1,200/month including rent). Bologna, Padova, and Turin are more affordable (€600–€900/month). Southern Italian cities like Bari and Naples can be as low as €400–€700/month. DSU scholarships often include free housing and meals, significantly reducing costs.',
+      },
+      {
+        question: 'Is an Italian medical degree recognized worldwide?',
+        answer: 'Yes. Italian medical degrees comply with EU Directive 2005/36/EC, granting automatic recognition across all EU/EEA countries. They are also recognized by the UK GMC, US ECFMG (for USMLE pathway), Indian NMC, and medical councils in most other countries.',
+      },
     ],
   },
   'study-in-italy/universities-2027': {
@@ -3135,6 +3795,7 @@ const PAGE_SEO = {
       { href: '/study-in-italy-guide-2027', label: 'Study in Italy & Europe 2027 Guide' },
       { href: '/pricing', label: 'ItaloStudy Pricing Plans' },
       { href: '/contact', label: 'Contact ItaloStudy' },
+      { href: '/method', label: 'Our Teaching Method' },
     ],
     keyPoints: [
       'Led by Utkarsh Sharma (Founder & CEO), Lavesh Sharma (Director), Arpit Gulpadiya (Founding Member), and Spandan (Founding Member)',
