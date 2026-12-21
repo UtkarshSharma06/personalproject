@@ -17,7 +17,7 @@ import TrustpilotSection from '@/components/TrustpilotSection';
 import { useLiveEdit, LiveEditProvider } from '@/contexts/LiveEditContext';
 import LiveEditToolbar from '@/components/cms/LiveEditToolbar';
 import { usePageContent } from '@/hooks/usePageContent';
-import { getEducationalOrganizationSchema } from '@/utils/seo-schemas';
+
 import FAQSchema from '@/components/seo/FAQSchema';
 import EditableText from '@/components/cms/EditableText';
 import FAQSection from '@/components/home/FAQSection';
@@ -106,7 +106,7 @@ export default function IndexItaly() {
                     keywords={getField('it_seo_keywords', t('landing.seo.keywords', 'italostudy, IMAT preparation, CEnT-S exam guide, European admissions, global study prep'))}
                     locale="it_IT"
                     canonicalUrl="https://italostudy.com/it"
-                    schema={getEducationalOrganizationSchema()}
+                    schema={null}
                 />
                 <AcademicBackground />
 

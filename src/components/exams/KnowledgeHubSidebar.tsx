@@ -75,7 +75,7 @@ const KnowledgeHubSidebar: React.FC<KnowledgeHubSidebarProps> = ({ examType }) =
             return [
                 { path: '/study-in-italy/how-to-apply', label: 'Universitaly Pre-Enrollment Guide' },
                 { path: '/study-in-italy/tuition-fees-2027', label: 'Tuition Fees & DSU Scholarships' },
-                { path: '/cent-s-exam-fees', label: 'CEnT-S Exam Fee (€35) & CISIA Guide' },
+                { path: '/cent-s-exam-fees', label: 'CEnT-S Exam Fee (€55) & CISIA Guide' },
                 { path: '/study-in-italy-guide-2027', label: 'Study Engineering & STEM in Italy' },
                 { path: '/imat-vs-cents-2027', label: 'IMAT vs CEnT-S Comparison' },
             ];

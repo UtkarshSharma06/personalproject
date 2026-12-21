@@ -125,8 +125,8 @@ export default function CentsUltimateGuide() {
                 }
             >
                 <SEOHead
-                    title="CEnT-S Exam 2027: Syllabus, Exam Dates, Fees (€35) & Free Mocks | ItaloStudy"
-                    description="Master the Italian CEnT-S 2027 entrance exam. Download official CISIA syllabus, check registration dates, exam fee (€35), and take free full-length simulated mocks."
+                    title="CEnT-S Exam 2027: Syllabus, Exam Dates, Fees (€55) & Free Mocks | ItaloStudy"
+                    description="Master the Italian CEnT-S 2027 entrance exam. Download official CISIA syllabus, check registration dates, exam fee (€55), and take free full-length simulated mocks."
                     keywords="cent-s exam, cents exam 2027, cent-s syllabus, cents exam fee, cent-s registration, cisia english test science, cent-s mock test, cent-s past papers, italostudy"
                     faqs={faqs}
                     schemas={[

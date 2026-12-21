@@ -14,8 +14,8 @@ import { supabase } from '@/integrations/supabase/client';
 // Ensure mock layout works, leaving TRUST and GUARANTEE intact
 const TRUST = [
     { icon: Users, value: '3,800+', label: 'Students Enrolled' },
-    { icon: Star, value: '4.8★', label: 'Average Rating' },
-    { icon: Award, value: '92%', label: 'Pass Rate Improvement' },
+    { icon: Star, value: '4.3★', label: 'Trustpilot Rating' },
+    { icon: Award, value: '90%+', label: 'Course Completion Rate' },
     { icon: BookOpen, value: '42+', label: 'Expert-Led Chapters' },
 ];
 

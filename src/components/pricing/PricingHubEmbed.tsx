@@ -581,8 +581,8 @@ export default function PricingHubEmbed({
               Unlock full access and take your preparation to the next level.
             </p>
             <div className="hub-proof">
-              <span className="stu">🔥 12k+ students</span>
-              <span className="tp">⭐ 4.8 / 5 Trustpilot</span>
+              <span className="stu">🔥 5k+ students</span>
+              <span className="tp">⭐ 4.3 / 5 Trustpilot</span>
             </div>
             <ul className="hub-flist">
               <li>

@@ -75,28 +75,28 @@ const PAGE_SEO = {
   },
   // ─── CEnT-S Cluster ───────────────────────────────────────────────
   'cent-s': {
-    title: 'CEnT-S Exam 2027: Syllabus, Exam Dates, Fees (€35) & Free Mocks | ItaloStudy',
-    description: 'Master the Italian CEnT-S 2027 entrance exam. Download official CISIA syllabus, check registration dates, exam fee (€35), and take free full-length simulated mocks.',
+    title: 'CEnT-S Exam 2027: Syllabus, Exam Dates, Fees (€55) & Free Mocks | ItaloStudy',
+    description: 'Master the Italian CEnT-S 2027 entrance exam. Download official CISIA syllabus, check registration dates, exam fee (€55), and take free full-length simulated mocks.',
     canonical: 'https://italostudy.com/cent-s',
-    h1: 'CEnT-S Exam 2027 — Syllabus, Exam Dates, Fees (€35) & Free Mocks',
+    h1: 'CEnT-S Exam 2027 — Syllabus, Exam Dates, Fees (€55) & Free Mocks',
     intro: 'The CEnT-S (CISIA English Test for Science) is the official English-language entrance examination for STEM, Engineering, and Science Bachelor\'s degrees at top Italian universities. Prepare with authentic CISIA-style full-length simulated mocks, subject breakdowns, official registration guidelines, and historical cutoff benchmarks.',
     relatedLinks: [
       { href: '/cent-s-syllabus-2027', label: 'CEnT-S Syllabus Breakdown & PDF' },
-      { href: '/cent-s-registration-process-2027', label: 'CEnT-S Registration & €35 Fee Guide' },
+      { href: '/cent-s-registration-process-2027', label: 'CEnT-S Registration & €55 Fee Guide' },
       { href: '/cent-s-mock', label: 'Free CEnT-S Mock Test Simulator' },
       { href: '/cent-s-cutoff-2027', label: 'CEnT-S Cutoff Scores & Rankings' },
       { href: '/cent-s-important-dates-2027', label: 'CEnT-S Exam Dates & Deadlines' },
       { href: '/cent-s-exam-pattern-2027', label: 'CEnT-S Exam Pattern & Marking' },
       { href: '/imat-vs-cents-2027', label: 'IMAT vs CEnT-S Comparison' },
     
-      { href: '/cent-s-exam-fees', label: 'CEnT-S Exam Fees (€35 Guide)' },
+      { href: '/cent-s-exam-fees', label: 'CEnT-S Exam Fees (€55 Guide)' },
       { href: '/cent-s-mock', label: 'Free CEnT-S Practice Test' },
       { href: '/cent-s-for-turkish-students', label: 'CEnT-S Guide for Turkish Students' },
     ],
     keyPoints: [
       'Exam Language: 100% in English for English-taught Italian Bachelor programs',
       'Format: 50–55 multiple-choice questions across Mathematics, Logic & Text Reasoning, and Sciences',
-      'Standardized Exam Fee: €35 per attempt paid securely via CISIA portal (PagoPA or Credit Card)',
+      'Standardized Exam Fee: €55 per attempt paid securely via CISIA portal (PagoPA or Credit Card)',
       'Multiple Exam Sessions: Held across Macro-Periods throughout spring, summer, and autumn',
       'Negative Marking: +1 for correct answers, -0.25 for incorrect answers, 0 for unattempted questions',
       '100% Free full-length simulated practice tests with instant scoring and detailed step-by-step solutions',
@@ -144,7 +144,7 @@ const PAGE_SEO = {
                       "Total Examination",
                       "55 Questions",
                       "110 Minutes",
-                      "Max 55 Points (€35 Registration Fee)"
+                      "Max 55 Points (€55 Registration Fee)"
                 ]
           ]
     },
@@ -157,9 +157,9 @@ const PAGE_SEO = {
                 ]
           },
           {
-                "heading": "CEnT-S Registration & €35 Exam Fee",
+                "heading": "CEnT-S Registration & €55 Exam Fee",
                 "paragraphs": [
-                      "Registration for the CEnT-S is completed through the official CISIA portal (cisiaonline.it). The exam fee is fixed at €35.00 per sitting for all applicants (EU and non-EU), payable via credit card or PagoPA.",
+                      "Registration for the CEnT-S is completed through the official CISIA portal (cisiaonline.it). The exam fee is fixed at €55.00 per sitting for all applicants (EU and non-EU), payable via credit card or PagoPA.",
                       "Candidates may retake the CEnT-S in subsequent macro-periods to improve their score. Participating universities will evaluate your best valid score in their admission ranking lists."
                 ]
           }
@@ -167,7 +167,7 @@ const PAGE_SEO = {
     faqs: [
           {
                 "question": "How much does the CEnT-S exam cost?",
-                "answer": "The official CEnT-S registration fee is €35 per attempt, payable on the CISIA portal via international credit card or PagoPA."
+                "answer": "The official CEnT-S registration fee is €55 per attempt, payable on the CISIA portal via international credit card or PagoPA."
           },
           {
                 "question": "Is CEnT-S conducted entirely in English?",
@@ -189,7 +189,7 @@ const PAGE_SEO = {
   },
   'cent-s-exam-ultimate-guide': {
     title: 'CEnT-S Exam 2027: Complete Preparation Guide & Free Resources | ItaloStudy',
-    description: 'Definitive CEnT-S 2027 preparation guide: official CISIA syllabus, question structure (55 MCQs), €35 fee, university cutoffs, and free full-length mocks.',
+    description: 'Definitive CEnT-S 2027 preparation guide: official CISIA syllabus, question structure (55 MCQs), €55 fee, university cutoffs, and free full-length mocks.',
     canonical: 'https://italostudy.com/cent-s-exam-ultimate-guide',
     h1: 'CEnT-S Exam 2027 — The Ultimate Preparation Guide',
     intro: 'The CEnT-S (CISIA English Test — Sciences) is the official Italian university entrance exam for English-taught science and engineering programs. This guide covers everything you need: syllabus breakdown, important dates, registration steps, cutoff scores, and free mock tests on ItaloStudy.',
@@ -198,17 +198,17 @@ const PAGE_SEO = {
       { href: '/cent-s-exam-pattern-2027', label: 'CEnT-S Exam Pattern & Marking Scheme' },
       { href: '/cent-s-mock', label: 'Free CEnT-S Mock Test 2027' },
       { href: '/cent-s-cutoff-2027', label: 'CEnT-S Cutoff Scores 2027' },
-      { href: '/cent-s-registration-process-2027', label: 'CEnT-S Registration & Fee Guide (€35)' },
+      { href: '/cent-s-registration-process-2027', label: 'CEnT-S Registration & Fee Guide (€55)' },
       { href: '/cent-s-important-dates-2027', label: 'CEnT-S Important Dates 2027' },
       { href: '/imat-vs-cents-2027', label: 'IMAT vs CEnT-S — Which to Choose?' },
       { href: '/study-in-italy-guide-2027', label: 'Study in Italy 2027 Ultimate Guide' },
     
-      { href: '/cent-s-exam-fees', label: 'CEnT-S Exam Fees (€35 Guide)' },
+      { href: '/cent-s-exam-fees', label: 'CEnT-S Exam Fees (€55 Guide)' },
       { href: '/cent-s-mock', label: 'Free CEnT-S Practice Test' },
       { href: '/cent-s-for-turkish-students', label: 'CEnT-S Guide for Turkish Students' },
     ],
     keyPoints: [
-      'Official standardized exam fee is €35 per attempt on the CISIA portal',
+      'Official standardized exam fee is €55 per attempt on the CISIA portal',
       'Subjects: Mathematics (15 Qs), Text & Data Reasoning (15 Qs), Biology, Chemistry, and Physics',
       'Negative marking: -0.25 per wrong answer; +1 per correct answer',
       'Free full-length mock tests available on ItaloStudy with instant scoring',
@@ -257,7 +257,7 @@ const PAGE_SEO = {
                       "Total Exam",
                       "55 Questions",
                       "110 Minutes",
-                      "55 Max Score (€35 CISIA Fee)"
+                      "55 Max Score (€55 CISIA Fee)"
                 ]
           ]
     },
@@ -277,7 +277,7 @@ const PAGE_SEO = {
           },
           {
                 "question": "How do I register for CEnT-S?",
-                "answer": "Create an account on the CISIA website, select an available test session, and pay the €35 fee before the booking deadline."
+                "answer": "Create an account on the CISIA website, select an available test session, and pay the €55 fee before the booking deadline."
           }
     ],
   },
@@ -472,10 +472,33 @@ const PAGE_SEO = {
       'Practice 5+ full mocks on ItaloStudy to benchmark your current score',
     ],
   },
+  'cent-s-mock': {
+    title: 'Free CEnT-S Mock Test 2027 | Full-Length Exam Simulator | ItaloStudy',
+    description: 'Take a free CEnT-S 2027 mock test online. Full-length, timed, with instant results and detailed answer analysis.',
+    canonical: 'https://italostudy.com/cent-s-mock',
+    h1: 'Free CEnT-S Mock Test 2027 — Online Exam Simulator',
+    intro: 'ItaloStudy offers free, full-length CEnT-S 2027 mock tests that replicate the real exam experience. Practice under timed conditions and get instant performance analysis.',
+    relatedLinks: [
+      { href: '/cent-s', label: 'CEnT-S Exam Ultimate Guide 2027' },
+      { href: '/cent-s-cutoff-2027', label: 'CEnT-S Cutoff Scores 2027' },
+      { href: '/cent-s-previous-year-papers-pdf', label: 'CEnT-S Previous Year Papers PDF' },
+      { href: '/cent-s-preparation-strategy-2027', label: 'CEnT-S Preparation Strategy 2027' },
+      { href: '/imat-mock', label: 'Free IMAT Mock Test 2027' },
+      { href: '/resources', label: 'Free Study Resources — ItaloStudy' },
+    ],
+    keyPoints: [
+      'Unlimited free mock tests — no login required for basic access',
+      'Full 50-question paper, 100-minute timer, real exam interface',
+      'Instant score report with subject-wise performance breakdown',
+      'Compare your score against other ItaloStudy test-takers nationally',
+      'Detailed answer explanations for every question',
+      'Available in both English and Italian',
+    ],
+  },
   'cent-s-mock-test-free-2027': {
     title: 'Free CEnT-S Mock Test 2027 | Full-Length Exam Simulator | ItaloStudy',
     description: 'Take a free CEnT-S 2027 mock test online. Full-length, timed, with instant results and detailed answer analysis.',
-    canonical: 'https://italostudy.com/cent-s-mock-test-free-2027',
+    canonical: 'https://italostudy.com/cent-s-mock',
     h1: 'Free CEnT-S Mock Test 2027 — Online Exam Simulator',
     intro: 'ItaloStudy offers free, full-length CEnT-S 2027 mock tests that replicate the real exam experience. Practice under timed conditions and get instant performance analysis.',
     relatedLinks: [
@@ -606,11 +629,11 @@ const PAGE_SEO = {
     ],
   },
   'cent-s-registration-process-2027': {
-    title: 'CEnT-S Registration & Exam Fee 2027: €35 Fee, CISIA Portal & Dates',
-    description: 'Official CEnT-S exam fee is €35 per test. Complete step-by-step registration guide on the CISIA portal, payment methods (Credit Card / PagoPA), and deadlines.',
+    title: 'CEnT-S Registration & Exam Fee 2027: €55 Fee, CISIA Portal & Dates',
+    description: 'Official CEnT-S exam fee is €55 per test. Complete step-by-step registration guide on the CISIA portal, payment methods (Credit Card / PagoPA), and deadlines.',
     canonical: 'https://italostudy.com/cent-s-registration-process-2027',
-    h1: 'CEnT-S Registration Process & Exam Fee (€35) — Official 2027 Guide',
-    intro: 'Registering for the CEnT-S requires booking your test session through the official CISIA portal (cisia.eu). The standardized registration fee is exactly €35.00 per attempt. Follow this step-by-step walkthrough to register properly and avoid common account errors.',
+    h1: 'CEnT-S Registration Process & Exam Fee (€55) — Official 2027 Guide',
+    intro: 'Registering for the CEnT-S requires booking your test session through the official CISIA portal (cisia.eu). The standardized registration fee is exactly €55.00 per attempt. Follow this step-by-step walkthrough to register properly and avoid common account errors.',
     relatedLinks: [
       { href: '/cent-s-important-dates-2027', label: 'CEnT-S Important Dates & Deadlines' },
       { href: '/cent-s-eligibility-criteria', label: 'CEnT-S Eligibility Criteria' },
@@ -619,11 +642,11 @@ const PAGE_SEO = {
       { href: '/cent-s-cutoff-2027', label: 'CEnT-S Cutoff Scores 2027' },
     ],
     keyPoints: [
-      'Standardized Exam Fee: Exactly €35.00 per test attempt, payable on the CISIA portal',
+      'Standardized Exam Fee: Exactly €55.00 per test attempt, payable on the CISIA portal',
       'Accepted Payment Modes: Visa/Mastercard credit cards, international debit cards, or Italian PagoPA',
       'Step 1: Create your student profile on cisia.eu with your passport or EU ID card',
       'Step 2: Select the CEnT-S exam and choose between @UNI (university center) or @HOME (remote proctoring)',
-      'Step 3: Pay the €35 fee and immediately download your "Ricevuta di Pagamento" (Payment Receipt)',
+      'Step 3: Pay the €55 fee and immediately download your "Ricevuta di Pagamento" (Payment Receipt)',
       'Step 4: Non-EU international students must complete Universitaly pre-enrollment alongside CISIA registration',
     ],
     table: {
@@ -637,7 +660,7 @@ const PAGE_SEO = {
           "rows": [
                 [
                       "CEnT-S (Sciences & STEM)",
-                      "€35.00 per attempt",
+                      "€55.00 per attempt",
                       "CISIA",
                       "Credit/Debit Card (Visa/Mastercard), PagoPA"
                 ],
@@ -664,7 +687,7 @@ const PAGE_SEO = {
     faqs: [
           {
                 "question": "How much is the CEnT-S registration fee in 2027?",
-                "answer": "The CEnT-S exam fee is exactly €35.00 per attempt. It is paid directly on the CISIA portal."
+                "answer": "The CEnT-S exam fee is exactly €55.00 per attempt. It is paid directly on the CISIA portal."
           },
           {
                 "question": "How do I pay the CEnT-S fee?",
@@ -673,20 +696,20 @@ const PAGE_SEO = {
     ],
   },
   'cent-s-exam-fee': {
-    title: 'CEnT-S Exam Fee 2027: Official €35 Cost, Payment Methods & CISIA Guide',
-    description: 'How much does the CEnT-S exam cost? Official CISIA fee is €35 per attempt. Learn accepted payment methods (Credit Card, PagoPA), refund policy & fee waivers.',
+    title: 'CEnT-S Exam Fee 2027: Official €55 Cost, Payment Methods & CISIA Guide',
+    description: 'How much does the CEnT-S exam cost? Official CISIA fee is €55 per attempt. Learn accepted payment methods (Credit Card, PagoPA), refund policy & fee waivers.',
     canonical: 'https://italostudy.com/cent-s-registration-process-2027',
-    h1: 'CEnT-S Exam Fee 2027 — Official €35 Cost & Payment Guide',
-    intro: 'The official registration fee for the CEnT-S (CISIA English Test for Science) is set by the CISIA consortium at €35.00 for all candidates (EU and non-EU). Learn how to pay, what payment modes are accepted, and how retakes are billed.',
+    h1: 'CEnT-S Exam Fee 2027 — Official €55 Cost & Payment Guide',
+    intro: 'The official registration fee for the CEnT-S (CISIA English Test for Science) is set by the CISIA consortium at €55.00 for all candidates (EU and non-EU). Learn how to pay, what payment modes are accepted, and how retakes are billed.',
     relatedLinks: [
       { href: '/cent-s-registration-process-2027', label: 'CEnT-S Full Registration Process' },
       { href: '/cent-s-important-dates-2027', label: 'CEnT-S Exam Dates & Deadlines' },
       { href: '/cent-s-mock', label: 'Free CEnT-S Mock Test Simulator' },
     ],
     keyPoints: [
-      'Cost: Fixed at €35.00 per attempt for both @HOME and @UNI modalities',
+      'Cost: Fixed at €55.00 per attempt for both @HOME and @UNI modalities',
       'Payment methods: International credit/debit cards (Visa, Mastercard) and Italian PagoPA system',
-      'Retake policy: You can retake the exam in different macro-periods for €35 per session; universities take your best score',
+      'Retake policy: You can retake the exam in different macro-periods for €55 per session; universities take your best score',
       'Receipt: Download your Ricevuta immediately upon payment to prove test registration',
     ],
     table: {
@@ -700,7 +723,7 @@ const PAGE_SEO = {
           "rows": [
                 [
                       "CEnT-S (Sciences & STEM)",
-                      "€35.00 per attempt",
+                      "€55.00 per attempt",
                       "CISIA",
                       "Credit/Debit Card, PagoPA"
                 ],
@@ -721,25 +744,25 @@ const PAGE_SEO = {
     faqs: [
           {
                 "question": "What is the official CEnT-S exam fee?",
-                "answer": "The official fee is €35 per attempt set by CISIA consortium."
+                "answer": "The official fee is €55 per attempt set by CISIA consortium."
           }
     ],
   },
   'cents-exam-fee': {
-    title: 'CEnT-S Exam Fee 2027: Official €35 Cost, Payment Methods & CISIA Guide',
-    description: 'How much does the CEnT-S exam cost? Official CISIA fee is €35 per attempt. Learn accepted payment methods (Credit Card, PagoPA), refund policy & fee waivers.',
+    title: 'CEnT-S Exam Fee 2027: Official €55 Cost, Payment Methods & CISIA Guide',
+    description: 'How much does the CEnT-S exam cost? Official CISIA fee is €55 per attempt. Learn accepted payment methods (Credit Card, PagoPA), refund policy & fee waivers.',
     canonical: 'https://italostudy.com/cent-s-registration-process-2027',
-    h1: 'CEnT-S Exam Fee 2027 — Official €35 Cost & Payment Guide',
-    intro: 'The official registration fee for the CEnT-S (CISIA English Test for Science) is set by the CISIA consortium at €35.00 for all candidates (EU and non-EU). Learn how to pay, what payment modes are accepted, and how retakes are billed.',
+    h1: 'CEnT-S Exam Fee 2027 — Official €55 Cost & Payment Guide',
+    intro: 'The official registration fee for the CEnT-S (CISIA English Test for Science) is set by the CISIA consortium at €55.00 for all candidates (EU and non-EU). Learn how to pay, what payment modes are accepted, and how retakes are billed.',
     relatedLinks: [
       { href: '/cent-s-registration-process-2027', label: 'CEnT-S Full Registration Process' },
       { href: '/cent-s-important-dates-2027', label: 'CEnT-S Exam Dates & Deadlines' },
       { href: '/cent-s-mock', label: 'Free CEnT-S Mock Test Simulator' },
     ],
     keyPoints: [
-      'Cost: Fixed at €35.00 per attempt for both @HOME and @UNI modalities',
+      'Cost: Fixed at €55.00 per attempt for both @HOME and @UNI modalities',
       'Payment methods: International credit/debit cards (Visa, Mastercard) and Italian PagoPA system',
-      'Retake policy: You can retake the exam in different macro-periods for €35 per session; universities take your best score',
+      'Retake policy: You can retake the exam in different macro-periods for €55 per session; universities take your best score',
       'Receipt: Download your Ricevuta immediately upon payment to prove test registration',
     ],
     table: {
@@ -753,7 +776,7 @@ const PAGE_SEO = {
           "rows": [
                 [
                       "CEnT-S (Sciences & STEM)",
-                      "€35.00 per attempt",
+                      "€55.00 per attempt",
                       "CISIA",
                       "Credit/Debit Card, PagoPA"
                 ],
@@ -774,7 +797,7 @@ const PAGE_SEO = {
     faqs: [
           {
                 "question": "What is the official CEnT-S exam fee?",
-                "answer": "The official fee is €35 per attempt set by CISIA consortium."
+                "answer": "The official fee is €55 per attempt set by CISIA consortium."
           }
     ],
   },
@@ -1215,10 +1238,32 @@ const PAGE_SEO = {
       'Target score for safe admission: 40+ out of 90 for top universities',
     ],
   },
+  'imat-mock': {
+    title: 'Free IMAT Mock Test 2027 | Full-Length Online Practice | ItaloStudy',
+    description: 'Take free IMAT 2027 mock tests online. Full-length, timed practice exams with instant scoring and question-level analysis.',
+    canonical: 'https://italostudy.com/imat-mock',
+    h1: 'Free IMAT Mock Test 2027 — Online Exam Simulator',
+    intro: 'ItaloStudy provides free, full-length IMAT mock tests that replicate the real Cambridge Assessment exam environment. Practice under real exam conditions and track your progress.',
+    relatedLinks: [
+      { href: '/imat', label: 'IMAT Exam Ultimate Guide 2027' },
+      { href: '/imat-past-papers', label: 'IMAT Previous Year Papers PDF' },
+      { href: '/imat-preparation-strategy-2027', label: 'IMAT Preparation Strategy 2027' },
+      { href: '/cent-s-mock', label: 'Free CEnT-S Mock Test 2027' },
+      { href: '/resources', label: 'Free Study Resources — ItaloStudy' },
+    ],
+    keyPoints: [
+      '60-question full mock — same format as the real IMAT exam',
+      '100-minute countdown timer with section tracking',
+      'Instant score report with per-subject analysis',
+      'Detailed explanations for every answer — learn from mistakes immediately',
+      'Historical score comparison — see how you rank among other students',
+      'Unlimited free mocks available — no credit card required',
+    ],
+  },
   'imat-mock-test-free-2027': {
     title: 'Free IMAT Mock Test 2027 | Full-Length Online Practice | ItaloStudy',
     description: 'Take free IMAT 2027 mock tests online. Full-length, timed practice exams with instant scoring and question-level analysis.',
-    canonical: 'https://italostudy.com/imat-mock-test-free-2027',
+    canonical: 'https://italostudy.com/imat-mock',
     h1: 'Free IMAT Mock Test 2027 — Online Exam Simulator',
     intro: 'ItaloStudy provides free, full-length IMAT mock tests that replicate the real Cambridge Assessment exam environment. Practice under real exam conditions and track your progress.',
     relatedLinks: [
@@ -1974,17 +2019,17 @@ const PAGE_SEO = {
     ],
   },
   'tolc-registration-2027': {
-    title: 'TOLC Registration 2027: CISIA Portal Guide & €35 Fee | ItaloStudy',
-    description: 'How to register for the TOLC in 2027: step-by-step CISIA portal guide, €35 exam fee payment methods, and university deadline tracking.',
+    title: 'TOLC Registration 2027: CISIA Portal Guide & €30 Fee | ItaloStudy',
+    description: 'How to register for the TOLC in 2027: step-by-step CISIA portal guide, €30 exam fee payment methods, and university deadline tracking.',
     canonical: 'https://italostudy.com/tolc-registration-2027',
     h1: 'TOLC Registration 2027 — Official CISIA Portal Guide',
-    intro: 'Registering for any TOLC test requires creating an account on the CISIA portal (cisia.eu), selecting your test date, and completing the €35 fee payment.',
+    intro: 'Registering for any TOLC test requires creating an account on the CISIA portal (cisia.eu), selecting your test date, and completing the €30 fee payment.',
     relatedLinks: [
       { href: '/tolc-exam-dates-2027', label: 'TOLC Exam Dates Calendar' },
       { href: '/tolc-exam-ultimate-guide-2027', label: 'TOLC Exam Ultimate Guide' },
     ],
     keyPoints: [
-      'Standardized exam fee of €35 per test session',
+      'Standardized exam fee of €30 per test session',
       'Select between @UNI (in-person) or @HOME (remote online proctored)',
       'Immediate payment receipt confirmation generated upon payment',
     ],
@@ -2486,7 +2531,7 @@ const PAGE_SEO = {
     ],
     keyPoints: [
       'Led by Utkarsh Sharma (Founder & CEO), Lavesh Sharma (Director), Arpit Gulpadiya (Founding Member), and Spandan (Founding Member)',
-      '12,000+ students prepared across 85+ countries for Europe and study-abroad admissions',
+      'Thousands of students prepared across 85+ countries for Europe and study-abroad admissions',
       'Comprehensive books and mock packs available on the ItaloStudy Store',
       'Covers IMAT, CEnT-S, TOLC, TIL-I, Bocconi, IELTS, and SAT under one global platform',
     ],
@@ -2736,7 +2781,25 @@ export default async function handler(req, res) {
                   'Taught by expert educators',
                   'Comprehensive video lectures and practice'
                 ],
-                ogImage: course.banner_url || null
+                ogImage: course.banner_url || null,
+                extraSchema: {
+                  '@context': 'https://schema.org',
+                  '@type': 'Course',
+                  'name': course.title,
+                  'description': course.description || `Prepare for Italian university entrance exams with ${course.title}.`,
+                  'url': `https://italostudy.com/courses/${slug}`,
+                  'provider': {
+                    '@type': 'Organization',
+                    'name': 'ItaloStudy',
+                    'url': 'https://italostudy.com',
+                    'sameAs': ['https://www.instagram.com/italostudy/', 'https://www.youtube.com/@ItaloStudy']
+                  },
+                  'offers': {
+                    '@type': 'Offer',
+                    'category': 'Paid',
+                    'url': `https://italostudy.com/courses/${slug}`
+                  }
+                }
               };
             }
           }
@@ -2807,6 +2870,9 @@ export default async function handler(req, res) {
           })),
         };
         jsonLdScripts += `\n  <script data-ssr-schema="faq" type="application/ld+json">${JSON.stringify(faqLd)}</script>`;
+      }
+      if (pageMeta.extraSchema) {
+        jsonLdScripts += `\n  <script data-ssr-schema="extra" type="application/ld+json">${JSON.stringify(pageMeta.extraSchema)}</script>`;
       }
       html = html.replace('</head>', `${jsonLdScripts}\n</head>`);
 

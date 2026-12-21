@@ -18,7 +18,7 @@ import { usePricing } from '@/context/PricingContext';
 import { useLiveEdit, LiveEditProvider } from '@/contexts/LiveEditContext';
 import LiveEditToolbar from '@/components/cms/LiveEditToolbar';
 import { usePageContent } from '@/hooks/usePageContent';
-import { getEducationalOrganizationSchema } from '@/utils/seo-schemas';
+
 import FAQSchema from '@/components/seo/FAQSchema';
 import EditableText from '@/components/cms/EditableText';
 import FAQSection from '@/components/home/FAQSection';
@@ -107,7 +107,7 @@ export default function IndexTurkey() {
                     keywords={getField('seo_keywords', t('landing.seo.keywords', 'italostudy, IMAT preparation, CEnT-S exam guide, European admissions, global study prep'))}
                     locale="tr_TR"
                     canonicalUrl="https://italostudy.com/tr"
-                    schema={getEducationalOrganizationSchema()}
+                    schema={null}
                 />
                 <AcademicBackground />
 
