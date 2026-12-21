@@ -1,0 +1,464 @@
+{
+ "mobile": {
+  "lcp": [
+   1044,
+   "https://italostudy.com/italostudy-doubtster-slider-mobile.webp",
+   "IMG"
+  ],
+  "imgs": [
+   [
+    "/logo.webp",
+    24072
+   ],
+   [
+    "/italostudy-doubtster-slider-mobile.webp",
+    23514
+   ],
+   [
+    "/pwtrust.webp",
+    139432
+   ],
+   [
+    "/doubtster-icon.svg",
+    1087
+   ],
+   [
+    "/payments/applepay.webp",
+    31018
+   ],
+   [
+    "/payments/ideal.webp",
+    24848
+   ],
+   [
+    "/payments/amex.webp",
+    69602
+   ],
+   [
+    "/payments/visa.webp",
+    49200
+   ],
+   [
+    "/payments/upi.webp",
+    19476
+   ],
+   [
+    "/payments/googlepay.webp",
+    28294
+   ],
+   [
+    "/payments/mastercard.webp",
+    96652
+   ],
+   [
+    "/mobile-2-til-i.webp",
+    20570
+   ],
+   [
+    "/payments/cashapp.webp",
+    22372
+   ],
+   [
+    "/payments/pix.webp",
+    26534
+   ],
+   [
+    "/payments/paypal.webp",
+    35488
+   ],
+   [
+    "/mobile-1-cutoffs.webp",
+    23278
+   ],
+   [
+    "/mobile-3-rtd-course.webp",
+    28296
+   ]
+  ],
+  "total": 663733,
+  "heads": [
+   [
+    "H1",
+    "ItaloStudy — Europe's Trusted Platform for Italian Universit",
+    "\"Plus Jakarta Sans\", Inter, sy",
+    1
+   ],
+   [
+    "H2",
+    "Europe's Trusted & Affordable Educational Platform",
+    "\"Plus Jakarta Sans\", Inter, sy",
+    316
+   ],
+   [
+    "H2",
+    "Exam Categories",
+    "\"Plus Jakarta Sans\", Inter, sy",
+    343
+   ],
+   [
+    "H2",
+    "Every doubt answered. Right where you study.",
+    "\"Plus Jakarta Sans\", Inter, sy",
+    343
+   ],
+   [
+    "H2",
+    "Study Resources",
+    "\"Plus Jakarta Sans\", Inter, sy",
+    343
+   ],
+   [
+    "H2",
+    "Success In Real Time Real Time",
+    "\"Plus Jakarta Sans\", Inter, sy",
+    327
+   ]
+  ],
+  "fonts": [],
+  "small": [
+   [
+    "Open navigation menu",
+    16,
+    28,
+    28
+   ],
+   [
+    "",
+    60,
+    135,
+    32
+   ],
+   [
+    "",
+    209,
+    38,
+    22
+   ],
+   [
+    "",
+    253,
+    46,
+    26
+   ],
+   [
+    "Log In",
+    305,
+    53,
+    18
+   ],
+   [
+    "Go to slide 1",
+    129,
+    8,
+    8
+   ],
+   [
+    "Go to slide 2",
+    146,
+    10,
+    10
+   ],
+   [
+    "Go to slide 3",
+    165,
+    8,
+    8
+   ],
+   [
+    "Go to slide 4",
+    183,
+    8,
+    8
+   ],
+   [
+    "Go to slide 5",
+    201,
+    8,
+    8
+   ],
+   [
+    "Go to slide 6",
+    219,
+    8,
+    8
+   ],
+   [
+    "Go to slide 7",
+    237,
+    8,
+    8
+   ]
+  ]
+ },
+ "desktop": {
+  "lcp": [
+   1192,
+   "https://italostudy.com/italostudy-doubtster-slider-desktop.webp",
+   "IMG"
+  ],
+  "imgs": [
+   [
+    "/italostudy-doubtster-slider-desktop.webp",
+    37548
+   ],
+   [
+    "/logo.webp",
+    24072
+   ],
+   [
+    "/pwtrust.webp",
+    139432
+   ],
+   [
+    "/doubtster-icon.svg",
+    1087
+   ],
+   [
+    "/desktop-4-cent-s-prep.webp",
+    46574
+   ],
+   [
+    "/desktop-5-rtd-price.webp",
+    33828
+   ],
+   [
+    "/desktop-6-costs.webp",
+    31546
+   ],
+   [
+    "/desktop-1-cutoffs.webp",
+    48666
+   ],
+   [
+    "/desktop-2-til-i.webp",
+    33766
+   ],
+   [
+    "/desktop-3-rtd-course.webp",
+    52382
+   ],
+   [
+    "/payments/mastercard.webp",
+    96652
+   ],
+   [
+    "/payments/googlepay.webp",
+    28294
+   ],
+   [
+    "/payments/amex.webp",
+    69602
+   ],
+   [
+    "/payments/paypal.webp",
+    35488
+   ],
+   [
+    "/payments/cashapp.webp",
+    22372
+   ],
+   [
+    "/payments/visa.webp",
+    49200
+   ],
+   [
+    "/payments/ideal.webp",
+    24848
+   ],
+   [
+    "/Pavia.webp",
+    28652
+   ],
+   [
+    "/payments/applepay.webp",
+    31018
+   ],
+   [
+    "/milano.webp",
+    36818
+   ],
+   [
+    "/payments/upi.webp",
+    19476
+   ],
+   [
+    "/Spienza.webp",
+    21866
+   ],
+   [
+    "/payments/pix.webp",
+    26534
+   ],
+   [
+    "/Padua.webp",
+    36074
+   ],
+   [
+    "/bologana.webp",
+    21040
+   ]
+  ],
+  "total": 996835,
+  "heads": [
+   [
+    "H1",
+    "ItaloStudy — Europe's Trusted Platform for Italian Universit",
+    "\"Plus Jakarta Sans\", Inter, sy",
+    1
+   ],
+   [
+    "H2",
+    "Europe's Trusted & Affordable Educational Platform",
+    "\"Plus Jakarta Sans\", Inter, sy",
+    398
+   ],
+   [
+    "H2",
+    "Exam Categories",
+    "\"Plus Jakarta Sans\", Inter, sy",
+    1136
+   ],
+   [
+    "H2",
+    "Every doubt answered. Right where you study.",
+    "\"Plus Jakarta Sans\", Inter, sy",
+    768
+   ],
+   [
+    "H2",
+    "Study Resources",
+    "\"Plus Jakarta Sans\", Inter, sy",
+    598
+   ],
+   [
+    "H2",
+    "Success In Real Time Real Time",
+    "\"Plus Jakarta Sans\", Inter, sy",
+    736
+   ]
+  ],
+  "fonts": [],
+  "small": [
+   [
+    "",
+    32,
+    169,
+    40
+   ],
+   [
+    "Exams",
+    233,
+    112,
+    44
+   ],
+   [
+    "Mocks",
+    378,
+    69,
+    24
+   ],
+   [
+    "Resources\nFREE",
+    468,
+    120,
+    24
+   ],
+   [
+    "Pricing",
+    608,
+    51,
+    24
+   ],
+   [
+    "Courses",
+    679,
+    61,
+    24
+   ],
+   [
+    "Blog",
+    761,
+    32,
+    24
+   ],
+   [
+    "About",
+    814,
+    44,
+    24
+   ],
+   [
+    "Store",
+    879,
+    39,
+    24
+   ],
+   [
+    "Contact",
+    938,
+    58,
+    24
+   ],
+   [
+    "Doubtster",
+    876,
+    127,
+    36
+   ],
+   [
+    "",
+    1019,
+    72,
+    32
+   ],
+   [
+    "Login / Register",
+    1107,
+    140,
+    42
+   ],
+   [
+    "Go to slide 1",
+    582,
+    8,
+    8
+   ],
+   [
+    "Go to slide 2",
+    599,
+    10,
+    10
+   ],
+   [
+    "Go to slide 3",
+    618,
+    8,
+    8
+   ],
+   [
+    "Go to slide 4",
+    636,
+    8,
+    8
+   ],
+   [
+    "Go to slide 5",
+    654,
+    8,
+    8
+   ],
+   [
+    "Go to slide 6",
+    672,
+    8,
+    8
+   ],
+   [
+    "Go to slide 7",
+    690,
+    8,
+    8
+   ]
+  ]
+ }
+}

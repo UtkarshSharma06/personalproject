@@ -1,0 +1,88 @@
+{
+ "category": "Sitemap",
+ "checked": "2026-12-21",
+ "stats": {
+  "files_in_index": 4,
+  "entries": 179,
+  "unique_urls": 165,
+  "status_200": 164,
+  "status_3xx": 1,
+  "status_4xx": 0,
+  "noindex": 0,
+  "cross_file_duplicates": 14,
+  "per_file": {
+   "core": 28,
+   "authority": 68,
+   "blog": 58,
+   "resources": 25,
+   "qa": 0
+  }
+ },
+ "findings": [
+  {
+   "severity": "High",
+   "title": "5 listed URLs serve a generic 10-word shell",
+   "detail": "imat-biology-syllabus-2027, imat-logical-reasoning-guide-2027, tolc-exam-pattern-2027, tolc-eligibility-criteria-2027, imat-exam-for-indian-students; no PAGE_SEO entry"
+  },
+  {
+   "severity": "High",
+   "title": "Soft 404s on router regex",
+   "detail": "Unknown imat*/tolc* URLs return 200, index, self-canonical"
+  },
+  {
+   "severity": "High",
+   "title": "Resource detail pages near empty in raw HTML",
+   "detail": "24 URLs, 5-13 words"
+  },
+  {
+   "severity": "High",
+   "title": "best-books 2026 and 2027 duplicate",
+   "detail": "Same title, both self-canonical"
+  },
+  {
+   "severity": "Medium",
+   "title": "Three competing page pairs",
+   "detail": "imat-past-papers, imat-vs-neet, universitaly-pre-enrollment-guide"
+  },
+  {
+   "severity": "Medium",
+   "title": "Redirected URL in blog sitemap",
+   "detail": "/blog/imat-2026-complete-preparation-guide 308"
+  },
+  {
+   "severity": "Medium",
+   "title": "Blog lastmod inaccurate",
+   "detail": "23/23 comparable posts differ from JSON-LD dateModified"
+  },
+  {
+   "severity": "Medium",
+   "title": "Dynamic sitemap hides database errors",
+   "detail": "200 with index URL only"
+  },
+  {
+   "severity": "Low",
+   "title": "Cross-file duplicates",
+   "detail": "14"
+  },
+  {
+   "severity": "Low",
+   "title": "Static lastmod bulk-set and stale",
+   "detail": "2026-12-12"
+  },
+  {
+   "severity": "Low",
+   "title": "Empty orphan sitemap-qa.xml",
+   "detail": "Delete"
+  },
+  {
+   "severity": "Low",
+   "title": "Missing pages",
+   "detail": "/it, /tr, /courses"
+  },
+  {
+   "severity": "Info",
+   "title": "priority/changefreq ignored by Google",
+   "detail": "12 entries at 1.0"
+  }
+ ]
+}

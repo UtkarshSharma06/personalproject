@@ -1,0 +1,18 @@
+{
+  "domain": "italostudy.com",
+  "crawl_date": "2026-12-21",
+  "note": "Manual corpus from codebase + curl. Python crawl blocked by DNS (agent-proxy-only resolution).",
+  "pages_crawled": 0,
+  "sitemap_urls": 100,
+  "robots_txt": "accessible",
+  "business_type": "SaaS",
+  "business_signals": ["pricing page", "free trial/sign up", "online platform", "exam preparation SaaS"],
+  "tech_stack": {
+    "framework": "React 18 + Vite",
+    "hosting": "Vercel",
+    "ssr": "Custom (api/static-seo-router.js)",
+    "database": "Supabase (PostgreSQL)",
+    "analytics": "Google Analytics 4 (G-534CETZ7YR)",
+    "ads": "Google AdSense"
+  }
+}

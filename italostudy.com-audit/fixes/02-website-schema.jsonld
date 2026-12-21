@@ -1,0 +1,14 @@
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": "https://italostudy.com/#website",
+  "name": "ItaloStudy",
+  "alternateName": [
+    "Italo Study",
+    "italostudy.com"
+  ],
+  "url": "https://italostudy.com/",
+  "publisher": {
+    "@id": "https://italostudy.com/#organization"
+  }
+}

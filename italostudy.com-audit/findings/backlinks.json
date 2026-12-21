@@ -1,0 +1,68 @@
+{
+  "domain": "italostudy.com",
+  "date": "2026-12-21",
+  "tier": 0,
+  "health_score": null,
+  "health_score_status": "INSUFFICIENT DATA",
+  "factors_with_data": 0,
+  "factors_total": 7,
+  "sources": {
+    "common_crawl": {
+      "status": "blocked",
+      "reason": "Session network policy returned HTTP 403 for data.commoncrawl.org and index.commoncrawl.org; no release or metrics retrieved"
+    },
+    "verification_crawler": {
+      "status": "failed",
+      "candidates": 6,
+      "verified": 0,
+      "lost": 0,
+      "error": 6,
+      "reason": "DNS resolution failed for all candidate source hosts; link presence unknown"
+    },
+    "bing": {
+      "status": "not_configured"
+    },
+    "dataforseo": {
+      "status": "not_provided"
+    }
+  },
+  "authority": "not_assessed",
+  "referring_domains": "not_assessed",
+  "anchor_text": "not_assessed",
+  "toxic_links": "not_assessed",
+  "link_velocity": "not_assessed",
+  "follow_ratio": "not_assessed",
+  "geography": "not_assessed",
+  "competitors": {
+    "thisislocomotive.com": "not_assessed",
+    "medschool.it": "not_assessed",
+    "imatbuddy.com": "not_assessed",
+    "entermedschool.com": "not_assessed",
+    "leapscholar.com": "not_assessed",
+    "testbusters.it": "not_assessed"
+  },
+  "backlinks_as_cause_of_traffic_drop": "undetermined",
+  "disavow_recommendation": "Do not submit a disavow file on the basis of this audit",
+  "findings": [
+    {
+      "priority": "Critical",
+      "title": "Check Search Console Manual Actions",
+      "detail": "Confirms or rules out a manual link penalty; not visible to this audit."
+    },
+    {
+      "priority": "High",
+      "title": "Export Search Console Links report",
+      "detail": "Top linking sites, top linking text, latest links; needed for toxicity, anchor and velocity review."
+    },
+    {
+      "priority": "High",
+      "title": "Investigate on-site causes of the Dec 8-9 drop",
+      "detail": "Backlinks cannot be assessed; the drop should not be attributed to them without evidence."
+    },
+    {
+      "priority": "Medium",
+      "title": "Enable missing data sources",
+      "detail": "Allow Common Crawl hosts or run locally; add Bing Webmaster key; DataForSEO for competitors."
+    }
+  ]
+}

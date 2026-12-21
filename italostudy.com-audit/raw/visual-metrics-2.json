@@ -1,0 +1,2720 @@
+{
+ "cent-s_desktop": {
+  "errs": [
+   "Identifier 'mobileMenu' has already been declared"
+  ],
+  "bad": [],
+  "m": {
+   "sw": 1280,
+   "sh": 8079,
+   "h1": [
+    [
+     "CEnT-S 2027: Your Complete Gui",
+     400,
+     251,
+     832,
+     180,
+     "60px"
+    ]
+   ],
+   "n": 70,
+   "s24": 52,
+   "s48": 67,
+   "fold": [
+    [
+     "",
+     32,
+     20,
+     170,
+     40
+    ],
+    [
+     "Exams",
+     226,
+     18,
+     115,
+     45
+    ],
+    [
+     "Mocks",
+     365,
+     6,
+     65,
+     69
+    ],
+    [
+     "Resources FREE",
+     450,
+     30,
+     113,
+     21
+    ],
+    [
+     "Pricing",
+     583,
+     30,
+     47,
+     21
+    ],
+    [
+     "Courses",
+     651,
+     30,
+     57,
+     21
+    ],
+    [
+     "Blog",
+     727,
+     30,
+     30,
+     21
+    ],
+    [
+     "About",
+     778,
+     30,
+     41,
+     21
+    ],
+    [
+     "Store",
+     839,
+     30,
+     36,
+     21
+    ],
+    [
+     "Contact",
+     894,
+     30,
+     54,
+     21
+    ],
+    [
+     "",
+     1013,
+     22,
+     72,
+     36
+    ],
+    [
+     "Login / Register",
+     1101,
+     19,
+     147,
+     42
+    ],
+    [
+     "HOME",
+     48,
+     160,
+     35,
+     15
+    ],
+    [
+     "EXAMS",
+     103,
+     160,
+     42,
+     15
+    ],
+    [
+     "01. OVERVIEW",
+     48,
+     246,
+     288,
+     36
+    ],
+    [
+     "02. TEST STRUCTURE",
+     48,
+     286,
+     288,
+     36
+    ],
+    [
+     "03. DETAILED SYLLABUS",
+     48,
+     326,
+     288,
+     36
+    ],
+    [
+     "04. SCORING & NORMALIZATION",
+     48,
+     366,
+     288,
+     36
+    ],
+    [
+     "05. REGISTRATION PROCESS",
+     48,
+     406,
+     288,
+     36
+    ],
+    [
+     "06. DEADLINES & SCHEDULE",
+     48,
+     446,
+     288,
+     36
+    ],
+    [
+     "07. PREPARATION STRATEGY",
+     48,
+     486,
+     288,
+     36
+    ],
+    [
+     "08. COMMON QUESTIONS",
+     48,
+     526,
+     288,
+     36
+    ],
+    [
+     "ULTIMATE GUIDE",
+     74,
+     651,
+     73,
+     12
+    ],
+    [
+     "SYLLABUS",
+     155,
+     651,
+     73,
+     12
+    ],
+    [
+     "PATTERN",
+     237,
+     651,
+     73,
+     12
+    ],
+    [
+     "CUTOFFS",
+     74,
+     671,
+     73,
+     12
+    ],
+    [
+     "FREE MOCK",
+     155,
+     671,
+     73,
+     12
+    ],
+    [
+     "PAST PAPERS",
+     237,
+     671,
+     73,
+     12
+    ],
+    [
+     "STRATEGY",
+     74,
+     691,
+     73,
+     12
+    ],
+    [
+     "BEST BOOKS",
+     155,
+     691,
+     73,
+     12
+    ],
+    [
+     "ELIGIBILITY",
+     237,
+     691,
+     73,
+     12
+    ],
+    [
+     "REGISTRATION",
+     74,
+     711,
+     73,
+     12
+    ],
+    [
+     "DATES",
+     155,
+     711,
+     73,
+     12
+    ],
+    [
+     "DIFFICULTY",
+     237,
+     711,
+     73,
+     12
+    ]
+   ],
+   "font": "Inter, -apple-system, BlinkMacSystemFont, sans-serif",
+   "bg": "rgb(255, 255, 255)",
+   "cls": 1.0714282825655408,
+   "scripts": []
+  }
+ },
+ "home_desktop_freshbuild": {
+  "errs": [],
+  "bad": [],
+  "m": {
+   "sw": 1280,
+   "sh": 13625,
+   "h1": [
+    [
+     "ItaloStudy — Europe's Trusted ",
+     -1,
+     -1,
+     1,
+     1,
+     "16px"
+    ]
+   ],
+   "n": 136,
+   "s24": 34,
+   "s48": 61,
+   "fold": [
+    [
+     "",
+     32,
+     20,
+     170,
+     40
+    ],
+    [
+     "Exams",
+     234,
+     18,
+     113,
+     45
+    ],
+    [
+     "Mocks",
+     379,
+     28,
+     70,
+     24
+    ],
+    [
+     "Resources FREE",
+     468,
+     28,
+     120,
+     24
+    ],
+    [
+     "Pricing",
+     608,
+     28,
+     52,
+     24
+    ],
+    [
+     "Courses",
+     680,
+     28,
+     62,
+     24
+    ],
+    [
+     "Blog",
+     762,
+     28,
+     33,
+     24
+    ],
+    [
+     "About",
+     815,
+     28,
+     45,
+     24
+    ],
+    [
+     "Store",
+     880,
+     28,
+     39,
+     24
+    ],
+    [
+     "Contact",
+     939,
+     28,
+     58,
+     24
+    ],
+    [
+     "Doubtster",
+     876,
+     22,
+     127,
+     36
+    ],
+    [
+     "",
+     1020,
+     24,
+     72,
+     32
+    ],
+    [
+     "Login / Register",
+     1108,
+     19,
+     140,
+     42
+    ],
+    [
+     "",
+     0,
+     80,
+     1280,
+     241
+    ],
+    [
+     "Previous slide",
+     24,
+     177,
+     48,
+     48
+    ],
+    [
+     "Next slide",
+     1208,
+     177,
+     48,
+     48
+    ],
+    [
+     "Go to slide 1",
+     581,
+     337,
+     10,
+     10
+    ],
+    [
+     "Go to slide 2",
+     600,
+     338,
+     8,
+     8
+    ],
+    [
+     "Go to slide 3",
+     618,
+     338,
+     8,
+     8
+    ],
+    [
+     "Go to slide 4",
+     636,
+     338,
+     8,
+     8
+    ],
+    [
+     "Go to slide 5",
+     654,
+     338,
+     8,
+     8
+    ],
+    [
+     "Go to slide 6",
+     672,
+     338,
+     8,
+     8
+    ],
+    [
+     "Go to slide 7",
+     690,
+     338,
+     8,
+     8
+    ],
+    [
+     "Get Started Now",
+     32,
+     695,
+     201,
+     48
+    ]
+   ],
+   "font": "Outfit, Inter, sans-serif",
+   "bg": "rgb(255, 255, 255)",
+   "cls": 0,
+   "scripts": [
+    "https://italostudy.com/assets/main-iYBkJjp7.js"
+   ]
+  }
+ },
+ "cent-s_mobile": {
+  "errs": [
+   "Identifier 'mobileMenu' has already been declared"
+  ],
+  "bad": [],
+  "m": {
+   "sw": 375,
+   "sh": 12895,
+   "h1": [
+    [
+     "CEnT-S 2027: Your Complete Gui",
+     24,
+     367,
+     327,
+     150,
+     "30px"
+    ]
+   ],
+   "n": 47,
+   "s24": 30,
+   "s48": 45,
+   "fold": [
+    [
+     "mobile-menu-toggle",
+     16,
+     26,
+     28,
+     28
+    ],
+    [
+     "",
+     56,
+     24,
+     136,
+     32
+    ],
+    [
+     "",
+     176,
+     24,
+     52,
+     32
+    ],
+    [
+     "Login / Register",
+     236,
+     22,
+     123,
+     36
+    ],
+    [
+     "HOME",
+     24,
+     128,
+     35,
+     15
+    ],
+    [
+     "EXAMS",
+     79,
+     128,
+     42,
+     15
+    ],
+    [
+     "",
+     45,
+     222,
+     285,
+     35
+    ],
+    [
+     "",
+     45,
+     261,
+     285,
+     35
+    ],
+    [
+     "",
+     45,
+     300,
+     285,
+     35
+    ],
+    [
+     "",
+     45,
+     340,
+     285,
+     35
+    ],
+    [
+     "",
+     45,
+     379,
+     285,
+     35
+    ],
+    [
+     "",
+     45,
+     418,
+     285,
+     35
+    ],
+    [
+     "",
+     45,
+     457,
+     285,
+     35
+    ],
+    [
+     "",
+     45,
+     496,
+     285,
+     35
+    ]
+   ],
+   "font": "Inter, -apple-system, BlinkMacSystemFont, sans-serif",
+   "bg": "rgb(255, 255, 255)",
+   "cls": 0,
+   "scripts": []
+  },
+  "open": {
+   "cls": "fixed inset-0 z-[100] bg-white lg:hidden transition-all duration-300 flex flex-col",
+   "vis": "visible",
+   "ids": [
+    "mobile-menu:1",
+    "mobile-menu-toggle:1",
+    "mobile-menu-close:0"
+   ]
+  },
+  "afterClose": {
+   "cls": "fixed inset-0 z-[100] bg-white lg:hidden transition-all duration-300 flex flex-col opacity-0 invisible pointer-events-none",
+   "vis": "hidden",
+   "ids": [
+    "mobile-menu:1",
+    "mobile-menu-toggle:1",
+    "mobile-menu-close:0"
+   ]
+  }
+ },
+ "home_mobile_freshbuild": {
+  "errs": [],
+  "bad": [],
+  "m": {
+   "sw": 375,
+   "sh": 22903,
+   "h1": [
+    [
+     "ItaloStudy — Europe's Trusted ",
+     -1,
+     -1,
+     1,
+     1,
+     "16px"
+    ]
+   ],
+   "n": 128,
+   "s24": 33,
+   "s48": 53,
+   "fold": [
+    [
+     "Open navigation menu",
+     16,
+     26,
+     28,
+     28
+    ],
+    [
+     "",
+     60,
+     24,
+     136,
+     32
+    ],
+    [
+     "",
+     210,
+     29,
+     38,
+     22
+    ],
+    [
+     "",
+     254,
+     27,
+     46,
+     26
+    ],
+    [
+     "Log In",
+     306,
+     31,
+     53,
+     18
+    ],
+    [
+     "",
+     0,
+     80,
+     375,
+     166
+    ],
+    [
+     "Previous slide",
+     16,
+     139,
+     48,
+     48
+    ],
+    [
+     "Next slide",
+     311,
+     139,
+     48,
+     48
+    ],
+    [
+     "Go to slide 1",
+     129,
+     261,
+     10,
+     10
+    ],
+    [
+     "Go to slide 2",
+     148,
+     262,
+     8,
+     8
+    ],
+    [
+     "Go to slide 3",
+     166,
+     262,
+     8,
+     8
+    ],
+    [
+     "Go to slide 4",
+     184,
+     262,
+     8,
+     8
+    ],
+    [
+     "Go to slide 5",
+     202,
+     262,
+     8,
+     8
+    ],
+    [
+     "Go to slide 6",
+     220,
+     262,
+     8,
+     8
+    ],
+    [
+     "Go to slide 7",
+     238,
+     262,
+     8,
+     8
+    ],
+    [
+     "Get Started Now",
+     16,
+     606,
+     343,
+     48
+    ]
+   ],
+   "font": "Outfit, Inter, sans-serif",
+   "bg": "rgb(255, 255, 255)",
+   "cls": 0,
+   "scripts": [
+    "https://italostudy.com/assets/main-iYBkJjp7.js"
+   ]
+  }
+ },
+ "cent-s_tablet": {
+  "errs": [
+   "Identifier 'mobileMenu' has already been declared"
+  ],
+  "bad": [],
+  "m": {
+   "sw": 768,
+   "sh": 8813,
+   "h1": [
+    [
+     "CEnT-S 2027: Your Complete Gui",
+     24,
+     367,
+     720,
+     180,
+     "60px"
+    ]
+   ],
+   "n": 47,
+   "s24": 31,
+   "s48": 45,
+   "fold": [
+    [
+     "mobile-menu-toggle",
+     16,
+     26,
+     28,
+     28
+    ],
+    [
+     "",
+     56,
+     20,
+     170,
+     40
+    ],
+    [
+     "",
+     569,
+     24,
+     52,
+     32
+    ],
+    [
+     "Login / Register",
+     629,
+     19,
+     123,
+     42
+    ],
+    [
+     "HOME",
+     24,
+     128,
+     35,
+     15
+    ],
+    [
+     "EXAMS",
+     79,
+     128,
+     42,
+     15
+    ],
+    [
+     "",
+     45,
+     222,
+     678,
+     35
+    ],
+    [
+     "",
+     45,
+     261,
+     678,
+     35
+    ],
+    [
+     "",
+     45,
+     300,
+     678,
+     35
+    ],
+    [
+     "",
+     45,
+     340,
+     678,
+     35
+    ],
+    [
+     "",
+     45,
+     379,
+     678,
+     35
+    ],
+    [
+     "",
+     45,
+     418,
+     678,
+     35
+    ],
+    [
+     "",
+     45,
+     457,
+     678,
+     35
+    ],
+    [
+     "",
+     45,
+     496,
+     678,
+     35
+    ]
+   ],
+   "font": "Inter, -apple-system, BlinkMacSystemFont, sans-serif",
+   "bg": "rgb(255, 255, 255)",
+   "cls": 0,
+   "scripts": []
+  }
+ },
+ "home_tablet_freshbuild": {
+  "errs": [],
+  "bad": [],
+  "m": {
+   "sw": 768,
+   "sh": 18232,
+   "h1": [
+    [
+     "ItaloStudy — Europe's Trusted ",
+     -1,
+     -1,
+     1,
+     1,
+     "16px"
+    ]
+   ],
+   "n": 128,
+   "s24": 34,
+   "s48": 53,
+   "fold": [
+    [
+     "Open navigation menu",
+     16,
+     26,
+     28,
+     28
+    ],
+    [
+     "",
+     60,
+     20,
+     170,
+     40
+    ],
+    [
+     "Doubtster",
+     416,
+     22,
+     127,
+     36
+    ],
+    [
+     "",
+     553,
+     26,
+     64,
+     28
+    ],
+    [
+     "Login / Register",
+     627,
+     19,
+     125,
+     42
+    ],
+    [
+     "",
+     0,
+     80,
+     768,
+     145
+    ],
+    [
+     "Previous slide",
+     24,
+     128,
+     48,
+     48
+    ],
+    [
+     "Next slide",
+     696,
+     128,
+     48,
+     48
+    ],
+    [
+     "Go to slide 1",
+     325,
+     240,
+     10,
+     10
+    ],
+    [
+     "Go to slide 2",
+     344,
+     241,
+     8,
+     8
+    ],
+    [
+     "Go to slide 3",
+     362,
+     241,
+     8,
+     8
+    ],
+    [
+     "Go to slide 4",
+     380,
+     241,
+     8,
+     8
+    ],
+    [
+     "Go to slide 5",
+     398,
+     241,
+     8,
+     8
+    ],
+    [
+     "Go to slide 6",
+     416,
+     241,
+     8,
+     8
+    ],
+    [
+     "Go to slide 7",
+     434,
+     241,
+     8,
+     8
+    ],
+    [
+     "Get Started Now",
+     283,
+     615,
+     201,
+     48
+    ]
+   ],
+   "font": "Outfit, Inter, sans-serif",
+   "bg": "rgb(255, 255, 255)",
+   "cls": 0,
+   "scripts": [
+    "https://italostudy.com/assets/main-iYBkJjp7.js"
+   ]
+  }
+ },
+ "cent-s_mobile_dark": {
+  "errs": [
+   "Identifier 'mobileMenu' has already been declared"
+  ],
+  "bad": [],
+  "m": {
+   "sw": 375,
+   "sh": 12895,
+   "h1": [
+    [
+     "CEnT-S 2027: Your Complete Gui",
+     24,
+     367,
+     327,
+     150,
+     "30px"
+    ]
+   ],
+   "n": 47,
+   "s24": 30,
+   "s48": 45,
+   "fold": [
+    [
+     "mobile-menu-toggle",
+     16,
+     26,
+     28,
+     28
+    ],
+    [
+     "",
+     56,
+     24,
+     136,
+     32
+    ],
+    [
+     "",
+     176,
+     24,
+     52,
+     32
+    ],
+    [
+     "Login / Register",
+     236,
+     22,
+     123,
+     36
+    ],
+    [
+     "HOME",
+     24,
+     128,
+     35,
+     15
+    ],
+    [
+     "EXAMS",
+     79,
+     128,
+     42,
+     15
+    ],
+    [
+     "",
+     45,
+     222,
+     285,
+     35
+    ],
+    [
+     "",
+     45,
+     261,
+     285,
+     35
+    ],
+    [
+     "",
+     45,
+     300,
+     285,
+     35
+    ],
+    [
+     "",
+     45,
+     340,
+     285,
+     35
+    ],
+    [
+     "",
+     45,
+     379,
+     285,
+     35
+    ],
+    [
+     "",
+     45,
+     418,
+     285,
+     35
+    ],
+    [
+     "",
+     45,
+     457,
+     285,
+     35
+    ],
+    [
+     "",
+     45,
+     496,
+     285,
+     35
+    ]
+   ],
+   "font": "Inter, -apple-system, BlinkMacSystemFont, sans-serif",
+   "bg": "rgb(255, 255, 255)",
+   "cls": 0,
+   "scripts": []
+  }
+ },
+ "home_mobile_freshbuild_dark": {
+  "errs": [],
+  "bad": [],
+  "m": {
+   "sw": 375,
+   "sh": 22903,
+   "h1": [
+    [
+     "ItaloStudy — Europe's Trusted ",
+     -1,
+     -1,
+     1,
+     1,
+     "16px"
+    ]
+   ],
+   "n": 128,
+   "s24": 33,
+   "s48": 53,
+   "fold": [
+    [
+     "Open navigation menu",
+     16,
+     26,
+     28,
+     28
+    ],
+    [
+     "",
+     60,
+     24,
+     136,
+     32
+    ],
+    [
+     "",
+     210,
+     29,
+     38,
+     22
+    ],
+    [
+     "",
+     254,
+     27,
+     46,
+     26
+    ],
+    [
+     "Log In",
+     306,
+     31,
+     53,
+     18
+    ],
+    [
+     "",
+     0,
+     80,
+     375,
+     166
+    ],
+    [
+     "Previous slide",
+     16,
+     139,
+     48,
+     48
+    ],
+    [
+     "Next slide",
+     311,
+     139,
+     48,
+     48
+    ],
+    [
+     "Go to slide 1",
+     129,
+     261,
+     10,
+     10
+    ],
+    [
+     "Go to slide 2",
+     148,
+     262,
+     8,
+     8
+    ],
+    [
+     "Go to slide 3",
+     166,
+     262,
+     8,
+     8
+    ],
+    [
+     "Go to slide 4",
+     184,
+     262,
+     8,
+     8
+    ],
+    [
+     "Go to slide 5",
+     202,
+     262,
+     8,
+     8
+    ],
+    [
+     "Go to slide 6",
+     220,
+     262,
+     8,
+     8
+    ],
+    [
+     "Go to slide 7",
+     238,
+     262,
+     8,
+     8
+    ],
+    [
+     "Get Started Now",
+     16,
+     606,
+     343,
+     48
+    ]
+   ],
+   "font": "Outfit, Inter, sans-serif",
+   "bg": "rgb(255, 255, 255)",
+   "cls": 0,
+   "scripts": [
+    "https://italostudy.com/assets/main-iYBkJjp7.js"
+   ]
+  }
+ },
+ "home_desktop_freshbuild_dark": {
+  "errs": [],
+  "bad": [],
+  "m": {
+   "sw": 1280,
+   "sh": 13625,
+   "h1": [
+    [
+     "ItaloStudy — Europe's Trusted ",
+     -1,
+     -1,
+     1,
+     1,
+     "16px"
+    ]
+   ],
+   "n": 136,
+   "s24": 34,
+   "s48": 61,
+   "fold": [
+    [
+     "",
+     32,
+     20,
+     170,
+     40
+    ],
+    [
+     "Exams",
+     234,
+     18,
+     113,
+     45
+    ],
+    [
+     "Mocks",
+     379,
+     28,
+     70,
+     24
+    ],
+    [
+     "Resources FREE",
+     468,
+     28,
+     120,
+     24
+    ],
+    [
+     "Pricing",
+     608,
+     28,
+     52,
+     24
+    ],
+    [
+     "Courses",
+     680,
+     28,
+     62,
+     24
+    ],
+    [
+     "Blog",
+     762,
+     28,
+     33,
+     24
+    ],
+    [
+     "About",
+     815,
+     28,
+     45,
+     24
+    ],
+    [
+     "Store",
+     880,
+     28,
+     39,
+     24
+    ],
+    [
+     "Contact",
+     939,
+     28,
+     58,
+     24
+    ],
+    [
+     "Doubtster",
+     876,
+     22,
+     127,
+     36
+    ],
+    [
+     "",
+     1020,
+     24,
+     72,
+     32
+    ],
+    [
+     "Login / Register",
+     1108,
+     19,
+     140,
+     42
+    ],
+    [
+     "",
+     0,
+     80,
+     1280,
+     241
+    ],
+    [
+     "Previous slide",
+     24,
+     177,
+     48,
+     48
+    ],
+    [
+     "Next slide",
+     1208,
+     177,
+     48,
+     48
+    ],
+    [
+     "Go to slide 1",
+     581,
+     337,
+     10,
+     10
+    ],
+    [
+     "Go to slide 2",
+     600,
+     338,
+     8,
+     8
+    ],
+    [
+     "Go to slide 3",
+     618,
+     338,
+     8,
+     8
+    ],
+    [
+     "Go to slide 4",
+     636,
+     338,
+     8,
+     8
+    ],
+    [
+     "Go to slide 5",
+     654,
+     338,
+     8,
+     8
+    ],
+    [
+     "Go to slide 6",
+     672,
+     338,
+     8,
+     8
+    ],
+    [
+     "Go to slide 7",
+     690,
+     338,
+     8,
+     8
+    ],
+    [
+     "Get Started Now",
+     32,
+     695,
+     201,
+     48
+    ]
+   ],
+   "font": "Outfit, Inter, sans-serif",
+   "bg": "rgb(255, 255, 255)",
+   "cls": 0,
+   "scripts": [
+    "https://italostudy.com/assets/main-iYBkJjp7.js"
+   ]
+  }
+ },
+ "home_mobile_recheck": {
+  "errs": [],
+  "bad": [
+   "404 https://italostudy.com/assets/UniversityMarquee-CUtULlgF.js",
+   "404 https://italostudy.com/assets/DoubtsterPartnershipSection-DsfV6-Ov.js",
+   "404 https://italostudy.com/assets/TrustpilotSection-8B5eUURo.js",
+   "404 https://italostudy.com/assets/HomeInsights-D0Jx6-uG.js",
+   "404 https://italostudy.com/assets/GlobalChallenge-CCwJciQm.js",
+   "404 https://italostudy.com/assets/StudyItalyClusterSection-hRqtmLgo.js",
+   "404 https://italostudy.com/assets/TrustpilotSection-8B5eUURo.js",
+   "404 https://italostudy.com/assets/HomeInsights-D0Jx6-uG.js",
+   "404 https://italostudy.com/assets/DoubtsterPartnershipSection-DsfV6-Ov.js",
+   "404 https://italostudy.com/assets/UniversityMarquee-CUtULlgF.js",
+   "404 https://italostudy.com/assets/StudyItalyClusterSection-hRqtmLgo.js",
+   "404 https://italostudy.com/assets/GlobalChallenge-CCwJciQm.js",
+   "404 https://italostudy.com/assets/DoubtsterPartnershipSection-DsfV6-Ov.js",
+   "404 https://italostudy.com/assets/TrustpilotSection-8B5eUURo.js",
+   "404 https://italostudy.com/assets/UniversityMarquee-CUtULlgF.js",
+   "404 https://italostudy.com/assets/GlobalChallenge-CCwJciQm.js",
+   "404 https://italostudy.com/assets/StudyItalyClusterSection-hRqtmLgo.js",
+   "404 https://italostudy.com/assets/HomeInsights-D0Jx6-uG.js",
+   "404 https://italostudy.com/assets/DoubtsterPartnershipSection-DsfV6-Ov.js",
+   "404 https://italostudy.com/assets/UniversityMarquee-CUtULlgF.js",
+   "404 https://italostudy.com/assets/TrustpilotSection-8B5eUURo.js",
+   "404 https://italostudy.com/assets/GlobalChallenge-CCwJciQm.js",
+   "404 https://italostudy.com/assets/HomeInsights-D0Jx6-uG.js",
+   "404 https://italostudy.com/assets/StudyItalyClusterSection-hRqtmLgo.js",
+   "404 https://italostudy.com/assets/UniversityMarquee-CUtULlgF.js",
+   "404 https://italostudy.com/assets/DoubtsterPartnershipSection-DsfV6-Ov.js",
+   "404 https://italostudy.com/assets/TrustpilotSection-8B5eUURo.js",
+   "404 https://italostudy.com/assets/StudyItalyClusterSection-hRqtmLgo.js",
+   "404 https://italostudy.com/assets/GlobalChallenge-CCwJciQm.js",
+   "404 https://italostudy.com/assets/HomeInsights-D0Jx6-uG.js",
+   "404 https://italostudy.com/assets/DoubtsterPartnershipSection-DsfV6-Ov.js",
+   "404 https://italostudy.com/assets/UniversityMarquee-CUtULlgF.js",
+   "404 https://italostudy.com/assets/TrustpilotSection-8B5eUURo.js",
+   "404 https://italostudy.com/assets/HomeInsights-D0Jx6-uG.js",
+   "404 https://italostudy.com/assets/StudyItalyClusterSection-hRqtmLgo.js",
+   "404 https://italostudy.com/assets/GlobalChallenge-CCwJciQm.js",
+   "404 https://italostudy.com/assets/DoubtsterPartnershipSection-DsfV6-Ov.js",
+   "404 https://italostudy.com/assets/UniversityMarquee-CUtULlgF.js",
+   "404 https://italostudy.com/assets/TrustpilotSection-8B5eUURo.js",
+   "404 https://italostudy.com/assets/GlobalChallenge-CCwJciQm.js",
+   "404 https://italostudy.com/assets/HomeInsights-D0Jx6-uG.js",
+   "404 https://italostudy.com/assets/StudyItalyClusterSection-hRqtmLgo.js",
+   "404 https://italostudy.com/assets/DoubtsterPartnershipSection-DsfV6-Ov.js",
+   "404 https://italostudy.com/assets/GlobalChallenge-CCwJciQm.js",
+   "404 https://italostudy.com/assets/TrustpilotSection-8B5eUURo.js",
+   "404 https://italostudy.com/assets/UniversityMarquee-CUtULlgF.js",
+   "404 https://italostudy.com/assets/HomeInsights-D0Jx6-uG.js",
+   "404 https://italostudy.com/assets/StudyItalyClusterSection-hRqtmLgo.js",
+   "404 https://italostudy.com/assets/UniversityMarquee-CUtULlgF.js",
+   "404 https://italostudy.com/assets/DoubtsterPartnershipSection-DsfV6-Ov.js",
+   "404 https://italostudy.com/assets/TrustpilotSection-8B5eUURo.js",
+   "404 https://italostudy.com/assets/HomeInsights-D0Jx6-uG.js",
+   "404 https://italostudy.com/assets/StudyItalyClusterSection-hRqtmLgo.js",
+   "404 https://italostudy.com/assets/GlobalChallenge-CCwJciQm.js",
+   "404 https://italostudy.com/assets/UniversityMarquee-CUtULlgF.js",
+   "404 https://italostudy.com/assets/DoubtsterPartnershipSection-DsfV6-Ov.js",
+   "404 https://italostudy.com/assets/TrustpilotSection-8B5eUURo.js",
+   "404 https://italostudy.com/assets/HomeInsights-D0Jx6-uG.js",
+   "404 https://italostudy.com/assets/GlobalChallenge-CCwJciQm.js",
+   "404 https://italostudy.com/assets/StudyItalyClusterSection-hRqtmLgo.js",
+   "404 https://italostudy.com/assets/UniversityMarquee-CUtULlgF.js",
+   "404 https://italostudy.com/assets/DoubtsterPartnershipSection-DsfV6-Ov.js",
+   "404 https://italostudy.com/assets/TrustpilotSection-8B5eUURo.js",
+   "404 https://italostudy.com/assets/HomeInsights-D0Jx6-uG.js",
+   "404 https://italostudy.com/assets/GlobalChallenge-CCwJciQm.js",
+   "404 https://italostudy.com/assets/StudyItalyClusterSection-hRqtmLgo.js",
+   "404 https://italostudy.com/assets/DoubtsterPartnershipSection-DsfV6-Ov.js",
+   "404 https://italostudy.com/assets/UniversityMarquee-CUtULlgF.js",
+   "404 https://italostudy.com/assets/StudyItalyClusterSection-hRqtmLgo.js",
+   "404 https://italostudy.com/assets/GlobalChallenge-CCwJciQm.js",
+   "404 https://italostudy.com/assets/TrustpilotSection-8B5eUURo.js",
+   "404 https://italostudy.com/assets/HomeInsights-D0Jx6-uG.js",
+   "404 https://italostudy.com/assets/DoubtsterPartnershipSection-DsfV6-Ov.js",
+   "404 https://italostudy.com/assets/UniversityMarquee-CUtULlgF.js",
+   "404 https://italostudy.com/assets/TrustpilotSection-8B5eUURo.js",
+   "404 https://italostudy.com/assets/HomeInsights-D0Jx6-uG.js",
+   "404 https://italostudy.com/assets/StudyItalyClusterSection-hRqtmLgo.js",
+   "404 https://italostudy.com/assets/GlobalChallenge-CCwJciQm.js",
+   "404 https://italostudy.com/assets/UniversityMarquee-CUtULlgF.js",
+   "404 https://italostudy.com/assets/DoubtsterPartnershipSection-DsfV6-Ov.js",
+   "404 https://italostudy.com/assets/HomeInsights-D0Jx6-uG.js",
+   "404 https://italostudy.com/assets/StudyItalyClusterSection-hRqtmLgo.js",
+   "404 https://italostudy.com/assets/GlobalChallenge-CCwJciQm.js",
+   "404 https://italostudy.com/assets/TrustpilotSection-8B5eUURo.js",
+   "404 https://italostudy.com/assets/UniversityMarquee-CUtULlgF.js",
+   "404 https://italostudy.com/assets/TrustpilotSection-8B5eUURo.js",
+   "404 https://italostudy.com/assets/GlobalChallenge-CCwJciQm.js",
+   "404 https://italostudy.com/assets/StudyItalyClusterSection-hRqtmLgo.js",
+   "404 https://italostudy.com/assets/HomeInsights-D0Jx6-uG.js",
+   "404 https://italostudy.com/assets/DoubtsterPartnershipSection-DsfV6-Ov.js",
+   "404 https://italostudy.com/assets/UniversityMarquee-CUtULlgF.js",
+   "404 https://italostudy.com/assets/TrustpilotSection-8B5eUURo.js",
+   "404 https://italostudy.com/assets/GlobalChallenge-CCwJciQm.js",
+   "404 https://italostudy.com/assets/StudyItalyClusterSection-hRqtmLgo.js",
+   "404 https://italostudy.com/assets/DoubtsterPartnershipSection-DsfV6-Ov.js",
+   "404 https://italostudy.com/assets/HomeInsights-D0Jx6-uG.js",
+   "404 https://italostudy.com/assets/UniversityMarquee-CUtULlgF.js",
+   "404 https://italostudy.com/assets/DoubtsterPartnershipSection-DsfV6-Ov.js",
+   "404 https://italostudy.com/assets/StudyItalyClusterSection-hRqtmLgo.js",
+   "404 https://italostudy.com/assets/GlobalChallenge-CCwJciQm.js",
+   "404 https://italostudy.com/assets/TrustpilotSection-8B5eUURo.js",
+   "404 https://italostudy.com/assets/HomeInsights-D0Jx6-uG.js",
+   "404 https://italostudy.com/assets/DoubtsterPartnershipSection-DsfV6-Ov.js",
+   "404 https://italostudy.com/assets/UniversityMarquee-CUtULlgF.js",
+   "404 https://italostudy.com/assets/StudyItalyClusterSection-hRqtmLgo.js",
+   "404 https://italostudy.com/assets/TrustpilotSection-8B5eUURo.js",
+   "404 https://italostudy.com/assets/GlobalChallenge-CCwJciQm.js",
+   "404 https://italostudy.com/assets/HomeInsights-D0Jx6-uG.js",
+   "404 https://italostudy.com/assets/DoubtsterPartnershipSection-DsfV6-Ov.js",
+   "404 https://italostudy.com/assets/UniversityMarquee-CUtULlgF.js",
+   "404 https://italostudy.com/assets/TrustpilotSection-8B5eUURo.js",
+   "404 https://italostudy.com/assets/HomeInsights-D0Jx6-uG.js",
+   "404 https://italostudy.com/assets/GlobalChallenge-CCwJciQm.js",
+   "404 https://italostudy.com/assets/StudyItalyClusterSection-hRqtmLgo.js",
+   "404 https://italostudy.com/assets/DoubtsterPartnershipSection-DsfV6-Ov.js",
+   "404 https://italostudy.com/assets/UniversityMarquee-CUtULlgF.js",
+   "404 https://italostudy.com/assets/TrustpilotSection-8B5eUURo.js",
+   "404 https://italostudy.com/assets/GlobalChallenge-CCwJciQm.js",
+   "404 https://italostudy.com/assets/HomeInsights-D0Jx6-uG.js",
+   "404 https://italostudy.com/assets/StudyItalyClusterSection-hRqtmLgo.js",
+   "404 https://italostudy.com/assets/DoubtsterPartnershipSection-DsfV6-Ov.js",
+   "404 https://italostudy.com/assets/UniversityMarquee-CUtULlgF.js",
+   "404 https://italostudy.com/assets/TrustpilotSection-8B5eUURo.js",
+   "404 https://italostudy.com/assets/GlobalChallenge-CCwJciQm.js",
+   "404 https://italostudy.com/assets/StudyItalyClusterSection-hRqtmLgo.js",
+   "404 https://italostudy.com/assets/HomeInsights-D0Jx6-uG.js",
+   "404 https://italostudy.com/assets/DoubtsterPartnershipSection-DsfV6-Ov.js",
+   "404 https://italostudy.com/assets/UniversityMarquee-CUtULlgF.js",
+   "404 https://italostudy.com/assets/HomeInsights-D0Jx6-uG.js",
+   "404 https://italostudy.com/assets/TrustpilotSection-8B5eUURo.js",
+   "404 https://italostudy.com/assets/GlobalChallenge-CCwJciQm.js",
+   "404 https://italostudy.com/assets/StudyItalyClusterSection-hRqtmLgo.js",
+   "404 https://italostudy.com/assets/UniversityMarquee-CUtULlgF.js",
+   "404 https://italostudy.com/assets/TrustpilotSection-8B5eUURo.js",
+   "404 https://italostudy.com/assets/StudyItalyClusterSection-hRqtmLgo.js",
+   "404 https://italostudy.com/assets/HomeInsights-D0Jx6-uG.js",
+   "404 https://italostudy.com/assets/DoubtsterPartnershipSection-DsfV6-Ov.js",
+   "404 https://italostudy.com/assets/GlobalChallenge-CCwJciQm.js",
+   "404 https://italostudy.com/assets/UniversityMarquee-CUtULlgF.js",
+   "404 https://italostudy.com/assets/DoubtsterPartnershipSection-DsfV6-Ov.js",
+   "404 https://italostudy.com/assets/TrustpilotSection-8B5eUURo.js",
+   "404 https://italostudy.com/assets/HomeInsights-D0Jx6-uG.js",
+   "404 https://italostudy.com/assets/StudyItalyClusterSection-hRqtmLgo.js",
+   "404 https://italostudy.com/assets/GlobalChallenge-CCwJciQm.js",
+   "404 https://italostudy.com/assets/UniversityMarquee-CUtULlgF.js",
+   "404 https://italostudy.com/assets/DoubtsterPartnershipSection-DsfV6-Ov.js",
+   "404 https://italostudy.com/assets/TrustpilotSection-8B5eUURo.js",
+   "404 https://italostudy.com/assets/HomeInsights-D0Jx6-uG.js",
+   "404 https://italostudy.com/assets/StudyItalyClusterSection-hRqtmLgo.js",
+   "404 https://italostudy.com/assets/GlobalChallenge-CCwJciQm.js",
+   "404 https://italostudy.com/assets/DoubtsterPartnershipSection-DsfV6-Ov.js",
+   "404 https://italostudy.com/assets/UniversityMarquee-CUtULlgF.js",
+   "404 https://italostudy.com/assets/TrustpilotSection-8B5eUURo.js",
+   "404 https://italostudy.com/assets/HomeInsights-D0Jx6-uG.js",
+   "404 https://italostudy.com/assets/StudyItalyClusterSection-hRqtmLgo.js",
+   "404 https://italostudy.com/assets/GlobalChallenge-CCwJciQm.js",
+   "404 https://italostudy.com/assets/UniversityMarquee-CUtULlgF.js",
+   "404 https://italostudy.com/assets/DoubtsterPartnershipSection-DsfV6-Ov.js",
+   "404 https://italostudy.com/assets/TrustpilotSection-8B5eUURo.js",
+   "404 https://italostudy.com/assets/HomeInsights-D0Jx6-uG.js",
+   "404 https://italostudy.com/assets/StudyItalyClusterSection-hRqtmLgo.js",
+   "404 https://italostudy.com/assets/GlobalChallenge-CCwJciQm.js",
+   "404 https://italostudy.com/assets/DoubtsterPartnershipSection-DsfV6-Ov.js",
+   "404 https://italostudy.com/assets/HomeInsights-D0Jx6-uG.js",
+   "404 https://italostudy.com/assets/TrustpilotSection-8B5eUURo.js",
+   "404 https://italostudy.com/assets/GlobalChallenge-CCwJciQm.js",
+   "404 https://italostudy.com/assets/UniversityMarquee-CUtULlgF.js",
+   "404 https://italostudy.com/assets/StudyItalyClusterSection-hRqtmLgo.js",
+   "404 https://italostudy.com/assets/DoubtsterPartnershipSection-DsfV6-Ov.js",
+   "404 https://italostudy.com/assets/UniversityMarquee-CUtULlgF.js",
+   "404 https://italostudy.com/assets/TrustpilotSection-8B5eUURo.js",
+   "404 https://italostudy.com/assets/StudyItalyClusterSection-hRqtmLgo.js",
+   "404 https://italostudy.com/assets/GlobalChallenge-CCwJciQm.js",
+   "404 https://italostudy.com/assets/HomeInsights-D0Jx6-uG.js",
+   "404 https://italostudy.com/assets/UniversityMarquee-CUtULlgF.js",
+   "404 https://italostudy.com/assets/DoubtsterPartnershipSection-DsfV6-Ov.js",
+   "404 https://italostudy.com/assets/TrustpilotSection-8B5eUURo.js",
+   "404 https://italostudy.com/assets/GlobalChallenge-CCwJciQm.js",
+   "404 https://italostudy.com/assets/StudyItalyClusterSection-hRqtmLgo.js",
+   "404 https://italostudy.com/assets/HomeInsights-D0Jx6-uG.js",
+   "404 https://italostudy.com/assets/UniversityMarquee-CUtULlgF.js",
+   "404 https://italostudy.com/assets/DoubtsterPartnershipSection-DsfV6-Ov.js",
+   "404 https://italostudy.com/assets/TrustpilotSection-8B5eUURo.js",
+   "404 https://italostudy.com/assets/HomeInsights-D0Jx6-uG.js",
+   "404 https://italostudy.com/assets/StudyItalyClusterSection-hRqtmLgo.js",
+   "404 https://italostudy.com/assets/GlobalChallenge-CCwJciQm.js",
+   "404 https://italostudy.com/assets/UniversityMarquee-CUtULlgF.js",
+   "404 https://italostudy.com/assets/TrustpilotSection-8B5eUURo.js",
+   "404 https://italostudy.com/assets/DoubtsterPartnershipSection-DsfV6-Ov.js",
+   "404 https://italostudy.com/assets/StudyItalyClusterSection-hRqtmLgo.js",
+   "404 https://italostudy.com/assets/HomeInsights-D0Jx6-uG.js",
+   "404 https://italostudy.com/assets/GlobalChallenge-CCwJciQm.js",
+   "404 https://italostudy.com/assets/UniversityMarquee-CUtULlgF.js",
+   "404 https://italostudy.com/assets/DoubtsterPartnershipSection-DsfV6-Ov.js",
+   "404 https://italostudy.com/assets/TrustpilotSection-8B5eUURo.js",
+   "404 https://italostudy.com/assets/HomeInsights-D0Jx6-uG.js",
+   "404 https://italostudy.com/assets/GlobalChallenge-CCwJciQm.js",
+   "404 https://italostudy.com/assets/StudyItalyClusterSection-hRqtmLgo.js",
+   "404 https://italostudy.com/assets/DoubtsterPartnershipSection-DsfV6-Ov.js",
+   "404 https://italostudy.com/assets/UniversityMarquee-CUtULlgF.js",
+   "404 https://italostudy.com/assets/TrustpilotSection-8B5eUURo.js",
+   "404 https://italostudy.com/assets/HomeInsights-D0Jx6-uG.js",
+   "404 https://italostudy.com/assets/StudyItalyClusterSection-hRqtmLgo.js",
+   "404 https://italostudy.com/assets/GlobalChallenge-CCwJciQm.js",
+   "404 https://italostudy.com/assets/UniversityMarquee-CUtULlgF.js",
+   "404 https://italostudy.com/assets/DoubtsterPartnershipSection-DsfV6-Ov.js",
+   "404 https://italostudy.com/assets/HomeInsights-D0Jx6-uG.js",
+   "404 https://italostudy.com/assets/GlobalChallenge-CCwJciQm.js",
+   "404 https://italostudy.com/assets/TrustpilotSection-8B5eUURo.js",
+   "404 https://italostudy.com/assets/StudyItalyClusterSection-hRqtmLgo.js",
+   "404 https://italostudy.com/assets/UniversityMarquee-CUtULlgF.js",
+   "404 https://italostudy.com/assets/DoubtsterPartnershipSection-DsfV6-Ov.js",
+   "404 https://italostudy.com/assets/TrustpilotSection-8B5eUURo.js",
+   "404 https://italostudy.com/assets/GlobalChallenge-CCwJciQm.js",
+   "404 https://italostudy.com/assets/StudyItalyClusterSection-hRqtmLgo.js",
+   "404 https://italostudy.com/assets/HomeInsights-D0Jx6-uG.js",
+   "404 https://italostudy.com/assets/UniversityMarquee-CUtULlgF.js",
+   "404 https://italostudy.com/assets/DoubtsterPartnershipSection-DsfV6-Ov.js",
+   "404 https://italostudy.com/assets/TrustpilotSection-8B5eUURo.js",
+   "404 https://italostudy.com/assets/GlobalChallenge-CCwJciQm.js",
+   "404 https://italostudy.com/assets/StudyItalyClusterSection-hRqtmLgo.js",
+   "404 https://italostudy.com/assets/HomeInsights-D0Jx6-uG.js",
+   "404 https://italostudy.com/assets/UniversityMarquee-CUtULlgF.js",
+   "404 https://italostudy.com/assets/DoubtsterPartnershipSection-DsfV6-Ov.js",
+   "404 https://italostudy.com/assets/TrustpilotSection-8B5eUURo.js",
+   "404 https://italostudy.com/assets/HomeInsights-D0Jx6-uG.js",
+   "404 https://italostudy.com/assets/StudyItalyClusterSection-hRqtmLgo.js",
+   "404 https://italostudy.com/assets/GlobalChallenge-CCwJciQm.js",
+   "404 https://italostudy.com/assets/UniversityMarquee-CUtULlgF.js",
+   "404 https://italostudy.com/assets/DoubtsterPartnershipSection-DsfV6-Ov.js",
+   "404 https://italostudy.com/assets/HomeInsights-D0Jx6-uG.js",
+   "404 https://italostudy.com/assets/TrustpilotSection-8B5eUURo.js",
+   "404 https://italostudy.com/assets/GlobalChallenge-CCwJciQm.js",
+   "404 https://italostudy.com/assets/StudyItalyClusterSection-hRqtmLgo.js",
+   "404 https://italostudy.com/assets/UniversityMarquee-CUtULlgF.js",
+   "404 https://italostudy.com/assets/DoubtsterPartnershipSection-DsfV6-Ov.js",
+   "404 https://italostudy.com/assets/TrustpilotSection-8B5eUURo.js",
+   "404 https://italostudy.com/assets/GlobalChallenge-CCwJciQm.js",
+   "404 https://italostudy.com/assets/StudyItalyClusterSection-hRqtmLgo.js",
+   "404 https://italostudy.com/assets/HomeInsights-D0Jx6-uG.js",
+   "404 https://italostudy.com/assets/UniversityMarquee-CUtULlgF.js",
+   "404 https://italostudy.com/assets/DoubtsterPartnershipSection-DsfV6-Ov.js",
+   "404 https://italostudy.com/assets/TrustpilotSection-8B5eUURo.js",
+   "404 https://italostudy.com/assets/HomeInsights-D0Jx6-uG.js",
+   "404 https://italostudy.com/assets/StudyItalyClusterSection-hRqtmLgo.js",
+   "404 https://italostudy.com/assets/GlobalChallenge-CCwJciQm.js",
+   "404 https://italostudy.com/assets/UniversityMarquee-CUtULlgF.js",
+   "404 https://italostudy.com/assets/DoubtsterPartnershipSection-DsfV6-Ov.js",
+   "404 https://italostudy.com/assets/GlobalChallenge-CCwJciQm.js",
+   "404 https://italostudy.com/assets/HomeInsights-D0Jx6-uG.js",
+   "404 https://italostudy.com/assets/StudyItalyClusterSection-hRqtmLgo.js",
+   "404 https://italostudy.com/assets/TrustpilotSection-8B5eUURo.js",
+   "404 https://italostudy.com/assets/TrustpilotSection-8B5eUURo.js",
+   "404 https://italostudy.com/assets/UniversityMarquee-CUtULlgF.js",
+   "404 https://italostudy.com/assets/DoubtsterPartnershipSection-DsfV6-Ov.js",
+   "404 https://italostudy.com/assets/StudyItalyClusterSection-hRqtmLgo.js",
+   "404 https://italostudy.com/assets/GlobalChallenge-CCwJciQm.js",
+   "404 https://italostudy.com/assets/HomeInsights-D0Jx6-uG.js",
+   "404 https://italostudy.com/assets/UniversityMarquee-CUtULlgF.js",
+   "404 https://italostudy.com/assets/DoubtsterPartnershipSection-DsfV6-Ov.js",
+   "404 https://italostudy.com/assets/TrustpilotSection-8B5eUURo.js",
+   "404 https://italostudy.com/assets/StudyItalyClusterSection-hRqtmLgo.js",
+   "404 https://italostudy.com/assets/HomeInsights-D0Jx6-uG.js",
+   "404 https://italostudy.com/assets/GlobalChallenge-CCwJciQm.js"
+  ],
+  "m": {
+   "sw": 375,
+   "sh": 1216,
+   "h1": [],
+   "n": 0,
+   "s24": 0,
+   "s48": 0,
+   "fold": [],
+   "font": "Outfit, Inter, sans-serif",
+   "bg": "rgb(255, 255, 255)",
+   "cls": 0,
+   "scripts": [
+    "https://italostudy.com/assets/main-L2Ce_aua.js"
+   ]
+  },
+  "error": "locator.click: Timeout 4000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[aria-label=\"Open navigation menu\"]').first()\u001b[22m\n\u001b[2m    - waiting for navigation to finish...\u001b[22m\n\u001b[2m    - navigated"
+ },
+ "pricing_1366": {
+  "errs": [],
+  "bad": [],
+  "m": {
+   "sw": 1366,
+   "sh": 6289,
+   "h1": [
+    [
+     "Your seat in Italy starts here",
+     253,
+     131,
+     860,
+     150,
+     "72px"
+    ]
+   ],
+   "n": 69,
+   "s24": 32,
+   "s48": 63,
+   "fold": [
+    [
+     "",
+     32,
+     20,
+     170,
+     40
+    ],
+    [
+     "Exams",
+     234,
+     18,
+     114,
+     45
+    ],
+    [
+     "Mocks",
+     380,
+     28,
+     71,
+     24
+    ],
+    [
+     "Resources FREE",
+     471,
+     28,
+     123,
+     24
+    ],
+    [
+     "Pricing",
+     614,
+     28,
+     54,
+     24
+    ],
+    [
+     "Courses",
+     688,
+     28,
+     64,
+     24
+    ],
+    [
+     "Blog",
+     772,
+     28,
+     34,
+     24
+    ],
+    [
+     "About",
+     826,
+     28,
+     46,
+     24
+    ],
+    [
+     "Store",
+     892,
+     28,
+     41,
+     24
+    ],
+    [
+     "Contact",
+     953,
+     28,
+     61,
+     24
+    ],
+    [
+     "Doubtster",
+     957,
+     22,
+     127,
+     36
+    ],
+    [
+     "",
+     1101,
+     24,
+     72,
+     32
+    ],
+    [
+     "Login / Register",
+     1189,
+     19,
+     145,
+     42
+    ],
+    [
+     "CEnT-S",
+     474,
+     397,
+     80,
+     37
+    ],
+    [
+     "IMAT",
+     560,
+     397,
+     65,
+     37
+    ],
+    [
+     "TOLC",
+     631,
+     397,
+     67,
+     37
+    ],
+    [
+     "TIL-I",
+     704,
+     397,
+     60,
+     37
+    ],
+    [
+     "Bocconi",
+     770,
+     397,
+     84,
+     37
+    ],
+    [
+     "IELTS",
+     860,
+     397,
+     67,
+     37
+    ],
+    [
+     "SAT",
+     933,
+     397,
+     57,
+     37
+    ],
+    [
+     "Monthly",
+     488,
+     555,
+     104,
+     42
+    ],
+    [
+     "Quarterly Save 32%",
+     593,
+     555,
+     189,
+     42
+    ],
+    [
+     "Courses (0)",
+     1051,
+     583,
+     132,
+     36
+    ],
+    [
+     "Books (0)",
+     1186,
+     583,
+     132,
+     36
+    ]
+   ],
+   "font": "Outfit, Inter, sans-serif",
+   "bg": "rgb(255, 255, 255)",
+   "cls": 0.06442709567236413,
+   "scripts": [
+    "https://italostudy.com/assets/main-iYBkJjp7.js"
+   ]
+  }
+ },
+ "home_1366_freshbuild": {
+  "errs": [],
+  "bad": [],
+  "m": {
+   "sw": 1366,
+   "sh": 13641,
+   "h1": [
+    [
+     "ItaloStudy — Europe's Trusted ",
+     -1,
+     -1,
+     1,
+     1,
+     "16px"
+    ]
+   ],
+   "n": 136,
+   "s24": 34,
+   "s48": 61,
+   "fold": [
+    [
+     "",
+     32,
+     20,
+     170,
+     40
+    ],
+    [
+     "Exams",
+     234,
+     18,
+     113,
+     45
+    ],
+    [
+     "Mocks",
+     379,
+     28,
+     70,
+     24
+    ],
+    [
+     "Resources FREE",
+     468,
+     28,
+     120,
+     24
+    ],
+    [
+     "Pricing",
+     608,
+     28,
+     52,
+     24
+    ],
+    [
+     "Courses",
+     680,
+     28,
+     62,
+     24
+    ],
+    [
+     "Blog",
+     762,
+     28,
+     33,
+     24
+    ],
+    [
+     "About",
+     815,
+     28,
+     45,
+     24
+    ],
+    [
+     "Store",
+     880,
+     28,
+     39,
+     24
+    ],
+    [
+     "Contact",
+     939,
+     28,
+     58,
+     24
+    ],
+    [
+     "Doubtster",
+     962,
+     22,
+     127,
+     36
+    ],
+    [
+     "",
+     1106,
+     24,
+     72,
+     32
+    ],
+    [
+     "Login / Register",
+     1194,
+     19,
+     140,
+     42
+    ],
+    [
+     "",
+     0,
+     80,
+     1366,
+     258
+    ],
+    [
+     "Previous slide",
+     24,
+     185,
+     48,
+     48
+    ],
+    [
+     "Next slide",
+     1294,
+     185,
+     48,
+     48
+    ],
+    [
+     "Go to slide 1",
+     624,
+     353,
+     10,
+     10
+    ],
+    [
+     "Go to slide 2",
+     643,
+     354,
+     8,
+     8
+    ],
+    [
+     "Go to slide 3",
+     661,
+     354,
+     8,
+     8
+    ],
+    [
+     "Go to slide 4",
+     679,
+     354,
+     8,
+     8
+    ],
+    [
+     "Go to slide 5",
+     697,
+     354,
+     8,
+     8
+    ],
+    [
+     "Go to slide 6",
+     715,
+     354,
+     8,
+     8
+    ],
+    [
+     "Go to slide 7",
+     733,
+     354,
+     8,
+     8
+    ],
+    [
+     "Get Started Now",
+     32,
+     712,
+     201,
+     48
+    ]
+   ],
+   "font": "Outfit, Inter, sans-serif",
+   "bg": "rgb(255, 255, 255)",
+   "cls": 0,
+   "scripts": [
+    "https://italostudy.com/assets/main-iYBkJjp7.js"
+   ]
+  }
+ },
+ "pricing_1920": {
+  "errs": [],
+  "bad": [],
+  "m": {
+   "sw": 1920,
+   "sh": 6256,
+   "h1": [
+    [
+     "Your seat in Italy starts here",
+     530,
+     131,
+     860,
+     150,
+     "72px"
+    ]
+   ],
+   "n": 69,
+   "s24": 32,
+   "s48": 63,
+   "fold": [
+    [
+     "",
+     292,
+     20,
+     170,
+     40
+    ],
+    [
+     "Exams",
+     494,
+     18,
+     114,
+     45
+    ],
+    [
+     "Mocks",
+     640,
+     28,
+     71,
+     24
+    ],
+    [
+     "Resources FREE",
+     731,
+     28,
+     123,
+     24
+    ],
+    [
+     "Pricing",
+     874,
+     28,
+     54,
+     24
+    ],
+    [
+     "Courses",
+     948,
+     28,
+     64,
+     24
+    ],
+    [
+     "Blog",
+     1032,
+     28,
+     34,
+     24
+    ],
+    [
+     "About",
+     1086,
+     28,
+     46,
+     24
+    ],
+    [
+     "Store",
+     1152,
+     28,
+     41,
+     24
+    ],
+    [
+     "Contact",
+     1213,
+     28,
+     61,
+     24
+    ],
+    [
+     "Doubtster",
+     1251,
+     22,
+     127,
+     36
+    ],
+    [
+     "",
+     1395,
+     24,
+     72,
+     32
+    ],
+    [
+     "Login / Register",
+     1483,
+     19,
+     145,
+     42
+    ],
+    [
+     "CEnT-S",
+     751,
+     397,
+     80,
+     37
+    ],
+    [
+     "IMAT",
+     837,
+     397,
+     65,
+     37
+    ],
+    [
+     "TOLC",
+     908,
+     397,
+     67,
+     37
+    ],
+    [
+     "TIL-I",
+     981,
+     397,
+     60,
+     37
+    ],
+    [
+     "Bocconi",
+     1047,
+     397,
+     84,
+     37
+    ],
+    [
+     "IELTS",
+     1137,
+     397,
+     67,
+     37
+    ],
+    [
+     "SAT",
+     1210,
+     397,
+     57,
+     37
+    ],
+    [
+     "Monthly",
+     767,
+     555,
+     104,
+     42
+    ],
+    [
+     "Quarterly Save 32%",
+     871,
+     555,
+     189,
+     42
+    ],
+    [
+     "Start for free",
+     564,
+     830,
+     198,
+     44
+    ],
+    [
+     "Doubtster AI Coming soon · Wit",
+     564,
+     888,
+     198,
+     77
+    ],
+    [
+     "Get Global",
+     814,
+     831,
+     198,
+     44
+    ],
+    [
+     "Get All-Access Pass",
+     1065,
+     873,
+     198,
+     44
+    ],
+    [
+     "All Video Courses + Upcoming",
+     1065,
+     1060,
+     198,
+     51
+    ],
+    [
+     "Courses (0)",
+     1334,
+     583,
+     147,
+     36
+    ],
+    [
+     "Books (0)",
+     1485,
+     583,
+     147,
+     36
+    ]
+   ],
+   "font": "Outfit, Inter, sans-serif",
+   "bg": "rgb(255, 255, 255)",
+   "cls": 0.04583528659961841,
+   "scripts": [
+    "https://italostudy.com/assets/main-iYBkJjp7.js"
+   ]
+  }
+ },
+ "home_1920_freshbuild": {
+  "errs": [],
+  "bad": [],
+  "m": {
+   "sw": 1920,
+   "sh": 13746,
+   "h1": [
+    [
+     "ItaloStudy — Europe's Trusted ",
+     -1,
+     -1,
+     1,
+     1,
+     "16px"
+    ]
+   ],
+   "n": 136,
+   "s24": 34,
+   "s48": 61,
+   "fold": [
+    [
+     "",
+     292,
+     20,
+     170,
+     40
+    ],
+    [
+     "Exams",
+     494,
+     18,
+     113,
+     45
+    ],
+    [
+     "Mocks",
+     639,
+     28,
+     70,
+     24
+    ],
+    [
+     "Resources FREE",
+     728,
+     28,
+     120,
+     24
+    ],
+    [
+     "Pricing",
+     868,
+     28,
+     52,
+     24
+    ],
+    [
+     "Courses",
+     940,
+     28,
+     62,
+     24
+    ],
+    [
+     "Blog",
+     1022,
+     28,
+     33,
+     24
+    ],
+    [
+     "About",
+     1075,
+     28,
+     45,
+     24
+    ],
+    [
+     "Store",
+     1140,
+     28,
+     39,
+     24
+    ],
+    [
+     "Contact",
+     1199,
+     28,
+     58,
+     24
+    ],
+    [
+     "Doubtster",
+     1256,
+     22,
+     127,
+     36
+    ],
+    [
+     "",
+     1400,
+     24,
+     72,
+     32
+    ],
+    [
+     "Login / Register",
+     1488,
+     19,
+     140,
+     42
+    ],
+    [
+     "",
+     0,
+     80,
+     1920,
+     362
+    ],
+    [
+     "Previous slide",
+     24,
+     237,
+     48,
+     48
+    ],
+    [
+     "Next slide",
+     1848,
+     237,
+     48,
+     48
+    ],
+    [
+     "Go to slide 1",
+     901,
+     457,
+     10,
+     10
+    ],
+    [
+     "Go to slide 2",
+     920,
+     458,
+     8,
+     8
+    ],
+    [
+     "Go to slide 3",
+     938,
+     458,
+     8,
+     8
+    ],
+    [
+     "Go to slide 4",
+     956,
+     458,
+     8,
+     8
+    ],
+    [
+     "Go to slide 5",
+     974,
+     458,
+     8,
+     8
+    ],
+    [
+     "Go to slide 6",
+     992,
+     458,
+     8,
+     8
+    ],
+    [
+     "Go to slide 7",
+     1010,
+     458,
+     8,
+     8
+    ],
+    [
+     "Get Started Now",
+     292,
+     816,
+     201,
+     48
+    ]
+   ],
+   "font": "Outfit, Inter, sans-serif",
+   "bg": "rgb(255, 255, 255)",
+   "cls": 0,
+   "scripts": [
+    "https://italostudy.com/assets/main-iYBkJjp7.js"
+   ]
+  }
+ },
+ "pricing_mobile": {
+  "errs": [],
+  "bad": [],
+  "m": {
+   "sw": 375,
+   "sh": 9401,
+   "h1": [
+    [
+     "Your seat in Italy starts here",
+     16,
+     131,
+     343,
+     83,
+     "40px"
+    ]
+   ],
+   "n": 61,
+   "s24": 31,
+   "s48": 57,
+   "fold": [
+    [
+     "Open navigation menu",
+     16,
+     26,
+     28,
+     28
+    ],
+    [
+     "",
+     60,
+     24,
+     136,
+     32
+    ],
+    [
+     "",
+     208,
+     29,
+     38,
+     22
+    ],
+    [
+     "",
+     252,
+     27,
+     46,
+     26
+    ],
+    [
+     "Log In",
+     304,
+     31,
+     55,
+     18
+    ],
+    [
+     "CEnT-S",
+     47,
+     375,
+     78,
+     37
+    ],
+    [
+     "IMAT",
+     131,
+     375,
+     63,
+     37
+    ],
+    [
+     "TOLC",
+     199,
+     375,
+     65,
+     37
+    ],
+    [
+     "TIL-I",
+     270,
+     375,
+     58,
+     37
+    ],
+    [
+     "Bocconi",
+     81,
+     418,
+     82,
+     37
+    ],
+    [
+     "IELTS",
+     169,
+     418,
+     65,
+     37
+    ],
+    [
+     "SAT",
+     240,
+     418,
+     55,
+     37
+    ],
+    [
+     "Monthly",
+     58,
+     763,
+     88,
+     40
+    ],
+    [
+     "Quarterly Save 32%",
+     146,
+     763,
+     171,
+     40
+    ]
+   ],
+   "font": "Outfit, Inter, sans-serif",
+   "bg": "rgb(255, 255, 255)",
+   "cls": 0,
+   "scripts": [
+    "https://italostudy.com/assets/main-iYBkJjp7.js"
+   ]
+  }
+ }
+}

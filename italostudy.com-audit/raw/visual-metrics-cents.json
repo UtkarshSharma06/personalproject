@@ -1,0 +1,2742 @@
+{
+ "cent-s-tw_desktop": {
+  "errs": [
+   "PAGEERR Identifier 'mobileMenu' has already been declared",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED"
+  ],
+  "fail": [
+   "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092 net::ERR_TUNNEL_CONNECTION_FAILED"
+  ],
+  "timeline": [
+   {
+    "ms": 322,
+    "txt": " Exams IMAT (Medicine) CEnT-S TOLC (CISIA) IMAT Hub View Main Guide → Ultimate Guide 2027 Deta",
+    "skel": 0
+   },
+   {
+    "ms": 834,
+    "txt": "Exams IMAT (Medicine) CEnT-S TOLC (CISIA) IMAT Hub View Main Guide → Ultimate Guide 2027 Detailed Sy",
+    "h1": "CEnT-S 2027: Your Complete Guide to Italy's STEM Entrance Exam",
+    "skel": 1
+   },
+   {
+    "ms": 1506,
+    "txt": "Exams Mocks Resources FREE Pricing Courses Blog About Store Contact Login / Register HOME / EXAMS / ",
+    "h1": "CEnT-S 2027: Your Complete Guide to Italy's STEM Entrance Exam",
+    "skel": 1
+   },
+   {
+    "ms": 3005,
+    "txt": "Exams Mocks Resources FREE Pricing Courses Blog About Store Contact Login / Register HOME / EXAMS / ",
+    "h1": "CEnT-S 2027: Your Complete Guide to Italy's STEM Entrance Exam",
+    "skel": 1
+   }
+  ],
+  "status": 200,
+  "m": {
+   "title": "CEnT-S Exam 2027: Syllabus, Exam Dates, Fees (€35) & Free Mocks | ItaloStudy",
+   "vw": 1280,
+   "scrollW": 1280,
+   "scrollH": 8079,
+   "overflow": [],
+   "h1": [
+    {
+     "tag": "H1",
+     "text": "CEnT-S 2027: Your Complete Guide to Italy's STEM E",
+     "x": 400,
+     "y": 251,
+     "w": 832,
+     "h": 180,
+     "fs": "60px",
+     "vis": true,
+     "ff": "Inter, -apple-system, BlinkMacSystemFont, sans-serif"
+    }
+   ],
+   "foldInter": [
+    {
+     "tag": "A",
+     "text": "",
+     "x": 32,
+     "y": 20,
+     "w": 170,
+     "h": 40
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Exams",
+     "x": 226,
+     "y": 18,
+     "w": 115,
+     "h": 45
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Mocks",
+     "x": 365,
+     "y": 6,
+     "w": 65,
+     "h": 69
+    },
+    {
+     "tag": "A",
+     "text": "Resources FREE",
+     "x": 450,
+     "y": 30,
+     "w": 113,
+     "h": 21
+    },
+    {
+     "tag": "A",
+     "text": "Pricing",
+     "x": 583,
+     "y": 30,
+     "w": 47,
+     "h": 21
+    },
+    {
+     "tag": "A",
+     "text": "Courses",
+     "x": 651,
+     "y": 30,
+     "w": 57,
+     "h": 21
+    },
+    {
+     "tag": "A",
+     "text": "Blog",
+     "x": 727,
+     "y": 30,
+     "w": 30,
+     "h": 21
+    },
+    {
+     "tag": "A",
+     "text": "About",
+     "x": 778,
+     "y": 30,
+     "w": 41,
+     "h": 21
+    },
+    {
+     "tag": "A",
+     "text": "Store",
+     "x": 839,
+     "y": 30,
+     "w": 36,
+     "h": 21
+    },
+    {
+     "tag": "A",
+     "text": "Contact",
+     "x": 894,
+     "y": 30,
+     "w": 54,
+     "h": 21
+    },
+    {
+     "tag": "BUTTON",
+     "text": "",
+     "x": 1013,
+     "y": 22,
+     "w": 72,
+     "h": 36
+    },
+    {
+     "tag": "A",
+     "text": "Login / Register",
+     "x": 1101,
+     "y": 19,
+     "w": 147,
+     "h": 42
+    },
+    {
+     "tag": "A",
+     "text": "HOME",
+     "x": 48,
+     "y": 160,
+     "w": 35,
+     "h": 15
+    },
+    {
+     "tag": "A",
+     "text": "EXAMS",
+     "x": 103,
+     "y": 160,
+     "w": 42,
+     "h": 15
+    },
+    {
+     "tag": "A",
+     "text": "01. OVERVIEW",
+     "x": 48,
+     "y": 246,
+     "w": 288,
+     "h": 36
+    },
+    {
+     "tag": "A",
+     "text": "02. TEST STRUCTURE",
+     "x": 48,
+     "y": 286,
+     "w": 288,
+     "h": 36
+    },
+    {
+     "tag": "A",
+     "text": "03. DETAILED SYLLABUS",
+     "x": 48,
+     "y": 326,
+     "w": 288,
+     "h": 36
+    },
+    {
+     "tag": "A",
+     "text": "04. SCORING & NORMALIZATION",
+     "x": 48,
+     "y": 366,
+     "w": 288,
+     "h": 36
+    },
+    {
+     "tag": "A",
+     "text": "05. REGISTRATION PROCESS",
+     "x": 48,
+     "y": 406,
+     "w": 288,
+     "h": 36
+    },
+    {
+     "tag": "A",
+     "text": "06. DEADLINES & SCHEDULE",
+     "x": 48,
+     "y": 446,
+     "w": 288,
+     "h": 36
+    },
+    {
+     "tag": "A",
+     "text": "07. PREPARATION STRATEGY",
+     "x": 48,
+     "y": 486,
+     "w": 288,
+     "h": 36
+    },
+    {
+     "tag": "A",
+     "text": "08. COMMON QUESTIONS",
+     "x": 48,
+     "y": 526,
+     "w": 288,
+     "h": 36
+    },
+    {
+     "tag": "A",
+     "text": "ULTIMATE GUIDE",
+     "x": 74,
+     "y": 651,
+     "w": 73,
+     "h": 12
+    },
+    {
+     "tag": "A",
+     "text": "SYLLABUS",
+     "x": 155,
+     "y": 651,
+     "w": 73,
+     "h": 12
+    },
+    {
+     "tag": "A",
+     "text": "PATTERN",
+     "x": 237,
+     "y": 651,
+     "w": 73,
+     "h": 12
+    },
+    {
+     "tag": "A",
+     "text": "CUTOFFS",
+     "x": 74,
+     "y": 671,
+     "w": 73,
+     "h": 12
+    },
+    {
+     "tag": "A",
+     "text": "FREE MOCK",
+     "x": 155,
+     "y": 671,
+     "w": 73,
+     "h": 12
+    },
+    {
+     "tag": "A",
+     "text": "PAST PAPERS",
+     "x": 237,
+     "y": 671,
+     "w": 73,
+     "h": 12
+    },
+    {
+     "tag": "A",
+     "text": "STRATEGY",
+     "x": 74,
+     "y": 691,
+     "w": 73,
+     "h": 12
+    },
+    {
+     "tag": "A",
+     "text": "BEST BOOKS",
+     "x": 155,
+     "y": 691,
+     "w": 73,
+     "h": 12
+    },
+    {
+     "tag": "A",
+     "text": "ELIGIBILITY",
+     "x": 237,
+     "y": 691,
+     "w": 73,
+     "h": 12
+    },
+    {
+     "tag": "A",
+     "text": "REGISTRATION",
+     "x": 74,
+     "y": 711,
+     "w": 73,
+     "h": 12
+    },
+    {
+     "tag": "A",
+     "text": "DATES",
+     "x": 155,
+     "y": 711,
+     "w": 73,
+     "h": 12
+    },
+    {
+     "tag": "A",
+     "text": "DIFFICULTY",
+     "x": 237,
+     "y": 711,
+     "w": 73,
+     "h": 12
+    }
+   ],
+   "interN": 70,
+   "small24": [
+    {
+     "tag": "A",
+     "text": "Resources FREE",
+     "x": 450,
+     "y": 30,
+     "w": 113,
+     "h": 21
+    },
+    {
+     "tag": "A",
+     "text": "Pricing",
+     "x": 583,
+     "y": 30,
+     "w": 47,
+     "h": 21
+    },
+    {
+     "tag": "A",
+     "text": "Courses",
+     "x": 651,
+     "y": 30,
+     "w": 57,
+     "h": 21
+    },
+    {
+     "tag": "A",
+     "text": "Blog",
+     "x": 727,
+     "y": 30,
+     "w": 30,
+     "h": 21
+    },
+    {
+     "tag": "A",
+     "text": "About",
+     "x": 778,
+     "y": 30,
+     "w": 41,
+     "h": 21
+    },
+    {
+     "tag": "A",
+     "text": "Store",
+     "x": 839,
+     "y": 30,
+     "w": 36,
+     "h": 21
+    },
+    {
+     "tag": "A",
+     "text": "Contact",
+     "x": 894,
+     "y": 30,
+     "w": 54,
+     "h": 21
+    },
+    {
+     "tag": "A",
+     "text": "HOME",
+     "x": 48,
+     "y": 160,
+     "w": 35,
+     "h": 15
+    },
+    {
+     "tag": "A",
+     "text": "EXAMS",
+     "x": 103,
+     "y": 160,
+     "w": 42,
+     "h": 15
+    },
+    {
+     "tag": "A",
+     "text": "ULTIMATE GUIDE",
+     "x": 74,
+     "y": 651,
+     "w": 73,
+     "h": 12
+    },
+    {
+     "tag": "A",
+     "text": "SYLLABUS",
+     "x": 155,
+     "y": 651,
+     "w": 73,
+     "h": 12
+    },
+    {
+     "tag": "A",
+     "text": "PATTERN",
+     "x": 237,
+     "y": 651,
+     "w": 73,
+     "h": 12
+    },
+    {
+     "tag": "A",
+     "text": "CUTOFFS",
+     "x": 74,
+     "y": 671,
+     "w": 73,
+     "h": 12
+    },
+    {
+     "tag": "A",
+     "text": "FREE MOCK",
+     "x": 155,
+     "y": 671,
+     "w": 73,
+     "h": 12
+    },
+    {
+     "tag": "A",
+     "text": "PAST PAPERS",
+     "x": 237,
+     "y": 671,
+     "w": 73,
+     "h": 12
+    },
+    {
+     "tag": "A",
+     "text": "STRATEGY",
+     "x": 74,
+     "y": 691,
+     "w": 73,
+     "h": 12
+    },
+    {
+     "tag": "A",
+     "text": "BEST BOOKS",
+     "x": 155,
+     "y": 691,
+     "w": 73,
+     "h": 12
+    },
+    {
+     "tag": "A",
+     "text": "ELIGIBILITY",
+     "x": 237,
+     "y": 691,
+     "w": 73,
+     "h": 12
+    },
+    {
+     "tag": "A",
+     "text": "REGISTRATION",
+     "x": 74,
+     "y": 711,
+     "w": 73,
+     "h": 12
+    },
+    {
+     "tag": "A",
+     "text": "DATES",
+     "x": 155,
+     "y": 711,
+     "w": 73,
+     "h": 12
+    },
+    {
+     "tag": "A",
+     "text": "DIFFICULTY",
+     "x": 237,
+     "y": 711,
+     "w": 73,
+     "h": 12
+    },
+    {
+     "tag": "A",
+     "text": "PASSING SCORE",
+     "x": 74,
+     "y": 731,
+     "w": 73,
+     "h": 12
+    },
+    {
+     "tag": "A",
+     "text": "PDF DOWNLOADS",
+     "x": 155,
+     "y": 731,
+     "w": 73,
+     "h": 12
+    },
+    {
+     "tag": "A",
+     "text": "SIMULATIONS",
+     "x": 237,
+     "y": 731,
+     "w": 73,
+     "h": 12
+    },
+    {
+     "tag": "A",
+     "text": "CISIA Portal",
+     "x": 687,
+     "y": 3913,
+     "w": 98,
+     "h": 20
+    },
+    {
+     "tag": "A",
+     "text": "About Us",
+     "x": 278,
+     "y": 7724,
+     "w": 49,
+     "h": 14
+    },
+    {
+     "tag": "A",
+     "text": "Blog & News",
+     "x": 278,
+     "y": 7758,
+     "w": 66,
+     "h": 14
+    },
+    {
+     "tag": "A",
+     "text": "Marketplace",
+     "x": 278,
+     "y": 7792,
+     "w": 65,
+     "h": 14
+    },
+    {
+     "tag": "A",
+     "text": "Pricing Plans",
+     "x": 278,
+     "y": 7826,
+     "w": 68,
+     "h": 14
+    },
+    {
+     "tag": "A",
+     "text": "Contact Us",
+     "x": 278,
+     "y": 7860,
+     "w": 58,
+     "h": 14
+    },
+    {
+     "tag": "A",
+     "text": "Status",
+     "x": 278,
+     "y": 7894,
+     "w": 33,
+     "h": 14
+    },
+    {
+     "tag": "A",
+     "text": "Ultimate Guide 2027",
+     "x": 533,
+     "y": 7724,
+     "w": 107,
+     "h": 14
+    },
+    {
+     "tag": "A",
+     "text": "Detailed Syllabus 2027",
+     "x": 533,
+     "y": 7758,
+     "w": 121,
+     "h": 14
+    },
+    {
+     "tag": "A",
+     "text": "Exam Pattern & Scoring",
+     "x": 533,
+     "y": 7792,
+     "w": 123,
+     "h": 14
+    },
+    {
+     "tag": "A",
+     "text": "Historical Cutoff Trends",
+     "x": 533,
+     "y": 7826,
+     "w": 125,
+     "h": 14
+    },
+    {
+     "tag": "A",
+     "text": "Free Full-Length Mock",
+     "x": 533,
+     "y": 7860,
+     "w": 118,
+     "h": 14
+    },
+    {
+     "tag": "A",
+     "text": "Past Papers (2020-2025)",
+     "x": 533,
+     "y": 7894,
+     "w": 133,
+     "h": 14
+    },
+    {
+     "tag": "A",
+     "text": "Ultimate Guide 2027",
+     "x": 787,
+     "y": 7724,
+     "w": 107,
+     "h": 14
+    },
+    {
+     "tag": "A",
+     "text": "Detailed Syllabus 2027",
+     "x": 787,
+     "y": 7758,
+     "w": 121,
+     "h": 14
+    },
+    {
+     "tag": "A",
+     "text": "Exam Pattern & Scoring",
+     "x": 787,
+     "y": 7792,
+     "w": 123,
+     "h": 14
+    },
+    {
+     "tag": "A",
+     "text": "Historical Cutoff Trends",
+     "x": 787,
+     "y": 7826,
+     "w": 125,
+     "h": 14
+    },
+    {
+     "tag": "A",
+     "text": "90-Day Prep Strategy",
+     "x": 787,
+     "y": 7860,
+     "w": 114,
+     "h": 14
+    },
+    {
+     "tag": "A",
+     "text": "Free Mock Test 2027",
+     "x": 787,
+     "y": 7894,
+     "w": 111,
+     "h": 14
+    },
+    {
+     "tag": "A",
+     "text": "Study in Italy Guide 2027",
+     "x": 1042,
+     "y": 7724,
+     "w": 132,
+     "h": 14
+    },
+    {
+     "tag": "A",
+     "text": "Top Universities List",
+     "x": 1042,
+     "y": 7758,
+     "w": 106,
+     "h": 14
+    },
+    {
+     "tag": "A",
+     "text": "Study Without IELTS",
+     "x": 1042,
+     "y": 7792,
+     "w": 107,
+     "h": 14
+    },
+    {
+     "tag": "A",
+     "text": "Tuition Fees 2027",
+     "x": 1042,
+     "y": 7826,
+     "w": 93,
+     "h": 14
+    },
+    {
+     "tag": "A",
+     "text": "How to Apply (Steps)",
+     "x": 1042,
+     "y": 7860,
+     "w": 111,
+     "h": 14
+    },
+    {
+     "tag": "A",
+     "text": "IMAT Exam Prep 2027",
+     "x": 1042,
+     "y": 7894,
+     "w": 116,
+     "h": 14
+    },
+    {
+     "tag": "A",
+     "text": "PRIVACY",
+     "x": 24,
+     "y": 8017,
+     "w": 46,
+     "h": 14
+    },
+    {
+     "tag": "A",
+     "text": "TERMS",
+     "x": 86,
+     "y": 8017,
+     "w": 36,
+     "h": 14
+    },
+    {
+     "tag": "A",
+     "text": "REFUNDS",
+     "x": 138,
+     "y": 8017,
+     "w": 49,
+     "h": 14
+    }
+   ],
+   "small48": 67,
+   "fixed": [
+    {
+     "tag": "HEADER",
+     "text": "Exams Mocks Resources FREE Pricing Courses Blog Ab",
+     "x": 0,
+     "y": 0,
+     "w": 1280,
+     "h": 81
+    },
+    {
+     "tag": "DIV",
+     "text": "QUICK NAVIGATION 01. OVERVIEW 02. TEST STRUCTURE 0",
+     "x": 48,
+     "y": 207,
+     "w": 288,
+     "h": 562
+    }
+   ],
+   "sizes": {
+    "8": 15,
+    "9": 5,
+    "10": 14,
+    "11": 25,
+    "12": 14,
+    "14": 16,
+    "15": 31,
+    "16": 6,
+    "17": 101,
+    "24": 18,
+    "30": 9,
+    "60": 1
+   },
+   "checked": 254,
+   "skipped": 1,
+   "lowN": 13,
+   "low": [
+    {
+     "tag": "A",
+     "text": "HOME",
+     "x": 48,
+     "y": 160,
+     "w": 35,
+     "h": 15,
+     "cr": 2.56,
+     "need": 4.5,
+     "fs": 10,
+     "fg": [
+      148,
+      163,
+      184,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "/",
+     "x": 91,
+     "y": 160,
+     "w": 5,
+     "h": 15,
+     "cr": 2.56,
+     "need": 4.5,
+     "fs": 10,
+     "fg": [
+      148,
+      163,
+      184,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "A",
+     "text": "EXAMS",
+     "x": 103,
+     "y": 160,
+     "w": 42,
+     "h": 15,
+     "cr": 2.56,
+     "need": 4.5,
+     "fs": 10,
+     "fg": [
+      148,
+      163,
+      184,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "/",
+     "x": 153,
+     "y": 160,
+     "w": 5,
+     "h": 15,
+     "cr": 2.56,
+     "need": 4.5,
+     "fs": 10,
+     "fg": [
+      148,
+      163,
+      184,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "LAST UPDATED",
+     "x": 400,
+     "y": 604,
+     "w": 79,
+     "h": 15,
+     "cr": 2.56,
+     "need": 4.5,
+     "fs": 10,
+     "fg": [
+      148,
+      163,
+      184,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "READING TIME",
+     "x": 503,
+     "y": 604,
+     "w": 73,
+     "h": 15,
+     "cr": 2.56,
+     "need": 4.5,
+     "fs": 10,
+     "fg": [
+      148,
+      163,
+      184,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "STATUS",
+     "x": 600,
+     "y": 604,
+     "w": 101,
+     "h": 15,
+     "cr": 2.56,
+     "need": 4.5,
+     "fs": 10,
+     "fg": [
+      148,
+      163,
+      184,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "Verified Official",
+     "x": 600,
+     "y": 619,
+     "w": 101,
+     "h": 16,
+     "cr": 3.77,
+     "need": 4.5,
+     "fs": 12,
+     "fg": [
+      5,
+      150,
+      105,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "DIV",
+     "text": "€",
+     "x": 425,
+     "y": 4268,
+     "w": 40,
+     "h": 40,
+     "cr": 3.58,
+     "need": 4.5,
+     "fs": 16,
+     "fg": [
+      5,
+      150,
+      105,
+      1
+     ],
+     "bg": [
+      236,
+      253,
+      245
+     ]
+    },
+    {
+     "tag": "P",
+     "text": "© 2027 ITALOSTUDY EDUCATION TECHNOLOGIES. ALL RIGH",
+     "x": 24,
+     "y": 7992,
+     "w": 386,
+     "h": 14,
+     "cr": 2.45,
+     "need": 4.5,
+     "fs": 9,
+     "fg": [
+      148,
+      163,
+      184,
+      1
+     ],
+     "bg": [
+      248,
+      250,
+      252
+     ]
+    },
+    {
+     "tag": "A",
+     "text": "PRIVACY",
+     "x": 24,
+     "y": 8017,
+     "w": 46,
+     "h": 14,
+     "cr": 2.45,
+     "need": 4.5,
+     "fs": 9,
+     "fg": [
+      148,
+      163,
+      184,
+      1
+     ],
+     "bg": [
+      248,
+      250,
+      252
+     ]
+    },
+    {
+     "tag": "A",
+     "text": "TERMS",
+     "x": 86,
+     "y": 8017,
+     "w": 36,
+     "h": 14,
+     "cr": 2.45,
+     "need": 4.5,
+     "fs": 9,
+     "fg": [
+      148,
+      163,
+      184,
+      1
+     ],
+     "bg": [
+      248,
+      250,
+      252
+     ]
+    },
+    {
+     "tag": "A",
+     "text": "REFUNDS",
+     "x": 138,
+     "y": 8017,
+     "w": 49,
+     "h": 14,
+     "cr": 2.45,
+     "need": 4.5,
+     "fs": 9,
+     "fg": [
+      148,
+      163,
+      184,
+      1
+     ],
+     "bg": [
+      248,
+      250,
+      252
+     ]
+    }
+   ],
+   "imgs": [
+    {
+     "src": "https://italostudy.com/logo.webp",
+     "alt": "ItaloStudy Logo",
+     "nw": 1024,
+     "nh": 241,
+     "rw": 170,
+     "rh": 40,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 20,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/logo.webp",
+     "alt": "ItaloStudy Logo",
+     "nw": 1024,
+     "nh": 241,
+     "rw": 0,
+     "rh": 0,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 0,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/logo.webp",
+     "alt": "Italostudy Logo",
+     "nw": 1024,
+     "nh": 241,
+     "rw": 136,
+     "rh": 32,
+     "attrW": "140",
+     "attrH": "35",
+     "loading": "lazy",
+     "srcset": false,
+     "top": 7686,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/payments/visa.webp",
+     "alt": "visa",
+     "nw": 811,
+     "nh": 276,
+     "rw": 59,
+     "rh": 20,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 8001,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/payments/mastercard.webp",
+     "alt": "mastercard",
+     "nw": 757,
+     "nh": 536,
+     "rw": 28,
+     "rh": 20,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 8001,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/payments/amex.webp",
+     "alt": "amex",
+     "nw": 524,
+     "nh": 469,
+     "rw": 22,
+     "rh": 20,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 8001,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/payments/paypal.webp",
+     "alt": "paypal",
+     "nw": 753,
+     "nh": 219,
+     "rw": 69,
+     "rh": 20,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 8001,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/payments/applepay.webp",
+     "alt": "applepay",
+     "nw": 644,
+     "nh": 292,
+     "rw": 44,
+     "rh": 20,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 8001,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/payments/googlepay.webp",
+     "alt": "googlepay",
+     "nw": 582,
+     "nh": 233,
+     "rw": 50,
+     "rh": 20,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 8001,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/payments/ideal.webp",
+     "alt": "ideal",
+     "nw": 281,
+     "nh": 267,
+     "rw": 21,
+     "rh": 20,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 8001,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/payments/pix.webp",
+     "alt": "pix",
+     "nw": 541,
+     "nh": 200,
+     "rw": 54,
+     "rh": 20,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 8001,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/payments/upi.webp",
+     "alt": "upi",
+     "nw": 1088,
+     "nh": 396,
+     "rw": 55,
+     "rh": 20,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 8001,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/payments/cashapp.webp",
+     "alt": "cashapp",
+     "nw": 624,
+     "nh": 162,
+     "rw": 77,
+     "rh": 20,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 8001,
+     "ok": true
+    }
+   ],
+   "noName": [
+    "<button class=\"flex items-center gap-1 xl:gap-2 text-slate-600 hover:text-[#5a4bda] transition-colors py-2 px-1 xl:px-2\">\n                    <svg xmlns=\"http:/",
+    "<a href=\"https://www.instagram.com/italostudycom\" target=\"_blank\" class=\"w-8 h-8 rounded-lg bg-white flex items-center justify-center text-slate-400 hover:text-",
+    "<a href=\"https://chat.whatsapp.com/JZxQCS4A4ZO8k7bOEMYtTz\" target=\"_blank\" class=\"w-8 h-8 rounded-lg bg-white flex items-center justify-center text-slate-400 ho"
+   ],
+   "font": {
+    "body": "Inter, -apple-system, BlinkMacSystemFont, sans-serif",
+    "faces": [
+     "Inter 400 unloaded",
+     "Inter 400 unloaded",
+     "Inter 400 unloaded",
+     "Inter 400 unloaded",
+     "Inter 400 unloaded",
+     "Inter 400 unloaded",
+     "Inter 400 loaded",
+     "Inter 500 unloaded",
+     "Inter 500 unloaded",
+     "Inter 500 unloaded",
+     "Inter 500 unloaded",
+     "Inter 500 unloaded",
+     "Inter 500 unloaded",
+     "Inter 500 loaded",
+     "Inter 600 unloaded",
+     "Inter 600 unloaded",
+     "Inter 600 unloaded",
+     "Inter 600 unloaded",
+     "Inter 600 unloaded",
+     "Inter 600 unloaded",
+     "Inter 600 loaded",
+     "Inter 700 unloaded",
+     "Inter 700 unloaded",
+     "Inter 700 unloaded",
+     "Inter 700 unloaded",
+     "Inter 700 unloaded",
+     "Inter 700 unloaded",
+     "Inter 700 loaded",
+     "Inter 800 unloaded",
+     "Inter 800 unloaded",
+     "Inter 800 unloaded",
+     "Inter 800 unloaded",
+     "Inter 800 unloaded",
+     "Inter 800 unloaded",
+     "Inter 800 loaded"
+    ],
+    "outfit": true
+   },
+   "htmlClass": "",
+   "bodyBg": "rgb(255, 255, 255)",
+   "cls": 1.0702615674734115,
+   "shifts": [
+    [
+     647,
+     1,
+     [
+      "BODY.selection:bg-emerald-100",
+      "MAIN.pt-32 lg:pt-40 pb-20 bg-white min-h-screen"
+     ]
+    ],
+    [
+     702,
+     0.002,
+     [
+      "DIV.mt-8 p-6 bg-white border-2 border-slate-900 shadow-[4px_4px_",
+      "A.sidebar-link px-4 py-2.5 text-xs font-bold text-slate-500 up",
+      "A.sidebar-link px-4 py-2.5 text-xs font-bold text-slate-500 up",
+      "A.flex items-center gap-2.5 px-3 py-2.5 bg-white border border",
+      "A.flex items-center gap-2.5 px-3 py-2.5 bg-white border border"
+     ]
+    ],
+    [
+     734,
+     0.034,
+     [
+      "DIV.absolute top-[120%] left-0 w-[700px] bg-white border border-",
+      "DIV.mt-8 p-6 bg-white border-2 border-slate-900 shadow-[4px_4px_",
+      "NAV.hidden lg:flex items-center gap-3 xl:gap-5 min-w-0",
+      "DIV.absolute top-full right-0 mt-2 w-40 lg:w-44 bg-white border ",
+      "A.sidebar-link px-4 py-2.5 text-xs font-bold text-slate-500 up"
+     ]
+    ],
+    [
+     766,
+     0.012,
+     [
+      "DIV.absolute top-[120%] left-0 w-[700px] bg-white border border-",
+      "DIV.mt-8 p-6 bg-white border-2 border-slate-900 shadow-[4px_4px_",
+      "NAV.hidden lg:flex items-center gap-3 xl:gap-5 min-w-0",
+      "DIV.absolute top-full right-0 mt-2 w-40 lg:w-44 bg-white border ",
+      "A.sidebar-link px-4 py-2.5 text-xs font-bold text-slate-500 up"
+     ]
+    ],
+    [
+     800,
+     0.016,
+     [
+      "DIV.mt-8 p-6 bg-white border-2 border-slate-900 shadow-[4px_4px_",
+      "DIV.absolute top-full right-0 mt-2 w-40 lg:w-44 bg-white border ",
+      "NAV.hidden lg:flex items-center gap-3 xl:gap-5 min-w-0",
+      "DIV.absolute top-[80%] left-0 w-48 bg-white border border-slate-",
+      "DIV.flex items-center gap-2 lg:gap-4 shrink-0"
+     ]
+    ],
+    [
+     832,
+     0.004,
+     [
+      "DIV.absolute top-full right-0 mt-2 w-40 lg:w-44 bg-white border ",
+      "DIV.mt-8 p-6 bg-white border-2 border-slate-900 shadow-[4px_4px_",
+      "DIV.flex items-center gap-2 lg:gap-4 shrink-0",
+      "A.sidebar-link px-4 py-2.5 text-xs font-bold text-slate-500 up",
+      "A.sidebar-link px-4 py-2.5 text-xs font-bold text-slate-500 up"
+     ]
+    ],
+    [
+     885,
+     0.001,
+     [
+      "DIV.mt-8 p-6 bg-white border-2 border-slate-900 shadow-[4px_4px_",
+      "A.sidebar-link px-4 py-2.5 text-xs font-bold text-slate-500 up",
+      "A.sidebar-link px-4 py-2.5 text-xs font-bold text-slate-500 up",
+      "A.sidebar-link px-4 py-2.5 text-xs font-bold text-slate-500 up",
+      "A.sidebar-link px-4 py-2.5 text-xs font-bold text-slate-500 up"
+     ]
+    ],
+    [
+     895,
+     0.001,
+     [
+      "DIV.mt-8 p-6 bg-white border-2 border-slate-900 shadow-[4px_4px_",
+      "A.sidebar-link px-4 py-2.5 text-xs font-bold text-slate-500 up",
+      "A.sidebar-link px-4 py-2.5 text-xs font-bold text-slate-500 up",
+      "A.sidebar-link px-4 py-2.5 text-xs font-bold text-slate-500 up",
+      "A.sidebar-link px-4 py-2.5 text-xs font-bold text-slate-500 up"
+     ]
+    ]
+   ],
+   "lcp": {
+    "t": 568,
+    "el": "<img src=\"/logo.webp\" alt=\"ItaloStudy Logo\" class=\"h-8 md:h-10 w-auto object-contain\">",
+    "url": "https://italostudy.com/logo.webp"
+   },
+   "fcp": 568,
+   "landmarks": {
+    "main": 1,
+    "nav": 3,
+    "headings": [
+     "H3 ",
+     "H3 CEnT-S Hub",
+     "H3 TOLC Hub",
+     "H4 QUICK NAVIGATION",
+     "H1 CEnT-S 2027: Your Complete Guide to Italy's STEM E",
+     "H2 01. What is the CEnT-S?",
+     "H2 02. How the Test is Structured",
+     "H2 03. Detailed Syllabus Breakdown",
+     "H3 Mathematics (15 Questions)",
+     "H3 Reasoning on Texts and Data (15 Questions)",
+     "H3 Biology (10 Questions)",
+     "H3 Chemistry (10 Questions)",
+     "H3 Physics (5 Questions)",
+     "H2 04. Scoring Logic & Normalization",
+     "H3 Raw Score Breakdown",
+     "H3 Why Normalization Exists",
+     "H2 05. Registration & Test Logistics",
+     "H4 CENT-S EXAM FEE OVERVIEW (€35.00)",
+     "H2 06. 2027 Schedule & Macro-Periods",
+     "H2 07. How to Prepare (A Realistic Plan)",
+     "H2 08. Frequently Asked Questions",
+     "H3 01. Is CEnT-S the same as TOLC-I?",
+     "H3 02. How many times can I take the CEnT-S?",
+     "H3 03. How does the normalized score work?",
+     "H3 04. Which universities accept the CEnT-S?",
+     "H3 05. Can I take CEnT-S from home?",
+     "H3 06. Is there a penalty for wrong answers?",
+     "H3 07. Does CEnT-S replace the English language certi",
+     "H3 08. What is a \"competitive\" score for CEnT-S?",
+     "H3 09. Can I go back to a previous section during the",
+     "H3 10. How long is the CEnT-S score valid?",
+     "H3 11. What materials am I allowed to use?",
+     "H2 SECURE YOUR ADMISSION",
+     "H4 COMPANY",
+     "H4 CENT-S 2027",
+     "H4 IMAT 2027",
+     "H4 STUDY IN ITALY"
+    ]
+   }
+  },
+  "net": [
+   {
+    "t": "document",
+    "s": 200,
+    "ct": "text/html; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/cent-s"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript",
+    "len": 36470,
+    "u": "https://cdn.tailwindcss.com/"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 31018,
+    "u": "https://italostudy.com/payments/applepay.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 49200,
+    "u": "https://italostudy.com/payments/visa.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 26534,
+    "u": "https://italostudy.com/payments/pix.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 24848,
+    "u": "https://italostudy.com/payments/ideal.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 28294,
+    "u": "https://italostudy.com/payments/googlepay.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 35488,
+    "u": "https://italostudy.com/payments/paypal.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 96652,
+    "u": "https://italostudy.com/payments/mastercard.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 22372,
+    "u": "https://italostudy.com/payments/cashapp.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 19476,
+    "u": "https://italostudy.com/payments/upi.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 69602,
+    "u": "https://italostudy.com/payments/amex.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 24072,
+    "u": "https://italostudy.com/logo.webp"
+   },
+   {
+    "t": "stylesheet",
+    "s": 200,
+    "ct": "text/css; charset=utf-8",
+    "len": null,
+    "u": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   {
+    "t": "font",
+    "s": 200,
+    "ct": "font/woff2",
+    "len": 48368,
+    "u": "https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2"
+   }
+  ]
+ },
+ "cent-s-tw_mobile": {
+  "errs": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "PAGEERR Identifier 'mobileMenu' has already been declared"
+  ],
+  "fail": [
+   "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092 net::ERR_TUNNEL_CONNECTION_FAILED"
+  ],
+  "timeline": [
+   {
+    "ms": 316,
+    "txt": " Exams IMAT (Medicine) CEnT-S TOLC (CISIA) IMAT Hub View Main Guide → Ultimate Guide 2027 Deta",
+    "skel": 0
+   },
+   {
+    "ms": 804,
+    "txt": "Login / Register All Exams IMAT Mocks CEnT-S Mocks Resources FREE Pricing Courses Blog About Us Stor",
+    "h1": "CEnT-S 2027: Your Complete Guide to Italy's STEM Entrance Exam",
+    "skel": 1
+   },
+   {
+    "ms": 1503,
+    "txt": "Login / Register HOME / EXAMS / CENT-S 2027 GUIDE TABLE OF CONTENTS UPDATED FOR 2027 CEnT-S 2027: Yo",
+    "h1": "CEnT-S 2027: Your Complete Guide to Italy's STEM Entrance Exam",
+    "skel": 1
+   },
+   {
+    "ms": 3005,
+    "txt": "Login / Register HOME / EXAMS / CENT-S 2027 GUIDE TABLE OF CONTENTS UPDATED FOR 2027 CEnT-S 2027: Yo",
+    "h1": "CEnT-S 2027: Your Complete Guide to Italy's STEM Entrance Exam",
+    "skel": 1
+   }
+  ],
+  "status": 200,
+  "m": {
+   "title": "CEnT-S Exam 2027: Syllabus, Exam Dates, Fees (€35) & Free Mocks | ItaloStudy",
+   "vw": 375,
+   "scrollW": 375,
+   "scrollH": 12895,
+   "overflow": [
+    {
+     "tag": "THEAD",
+     "text": "SUBJECT SECTION QUESTIONS TIME ALLOCATED",
+     "x": 25,
+     "y": 1928,
+     "w": 457,
+     "h": 45
+    },
+    {
+     "tag": "TR",
+     "text": "SUBJECT SECTION QUESTIONS TIME ALLOCATED",
+     "x": 25,
+     "y": 1928,
+     "w": 457,
+     "h": 45
+    },
+    {
+     "tag": "TH",
+     "text": "TIME ALLOCATED",
+     "x": 338,
+     "y": 1928,
+     "w": 143,
+     "h": 45
+    },
+    {
+     "tag": "TBODY",
+     "text": "Mathematics 15 Questions 30 Minutes Reasoning on T",
+     "x": 25,
+     "y": 1974,
+     "w": 457,
+     "h": 272
+    },
+    {
+     "tag": "TR",
+     "text": "Mathematics 15 Questions 30 Minutes",
+     "x": 25,
+     "y": 1974,
+     "w": 457,
+     "h": 45
+    },
+    {
+     "tag": "TD",
+     "text": "30 Minutes",
+     "x": 338,
+     "y": 1974,
+     "w": 143,
+     "h": 45
+    },
+    {
+     "tag": "TR",
+     "text": "Reasoning on Texts & Data 15 Questions 30 Minutes",
+     "x": 25,
+     "y": 2019,
+     "w": 457,
+     "h": 45
+    },
+    {
+     "tag": "TD",
+     "text": "30 Minutes",
+     "x": 338,
+     "y": 2019,
+     "w": 143,
+     "h": 45
+    }
+   ],
+   "h1": [
+    {
+     "tag": "H1",
+     "text": "CEnT-S 2027: Your Complete Guide to Italy's STEM E",
+     "x": 24,
+     "y": 367,
+     "w": 327,
+     "h": 150,
+     "fs": "30px",
+     "vis": true,
+     "ff": "Inter, -apple-system, BlinkMacSystemFont, sans-serif"
+    }
+   ],
+   "foldInter": [
+    {
+     "tag": "BUTTON",
+     "text": "",
+     "x": 16,
+     "y": 26,
+     "w": 28,
+     "h": 28
+    },
+    {
+     "tag": "A",
+     "text": "",
+     "x": 56,
+     "y": 24,
+     "w": 136,
+     "h": 32
+    },
+    {
+     "tag": "BUTTON",
+     "text": "",
+     "x": 176,
+     "y": 24,
+     "w": 52,
+     "h": 32
+    },
+    {
+     "tag": "A",
+     "text": "Login / Register",
+     "x": 236,
+     "y": 22,
+     "w": 123,
+     "h": 36
+    },
+    {
+     "tag": "A",
+     "text": "HOME",
+     "x": 24,
+     "y": 128,
+     "w": 35,
+     "h": 15
+    },
+    {
+     "tag": "A",
+     "text": "EXAMS",
+     "x": 79,
+     "y": 128,
+     "w": 42,
+     "h": 15
+    },
+    {
+     "tag": "A",
+     "text": "",
+     "x": 45,
+     "y": 222,
+     "w": 285,
+     "h": 35
+    },
+    {
+     "tag": "A",
+     "text": "",
+     "x": 45,
+     "y": 261,
+     "w": 285,
+     "h": 35
+    },
+    {
+     "tag": "A",
+     "text": "",
+     "x": 45,
+     "y": 300,
+     "w": 285,
+     "h": 35
+    },
+    {
+     "tag": "A",
+     "text": "",
+     "x": 45,
+     "y": 340,
+     "w": 285,
+     "h": 35
+    },
+    {
+     "tag": "A",
+     "text": "",
+     "x": 45,
+     "y": 379,
+     "w": 285,
+     "h": 35
+    },
+    {
+     "tag": "A",
+     "text": "",
+     "x": 45,
+     "y": 418,
+     "w": 285,
+     "h": 35
+    },
+    {
+     "tag": "A",
+     "text": "",
+     "x": 45,
+     "y": 457,
+     "w": 285,
+     "h": 35
+    },
+    {
+     "tag": "A",
+     "text": "",
+     "x": 45,
+     "y": 496,
+     "w": 285,
+     "h": 35
+    }
+   ],
+   "interN": 47,
+   "small24": [
+    {
+     "tag": "A",
+     "text": "HOME",
+     "x": 24,
+     "y": 128,
+     "w": 35,
+     "h": 15
+    },
+    {
+     "tag": "A",
+     "text": "EXAMS",
+     "x": 79,
+     "y": 128,
+     "w": 42,
+     "h": 15
+    },
+    {
+     "tag": "A",
+     "text": "CISIA Portal",
+     "x": 24,
+     "y": 5798,
+     "w": 98,
+     "h": 20
+    },
+    {
+     "tag": "A",
+     "text": "About Us",
+     "x": 24,
+     "y": 12181,
+     "w": 49,
+     "h": 14
+    },
+    {
+     "tag": "A",
+     "text": "Blog & News",
+     "x": 24,
+     "y": 12215,
+     "w": 66,
+     "h": 14
+    },
+    {
+     "tag": "A",
+     "text": "Marketplace",
+     "x": 24,
+     "y": 12249,
+     "w": 65,
+     "h": 14
+    },
+    {
+     "tag": "A",
+     "text": "Pricing Plans",
+     "x": 24,
+     "y": 12283,
+     "w": 68,
+     "h": 14
+    },
+    {
+     "tag": "A",
+     "text": "Contact Us",
+     "x": 24,
+     "y": 12317,
+     "w": 58,
+     "h": 14
+    },
+    {
+     "tag": "A",
+     "text": "Status",
+     "x": 24,
+     "y": 12351,
+     "w": 33,
+     "h": 14
+    },
+    {
+     "tag": "A",
+     "text": "Ultimate Guide 2027",
+     "x": 208,
+     "y": 12181,
+     "w": 107,
+     "h": 14
+    },
+    {
+     "tag": "A",
+     "text": "Detailed Syllabus 2027",
+     "x": 208,
+     "y": 12215,
+     "w": 121,
+     "h": 14
+    },
+    {
+     "tag": "A",
+     "text": "Exam Pattern & Scoring",
+     "x": 208,
+     "y": 12249,
+     "w": 123,
+     "h": 14
+    },
+    {
+     "tag": "A",
+     "text": "Historical Cutoff Trends",
+     "x": 208,
+     "y": 12283,
+     "w": 125,
+     "h": 14
+    },
+    {
+     "tag": "A",
+     "text": "Free Full-Length Mock",
+     "x": 208,
+     "y": 12317,
+     "w": 118,
+     "h": 14
+    },
+    {
+     "tag": "A",
+     "text": "Past Papers (2020-2025)",
+     "x": 208,
+     "y": 12351,
+     "w": 133,
+     "h": 14
+    },
+    {
+     "tag": "A",
+     "text": "Ultimate Guide 2027",
+     "x": 24,
+     "y": 12446,
+     "w": 107,
+     "h": 14
+    },
+    {
+     "tag": "A",
+     "text": "Detailed Syllabus 2027",
+     "x": 24,
+     "y": 12480,
+     "w": 121,
+     "h": 14
+    },
+    {
+     "tag": "A",
+     "text": "Exam Pattern & Scoring",
+     "x": 24,
+     "y": 12514,
+     "w": 123,
+     "h": 14
+    },
+    {
+     "tag": "A",
+     "text": "Historical Cutoff Trends",
+     "x": 24,
+     "y": 12548,
+     "w": 125,
+     "h": 14
+    },
+    {
+     "tag": "A",
+     "text": "90-Day Prep Strategy",
+     "x": 24,
+     "y": 12582,
+     "w": 114,
+     "h": 14
+    },
+    {
+     "tag": "A",
+     "text": "Free Mock Test 2027",
+     "x": 24,
+     "y": 12616,
+     "w": 111,
+     "h": 14
+    },
+    {
+     "tag": "A",
+     "text": "Study in Italy Guide 2027",
+     "x": 208,
+     "y": 12446,
+     "w": 132,
+     "h": 14
+    },
+    {
+     "tag": "A",
+     "text": "Top Universities List",
+     "x": 208,
+     "y": 12480,
+     "w": 106,
+     "h": 14
+    },
+    {
+     "tag": "A",
+     "text": "Study Without IELTS",
+     "x": 208,
+     "y": 12514,
+     "w": 107,
+     "h": 14
+    },
+    {
+     "tag": "A",
+     "text": "Tuition Fees 2027",
+     "x": 208,
+     "y": 12548,
+     "w": 93,
+     "h": 14
+    },
+    {
+     "tag": "A",
+     "text": "How to Apply (Steps)",
+     "x": 208,
+     "y": 12582,
+     "w": 111,
+     "h": 14
+    },
+    {
+     "tag": "A",
+     "text": "IMAT Exam Prep 2027",
+     "x": 208,
+     "y": 12616,
+     "w": 116,
+     "h": 14
+    },
+    {
+     "tag": "A",
+     "text": "PRIVACY",
+     "x": 106,
+     "y": 12753,
+     "w": 46,
+     "h": 14
+    },
+    {
+     "tag": "A",
+     "text": "TERMS",
+     "x": 168,
+     "y": 12753,
+     "w": 36,
+     "h": 14
+    },
+    {
+     "tag": "A",
+     "text": "REFUNDS",
+     "x": 220,
+     "y": 12753,
+     "w": 49,
+     "h": 14
+    }
+   ],
+   "small48": 45,
+   "fixed": [
+    {
+     "tag": "HEADER",
+     "text": "Login / Register",
+     "x": 0,
+     "y": 0,
+     "w": 375,
+     "h": 81
+    }
+   ],
+   "sizes": {
+    "9": 4,
+    "10": 12,
+    "11": 25,
+    "12": 7,
+    "13": 9,
+    "14": 37,
+    "16": 6,
+    "17": 101,
+    "20": 18,
+    "24": 9,
+    "30": 1
+   },
+   "checked": 228,
+   "skipped": 1,
+   "lowN": 13,
+   "low": [
+    {
+     "tag": "A",
+     "text": "HOME",
+     "x": 24,
+     "y": 128,
+     "w": 35,
+     "h": 15,
+     "cr": 2.56,
+     "need": 4.5,
+     "fs": 10,
+     "fg": [
+      148,
+      163,
+      184,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "/",
+     "x": 67,
+     "y": 128,
+     "w": 5,
+     "h": 15,
+     "cr": 2.56,
+     "need": 4.5,
+     "fs": 10,
+     "fg": [
+      148,
+      163,
+      184,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "A",
+     "text": "EXAMS",
+     "x": 79,
+     "y": 128,
+     "w": 42,
+     "h": 15,
+     "cr": 2.56,
+     "need": 4.5,
+     "fs": 10,
+     "fg": [
+      148,
+      163,
+      184,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "/",
+     "x": 129,
+     "y": 128,
+     "w": 5,
+     "h": 15,
+     "cr": 2.56,
+     "need": 4.5,
+     "fs": 10,
+     "fg": [
+      148,
+      163,
+      184,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "LAST UPDATED",
+     "x": 24,
+     "y": 770,
+     "w": 79,
+     "h": 15,
+     "cr": 2.56,
+     "need": 4.5,
+     "fs": 10,
+     "fg": [
+      148,
+      163,
+      184,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "READING TIME",
+     "x": 119,
+     "y": 770,
+     "w": 73,
+     "h": 15,
+     "cr": 2.56,
+     "need": 4.5,
+     "fs": 10,
+     "fg": [
+      148,
+      163,
+      184,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "STATUS",
+     "x": 208,
+     "y": 770,
+     "w": 101,
+     "h": 15,
+     "cr": 2.56,
+     "need": 4.5,
+     "fs": 10,
+     "fg": [
+      148,
+      163,
+      184,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "Verified Official",
+     "x": 208,
+     "y": 785,
+     "w": 101,
+     "h": 16,
+     "cr": 3.77,
+     "need": 4.5,
+     "fs": 12,
+     "fg": [
+      5,
+      150,
+      105,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "DIV",
+     "text": "€",
+     "x": 49,
+     "y": 6355,
+     "w": 40,
+     "h": 40,
+     "cr": 3.58,
+     "need": 4.5,
+     "fs": 16,
+     "fg": [
+      5,
+      150,
+      105,
+      1
+     ],
+     "bg": [
+      236,
+      253,
+      245
+     ]
+    },
+    {
+     "tag": "P",
+     "text": "© 2027 ITALOSTUDY EDUCATION TECHNOLOGIES. ALL RIGH",
+     "x": 24,
+     "y": 12714,
+     "w": 327,
+     "h": 27,
+     "cr": 2.45,
+     "need": 4.5,
+     "fs": 9,
+     "fg": [
+      148,
+      163,
+      184,
+      1
+     ],
+     "bg": [
+      248,
+      250,
+      252
+     ]
+    },
+    {
+     "tag": "A",
+     "text": "PRIVACY",
+     "x": 106,
+     "y": 12753,
+     "w": 46,
+     "h": 14,
+     "cr": 2.45,
+     "need": 4.5,
+     "fs": 9,
+     "fg": [
+      148,
+      163,
+      184,
+      1
+     ],
+     "bg": [
+      248,
+      250,
+      252
+     ]
+    },
+    {
+     "tag": "A",
+     "text": "TERMS",
+     "x": 168,
+     "y": 12753,
+     "w": 36,
+     "h": 14,
+     "cr": 2.45,
+     "need": 4.5,
+     "fs": 9,
+     "fg": [
+      148,
+      163,
+      184,
+      1
+     ],
+     "bg": [
+      248,
+      250,
+      252
+     ]
+    },
+    {
+     "tag": "A",
+     "text": "REFUNDS",
+     "x": 220,
+     "y": 12753,
+     "w": 49,
+     "h": 14,
+     "cr": 2.45,
+     "need": 4.5,
+     "fs": 9,
+     "fg": [
+      148,
+      163,
+      184,
+      1
+     ],
+     "bg": [
+      248,
+      250,
+      252
+     ]
+    }
+   ],
+   "imgs": [
+    {
+     "src": "https://italostudy.com/logo.webp",
+     "alt": "ItaloStudy Logo",
+     "nw": 1024,
+     "nh": 241,
+     "rw": 136,
+     "rh": 32,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 24,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/logo.webp",
+     "alt": "ItaloStudy Logo",
+     "nw": 1024,
+     "nh": 241,
+     "rw": 136,
+     "rh": 32,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 20,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/logo.webp",
+     "alt": "Italostudy Logo",
+     "nw": 1024,
+     "nh": 241,
+     "rw": 136,
+     "rh": 32,
+     "attrW": "140",
+     "attrH": "35",
+     "loading": "lazy",
+     "srcset": false,
+     "top": 11963,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/payments/visa.webp",
+     "alt": "visa",
+     "nw": 811,
+     "nh": 276,
+     "rw": 47,
+     "rh": 16,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 12799,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/payments/mastercard.webp",
+     "alt": "mastercard",
+     "nw": 757,
+     "nh": 536,
+     "rw": 23,
+     "rh": 16,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 12799,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/payments/amex.webp",
+     "alt": "amex",
+     "nw": 524,
+     "nh": 469,
+     "rw": 18,
+     "rh": 16,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 12799,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/payments/paypal.webp",
+     "alt": "paypal",
+     "nw": 753,
+     "nh": 219,
+     "rw": 55,
+     "rh": 16,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 12799,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/payments/applepay.webp",
+     "alt": "applepay",
+     "nw": 644,
+     "nh": 292,
+     "rw": 35,
+     "rh": 16,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 12799,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/payments/googlepay.webp",
+     "alt": "googlepay",
+     "nw": 582,
+     "nh": 233,
+     "rw": 40,
+     "rh": 16,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 12799,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/payments/ideal.webp",
+     "alt": "ideal",
+     "nw": 281,
+     "nh": 267,
+     "rw": 17,
+     "rh": 16,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 12831,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/payments/pix.webp",
+     "alt": "pix",
+     "nw": 541,
+     "nh": 200,
+     "rw": 43,
+     "rh": 16,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 12831,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/payments/upi.webp",
+     "alt": "upi",
+     "nw": 1088,
+     "nh": 396,
+     "rw": 44,
+     "rh": 16,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 12831,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/payments/cashapp.webp",
+     "alt": "cashapp",
+     "nw": 624,
+     "nh": 162,
+     "rw": 62,
+     "rh": 16,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 12831,
+     "ok": true
+    }
+   ],
+   "noName": [
+    "<button id=\"mobile-menu-toggle\" class=\"lg:hidden text-slate-900 hover:text-slate-900 transition-colors shrink-0\">\n                <svg xmlns=\"http://www.w3.org/",
+    "<button class=\"flex items-center gap-1 xl:gap-2 text-slate-600 hover:text-[#5a4bda] transition-colors py-2 px-1 xl:px-2\">\n                    <svg xmlns=\"http:/",
+    "<a href=\"#overview\">01. What is the CEnT-S?</a>",
+    "<a href=\"#structure\">02. Test Structure</a>",
+    "<a href=\"#syllabus\">03. Syllabus</a>",
+    "<a href=\"#scoring\">04. Scoring &amp; Normalization</a>",
+    "<a href=\"#registration\">05. Registration</a>",
+    "<a href=\"#deadlines\">06. Schedule</a>",
+    "<a href=\"#preparation\">07. Preparation</a>",
+    "<a href=\"#faq\">08. FAQs</a>",
+    "<a href=\"https://www.instagram.com/italostudycom\" target=\"_blank\" class=\"w-8 h-8 rounded-lg bg-white flex items-center justify-center text-slate-400 hover:text-",
+    "<a href=\"https://chat.whatsapp.com/JZxQCS4A4ZO8k7bOEMYtTz\" target=\"_blank\" class=\"w-8 h-8 rounded-lg bg-white flex items-center justify-center text-slate-400 ho"
+   ],
+   "font": {
+    "body": "Inter, -apple-system, BlinkMacSystemFont, sans-serif",
+    "faces": [
+     "Inter 400 unloaded",
+     "Inter 400 unloaded",
+     "Inter 400 unloaded",
+     "Inter 400 unloaded",
+     "Inter 400 unloaded",
+     "Inter 400 unloaded",
+     "Inter 400 loaded",
+     "Inter 500 unloaded",
+     "Inter 500 unloaded",
+     "Inter 500 unloaded",
+     "Inter 500 unloaded",
+     "Inter 500 unloaded",
+     "Inter 500 unloaded",
+     "Inter 500 loaded",
+     "Inter 600 unloaded",
+     "Inter 600 unloaded",
+     "Inter 600 unloaded",
+     "Inter 600 unloaded",
+     "Inter 600 unloaded",
+     "Inter 600 unloaded",
+     "Inter 600 loaded",
+     "Inter 700 unloaded",
+     "Inter 700 unloaded",
+     "Inter 700 unloaded",
+     "Inter 700 unloaded",
+     "Inter 700 unloaded",
+     "Inter 700 unloaded",
+     "Inter 700 loaded",
+     "Inter 800 unloaded",
+     "Inter 800 unloaded",
+     "Inter 800 unloaded",
+     "Inter 800 unloaded",
+     "Inter 800 unloaded",
+     "Inter 800 unloaded",
+     "Inter 800 loaded"
+    ],
+    "outfit": true
+   },
+   "htmlClass": "",
+   "bodyBg": "rgb(255, 255, 255)",
+   "cls": 0,
+   "shifts": [],
+   "lcp": {
+    "t": 640,
+    "el": "<p class=\"text-lg md:text-xl text-slate-500 font-medium leading-relaxed max-w-3xl\">\n                            Everything you need to know about the CISIA English Test for Science — how it works, wha",
+    "url": ""
+   },
+   "fcp": 572,
+   "landmarks": {
+    "main": 1,
+    "nav": 3,
+    "headings": [
+     "H3 IMAT Hub",
+     "H3 CEnT-S Hub",
+     "H3 TOLC Hub",
+     "H4 Quick Navigation",
+     "H1 CEnT-S 2027: Your Complete Guide to Italy's STEM E",
+     "H2 01. What is the CEnT-S?",
+     "H2 02. How the Test is Structured",
+     "H2 03. Detailed Syllabus Breakdown",
+     "H3 Mathematics (15 Questions)",
+     "H3 Reasoning on Texts and Data (15 Questions)",
+     "H3 Biology (10 Questions)",
+     "H3 Chemistry (10 Questions)",
+     "H3 Physics (5 Questions)",
+     "H2 04. Scoring Logic & Normalization",
+     "H3 Raw Score Breakdown",
+     "H3 Why Normalization Exists",
+     "H2 05. Registration & Test Logistics",
+     "H4 CENT-S EXAM FEE OVERVIEW (€35.00)",
+     "H2 06. 2027 Schedule & Macro-Periods",
+     "H2 07. How to Prepare (A Realistic Plan)",
+     "H2 08. Frequently Asked Questions",
+     "H3 01. Is CEnT-S the same as TOLC-I?",
+     "H3 02. How many times can I take the CEnT-S?",
+     "H3 03. How does the normalized score work?",
+     "H3 04. Which universities accept the CEnT-S?",
+     "H3 05. Can I take CEnT-S from home?",
+     "H3 06. Is there a penalty for wrong answers?",
+     "H3 07. Does CEnT-S replace the English language certi",
+     "H3 08. What is a \"competitive\" score for CEnT-S?",
+     "H3 09. Can I go back to a previous section during the",
+     "H3 10. How long is the CEnT-S score valid?",
+     "H3 11. What materials am I allowed to use?",
+     "H2 SECURE YOUR ADMISSION",
+     "H4 COMPANY",
+     "H4 CENT-S 2027",
+     "H4 IMAT 2027",
+     "H4 STUDY IN ITALY"
+    ]
+   }
+  },
+  "net": [
+   {
+    "t": "document",
+    "s": 200,
+    "ct": "text/html; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/cent-s"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript",
+    "len": 36470,
+    "u": "https://cdn.tailwindcss.com/"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 96652,
+    "u": "https://italostudy.com/payments/mastercard.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 19476,
+    "u": "https://italostudy.com/payments/upi.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 24072,
+    "u": "https://italostudy.com/logo.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 24848,
+    "u": "https://italostudy.com/payments/ideal.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 26534,
+    "u": "https://italostudy.com/payments/pix.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 49200,
+    "u": "https://italostudy.com/payments/visa.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 31018,
+    "u": "https://italostudy.com/payments/applepay.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 28294,
+    "u": "https://italostudy.com/payments/googlepay.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 35488,
+    "u": "https://italostudy.com/payments/paypal.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 69602,
+    "u": "https://italostudy.com/payments/amex.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 22372,
+    "u": "https://italostudy.com/payments/cashapp.webp"
+   },
+   {
+    "t": "stylesheet",
+    "s": 200,
+    "ct": "text/css; charset=utf-8",
+    "len": null,
+    "u": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   {
+    "t": "font",
+    "s": 200,
+    "ct": "font/woff2",
+    "len": 48260,
+    "u": "https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7W0Q5nw.woff2"
+   }
+  ],
+  "menuBtn": "<button class=\"flex items-center gap-1 xl:gap-2 text-slate-600 hover:text-[#5a4bda] transition-colors py-2 px-1 xl:px-2\">\n                    <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 30\" class=\"w-6 lg:w-7 h-auto rounded-[2px] shadow-sm"
+ }
+}

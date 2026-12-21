@@ -1,0 +1,20 @@
+{
+ "category": "Performance",
+ "date": "2026-12-21",
+ "score": 25,
+ "score_type": "analyst judgement, not Lighthouse",
+ "field_data": null,
+ "field_data_reason": "PSI keyless quota exceeded; CrUX requires API key",
+ "cwv_status": {"field": "unknown", "lab_lcp": "poor on mobile / and /it (5.1s); good on SSR pages (2.0-2.1s)", "lab_cls": "poor on IMAT cutoff mobile (0.486); just over 0.1 on /it, /exams, /tr", "inp": "not measured"},
+ "lab_mobile": {"/?cb": {"lcp_s": 5.1, "cls": 0, "blocking_ms": 654}, "/it": {"lcp_s": 5.1, "cls": 0.104, "blocking_ms": 1227}, "/exams": {"lcp_s": 2.1, "cls": 0.108, "blocking_ms": 207}, "/imat-cutoff-trends-2027": {"lcp_s": 2.0, "cls": 0.486, "blocking_ms": 215}},
+ "findings": [
+  {"severity": "critical", "title": "CDN serves stale HTML referencing 404 JS; skeleton-only page or endless reload loop", "evidence": "GET / cf-cache-status HIT, age 447k-483k s, /assets/main-L2Ce_aua.js 404", "recommendation": "Purge Cloudflare, stop caching HTML, guard vite:preloadError reload, do not cache 404 assets, enable skew protection"},
+  {"severity": "high", "title": "Mobile homepage LCP 5.1s (lab); no SSR content on /", "recommendation": "Prerender header and first slide"},
+  {"severity": "high", "title": "CLS from SSR replaced by skeleton then page; inline skeleton hero is below the fold", "recommendation": "Keep SSR content until route chunk is ready; reserve space"},
+  {"severity": "medium", "title": "Large DOM (~2600) and long tasks up to ~500ms", "recommendation": "Defer below-fold rendering, split JS, check Speed Insights INP"},
+  {"severity": "medium", "title": "Oversized eager images (payment icons ~400KB, pwtrust 139KB, italian-building 286KB)", "recommendation": "Resize, SVG, lazy-load, srcset"},
+  {"severity": "medium", "title": "Cache rules overridden or rewritten by catch-all and Cloudflare", "recommendation": "Reorder vercel.json headers; align Cloudflare TTLs"},
+  {"severity": "low", "title": "Font, CSS, third-party and geo-IP cleanup", "recommendation": "Self-host font, trim CSS, use Vercel geo header"}
+ ],
+ "limitations": ["single lab run per page via proxy", "third parties blocked", "Chromium without sandbox", "stale cache observed from this environment's Cloudflare PoPs only"]
+}

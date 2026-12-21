@@ -1,0 +1,163 @@
+{
+ "url": "https://italostudy.com",
+ "date": "2026-12-21",
+ "technical_score": 41,
+ "crawl": {
+  "sitemap_entries": 179,
+  "unique_urls": 165
+ },
+ "status": {
+  "availability": "fail",
+  "crawlability": "partial",
+  "indexability": "fail",
+  "security": "pass",
+  "url_structure": "partial",
+  "mobile": "partial",
+  "core_web_vitals": "at_risk",
+  "structured_data": "partial",
+  "js_rendering": "fail",
+  "indexnow": "partial"
+ },
+ "not_tested": [
+  "http and www redirects",
+  "TLS certificate",
+  "Core Web Vitals field or lab data",
+  "rendered DOM",
+  "touch targets"
+ ],
+ "findings": [
+  {
+   "id": "C1",
+   "severity": "Critical",
+   "category": "Technical SEO",
+   "title": "Stale Cloudflare HTML references JS bundles that 404 (homepage and about 30 URLs)",
+   "recommendation": "Purge Cloudflare; bypass HTML caching; purge on deploy"
+  },
+  {
+   "id": "C2",
+   "severity": "Critical",
+   "category": "Technical SEO",
+   "title": "Homepage HTML has no content, H1 or links",
+   "recommendation": "Prerender homepage or route / to the SSR function"
+  },
+  {
+   "id": "H1",
+   "severity": "High",
+   "category": "Technical SEO",
+   "title": "30 sitemap URLs are empty shells, 5 with homepage title",
+   "recommendation": "Add PAGE_SEO entries and SSR for resource pages"
+  },
+  {
+   "id": "H2",
+   "severity": "High",
+   "category": "Technical SEO",
+   "title": "24 blog posts have two canonicals, 7 conflicting",
+   "recommendation": "Strip head tags and H1 from post content"
+  },
+  {
+   "id": "H3",
+   "severity": "High",
+   "category": "Technical SEO",
+   "title": "Server HTML differs from React content (not UA cloaking)",
+   "recommendation": "Prerender the React components from one source"
+  },
+  {
+   "id": "H4",
+   "severity": "High",
+   "category": "Technical SEO",
+   "title": "SPA routes such as /auth and /dashboard return 404",
+   "recommendation": "Fix catch-all rewrite under cleanUrls"
+  },
+  {
+   "id": "H5",
+   "severity": "High",
+   "category": "Technical SEO",
+   "title": "Soft 404s on rewrite patterns",
+   "recommendation": "Return 404 for unknown paths"
+  },
+  {
+   "id": "M1",
+   "severity": "Medium",
+   "category": "Technical SEO",
+   "title": "Homepage hreflang on all SPA pages",
+   "recommendation": "Keep hreflang only on /, /it, /tr"
+  },
+  {
+   "id": "M2",
+   "severity": "Medium",
+   "category": "Technical SEO",
+   "title": "Sitemap duplicates and a redirecting URL",
+   "recommendation": "Deduplicate; list only 200 canonical URLs"
+  },
+  {
+   "id": "M3",
+   "severity": "Medium",
+   "category": "On-Page SEO",
+   "title": "Internal links to 404s",
+   "recommendation": "Fix or redirect"
+  },
+  {
+   "id": "M4",
+   "severity": "Medium",
+   "category": "Technical SEO",
+   "title": "Redirect chain /imat-dates-2026 and links to redirects",
+   "recommendation": "Link and redirect directly to final URLs"
+  },
+  {
+   "id": "M5",
+   "severity": "Medium",
+   "category": "On-Page SEO",
+   "title": "Duplicate pages (best-books 2026/2027, /imat vs ultimate guide)",
+   "recommendation": "Consolidate or differentiate"
+  },
+  {
+   "id": "M6",
+   "severity": "Medium",
+   "category": "On-Page SEO",
+   "title": "68 sitemap URLs orphaned in server HTML",
+   "recommendation": "Server-render blog index and related links"
+  },
+  {
+   "id": "M7",
+   "severity": "Medium",
+   "category": "On-Page SEO",
+   "title": "45 pages with 30-199 words of server HTML",
+   "recommendation": "Complete the content"
+  },
+  {
+   "id": "M8",
+   "severity": "Medium",
+   "category": "Technical SEO",
+   "title": "LCP and CLS risks from source",
+   "recommendation": "Scope preloads, add image dimensions, build Tailwind, fix skeleton"
+  },
+  {
+   "id": "M9",
+   "severity": "Medium",
+   "category": "On-Page SEO",
+   "title": "114 long titles, 83 long descriptions",
+   "recommendation": "Shorten"
+  },
+  {
+   "id": "L1",
+   "severity": "Low",
+   "category": "Technical SEO",
+   "title": "robots.txt groups for named bots drop Disallow rules",
+   "recommendation": "Repeat rules per group or remove named groups"
+  },
+  {
+   "id": "L2",
+   "severity": "Low",
+   "category": "Technical SEO",
+   "title": "Structured data gaps",
+   "recommendation": "Add JSON-LD to static hubs; one FAQPage per page"
+  },
+  {
+   "id": "L3",
+   "severity": "Low",
+   "category": "Technical SEO",
+   "title": "CSP unsafe-inline and unsafe-eval",
+   "recommendation": "Tighten CSP"
+  }
+ ]
+}

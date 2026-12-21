@@ -1,0 +1,734 @@
+{
+ "data_source": "websearch_qualitative (12 queries); question-mining fallback, live PAA boxes not visible",
+ "date": "2026-12-21",
+ "keyword_opportunities": [
+  {
+   "keyword": "cent-s exam",
+   "cluster": "CEnT-S",
+   "intent": "informational",
+   "demand_indicator": "high",
+   "est_difficulty": "medium",
+   "opportunity": "high",
+   "serp_features": "CISIA official, university pages, prep-site guides",
+   "recommended_action": "Fix format to 65Q/140min; keep /cent-s as the only hub",
+   "target_url": "/cent-s",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null,
+   "data_source": "websearch_qualitative"
+  },
+  {
+   "keyword": "cent-s exam pattern 2027 / 65 questions",
+   "cluster": "CEnT-S",
+   "intent": "informational",
+   "demand_indicator": "medium",
+   "est_difficulty": "low",
+   "opportunity": "high",
+   "serp_features": "CISIA news, third-party guides updated to 65Q",
+   "recommended_action": "Rewrite spoke (says 50Q/100min); absorb /blog/cent-s-2027-new-exam-pattern",
+   "target_url": "/cent-s-exam-pattern-2027",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null,
+   "data_source": "websearch_qualitative"
+  },
+  {
+   "keyword": "cent-s syllabus 2027",
+   "cluster": "CEnT-S",
+   "intent": "informational",
+   "demand_indicator": "medium",
+   "est_difficulty": "medium",
+   "opportunity": "high",
+   "serp_features": "CISIA, guides",
+   "recommended_action": "Expand (335w), add Reading and comprehension; consolidate blog breakdown",
+   "target_url": "/cent-s-syllabus-2027",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null,
+   "data_source": "websearch_qualitative"
+  },
+  {
+   "keyword": "cent-s mock test free",
+   "cluster": "CEnT-S",
+   "intent": "transactional",
+   "demand_indicator": "high",
+   "est_difficulty": "medium",
+   "opportunity": "high",
+   "serp_features": "CISIA practice area, prep sites with free mocks",
+   "recommended_action": "One canonical free-mock page on new format",
+   "target_url": "/cent-s-mock",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null,
+   "data_source": "websearch_qualitative"
+  },
+  {
+   "keyword": "cent-s registration / fee / dates 2027",
+   "cluster": "CEnT-S",
+   "intent": "informational",
+   "demand_indicator": "medium",
+   "est_difficulty": "medium",
+   "opportunity": "medium",
+   "serp_features": "CISIA, university pages",
+   "recommended_action": "Merge registration and fees; publish a dated session table",
+   "target_url": "/cent-s-registration-process-2027",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null,
+   "data_source": "websearch_qualitative"
+  },
+  {
+   "keyword": "cent-s passing score / minimum score",
+   "cluster": "CEnT-S",
+   "intent": "informational",
+   "demand_indicator": "medium",
+   "est_difficulty": "low",
+   "opportunity": "medium",
+   "serp_features": "third-party guides",
+   "recommended_action": "Expand (147w) with per-university minima and sources",
+   "target_url": "/cent-s-passing-score-explained",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null,
+   "data_source": "websearch_qualitative"
+  },
+  {
+   "keyword": "cent-s vs tolc",
+   "cluster": "CEnT-S",
+   "intent": "informational",
+   "demand_indicator": "medium",
+   "est_difficulty": "low",
+   "opportunity": "high",
+   "serp_features": "Medium post, CISIA, prep blogs",
+   "recommended_action": "New comparison page",
+   "target_url": null,
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null,
+   "data_source": "websearch_qualitative"
+  },
+  {
+   "keyword": "imat preparation course",
+   "cluster": "IMAT",
+   "intent": "commercial",
+   "demand_indicator": "high",
+   "est_difficulty": "high",
+   "opportunity": "medium",
+   "serp_features": "imatbuddy, medicmind, uniadmissions, entermedschool",
+   "recommended_action": "Build a course/product landing page with proof and price",
+   "target_url": null,
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null,
+   "data_source": "websearch_qualitative"
+  },
+  {
+   "keyword": "imat past papers",
+   "cluster": "IMAT",
+   "intent": "transactional",
+   "demand_indicator": "high",
+   "est_difficulty": "high",
+   "opportunity": "medium",
+   "serp_features": "prep sites with solved archives",
+   "recommended_action": "Merge the two past-paper pages",
+   "target_url": "/imat-past-papers",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null,
+   "data_source": "websearch_qualitative"
+  },
+  {
+   "keyword": "imat mock test free",
+   "cluster": "IMAT",
+   "intent": "transactional",
+   "demand_indicator": "high",
+   "est_difficulty": "high",
+   "opportunity": "medium",
+   "serp_features": "prep sites",
+   "recommended_action": "One canonical free-mock page",
+   "target_url": "/imat-mock",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null,
+   "data_source": "websearch_qualitative"
+  },
+  {
+   "keyword": "imat cut off by university",
+   "cluster": "IMAT",
+   "intent": "informational",
+   "demand_indicator": "high",
+   "est_difficulty": "medium",
+   "opportunity": "high",
+   "serp_features": "thisislocomotive, leapscholar, imatbuddy",
+   "recommended_action": "One data-table page with 2023-2026 EU/non-EU scores; merge thin trends page",
+   "target_url": "/blog/imat-2026-cut-off-scores-expected-final-by-university",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null,
+   "data_source": "websearch_qualitative"
+  },
+  {
+   "keyword": "imat 2027 (dates, registration)",
+   "cluster": "IMAT",
+   "intent": "informational",
+   "demand_indicator": "high",
+   "est_difficulty": "high",
+   "opportunity": "high",
+   "serp_features": "guides, university pages; no 2027 decree date surfaced",
+   "recommended_action": "Keep one 2027 guide; mark dates as not yet announced",
+   "target_url": "/imat",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null,
+   "data_source": "websearch_qualitative"
+  },
+  {
+   "keyword": "imat syllabus 2027",
+   "cluster": "IMAT",
+   "intent": "informational",
+   "demand_indicator": "medium",
+   "est_difficulty": "medium",
+   "opportunity": "high",
+   "serp_features": "prep sites",
+   "recommended_action": "Expand (120w) from official decree; fix section counts",
+   "target_url": "/imat-syllabus-2027",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null,
+   "data_source": "websearch_qualitative"
+  },
+  {
+   "keyword": "how long to prepare for imat",
+   "cluster": "IMAT",
+   "intent": "informational",
+   "demand_indicator": "medium",
+   "est_difficulty": "low",
+   "opportunity": "high",
+   "serp_features": "leapscholar, medicmind, blackstone",
+   "recommended_action": "Expand strategy spoke with 3/6/9-month plans",
+   "target_url": "/imat-preparation-strategy-2027",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null,
+   "data_source": "websearch_qualitative"
+  },
+  {
+   "keyword": "study medicine in italy in english",
+   "cluster": "Study in Italy",
+   "intent": "informational",
+   "demand_indicator": "high",
+   "est_difficulty": "high",
+   "opportunity": "medium",
+   "serp_features": "university pages, medschool.it, aggregators",
+   "recommended_action": "Medicine-in-Italy bridge page linking IMAT, fees, visa, country pages",
+   "target_url": null,
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null,
+   "data_source": "websearch_qualitative"
+  },
+  {
+   "keyword": "imat for indian students",
+   "cluster": "Country",
+   "intent": "informational",
+   "demand_indicator": "medium",
+   "est_difficulty": "medium",
+   "opportunity": "high",
+   "serp_features": "leapscholar and India agencies",
+   "recommended_action": "301 empty shell to /imat-from-india",
+   "target_url": "/imat-from-india",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null,
+   "data_source": "websearch_qualitative"
+  },
+  {
+   "keyword": "english taught medicine universities italy (per-university)",
+   "cluster": "Study in Italy",
+   "intent": "informational",
+   "demand_indicator": "high",
+   "est_difficulty": "medium",
+   "opportunity": "high",
+   "serp_features": "university pages, aggregators",
+   "recommended_action": "Programmatic but data-rich university pages (seats, cutoffs, fees)",
+   "target_url": null,
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null,
+   "data_source": "websearch_qualitative"
+  },
+  {
+   "keyword": "tolc test english / which tolc do I need",
+   "cluster": "TOLC",
+   "intent": "informational",
+   "demand_indicator": "medium",
+   "est_difficulty": "medium",
+   "opportunity": "medium",
+   "serp_features": "CISIA, university pages",
+   "recommended_action": "Rewrite hub: explain English TOLC-E/I/F were replaced by CEnT-S",
+   "target_url": "/tolc-exam-ultimate-guide-2027",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null,
+   "data_source": "websearch_qualitative"
+  },
+  {
+   "keyword": "politecnico di torino admission test 2027",
+   "cluster": "TIL/CEnT-S",
+   "intent": "informational",
+   "demand_indicator": "medium",
+   "est_difficulty": "medium",
+   "opportunity": "high",
+   "serp_features": "polito.it, College Council",
+   "recommended_action": "301 /til-i-exam-guide-2027 to the PoliTo switch article",
+   "target_url": "/blog/politecnico-di-torino-admission-test-2027",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null,
+   "data_source": "websearch_qualitative"
+  },
+  {
+   "keyword": "universitaly pre-enrollment 2027",
+   "cluster": "Study in Italy",
+   "intent": "informational",
+   "demand_indicator": "high",
+   "est_difficulty": "medium",
+   "opportunity": "medium",
+   "serp_features": "universitaly, agencies",
+   "recommended_action": "Merge three competing pages",
+   "target_url": "/universitaly-pre-enrollment-guide",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null,
+   "data_source": "websearch_qualitative"
+  }
+ ],
+ "paa_and_questions": [
+  {
+   "question": "What is the CEnT-S and how is it different from English TOLC?",
+   "intent": "informational",
+   "funnel_stage": "awareness",
+   "answered_on_site": "partial",
+   "target_url": "/cent-s",
+   "serp_format": "definition + table",
+   "source_type": "inferred_question"
+  },
+  {
+   "question": "How many questions and minutes is the CEnT-S in 2027?",
+   "intent": "informational",
+   "funnel_stage": "consideration",
+   "answered_on_site": "contradictory (50/55/60/65)",
+   "target_url": "/cent-s-exam-pattern-2027",
+   "serp_format": "section table",
+   "source_type": "inferred_question"
+  },
+  {
+   "question": "How many times can I take the CEnT-S?",
+   "intent": "informational",
+   "funnel_stage": "consideration",
+   "answered_on_site": "unverified",
+   "target_url": "/cent-s-registration-process-2027",
+   "serp_format": "short answer",
+   "source_type": "inferred_question"
+  },
+  {
+   "question": "How do I register for the CEnT-S and what does it cost?",
+   "intent": "informational",
+   "funnel_stage": "decision",
+   "answered_on_site": "yes",
+   "target_url": "/cent-s-registration-process-2027",
+   "serp_format": "numbered steps",
+   "source_type": "inferred_question"
+  },
+  {
+   "question": "Which test do I need: IMAT, TOLC or CEnT-S?",
+   "intent": "informational",
+   "funnel_stage": "awareness",
+   "answered_on_site": "partial",
+   "target_url": "/exams",
+   "serp_format": "decision table",
+   "source_type": "inferred_question"
+  },
+  {
+   "question": "What IMAT score do non-EU students need at each university?",
+   "intent": "informational",
+   "funnel_stage": "consideration",
+   "answered_on_site": "partial (blog)",
+   "target_url": "/blog/imat-2026-cut-off-scores-expected-final-by-university",
+   "serp_format": "table",
+   "source_type": "inferred_question"
+  },
+  {
+   "question": "How hard is the IMAT?",
+   "intent": "informational",
+   "funnel_stage": "awareness",
+   "answered_on_site": "thin",
+   "target_url": "/imat-difficulty-analysis-2027",
+   "serp_format": "data-backed answer",
+   "source_type": "inferred_question"
+  },
+  {
+   "question": "How many months do I need to prepare for the IMAT?",
+   "intent": "informational",
+   "funnel_stage": "consideration",
+   "answered_on_site": "thin",
+   "target_url": "/imat-preparation-strategy-2027",
+   "serp_format": "study-plan table",
+   "source_type": "inferred_question"
+  },
+  {
+   "question": "Do I need Italian or IELTS to study medicine in Italy?",
+   "intent": "informational",
+   "funnel_stage": "awareness",
+   "answered_on_site": "partial",
+   "target_url": "/study-in-italy/without-ielts",
+   "serp_format": "short answer + university list",
+   "source_type": "inferred_question"
+  },
+  {
+   "question": "Has Politecnico di Torino dropped the TIL?",
+   "intent": "informational",
+   "funnel_stage": "consideration",
+   "answered_on_site": "yes in blog, contradicted by /til-i-exam-guide-2027",
+   "target_url": "/blog/politecnico-di-torino-admission-test-2027",
+   "serp_format": "short answer",
+   "source_type": "inferred_question"
+  }
+ ],
+ "competitor_comparison": {
+  "selection_method": "Recurring organic results across the 12 WebSearch queries. Direct page fetches were blocked (domains not in the session's network allowlist), so cells come from search snippets only.",
+  "dimensions": [
+   "Landing pages",
+   "Depth",
+   "Proof",
+   "Tools/assets",
+   "Pricing clarity",
+   "Schema"
+  ],
+  "competitors": {
+   "italostudy.com": [
+    "Broad: CEnT-S, IMAT, TOLC, TIL, Study in Italy, countries",
+    "Many spokes 67-170 words; several 2,000-6,000 word blogs and hubs",
+    "Third-party Trustpilot page exists; on-page proof not assessed",
+    "Mock simulators, score calculator, cutoff estimator, free tests",
+    "/pricing page with tiers",
+    "Not assessed here (see schema audit)"
+   ],
+   "thisislocomotive.com": [
+    "IMAT courses, CEnT-S guide, cut-off pages per year, FAQ",
+    "Multi-year cut-off archive (2021-2026)",
+    "Trustpilot reviews",
+    "FAQ, cut-off data; other tools not verified",
+    "Not verified",
+    "Not verified"
+   ],
+   "imatbuddy.com": [
+    "IMAT course, courses index, cut-off/results posts, guides",
+    "Full IMAT guides; 900+ videos, 5,600+ questions claimed",
+    "Testimonials, purchase guarantee",
+    "Past-paper solutions, study planners",
+    "EUR 279 (listed down from 400)",
+    "Not verified"
+   ],
+   "entermedschool.com": [
+    "IMAT course pages, results by year, tips",
+    "Free self-study plus paid courses",
+    "Trustpilot reviews, claimed admission rate",
+    "Past-question archive, WhatsApp support",
+    "EUR 849 course / 2,099 boot camp (third-party roundup)",
+    "Not verified"
+   ]
+  }
+ },
+ "content_gaps": [
+  {
+   "topic": "CEnT-S 2027 format consistency (65Q/140min, Reading section)",
+   "gap_type": "accuracy/freshness",
+   "funnel_stage": "consideration",
+   "why_it_matters": "Site states 50, 55, 60 and 65 questions",
+   "recommended_format": "update all pages + syllabus Reading section",
+   "priority": "critical",
+   "effort": "medium"
+  },
+  {
+   "topic": "IMAT section breakdown consistency",
+   "gap_type": "accuracy",
+   "funnel_stage": "consideration",
+   "why_it_matters": "Three different breakdowns across /imat, pattern page and calculator; calculator may mis-score",
+   "recommended_format": "single sourced table",
+   "priority": "critical",
+   "effort": "low"
+  },
+  {
+   "topic": "PoliTo TIL retirement",
+   "gap_type": "outdated",
+   "funnel_stage": "consideration",
+   "why_it_matters": "TIL-I guide still presents TIL as current",
+   "recommended_format": "301 + update nav",
+   "priority": "critical",
+   "effort": "low"
+  },
+  {
+   "topic": "University-level pages for English medicine and CEnT-S programmes (seats, cutoffs, fees)",
+   "gap_type": "missing topic",
+   "funnel_stage": "decision",
+   "why_it_matters": "Competitors and aggregators hold cutoff-by-university queries",
+   "recommended_format": "data pages",
+   "priority": "high",
+   "effort": "high"
+  },
+  {
+   "topic": "Multi-year IMAT cutoff archive EU/non-EU",
+   "gap_type": "depth",
+   "funnel_stage": "decision",
+   "why_it_matters": "thisislocomotive covers 2021-2026",
+   "recommended_format": "sortable table",
+   "priority": "high",
+   "effort": "medium"
+  },
+  {
+   "topic": "CEnT-S vs English TOLC",
+   "gap_type": "missing comparison",
+   "funnel_stage": "awareness",
+   "why_it_matters": "Active SERP query; no page",
+   "recommended_format": "comparison",
+   "priority": "high",
+   "effort": "low"
+  },
+  {
+   "topic": "IMAT video course / prep-course landing page with student proof",
+   "gap_type": "commercial",
+   "funnel_stage": "decision",
+   "why_it_matters": "Every IMAT competitor has one",
+   "recommended_format": "landing page",
+   "priority": "high",
+   "effort": "medium"
+  },
+  {
+   "topic": "Scholarships (DSU, ISEE) and student visa",
+   "gap_type": "missing evergreen page",
+   "funnel_stage": "decision",
+   "why_it_matters": "Only a 2026 blog on scholarships; visa link target not in sitemap",
+   "recommended_format": "evergreen guides",
+   "priority": "medium",
+   "effort": "medium"
+  },
+  {
+   "topic": "Polimi, Bocconi and other university-specific tests",
+   "gap_type": "thin coverage",
+   "funnel_stage": "consideration",
+   "why_it_matters": "Only Bocconi blog surfaced",
+   "recommended_format": "hub row + pages",
+   "priority": "medium",
+   "effort": "medium"
+  }
+ ],
+ "category_findings": [
+  {
+   "severity": "critical",
+   "title": "CEnT-S format contradictions",
+   "evidence": "/cent-s and /cent-s-exam-ultimate-guide say 55Q/110min; /cent-s-exam-pattern-2027 says 50Q/100min with a 'GK' section; /cent-s-for-turkish-students says 60Q/100min; blogs say 65Q/140min from Nov 2026. WebSearch summary of the CISIA announcement (cisiaonline.it/en/news/cent-s-changes-test-structure-and-macro-periods) supports 65/140; page not fetched directly.",
+   "recommendation": "Verify against CISIA, then set one source-of-truth table."
+  },
+  {
+   "severity": "critical",
+   "title": "IMAT format contradictions",
+   "evidence": "/imat: Bio 23, Chem 15, Phys/Math 13, LR 5, GK 4. /imat-exam-pattern-2027: Section 1 LR+GK 30, Bio+Chem 23. /imat-score-calculator: GK 12, LR 8, Bio 18, Chem 12, Phys/Math 10.",
+   "recommendation": "Verify against the current MUR decree; fix pattern page and calculator."
+  },
+  {
+   "severity": "critical",
+   "title": "PoliTo TIL-I page outdated",
+   "evidence": "polito.it snippet: CISIA tests from 2027/28. Site blog agrees, /til-i-exam-guide-2027 and nav still present TIL.",
+   "recommendation": "301 to the switch article; note 2026/27 history."
+  },
+  {
+   "severity": "critical",
+   "title": "Empty shell pages in sitemap",
+   "evidence": "/, /imat-exam-for-indian-students, /imat-biology-syllabus-2027, /imat-logical-reasoning-guide-2027, /tolc-exam-pattern-2027, /tolc-eligibility-criteria-2027 and most /resources/* return about 5-13 words and no links in raw HTML, with self canonicals. A JavaScript-rendering crawler may see more.",
+   "recommendation": "Server-render them or remove/redirect."
+  },
+  {
+   "severity": "high",
+   "title": "Primary hubs have no internal links",
+   "evidence": "/cent-s and /imat have 0 inbound raw-HTML links; nav points to the ultimate-guide URLs (81 and 87 inbound). /imat and /imat-exam-ultimate-guide-2027 share an identical title.",
+   "recommendation": "Keep /cent-s and /imat (2,100+ words), 301 the ultimate guides (about 380 words), repoint links."
+  },
+  {
+   "severity": "high",
+   "title": "Thin spokes",
+   "evidence": "Most *-2027 spokes are 67-200 words including page chrome; TOLC spokes are 67-135.",
+   "recommendation": "Expand the ones with distinct intent; merge the rest into hubs."
+  },
+  {
+   "severity": "high",
+   "title": "Blog is disconnected",
+   "evidence": "43 of 57 /blog/ posts receive no <a> link from any sitemap page in raw HTML.",
+   "recommendation": "Server-render blog index links and link each post to its hub."
+  }
+ ],
+ "cannibalization": [
+  {
+   "urls": "/cent-s + /cent-s-exam-ultimate-guide + /blog/cent-s-exam-2027-complete-guide + /blog/cent-s-exam-2026-complete-guide",
+   "keep": "/cent-s"
+  },
+  {
+   "urls": "/imat + /imat-exam-ultimate-guide-2027 + /blog/imat-2027-the-complete-guide + 2026 'ultimate/preparation' blogs",
+   "keep": "/imat"
+  },
+  {
+   "urls": "/cent-s-mock + /cent-s-mock-test-free-2027 + /cent-s-free-practice-test",
+   "keep": "/cent-s-mock (keep the 15-question test only if it targets 'practice questions')"
+  },
+  {
+   "urls": "/imat-mock + /imat-mock-test-free-2027 + /imat-free-practice-test + /resources/free-imat-mock-test",
+   "keep": "/imat-mock"
+  },
+  {
+   "urls": "/imat-past-papers + /imat-previous-year-papers-pdf",
+   "keep": "/imat-past-papers"
+  },
+  {
+   "urls": "/imat-vs-neet + /imat-vs-neet-2027 + /blog/imat-vs-neet-which-is-better...",
+   "keep": "/imat-vs-neet"
+  },
+  {
+   "urls": "/imat-preparation-books + /imat-best-books-2027",
+   "keep": "/imat-preparation-books"
+  },
+  {
+   "urls": "/best-books-for-cent-s-2026 + -2027 (identical title, both self-canonical)",
+   "keep": "-2027"
+  },
+  {
+   "urls": "/imat-vs-cents-2027 + /blog/imat-vs-cent-s + /tolc-med-vs-imat + /tolc-vs-imat-2027",
+   "keep": "/imat-vs-cents-2027 (IMAT vs CEnT-S); one IMAT vs TOLC page"
+  },
+  {
+   "urls": "/imat-from-india + /imat-exam-for-indian-students",
+   "keep": "/imat-from-india"
+  },
+  {
+   "urls": "/blog/imat-2026-exam-date + /blog/IMAT-2026-exam-date",
+   "keep": "one URL; also reconcile Sept 29 (analysis post) vs Sept 30"
+  },
+  {
+   "urls": "/universitaly-pre-enrollment-guide + /study-in-italy/how-to-apply + /blog/Universitaly-pre-enrollment-2026-2027...",
+   "keep": "/universitaly-pre-enrollment-guide"
+  },
+  {
+   "urls": "/study-in-italy-guide-2027 + /blog/study-in-italy-2026-international-students-complete-guide + /blog/how-to-study-in-italy...",
+   "keep": "one guide"
+  },
+  {
+   "urls": "/blog/til-exam-politecnico-di-torino-2027... + /blog/politecnico-di-torino-admission-test-2027",
+   "keep": "the latter"
+  }
+ ],
+ "hub_spoke": [
+  {
+   "cluster": "CEnT-S",
+   "pillar": "/cent-s",
+   "spoke_groups": {
+    "Exam basics": [
+     "pattern",
+     "syllabus",
+     "difficulty",
+     "passing score + cutoff (merge)"
+    ],
+    "Apply": [
+     "registration + fees (merge)",
+     "dates",
+     "eligibility"
+    ],
+    "Prepare": [
+     "mock",
+     "strategy",
+     "books",
+     "past papers/practice"
+    ]
+   }
+  },
+  {
+   "cluster": "IMAT",
+   "pillar": "/imat",
+   "spoke_groups": {
+    "Exam basics": [
+     "pattern + scoring system",
+     "syllabus (+ biology, logical reasoning)",
+     "difficulty"
+    ],
+    "Apply and admission": [
+     "registration",
+     "dates",
+     "eligibility",
+     "cutoffs + estimator"
+    ],
+    "Prepare": [
+     "past papers",
+     "mock",
+     "strategy",
+     "books",
+     "question bank"
+    ],
+    "Compare": [
+     "vs NEET",
+     "vs CEnT-S"
+    ]
+   }
+  },
+  {
+   "cluster": "Study in Italy",
+   "pillar": "/study-in-italy-guide-2027",
+   "spoke_groups": {
+    "Choose": [
+     "universities",
+     "tuition + scholarships",
+     "without IELTS"
+    ],
+    "Apply": [
+     "Universitaly pre-enrollment",
+     "visa (missing)"
+    ],
+    "Country": [
+     "India",
+     "Pakistan",
+     "Bangladesh",
+     "Turkey (CEnT-S hub cross-link)"
+    ]
+   }
+  },
+  {
+   "cluster": "TOLC (reduce)",
+   "pillar": "/tolc-exam-ultimate-guide-2027",
+   "spoke_groups": {
+    "Keep, if Italian-language TOLC is in scope": [
+     "TOLC types + syllabus",
+     "registration + dates",
+     "scores/OFA",
+     "practice"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "EducationalOrganization",
+    "OnlineBusiness"
+  ],
+  "@id": "https://italostudy.com/#organization",
+  "name": "ItaloStudy",
+  "alternateName": [
+    "Italo Study"
+  ],
+  "url": "https://italostudy.com/",
+  "logo": "https://italostudy.com/logo.webp",
+  "image": "https://italostudy.com/square.png",
+  "description": "Free Prep for CEnT-S, IMAT, SAT & IELTS, Simplified. The ultimate platform for university entrance exam preparation with 100+ simulated mocks and 50,000+ practice questions.",
+  "email": "hello@italostudy.com",
+  "sameAs": [
+    "https://www.instagram.com/italostudycom",
+    "https://www.facebook.com/italostudy",
+    "https://www.linkedin.com/company/italostudy",
+    "https://www.youtube.com/@italostudy",
+    "https://x.com/italostudy"
+  ],
+  "knowsAbout": [
+    "CEnT-S",
+    "IMAT",
+    "TOLC",
+    "TIL-I",
+    "SAT",
+    "IELTS"
+  ],
+  "subOrganization": {
+    "@type": "OnlineStore",
+    "@id": "https://store.italostudy.com/#store",
+    "name": "ItaloStudy Store",
+    "url": "https://store.italostudy.com/"
+  }
+}

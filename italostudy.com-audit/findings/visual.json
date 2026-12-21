@@ -1,0 +1,25 @@
+{
+ "supplementary": {"visual_mobile": {
+  "date": "2026-12-21", "browser_sandbox": false,
+  "viewports": ["1920x1080 (home, pricing)", "1366x768 (home, pricing)", "1280x720", "768x1024", "375x812"],
+  "horizontal_scroll_375": false, "dark_mode": false,
+  "touch_targets_375": {"home": {"under24": 33, "under48": 53, "total": 126}, "cent-s": {"under24": 30, "under48": 45, "total": 47}, "pricing": {"under24": 31, "under48": 57, "total": 61}},
+  "low_contrast_elements": {"home": 46, "cent-s": 13, "pricing": 77},
+  "cls": {"home_fresh": 0, "pricing_desktop": 0.069, "pricing_mobile": 0},
+  "environment_limits": ["Supabase, Cloudinary, YouTube, analytics, geo APIs and Tailwind CDN blocked", "cent-s styled with locally compiled Tailwind substitute", "single edge location", "no real devices or WebKit"]
+ }},
+ "findings": [
+  {"id": "VIS-01", "severity": "Critical", "page": "/", "title": "Cached homepage HTML references deleted JS bundles (404); page fails to render", "evidence": "cf-cache-status HIT, age 447000-486000s, 3/3 fetches 404 on main-L2Ce_aua.js; raw/home_mobile_stale-failure.png, raw/home_mobile_recheck.png", "fix": "Purge Cloudflare, stop long edge caching of HTML, keep old hashed assets"},
+  {"id": "VIS-02", "severity": "High", "page": "/, /pricing", "title": "Doubtster pill overlaps Store/Contact nav at 1280-1920px", "fix": "Give the pill its own flex space or hide it below a wider breakpoint"},
+  {"id": "VIS-03", "severity": "High", "page": "/pricing", "title": "'Go Premium' column overlaps Explorer card at 1280 and 1366px", "fix": "Widen column or stack below 1440px"},
+  {"id": "VIS-04", "severity": "Medium", "page": "/pricing", "title": "Grey #86868B text at 3.62:1 fails AA", "fix": "Darken to about #6E6E73"},
+  {"id": "VIS-05", "severity": "Medium", "page": "all", "title": "Small touch targets: 8px carousel dots, 18px Log In, 16px footer links", "fix": "Pad hit areas to at least 24px, ideally 48px"},
+  {"id": "VIS-06", "severity": "Medium", "page": "/pricing, /cent-s", "title": "No primary CTA in first mobile viewport beyond header login", "fix": "Add a CTA near the hero"},
+  {"id": "VIS-07", "severity": "Medium", "page": "/cent-s", "title": "Language flag overlaps logo at 375px"},
+  {"id": "VIS-08", "severity": "Medium", "page": "/cent-s", "title": "Duplicate const mobileMenu aborts second inline script", "fix": "Merge or scope the two scripts"},
+  {"id": "VIS-09", "severity": "Medium", "page": "/cent-s", "title": "Depends on cdn.tailwindcss.com play CDN; unstyled if unavailable", "fix": "Compile CSS at build time"},
+  {"id": "VIS-10", "severity": "Medium", "page": "all", "title": "About 400KB of oversized payment icons; many images lack width/height", "fix": "Resize or SVG; add dimensions"},
+  {"id": "VIS-11", "severity": "Low", "page": "all", "title": "Declared fonts not loaded or inconsistent (Outfit, Plus Jakarta Sans, Inter)"},
+  {"id": "VIS-12", "severity": "Low", "page": "/", "title": "H1 visually hidden; visible headline is H2; no main landmark"}
+ ]
+}

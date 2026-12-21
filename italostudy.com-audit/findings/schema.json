@@ -1,0 +1,117 @@
+{
+  "category": "Schema / Structured Data",
+  "url": "https://italostudy.com/",
+  "findings": [
+    {
+      "id": "S1",
+      "severity": "High",
+      "finding": "teaches is not a valid property on EducationalOrganization/OnlineBusiness (domain is CreativeWork, EducationEvent, LearningResource)",
+      "location": "index.html block 2; src/utils/seo-schemas.ts",
+      "recommendation": "Use knowsAbout (fixes/01)"
+    },
+    {
+      "id": "S2",
+      "severity": "High",
+      "finding": "Course list markup on /courses is malformed: offers is not a ListItem property and there is no Course item",
+      "location": "src/pages/Courses.tsx (source; client-rendered)",
+      "recommendation": "ListItem > item: Course with name, description, provider (and Offer). Course list needs at least 3 courses"
+    },
+    {
+      "id": "S3",
+      "severity": "Medium",
+      "finding": "Second, conflicting EducationalOrganization injected client-side (different description and url, no @id, 98% pass rate claim). The static router says 98% satisfaction",
+      "location": "src/utils/seo-schemas.ts used by Index, IndexItaly, IndexTurkey",
+      "recommendation": "Remove the client copy or share one @id and verified text; substantiate or remove the 98% claim"
+    },
+    {
+      "id": "S4",
+      "severity": "Medium",
+      "finding": "BreadcrumbList on static guides links to /study-in-italy-complete-guide, which returns 200 with the homepage title (no route found)",
+      "location": "public/study-medicine-italy-from-pakistan.html and others",
+      "recommendation": "Point to https://italostudy.com/study-in-italy-guide-2027"
+    },
+    {
+      "id": "S5",
+      "severity": "Medium",
+      "finding": "Product markup for ad products on blog posts, availability hardcoded InStock",
+      "location": "src/pages/BlogPost.tsx",
+      "recommendation": "Remove; keep Product markup on the store product pages"
+    },
+    {
+      "id": "S6",
+      "severity": "Medium",
+      "finding": "Blog posts serve no Article or BreadcrumbList in raw HTML (FAQPage only)",
+      "location": "api/blog-post-dynamic.js; tested /blog/cent-s-exam-2026-complete-guide",
+      "recommendation": "Server-render the same Article and BreadcrumbList as BlogPost.tsx, and de-duplicate on hydration"
+    },
+    {
+      "id": "S7",
+      "severity": "Low",
+      "finding": "No BreadcrumbList on /imat-mock, /cent-s-mock, /resources",
+      "location": "live raw HTML",
+      "recommendation": "fixes/03-05"
+    },
+    {
+      "id": "S8",
+      "severity": "Low",
+      "finding": "Expected CollectionPage/ItemList missing from live /resources, /imat-mock, /cent-s-mock raw HTML although the SSR code adds it when rows exist. Cause unverified",
+      "location": "api/resources-ssr.js, api/imat-mock-ssr.js, api/cent-s-mock-ssr.js",
+      "recommendation": "Check Vercel function logs and the Supabase query results"
+    },
+    {
+      "id": "S9",
+      "severity": "Low",
+      "finding": "Article on 11 static pages lacks image; method.html lacks datePublished and dateModified",
+      "location": "public/*.html",
+      "recommendation": "Add a real page image and real dates"
+    },
+    {
+      "id": "S10",
+      "severity": "Info",
+      "finding": "SearchAction target returns 200 but ignores q; /resources?q=imat is the same size as /resources and resources.html never reads the URL query. Google retired the sitelinks search box in November 2024",
+      "location": "index.html block 1",
+      "recommendation": "Remove potentialAction (fixes/02), or make resources.html read ?q= if wanted for other consumers"
+    },
+    {
+      "id": "S11",
+      "severity": "Info",
+      "finding": "FAQPage present (static router, 19 static pages, blog, React pages). No Google rich result since May 7, 2026",
+      "location": "site-wide",
+      "recommendation": "Keep; add no new FAQPage for SERP purposes"
+    },
+    {
+      "id": "S12",
+      "severity": "Info",
+      "finding": "HowTo on universitaly-pre-enrollment-guide; rich result removed September 2023",
+      "location": "public/universitaly-pre-enrollment-guide.html",
+      "recommendation": "No SERP effect; optional cleanup"
+    },
+    {
+      "id": "S13",
+      "severity": "Info",
+      "finding": "Pricing Product/AggregateOffer is client-only, geo-priced with hardcoded fallbacks, no image, and can mix currencies in one AggregateOffer",
+      "location": "src/pages/Pricing.tsx",
+      "recommendation": "Verify the rendered output in the Rich Results Test; use one currency"
+    }
+  ],
+  "unconfirmed_facts": [
+    "Legal entity name: seo-schemas.ts says ITALOSTUDY PRIVATE LIMITED",
+    "Registered address: index.html declares addressCountry IT; omitted from fix until confirmed",
+    "98% pass rate / 98% satisfaction and 5,000+ students",
+    "100+ mocks and 50,000+ questions (carried from existing markup, not independently verified)",
+    "sameAs profile ownership (external hosts not fetched)",
+    "Founding date, founder names, phone",
+    "Course titles, descriptions, prices and workload for Course markup (database unreachable from this environment)"
+  ],
+  "fix_files": [
+    "fixes/01-organization-schema.jsonld",
+    "fixes/02-website-schema.jsonld",
+    "fixes/03-breadcrumb-imat-mock.jsonld",
+    "fixes/04-breadcrumb-cent-s-mock.jsonld",
+    "fixes/05-breadcrumb-resources.jsonld"
+  ],
+  "limitations": [
+    "Raw HTML only; client-rendered schema assessed from source, not rendered",
+    "Not run through Google Rich Results Test or Schema.org validator"
+  ]
+}

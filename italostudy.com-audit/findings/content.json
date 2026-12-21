@@ -1,0 +1,170 @@
+{
+ "category": "Content Quality",
+ "score": 36,
+ "eeat": {
+  "experience": 35,
+  "expertise": 30,
+  "authoritativeness": 35,
+  "trustworthiness": 25,
+  "weighted": 31
+ },
+ "ai_citation_readiness": 35,
+ "metrics": {
+  "sitemap_urls": 165,
+  "analysed": 164,
+  "word_buckets": {
+   "empty": 30,
+   "<150": 46,
+   "150-299": 8,
+   "300-799": 16,
+   "800-1499": 19,
+   "1500+": 45
+  },
+  "metadata_template": {
+   "pages": 164,
+   "templated_ratio": 0.0,
+   "site_risk": "low",
+   "brand_suffix_in_description": 9,
+   "description_echoes_title": 2
+  },
+  "ssr_router": {
+   "entries": 72,
+   "median_words": 95,
+   "under_300": 65
+  }
+ },
+ "findings": [
+  {
+   "severity": "critical",
+   "title": "Empty SSR shells",
+   "evidence": "30 of 164 live sitemap URLs return an empty #root: homepage, 5 cluster URLs, all 24 /resources/* pages.",
+   "recommendation": "Render content server-side; 404 or remove URLs that have none.",
+   "category": "Content Quality"
+  },
+  {
+   "severity": "critical",
+   "title": "Refund policy contradiction",
+   "evidence": "SSR /refund promises a 7-day full refund; src/pages/Refund.tsx says purchases are final and non-refundable.",
+   "recommendation": "Make the SSR text match the real policy.",
+   "category": "Content Quality"
+  },
+  {
+   "severity": "critical",
+   "title": "Exam facts contradict across pages",
+   "evidence": "CEnT-S format, subject split, fee; IMAT fee, section split, 2026 date.",
+   "recommendation": "Single verified facts file used by every template.",
+   "category": "Content Quality"
+  },
+  {
+   "severity": "high",
+   "title": "Thin SSR cluster pages",
+   "evidence": "46 non-empty pages under 150 words of raw HTML text.",
+   "recommendation": "Add substantive unique content or consolidate.",
+   "category": "Content Quality"
+  },
+  {
+   "severity": "high",
+   "title": "Unverifiable or conflicting social proof",
+   "evidence": "Students 5,000+/12,000+; hardcoded 4.5 / 100+ reviews and featured testimonials with fixed \"Just now\" dates; 4.2 star elsewhere; 98% claim in router and schema.",
+   "recommendation": "Remove or substantiate with a dated, linked source.",
+   "category": "Content Quality"
+  },
+  {
+   "severity": "high",
+   "title": "No named authors or reviewers",
+   "evidence": "Blogs signed \"ItaloStudy Team\"; /cent-s and /imat have no byline.",
+   "recommendation": "Add named author and reviewer with credentials, sources, updated date.",
+   "category": "Content Quality"
+  },
+  {
+   "severity": "medium",
+   "title": "Duplicate and cannibalising URLs",
+   "evidence": "best-books 2026/2027, /imat vs ultimate guide, past-papers pairs, vs-neet pairs, universitaly pairs, two IMAT 2026 date posts.",
+   "recommendation": "Consolidate with 301s.",
+   "category": "Content Quality"
+  },
+  {
+   "severity": "low",
+   "title": "Metadata length",
+   "evidence": "131 titles over 60 characters; 83 descriptions over 160.",
+   "recommendation": "Shorten.",
+   "category": "On-Page"
+  }
+ ],
+ "fact_contradictions": [
+  {
+   "fact": "CEnT-S Biology/Physics question split",
+   "values": [
+    "Biology 10, Physics 5 (blogs, /cent-s)",
+    "Biology 5, Physics 10 (SSR ultimate guide and syllabus tables)",
+    "Biology 18 of 50 (/cent-s-exam-pattern-2027)"
+   ]
+  },
+  {
+   "fact": "CEnT-S length",
+   "values": [
+    "55 questions/110 min",
+    "50/100 min (/cent-s-exam-pattern-2027, /cent-s-mock-test-free-2027)",
+    "60/90 min (unrendered HomeAboutCENTS i18n)"
+   ]
+  },
+  {
+   "fact": "CEnT-S fee",
+   "values": [
+    "EUR 35 (/cent-s, registration page)",
+    "EUR 55 (/blog/cisia-test-centres-abroad, /blog/cent-s-preparation-books-mock-tests-2027)"
+   ]
+  },
+  {
+   "fact": "TOLC fee",
+   "values": [
+    "EUR 30 (tolc guide, fee tables)",
+    "EUR 35 (/tolc-registration-2027, blog)"
+   ]
+  },
+  {
+   "fact": "IMAT fee",
+   "values": [
+    "EUR 130 (several blogs)",
+    "EUR 156 (SSR fee tables; some blogs use 156 for tuition)"
+   ]
+  },
+  {
+   "fact": "IMAT Biology count",
+   "values": [
+    "23 (/imat)",
+    "18 (/imat-past-papers, /imat-score-calculator, others)",
+    "approx. 15 (blog)"
+   ]
+  },
+  {
+   "fact": "IMAT 2026 date",
+   "values": [
+    "30 September (/blog/IMAT-2026-exam-date)",
+    "29 September (/blog/imat-2026-exam-analysis-how-it-went)",
+    "8-18 September estimate (/blog/imat-2026-exam-date)"
+   ]
+  },
+  {
+   "fact": "Student count",
+   "values": [
+    "5,000+",
+    "12,000+"
+   ]
+  },
+  {
+   "fact": "Refund policy",
+   "values": [
+    "7-day full refund (SSR /refund)",
+    "non-refundable (React Refund page)"
+   ]
+  },
+  {
+   "fact": "Support email",
+   "values": [
+    "hello@italostudy.com (router contact)",
+    "info@italostudy.com (legal pages)"
+   ]
+  }
+ ]
+}
