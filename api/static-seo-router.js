@@ -171,7 +171,7 @@ const PAGE_SEO = {
           },
           {
                 "question": "Is CEnT-S conducted entirely in English?",
-                "answer": "Yes. All 55 questions across Mathematics, Logic, Chemistry, Physics, and Biology are written and administered in English."
+                "answer": "Yes. All 65 questions across Reading Comprehension, Mathematics, Text & Data Reasoning, Biology, Chemistry, and Physics are written and administered in English."
           },
           {
                 "question": "Which Italian universities accept the CEnT-S exam?",
@@ -347,7 +347,7 @@ const PAGE_SEO = {
     faqs: [
           {
                 "question": "What subjects are included in the CEnT-S syllabus?",
-                "answer": "The CEnT-S syllabus covers Mathematics (15 Qs), Text & Data Reasoning (15 Qs), Chemistry (10 Qs), Physics (10 Qs), and Biology (5 Qs), totaling 55 questions in 110 minutes."
+                "answer": "From November 2026, the CEnT-S has 65 questions in 140 minutes across six sections: Reading Comprehension, Mathematics, Reasoning on Texts & Data, Biology, Chemistry, and Physics. Scoring: +1 correct, 0 blank, -0.25 incorrect."
           },
           {
                 "question": "Are calculators allowed in the CEnT-S exam?",
@@ -488,7 +488,7 @@ const PAGE_SEO = {
     ],
     keyPoints: [
       'Unlimited free mock tests — no login required for basic access',
-      'Full 50-question paper, 100-minute timer, real exam interface',
+      'Full 65-question paper, 140-minute timer, real exam interface (Nov 2026+ format)',
       'Instant score report with subject-wise performance breakdown',
       'Compare your score against other ItaloStudy test-takers nationally',
       'Detailed answer explanations for every question',
@@ -511,7 +511,7 @@ const PAGE_SEO = {
     ],
     keyPoints: [
       'Unlimited free mock tests — no login required for basic access',
-      'Full 50-question paper, 100-minute timer, real exam interface',
+      'Full 65-question paper, 140-minute timer, real exam interface (Nov 2026+ format)',
       'Instant score report with subject-wise performance breakdown',
       'Compare your score against other ItaloStudy test-takers nationally',
       'Detailed answer explanations for every question',
@@ -1696,7 +1696,7 @@ const PAGE_SEO = {
       'IMAT: Entrance exam for Medicine & Surgery (MBBS) taught in English at Italian public universities',
       'CEnT-S: CISIA English Test for Science, used for English-taught STEM, Engineering, and Science Bachelor degrees',
       'Both exams are 100% in English — no Italian language requirement for sitting either exam',
-      'Structure: IMAT has 60 questions in 100 minutes; CEnT-S has 55 questions in 110 minutes',
+      'Structure: IMAT has 60 questions in 100 minutes; CEnT-S has 65 questions in 140 minutes (Nov 2026+ format)',
       'Test delivery: IMAT is paper-based once per year (September); CEnT-S is computer-based with multiple sessions across the year',
       'Students can prepare for and attempt both exams in the same academic cycle',
     ],
@@ -1706,10 +1706,10 @@ const PAGE_SEO = {
       rows: [
         ['Purpose', 'Medicine & Surgery (MBBS) at Italian public universities', 'STEM, Engineering, and Science Bachelor degrees in English'],
         ['Administered By', 'Cambridge University Press & Assessment + MUR', 'CISIA (Consorzio Interuniversitario Sistemi Integrati per l\'Accesso)'],
-        ['Format', '60 questions, 100 minutes, paper-based', '50-55 questions, 100-110 minutes, computer-based'],
+        ['Format', '60 questions, 100 minutes, paper-based', '65 questions, 140 minutes, computer-based'],
         ['Scoring', '+1.5 correct, -0.4 wrong, 0 blank', '+1 correct, -0.25 wrong, 0 blank'],
         ['Sessions Per Year', 'Once (September)', 'Multiple sessions throughout the year'],
-        ['Fee', '~€100 (varies by university)', '€30 on CISIA portal'],
+        ['Fee', '~€100 (varies by university)', '€55 on CISIA portal'],
         ['Delivery', 'Paper-based at authorized test centers', 'Computer-based @UNI or @CASA (remote)'],
       ],
     },
