@@ -878,12 +878,12 @@ const PAGE_SEO = {
     relatedLinks: [
       { href: '/imat-past-papers', label: 'IMAT Past Papers with Worked Solutions (2011–2025)' },
       { href: '/imat-mock', label: 'Free IMAT Mock Exam Simulator' },
-      { href: '/imat-exam-dates-2027', label: 'IMAT Exam Dates & Universitaly Deadlines' },
+      { href: '/imat-dates-2027', label: 'IMAT Exam Dates & Schedule 2027' },
       { href: '/imat-syllabus-2027', label: 'Official IMAT Syllabus Breakdown' },
       { href: '/imat-cutoff-trends-2027', label: 'IMAT Cutoffs & Historical Rankings' },
       { href: '/imat-vs-neet', label: 'IMAT vs NEET Comparison Guide' },
       { href: '/study-in-italy/how-to-apply', label: 'Universitaly Pre-Enrollment Guide' },
-    
+
       { href: '/imat-past-papers', label: 'IMAT Past Papers (2016–2026)' },
       { href: '/imat-mock', label: 'Free IMAT Practice Test (15 Questions)' },
       { href: '/imat-score-calculator', label: 'IMAT Score Calculator' },
@@ -1104,6 +1104,8 @@ const PAGE_SEO = {
       { href: '/imat-preparation-strategy-2027', label: 'IMAT Preparation Strategy 2027' },
       { href: '/imat-difficulty-analysis-2027', label: 'IMAT Difficulty Level Analysis' },
       { href: '/imat-mock', label: 'Free IMAT Mock Test 2027' },
+      { href: '/imat-biology-syllabus-2027', label: 'IMAT Biology Syllabus Guide 2027' },
+      { href: '/imat-logical-reasoning-guide-2027', label: 'IMAT Logical Reasoning Guide 2027' },
     ],
     keyPoints: [
       'Biology: cell biology, genetics, metabolic pathways, the nervous system, ecology',
@@ -1197,6 +1199,32 @@ const PAGE_SEO = {
       'University enrollment: October–November after national ranking list',
       'Non-EU visa application: submit Universitaly pre-enrollment starting spring',
     ],
+    sections: [
+      {
+        heading: 'Key Dates in the IMAT 2027 Timeline',
+        paragraphs: [
+          'The annual IMAT cycle begins in spring when MUR publishes the ministerial decree (Bando), usually between February and April. This decree confirms the exact exam date, available universities, seat allocations for EU and non-EU students, and registration procedures. Non-EU students requiring a visa must start their Universitaly pre-enrollment as soon as the portal opens.',
+          'Registration typically opens in July and remains available for approximately 2–3 weeks. The exam itself is held on a single day in mid-September, simultaneously at authorized test centers in Italy and over 20 countries worldwide. Anonymized results are published within 14 days, and the final national ranking list follows in October, triggering the enrollment process.',
+        ],
+      },
+      {
+        heading: 'What to Bring on Exam Day',
+        paragraphs: [
+          'Candidates must bring a valid passport or EU national ID card matching the document used during Universitaly registration. Arrive at the test center at least 60 minutes before the scheduled start time. No electronic devices, calculators, or reference materials are permitted inside the examination hall.',
+          'The exam uses a pen-and-paper answer sheet (not computer-based). You will receive the question booklet and an optical mark recognition (OMR) answer sheet. Use only the provided pen to mark your answers. Corrections must follow the specific guidelines printed on the OMR sheet.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'When is the IMAT 2027 exam date?',
+        answer: 'The exact date is confirmed in the MUR ministerial decree published in spring. Historically, IMAT is held in mid-September. Check italostudy.com for updates as soon as the Bando is published.',
+      },
+      {
+        question: 'Can I take the IMAT exam outside Italy?',
+        answer: 'Yes. IMAT is offered at authorized test centers in over 20 countries including the UK, USA, India, Turkey, Germany, UAE, Canada, and Saudi Arabia. You select your preferred center during Universitaly registration.',
+      },
+    ],
   },
   'imat-registration-2027': {
     title: 'IMAT Registration 2027 | How to Register Step-by-Step | ItaloStudy',
@@ -1206,6 +1234,7 @@ const PAGE_SEO = {
     intro: 'IMAT registration is done entirely through Universitaly (universitaly.it). Missing the deadline means waiting a full year. Follow these steps carefully.',
     relatedLinks: [
       { href: '/imat-exam-dates-2027', label: 'IMAT Exam Dates & Deadlines 2027' },
+      { href: '/imat-dates-2027', label: 'IMAT Key Dates & Schedule 2027' },
       { href: '/imat-eligibility-criteria-2027', label: 'IMAT Eligibility Criteria 2027' },
       { href: '/imat', label: 'IMAT Exam Ultimate Guide 2027' },
       { href: '/study-in-italy/how-to-apply', label: 'How to Apply to Italian Universities' },
@@ -1218,6 +1247,32 @@ const PAGE_SEO = {
       'Step 4: Pay the exam fee (€160 as of 2025; 2027 fee TBC)',
       'Step 5: Confirm registration and download your admit card',
       'Non-EU students: also complete the pre-enrollment section on Universitaly',
+    ],
+    sections: [
+      {
+        heading: 'Universitaly Registration Walkthrough',
+        paragraphs: [
+          'Registration for IMAT is exclusively handled through the Universitaly portal (universitaly.it), managed by the Italian Ministry of University and Research. Create an account using your personal email, then complete your academic profile by uploading scanned copies of your high school diploma, transcript, and a valid passport-size photograph.',
+          'During registration, you will select up to three university preferences in order of priority and choose your exam test center location. Non-EU applicants must also complete the pre-enrollment (pre-iscrizione) section, which is required for student visa processing. Double-check all personal details — errors in names or document numbers can delay or invalidate your registration.',
+        ],
+      },
+      {
+        heading: 'Exam Fee & Payment',
+        paragraphs: [
+          'The IMAT registration fee has historically been around €100–€160 per attempt, payable through the Universitaly portal via PagoPA or credit card. The exact 2027 fee will be confirmed in the ministerial decree. Payment must be completed before the registration deadline — late payments are not accepted.',
+          'Keep your payment receipt (Ricevuta di Pagamento) safe — you may need it for visa applications or university enrollment. If you paid but cannot attend the exam, the fee is generally non-refundable.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'What documents do I need for IMAT registration?',
+        answer: 'You need a valid passport or EU ID card, your high school diploma (or proof of expected completion), academic transcripts, and a passport-size photo. Non-EU students also need to complete the Universitaly pre-enrollment section for visa processing.',
+      },
+      {
+        question: 'Can I change my university preferences after registering?',
+        answer: 'University preferences can typically be modified until the registration deadline. After the deadline closes, changes are not permitted. Always verify the latest rules in the official MUR decree for the exam year.',
+      },
     ],
   },
   'imat-exam-pattern-2027': {
@@ -1240,6 +1295,32 @@ const PAGE_SEO = {
       'Section 1 — Logical Reasoning & GK: 30 questions',
       'Section 2 — Biology & Chemistry: 23 questions',
       'Section 3 — Physics & Mathematics: 7 questions',
+    ],
+    sections: [
+      {
+        heading: 'IMAT Scoring System Explained',
+        paragraphs: [
+          'Each IMAT question offers five answer options (A through E), with exactly one correct answer. A correct answer earns +1.5 points, an incorrect answer deducts -0.4 points, and leaving a question unanswered scores 0 points. The maximum possible score is 90 points (60 questions x 1.5), and the minimum is -24 points (60 x -0.4).',
+          'This negative marking system means strategic guessing matters. If you can eliminate at least two wrong options, the expected value of guessing becomes positive. If you have no idea about a question, it is statistically better to leave it blank rather than guess randomly.',
+        ],
+      },
+      {
+        heading: 'Time Management Strategy',
+        paragraphs: [
+          'With 100 minutes for 60 questions, you have roughly 1 minute 40 seconds per question. However, Logical Reasoning questions often require more reading time, while some science questions can be answered in under a minute if you know the content well.',
+          'A recommended approach: spend the first 5 minutes scanning the entire paper, then tackle your strongest section first to build confidence and bank easy points. Flag difficult questions and return to them after completing your strong areas. Reserve the last 10 minutes for review and to ensure your OMR sheet is correctly filled.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'What is the maximum score on the IMAT?',
+        answer: 'The maximum possible score is 90 points (60 questions x 1.5 points each). In practice, top scorers typically achieve 60–75 points. A score of 40+ is considered competitive for the best Italian universities.',
+      },
+      {
+        question: 'Is there negative marking on the IMAT?',
+        answer: 'Yes. Each wrong answer deducts 0.4 points from your total score. Unanswered questions receive 0 points. This makes random guessing disadvantageous — only guess if you can eliminate at least 2 of the 5 options.',
+      },
     ],
   },
   'imat-cutoff-trends-2027': {
@@ -1482,6 +1563,32 @@ const PAGE_SEO = {
       'Use official IMAT past papers as a baseline, then ItaloStudy question bank for depth',
       'Final 4 weeks: only revision + 2 full mocks per week, no new topics',
     ],
+    sections: [
+      {
+        heading: 'Phase 1: Building Your Foundation (Months 1–3)',
+        paragraphs: [
+          'Begin with Biology, which carries the most questions (18 out of 60). Work through Campbell Biology chapter by chapter, focusing on cell biology, genetics, molecular biology, and human physiology. Simultaneously start Chemistry, covering atomic structure, the periodic table, chemical bonding, and organic chemistry.',
+          'During this phase, solve topic-wise questions after completing each chapter. Use ItaloStudy\'s subject-specific question bank to test your understanding. Do not attempt full mock tests yet — build a solid conceptual foundation first.',
+        ],
+      },
+      {
+        heading: 'Phase 2: Practice and Mock Test Strategy (Months 4–6)',
+        paragraphs: [
+          'From month 4, begin daily Logical Reasoning practice (minimum 30 minutes). This section rewards consistent practice more than content study. Work through argument analysis, data sufficiency, and critical thinking exercises. Add Physics and Mathematics revision alongside.',
+          'Start taking full-length timed mock tests from month 5 onwards. Aim for at least one full mock per week, increasing to two per week in the final month. After each mock, thoroughly analyze every incorrect answer. Track your scores to identify patterns in weak areas and adjust your study focus accordingly.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'How many months should I study for the IMAT?',
+        answer: 'Most successful candidates prepare for 6–12 months. If you have a strong science background (e.g., from A-levels or IB), 4–6 months of focused preparation can be sufficient. Students starting from scratch should allow 8–12 months.',
+      },
+      {
+        question: 'Should I focus on Biology or Logical Reasoning first?',
+        answer: 'Start with Biology because it has the highest question count (18 out of 60) and requires cumulative learning. Begin Logical Reasoning practice from month 3–4, as it benefits more from consistent daily practice than intensive studying.',
+      },
+    ],
   },
   'imat-best-books-2027': {
     title: 'Best Books for IMAT 2027 | Subject-Wise Book List | ItaloStudy',
@@ -1592,6 +1699,45 @@ const PAGE_SEO = {
       'Structure: IMAT has 60 questions in 100 minutes; CEnT-S has 55 questions in 110 minutes',
       'Test delivery: IMAT is paper-based once per year (September); CEnT-S is computer-based with multiple sessions across the year',
       'Students can prepare for and attempt both exams in the same academic cycle',
+    ],
+    table: {
+      caption: 'IMAT vs CEnT-S Side-by-Side Comparison',
+      headers: ['Feature', 'IMAT', 'CEnT-S'],
+      rows: [
+        ['Purpose', 'Medicine & Surgery (MBBS) at Italian public universities', 'STEM, Engineering, and Science Bachelor degrees in English'],
+        ['Administered By', 'Cambridge University Press & Assessment + MUR', 'CISIA (Consorzio Interuniversitario Sistemi Integrati per l\'Accesso)'],
+        ['Format', '60 questions, 100 minutes, paper-based', '50-55 questions, 100-110 minutes, computer-based'],
+        ['Scoring', '+1.5 correct, -0.4 wrong, 0 blank', '+1 correct, -0.25 wrong, 0 blank'],
+        ['Sessions Per Year', 'Once (September)', 'Multiple sessions throughout the year'],
+        ['Fee', '~€100 (varies by university)', '€30 on CISIA portal'],
+        ['Delivery', 'Paper-based at authorized test centers', 'Computer-based @UNI or @CASA (remote)'],
+      ],
+    },
+    sections: [
+      {
+        heading: 'Key Differences Between IMAT and CEnT-S',
+        paragraphs: [
+          'IMAT is exclusively for Medicine and Surgery programs taught in English at Italian public universities. It is administered once per year in September by Cambridge University Press & Assessment in collaboration with the Italian Ministry of University (MUR). The exam is paper-based and taken simultaneously across test centers in Italy and 20+ countries.',
+          'CEnT-S (CISIA English Test for Sciences) is used for English-taught Engineering, Computer Science, Economics, Pharmacy, and Natural Science programs. Administered digitally by CISIA, it offers multiple test sessions per year and can be taken remotely (TOLC@CASA) or at university computer labs.',
+        ],
+      },
+      {
+        heading: 'Can You Take Both IMAT and CEnT-S?',
+        paragraphs: [
+          'Yes. Since IMAT runs only in September and CEnT-S has multiple sessions throughout the year, students can prepare for and attempt both exams in the same academic cycle. This is a common strategy for students open to both Medicine and STEM pathways in Italy.',
+          'The subject overlap between the two exams is significant — both test Biology, Chemistry, Mathematics, and Logical Reasoning. IMAT has a stronger focus on Biology (18 questions), while CEnT-S gives more weight to Mathematics and Physics.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Is IMAT harder than CEnT-S?',
+        answer: 'IMAT is generally considered more competitive due to limited Medicine seats and high demand. The CEnT-S exam has more sessions per year and broader program availability, making it slightly more accessible for STEM-bound students.',
+      },
+      {
+        question: 'Which exam should I choose — IMAT or CEnT-S?',
+        answer: 'Choose IMAT if you want to study Medicine or Surgery in English in Italy. Choose CEnT-S if you are applying for Engineering, Computer Science, Economics, or other STEM programs at Italian universities offering English-taught degrees.',
+      },
     ],
   },
   'imat-vs-neet-2027': {
@@ -1777,6 +1923,32 @@ const PAGE_SEO = {
       'Key topics: Cell Biology, Genetics, Molecular Biology, Human Anatomy & Physiology, Ecology',
       'Focus on conceptual understanding over rote memorization',
     ],
+    sections: [
+      {
+        heading: 'Cell Biology, Genetics & Molecular Biology',
+        paragraphs: [
+          'Cell biology topics include cell membrane structure and transport mechanisms, organelle functions, the cell cycle (mitosis and meiosis), and cellular respiration (glycolysis, Krebs cycle, oxidative phosphorylation). Genetics covers Mendelian inheritance, non-Mendelian patterns (codominance, incomplete dominance, epistasis), sex-linked traits, pedigree analysis, and Hardy-Weinberg equilibrium.',
+          'Molecular biology questions focus on DNA replication, transcription, translation, gene regulation, and biotechnology techniques (PCR, gel electrophoresis, recombinant DNA). These topics consistently appear in 6–8 questions per IMAT paper and form the backbone of the Biology section.',
+        ],
+      },
+      {
+        heading: 'Human Anatomy, Physiology & Ecology',
+        paragraphs: [
+          'Human physiology covers the cardiovascular system, respiratory system, digestive system, nervous system, endocrine system, immune system, and excretory system. Expect 4–6 questions requiring you to understand how these systems interact — not just memorize isolated facts.',
+          'Ecology topics include food chains and webs, energy flow through ecosystems, biogeochemical cycles (carbon, nitrogen, water), population dynamics, and biodiversity. While ecology carries fewer questions (typically 2–3), these tend to be straightforward for prepared students and represent easy points.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Which Biology topics appear most frequently on the IMAT?',
+        answer: 'Cell biology, genetics, and molecular biology consistently make up 40–50% of Biology questions. Human physiology (especially the cardiovascular and nervous systems) accounts for another 25–30%. Ecology and evolution make up the remainder.',
+      },
+      {
+        question: 'Is IMAT Biology harder than A-level or IB Biology?',
+        answer: 'IMAT Biology covers similar depth to A-level/IB HL Biology but requires faster application of knowledge under time pressure. The challenge is not content difficulty but rather answering 18 questions accurately within the overall 100-minute time limit.',
+      },
+    ],
   },
   'imat-logical-reasoning-guide-2027': {
     title: 'IMAT Logical Reasoning Guide 2027: Question Types & Strategies | ItaloStudy',
@@ -1794,6 +1966,32 @@ const PAGE_SEO = {
       '22 questions covering Critical Thinking, Problem Solving, Reading Comprehension and General Knowledge',
       'Most underestimated section — many students lose marks here',
       'Practice with timed drills to build speed and pattern recognition',
+    ],
+    sections: [
+      {
+        heading: 'Question Types in the Logical Reasoning Section',
+        paragraphs: [
+          'The 10 Logical Reasoning questions test critical thinking and problem-solving skills. Common question types include: identifying the main conclusion of an argument, finding assumptions and flaws in reasoning, strengthening or weakening arguments, and drawing valid inferences from given statements.',
+          'Problem-solving questions may involve numerical reasoning, spatial patterns, or sequence identification. These questions do not require subject-specific knowledge but demand careful reading and systematic analysis. Practice with BMAT Section 1, TSA, and LNAT-style questions, which share similar formats.',
+        ],
+      },
+      {
+        heading: 'General Knowledge: What to Expect',
+        paragraphs: [
+          'The 12 General Knowledge questions cover a broad range: scientific literacy (Nobel Prize discoveries, major scientific milestones), history of science, Italian and European culture, global current affairs, and basic humanities. Questions are unpredictable and difficult to study for exhaustively.',
+          'The best preparation strategy is consistent exposure to quality journalism and science communication over several months. Read sources like Nature News, BBC Science, and The Economist regularly. For Italian-specific knowledge, familiarize yourself with Italian political structure, UNESCO World Heritage sites, and notable Italian contributions to science and art.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can I prepare for the IMAT Logical Reasoning section from textbooks?',
+        answer: 'Standard textbooks are limited for this section. The best preparation comes from practicing real critical thinking questions: BMAT Section 1 past papers, TSA Oxford past papers, and ItaloStudy\'s question bank. Focus on understanding WHY each answer is correct, not just memorizing patterns.',
+      },
+      {
+        question: 'How many marks is the General Knowledge section worth?',
+        answer: 'General Knowledge has 12 questions worth 1.5 points each, totaling a maximum of 18 points — 20% of the total IMAT score. Despite being hard to study for, this section can significantly impact your ranking.',
+      },
     ],
   },
 
@@ -2146,6 +2344,32 @@ const PAGE_SEO = {
       'Step-by-step worked solutions for quantitative and reasoning sections',
       'Free instant download with offline printable formatting',
     ],
+    sections: [
+      {
+        heading: 'Why CISIA Does Not Release Past TOLC Papers',
+        paragraphs: [
+          'Unlike exams such as the IMAT (which publishes official past papers through the Ministry of University and Research), CISIA draws TOLC questions from a secure, rotating question bank. This means every test session uses a different set of questions, and no official "past papers" exist in the traditional sense.',
+          'CISIA does provide free official practice tests on their platform (called "esercitazioni") which follow the same format and difficulty level. These are the closest thing to official past papers and are essential for understanding the question style.',
+        ],
+      },
+      {
+        heading: 'How to Practice Effectively Without Past Papers',
+        paragraphs: [
+          'The best preparation strategy combines CISIA\'s official practice tests with third-party resources. ItaloStudy\'s TOLC mock tests are designed to match the exact format, difficulty, and scoring system of real TOLC exams. Each mock generates fresh questions from a large question bank, so you get varied practice every time.',
+          'Focus your practice on timed conditions. The TOLC is a speed test as much as a knowledge test — particularly the TOLC-F with its 72-minute time limit for 50 questions. Regular timed practice builds the pacing skills that make the difference between a good score and a great one.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Where can I find official CISIA practice questions?',
+        answer: 'CISIA offers free practice tests (esercitazioni) on their website at cisiaonline.it after you create an account. These tests follow the official format and are the most authentic practice available.',
+      },
+      {
+        question: 'Are the sample papers PDF files the same as real TOLC exams?',
+        answer: 'No. Since CISIA uses a rotating question bank, the sample papers contain representative questions in the official format but are not copies of previously administered exams.',
+      },
+    ],
   },
   'tolc-exam-dates-2027': {
     title: 'TOLC Exam Dates 2027: Calendar, Booking Deadlines & Sessions | ItaloStudy',
@@ -2161,6 +2385,32 @@ const PAGE_SEO = {
       'Sessions held from February to November across all Italian universities',
       'Booking closes approximately 7–10 days before each exam date',
       'You can sit one TOLC per calendar month',
+    ],
+    sections: [
+      {
+        heading: 'TOLC@UNI vs TOLC@CASA Sessions',
+        paragraphs: [
+          'TOLC@UNI sessions are held at university computer labs across Italy. You take the test on-site under supervision. TOLC@CASA sessions are conducted remotely — you take the exam from your own computer at home using CISIA\'s secure browser with webcam proctoring.',
+          'Both formats use the same questions, scoring, and time limits. The choice depends on what your target university offers and your location. International students outside Italy typically use TOLC@CASA. Check each university\'s announcement (bando) to see which sessions they accept.',
+        ],
+      },
+      {
+        heading: 'Planning Your Test Date',
+        paragraphs: [
+          'Universities publish their application deadlines in their annual bando. Work backward from the deadline to choose a test date that gives you enough time to receive your score (usually within 48 hours) and submit your application. Most students benefit from taking the TOLC early — if you are unsatisfied with your score, you can retake it after a minimum 30-day waiting period.',
+          'Peak testing months are March through June, when most students prepare for the following academic year. Sessions during these months fill up faster, so book early. Booking typically closes 7 to 10 days before each exam date.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'How soon after the exam do I receive my TOLC score?',
+        answer: 'TOLC results are typically available within 48 hours of completing the exam. You can check your score by logging into your CISIA account.',
+      },
+      {
+        question: 'Can I retake the TOLC if I am unhappy with my score?',
+        answer: 'Yes. You can retake any TOLC variant after a minimum 30-day waiting period from your last attempt. There is no limit on the total number of attempts, but you must pay the €30 fee each time.',
+      },
     ],
   },
   'tolc-registration-2027': {
@@ -2178,6 +2428,32 @@ const PAGE_SEO = {
       'Select between @UNI (in-person) or @HOME (remote online proctored)',
       'Immediate payment receipt confirmation generated upon payment',
     ],
+    sections: [
+      {
+        heading: 'Step-by-Step CISIA Registration Process',
+        paragraphs: [
+          'Step 1: Go to cisiaonline.it and create a free account using your email, name, and date of birth. Step 2: Verify your email and log in. Step 3: Navigate to "Iscrizioni" (Registrations) and select the TOLC type you need (TOLC-I, TOLC-E, TOLC-F, or English TOLC). Step 4: Choose your preferred test date and format (@UNI or @CASA).',
+          'Step 5: Upload a valid identity document (passport or national ID). Step 6: Complete the €30 payment via credit card, debit card, or bank transfer. Step 7: Receive your booking confirmation email. Keep this email — you will need it on test day along with the same identity document you uploaded.',
+        ],
+      },
+      {
+        heading: 'Payment Methods and Troubleshooting',
+        paragraphs: [
+          'The €30 fee is payable online through the CISIA portal. Accepted methods include Visa, Mastercard, and Italian PagoPA bank transfers. International students may find that some non-European cards are declined — in this case, try a different card or contact your bank to authorize international transactions to Italy.',
+          'Once paid, the fee is non-refundable, even if you do not attend the exam. If you need to change your test date, you must cancel your current booking (if the cancellation window is still open) and register again for a new date, paying another €30 fee.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Is the €30 TOLC fee refundable if I miss the exam?',
+        answer: 'No. The CISIA exam fee is non-refundable. If you cannot attend, you will need to register and pay again for a new session.',
+      },
+      {
+        question: 'Can I register for multiple TOLC types at the same time?',
+        answer: 'Yes. You can register for different TOLC types (e.g., both TOLC-I and TOLC-E) in the same period. However, you can only take one exam of the same type per calendar month.',
+      },
+    ],
   },
   'tolc-cutoff-trends-2027': {
     title: 'TOLC Cutoff Scores 2027: University Score Benchmarks | ItaloStudy',
@@ -2194,6 +2470,32 @@ const PAGE_SEO = {
       'Economics cutoffs range from 24 to 32 depending on applicant quotas',
       'Universities publish minimum qualifying thresholds in their annual "Bando"',
     ],
+    sections: [
+      {
+        heading: 'How TOLC Cutoffs Work at Italian Universities',
+        paragraphs: [
+          'Unlike exams with a fixed pass mark, TOLC cutoffs are determined by each university individually. Admission is competitive and merit-based: universities rank all applicants by TOLC score and admit from the top down until seats are filled. This means the cutoff changes every year depending on the number of applicants and the quality of scores.',
+          'Each university publishes its admission criteria in an annual "bando" (call for applications). Some universities set a minimum qualifying score — if you score below it, you cannot be considered regardless of available seats. Others use the TOLC purely for ranking with no minimum threshold.',
+        ],
+      },
+      {
+        heading: 'Indicative Cutoff Ranges by University and Program',
+        paragraphs: [
+          'Politecnico di Milano (Engineering): historically competitive with effective cutoffs around 32–38 out of 50 for popular programs like Computer Science and Aerospace. Less competitive programs may admit with scores in the mid-20s.',
+          'University of Bologna (Engineering/Economics): typical cutoffs range from 25 to 32 depending on the specific degree program and year. Sapienza University of Rome: generally lower cutoffs in the 20–28 range due to larger intake. University of Padua and University of Turin: moderate cutoffs, usually 24–30 for engineering programs.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do TOLC cutoffs change from year to year?',
+        answer: 'Yes. Cutoffs fluctuate based on the number of applicants, available seats, and overall score distribution each year. Historical cutoffs give a useful benchmark but are not guaranteed.',
+      },
+      {
+        question: 'Can I apply to multiple universities with one TOLC score?',
+        answer: 'Yes. A single TOLC score is accepted by all participating universities. You can apply to as many universities as you want using the same score, as long as it falls within their acceptance window (typically 12–18 months).',
+      },
+    ],
   },
   'tolc-passing-score-explained-2027': {
     title: 'TOLC Passing Score Explained 2027: OFA & Admission Scores | ItaloStudy',
@@ -2208,6 +2510,32 @@ const PAGE_SEO = {
     keyPoints: [
       'OFA threshold: Usually 8–10 out of 20 in the Math section to avoid remedial courses',
       'Competitive score: Aim for 70%+ of total points for top-tier university seats',
+    ],
+    sections: [
+      {
+        heading: 'Understanding OFA (Obblighi Formativi Aggiuntivi)',
+        paragraphs: [
+          'OFA stands for "Obblighi Formativi Aggiuntivi" — additional educational obligations. If your TOLC score falls below a certain threshold in specific sections (usually Mathematics), you are admitted to your degree program but must complete mandatory remedial courses during your first year.',
+          'The OFA threshold varies by university but is typically 8 to 10 points out of 20 in the Mathematics section. If you score below this, you must attend extra math classes and pass an OFA exam before the end of your first year. Failing to clear the OFA within the deadline may prevent you from registering for second-year courses.',
+        ],
+      },
+      {
+        heading: 'What Score Should You Aim For?',
+        paragraphs: [
+          'For competitive admission to top-tier programs (Politecnico di Milano Engineering, Bocconi Economics), aim for 70% or higher of the total raw score. This translates to roughly 35+ out of 50 for TOLC-I or 25+ out of 36 for TOLC-E.',
+          'For mid-range universities, a score in the 50–65% range is usually sufficient for admission. Even if you score just above the minimum, remember that the TOLC can be retaken after 30 days — many students improve significantly on their second or third attempt after targeted preparation.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'What happens if I fail to clear OFA in my first year?',
+        answer: 'You remain enrolled but typically cannot register for second-year courses until the OFA is satisfied. Some universities allow you to continue attending lectures while retaking the OFA exam. Check your university\'s specific regulations.',
+      },
+      {
+        question: 'Is there a minimum TOLC score needed to apply to any university?',
+        answer: 'Some universities set a minimum qualifying score, while others admit purely on ranking. If a university uses a minimum, it will be published in their annual bando. Without meeting the minimum, your application will not be considered.',
+      },
     ],
   },
   'tolc-difficulty-analysis-2027': {
@@ -2224,6 +2552,32 @@ const PAGE_SEO = {
       'Overall difficulty: 6/10 — very manageable with 2–3 months of targeted preparation',
       'Time pressure in the Mathematics module is the primary challenge',
       'No calculator permitted during the test',
+    ],
+    sections: [
+      {
+        heading: 'Difficulty by Section',
+        paragraphs: [
+          'Mathematics is consistently rated as the most challenging section across all TOLC types. The questions cover a broad range from algebra and geometry to trigonometry and basic analysis, and the no-calculator rule means you must be confident with mental computation and estimation techniques.',
+          'Logic sections are moderate in difficulty. The questions test pattern recognition, verbal reasoning, and deductive logic. Most students find that regular practice improves their logic scores faster than any other section. Science sections (TOLC-I and TOLC-F) test fundamental concepts at a high school level, without the advanced material found on exams like the IMAT.',
+        ],
+      },
+      {
+        heading: 'Common Pitfalls and How to Avoid Them',
+        paragraphs: [
+          'The biggest pitfall is poor time management. Many students spend too long on difficult questions in the first section and run out of time later. Use a systematic approach: answer easy questions first, mark uncertain ones, and return to them if time allows.',
+          'Another common mistake is excessive negative marking from random guessing. The -0.25 penalty means that guessing among 4 options has an expected value of zero, but guessing among 3 remaining options (after eliminating one) has a positive expected value. Learn to skip questions where you cannot eliminate any option.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'How does TOLC difficulty compare to the IMAT?',
+        answer: 'The TOLC is generally considered easier than the IMAT. TOLC questions are closer to standard high school curriculum level, while the IMAT includes more advanced biology, chemistry, and physics concepts at first-year university level. However, the TOLC-F time pressure can make it feel harder despite simpler content.',
+      },
+      {
+        question: 'How much preparation time do I need for the TOLC?',
+        answer: 'Most students can prepare adequately in 2 to 3 months of consistent study. If your high school background is strong in mathematics and science, 4 to 6 weeks of focused mock test practice may be sufficient.',
+      },
     ],
   },
   'tolc-best-books-2027': {
@@ -2428,6 +2782,32 @@ const PAGE_SEO = {
       'University of Pavia: historic, competitive Medical faculty with English IMAT seats',
       'All public universities charge income-based fees — low-income students may pay €0',
     ],
+    sections: [
+      {
+        heading: 'Italy\'s Leading Public Universities for International Students',
+        paragraphs: [
+          'The University of Bologna, founded in 1088 and the oldest continuously operating university in the world, offers English-taught Medicine and Surgery along with Engineering and Economics programs. Sapienza University of Rome, the largest university in Europe by enrollment, hosts strong research faculties in Medicine, Architecture, and Humanities.',
+          'Politecnico di Milano consistently ranks first in Italy and among the top 150 globally for Engineering and Design (QS 2027). The University of Padova and University of Pavia round out the top five for IMAT Medicine applicants, both offering internationally recognized clinical training.',
+        ],
+      },
+      {
+        heading: 'Private Universities and Specialized Institutions',
+        paragraphs: [
+          'Bocconi University (Milan) is Italy\'s top private business school, ranked among the world\'s best for Economics, Finance, and Management. Luiss University in Rome and Cattolica del Sacro Cuore offer respected programs in Law, Political Science, and Economics. Private tuition ranges from €10,000 to €25,000 per year.',
+          'Humanitas University and Vita-Salute San Raffaele University in Milan provide English-taught Medicine programs with strong hospital-integrated clinical training, though both charge higher tuition than public universities.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Which Italian university is best for Medicine taught in English?',
+        answer: 'The University of Milan (Statale), University of Pavia, University of Bologna, Sapienza University Rome, and University of Padova are the most popular public universities for English-taught Medicine via the IMAT exam.',
+      },
+      {
+        question: 'Are Italian university degrees recognized internationally?',
+        answer: 'Yes. Italian medical degrees comply with EU Directive 2005/36/EC and are recognized across all 27 EU member states, the UK (GMC), USA (ECFMG/USMLE), and India (NMC). Engineering degrees from Politecnico di Milano are recognized worldwide.',
+      },
+    ],
   },
   'study-in-italy/without-ielts': {
     title: 'Study in Italy Without IELTS 2027 | Which Universities Accept? | ItaloStudy',
@@ -2449,6 +2829,32 @@ const PAGE_SEO = {
       'Alternative proof of English: TOEFL, Cambridge C1/C2, or a signed declaration',
       'Always verify with the specific university — policies vary by program',
     ],
+    sections: [
+      {
+        heading: 'English-Taught Programs That Don\'t Require IELTS',
+        paragraphs: [
+          'Most English-taught Medicine programs at Italian public universities admit students solely through the IMAT exam, which is itself conducted entirely in English. Since IMAT tests scientific comprehension and logical reasoning in English, universities accept it as proof of English proficiency and do not require a separate IELTS or TOEFL score.',
+          'Similarly, CISIA\'s English TOLC exams (TOLC-I, TOLC-E, TOLC-F) and the CEnT-S test serve as language verification for Engineering, Economics, and Science programs. Students who score well on these exams demonstrate sufficient English ability for academic study.',
+        ],
+      },
+      {
+        heading: 'Alternative English Proof Options',
+        paragraphs: [
+          'Students who completed secondary education in an English-medium school can provide a Medium of Instruction (MOI) certificate signed by their school or education board. This is widely accepted by Italian universities as an alternative to standardized English tests.',
+          'Some universities also accept Cambridge English certificates (C1 Advanced or C2 Proficiency), Pearson PTE Academic, or conduct their own brief English interview during enrollment. Always check the specific admission call (bando) of your target university for the exact requirements.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can I get into an Italian medical school without IELTS?',
+        answer: 'Yes. All public university English-taught Medicine programs in Italy use the IMAT exam for admission. The IMAT is conducted in English and serves as proof of English proficiency — no separate IELTS or TOEFL is needed.',
+      },
+      {
+        question: 'What is a Medium of Instruction (MOI) certificate?',
+        answer: 'An MOI certificate is an official letter from your school confirming that your secondary education was delivered in English. Most Italian universities accept this as proof of English proficiency when applying for English-taught programs.',
+      },
+    ],
   },
   'study-in-italy/tuition-fees-2027': {
     title: 'Tuition Fees in Italy 2027 | University Costs & DSU Scholarships | ItaloStudy',
@@ -2469,6 +2875,32 @@ const PAGE_SEO = {
       'Private universities (Bocconi, Luiss, etc.): €10,000–€25,000 per year',
       'Living costs: approximately €600–€1,100 per month depending on city',
       'Milan and Rome are most expensive; Pavia, Bologna, Padua are more affordable',
+    ],
+    sections: [
+      {
+        heading: 'How ISEE Works for International Students',
+        paragraphs: [
+          'ISEE (Indicatore della Situazione Economica Equivalente) is Italy\'s official household income indicator used to calculate university fees. International students must apply for an ISEE Parificato, which converts their family\'s foreign income and assets into the Italian equivalent. Students with an ISEE below €13,000 are exempt from tuition at most public universities.',
+          'To obtain an ISEE Parificato, students provide translated and apostilled income documents from their home country to a CAF (Centro di Assistenza Fiscale) office in Italy. Processing takes 2-4 weeks, and the resulting ISEE value determines your tuition bracket for the entire academic year.',
+        ],
+      },
+      {
+        heading: 'DSU Regional Scholarships',
+        paragraphs: [
+          'DSU (Diritto allo Studio Universitario) scholarships are funded by Italian regional governments and awarded based on income and academic merit. Benefits typically include full tuition waiver, a stipend of €5,000-€6,000 per year, free university cafeteria meals, and subsidized campus housing.',
+          'Each region manages its own DSU agency — EDISU in Pavia, ER.GO in Emilia-Romagna, LazioDiSCo in Rome, and ARDSU in Tuscany. Application deadlines are usually August-September for the following academic year. First-year students qualify based on ISEE alone; from the second year, minimum academic credits (ECTS) are also required.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'How much does it cost to study at an Italian public university?',
+        answer: 'Tuition at Italian public universities ranges from €0 to €4,000 per year based on your ISEE household income indicator. Students with an ISEE below €13,000 are typically exempt from tuition fees entirely.',
+      },
+      {
+        question: 'What is a DSU scholarship and how do I apply?',
+        answer: 'DSU (Diritto allo Studio Universitario) is an Italian regional scholarship covering tuition, a €5,000-€6,000 annual stipend, free meals, and campus housing. Apply through your region\'s DSU agency (e.g., EDISU, ER.GO) in August-September with your ISEE Parificato documents.',
+      },
     ],
   },
   'study-in-italy/how-to-apply': {
@@ -2497,6 +2929,36 @@ const PAGE_SEO = {
       'Step 4: University validates your pre-enrollment dossier directly on the portal and issues Summary Form A/B (Riepilogo)',
       'Step 5: The Italian Embassy / Consulate in your home country receives your verified application through the system',
       'Step 6: Book your Visa appointment (Type D National Study Visa) with your stamped Summary Form and financial proof (€6,000/year minimum)',
+    ],
+    sections: [
+      {
+        heading: 'Document Requirements for Universitaly Pre-Enrollment',
+        paragraphs: [
+          'The core document package includes a valid passport, official high school diploma with transcripts (translated into Italian and apostilled or legalized), and a CIMEA Statement of Comparability or the traditional Declaration of Value (Dichiarazione di Valore) from the Italian Embassy. Passport-sized photographs and proof of any entrance exam scores (IMAT, CEnT-S, or TOLC results) must also be uploaded.',
+          'Non-EU students residing outside Italy must also obtain a student visa (Type D National Study Visa) from the Italian Embassy or VFS Global center. This requires proof of financial means (minimum €6,197 per year), health insurance valid in Italy, and confirmed accommodation. Processing times vary by country — allow 4-8 weeks from submission.',
+        ],
+      },
+      {
+        heading: 'Common Mistakes to Avoid During Pre-Enrollment',
+        paragraphs: [
+          'The most frequent errors include using a name spelling that does not exactly match the passport, uploading untranslated documents, and missing university-specific internal deadlines. Each university sets its own deadline within the broader Universitaly calendar — check the admission call (bando) for your specific degree program.',
+          'Students can only submit one pre-enrollment application per academic year on Universitaly. If you need to change your university or program choice after submission, you must contact both the current and target university to request a formal transfer of application.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'When does Universitaly pre-enrollment open for the 2027-2028 academic year?',
+        answer: 'Universitaly pre-enrollment typically opens in March or April and remains available through July-August depending on the specific university deadlines.',
+      },
+      {
+        question: 'Can I apply to multiple Italian universities through Universitaly?',
+        answer: 'Non-EU students requiring a study visa can only submit one pre-enrollment application for one degree program at one university per academic year on Universitaly.',
+      },
+      {
+        question: 'What financial proof is needed for an Italian student visa?',
+        answer: 'You need to demonstrate at least €6,197 per year (approximately €516/month) through personal or parental bank statements, or proof of an official scholarship covering your living expenses.',
+      },
     ],
   },
   'universitaly-pre-enrollment-2027': {
