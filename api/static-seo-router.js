@@ -1113,6 +1113,32 @@ const PAGE_SEO = {
       'Logical Reasoning: argument analysis, data sufficiency, verbal reasoning',
       'General Knowledge: science and technology, humanities, current affairs',
     ],
+    sections: [
+      {
+        heading: 'Biology & Chemistry — The Scoring Core',
+        paragraphs: [
+          'Biology accounts for 18 questions and Chemistry for 12 questions, together making up half the IMAT paper. Biology topics span cell biology, bioenergetics, genetics, molecular biology, anatomy, physiology, and ecology. Chemistry covers atomic structure, the periodic table, chemical bonding, stoichiometry, thermodynamics, acids and bases, organic chemistry, and biochemistry.',
+          'High-scoring students typically master Biology first because it has the highest question count. Use Campbell Biology as your primary reference and cross-check each topic against the official MUR syllabus bulletin to ensure full coverage.',
+        ],
+      },
+      {
+        heading: 'Logical Reasoning, General Knowledge & Mathematics',
+        paragraphs: [
+          'Logical Reasoning contributes 10 questions and General Knowledge 12 questions — together the largest section at 22 questions. Question types include argument analysis, identifying assumptions, drawing conclusions, and data interpretation. General Knowledge covers scientific literacy, history, and social studies.',
+          'Physics and Mathematics share 8 questions. Physics topics include mechanics, thermodynamics, electrostatics, and optics. Mathematics covers algebra, functions, geometry, and basic probability. Although this section has the fewest questions, correct answers here are worth the same +1.5 points each.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'How many questions are on the IMAT and how is each section weighted?',
+        answer: 'The IMAT has 60 multiple-choice questions in 100 minutes: 12 General Knowledge, 10 Logical Reasoning, 18 Biology, 12 Chemistry, and 8 Physics & Mathematics. Each correct answer earns +1.5 points, each wrong answer deducts -0.4, and unanswered questions score 0.',
+      },
+      {
+        question: 'Is the IMAT syllabus the same every year?',
+        answer: 'The core topic areas remain consistent, but MUR may adjust specific emphasis each year. Always check the official ministerial decree (Bando) published around April–May for the definitive syllabus.',
+      },
+    ],
   },
   'imat-exam-dates-2027': {
     title: 'IMAT Exam Dates 2027: Official Schedule, Deadlines & Test Centres | ItaloStudy',
@@ -1563,7 +1589,7 @@ const PAGE_SEO = {
       'IMAT: Entrance exam for Medicine & Surgery (MBBS) taught in English at Italian public universities',
       'CEnT-S: CISIA English Test for Science, used for English-taught STEM, Engineering, and Science Bachelor degrees',
       'Both exams are 100% in English — no Italian language requirement for sitting either exam',
-      'Structure: IMAT has 60 questions in 100 minutes; CEnT-S has 50–55 questions in 100–110 minutes',
+      'Structure: IMAT has 60 questions in 100 minutes; CEnT-S has 55 questions in 110 minutes',
       'Test delivery: IMAT is paper-based once per year (September); CEnT-S is computer-based with multiple sessions across the year',
       'Students can prepare for and attempt both exams in the same academic cycle',
     ],
@@ -1932,6 +1958,43 @@ const PAGE_SEO = {
       'Negative marking: +1 for correct, -0.25 for incorrect, 0 for unanswered',
       'Detailed study plans and practice questions available on ItaloStudy',
     ],
+    sections: [
+      {
+        heading: 'TOLC-I Syllabus: Engineering & STEM',
+        paragraphs: [
+          'The TOLC-I tests four core areas across 50 questions in 110 minutes. Mathematics dominates with 20 questions covering algebra, geometry, trigonometry, logarithms, and basic calculus. The Logic section has 10 questions on verbal reasoning, pattern recognition, and deductive arguments.',
+          'Science contributes 10 questions drawn from physics (mechanics, thermodynamics, electromagnetism) and basic chemistry (atomic structure, stoichiometry). Reading Comprehension rounds out the exam with 10 questions testing your ability to extract information from academic passages. An additional 30-question English section is scored separately and does not count toward admission.',
+        ],
+      },
+      {
+        heading: 'TOLC-E Syllabus: Economics & Business',
+        paragraphs: [
+          'The TOLC-E has 36 questions in 90 minutes split across three sections. Logic (13 questions) tests verbal reasoning, syllogisms, and problem-solving. Reading Comprehension (10 questions) requires analyzing passages from economics, social sciences, and current affairs.',
+          'Mathematics (13 questions) covers arithmetic, percentages, equations, inequalities, graphs, and basic statistics. The TOLC-E does not include science questions, making it accessible to students from both scientific and humanities backgrounds.',
+        ],
+      },
+      {
+        heading: 'TOLC-F Syllabus: Pharmacy & Life Sciences',
+        paragraphs: [
+          'The TOLC-F has 50 questions in 72 minutes — the most time-pressured TOLC variant. Biology (15 questions) covers cell biology, genetics, anatomy, and ecology. Chemistry (15 questions) tests general and organic chemistry, including nomenclature and reactions.',
+          'Mathematics (7 questions) and Physics (7 questions) cover fundamentals such as algebra, mechanics, and thermodynamics. Logic (6 questions) tests basic reasoning skills. The tight time limit means you have roughly 1.4 minutes per question, so practice under timed conditions is essential.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Is the TOLC syllabus the same every year?',
+        answer: 'The topic areas and question distribution remain consistent year to year as defined by CISIA. However, specific questions change with every exam session since they are drawn from a large question bank.',
+      },
+      {
+        question: 'Does the English section count toward my TOLC-I admission score?',
+        answer: 'No. The 30-question English section is scored separately and typically used by universities to determine whether you need additional English language support. Only the main sections (Math, Logic, Science, Reading) count for admission ranking.',
+      },
+      {
+        question: 'Can I use a calculator during the TOLC?',
+        answer: 'No. Calculators are not permitted during any TOLC exam. All mathematical questions are designed to be solvable with mental arithmetic or basic pen-and-paper methods.',
+      },
+    ],
   },
   'tolc-mock-test-free-2027': {
     title: 'Free TOLC Mock Test 2027: Online Exam Simulator | ItaloStudy',
@@ -1950,6 +2013,36 @@ const PAGE_SEO = {
       'Step-by-step worked explanations for every question',
       'Unlimited practice attempts — 100% free',
     ],
+    sections: [
+      {
+        heading: 'How the TOLC Mock Test Works',
+        paragraphs: [
+          'ItaloStudy\'s TOLC mock tests replicate the exact CISIA computer-based testing format. Each mock features the same number of questions, section breakdown, and time limits as the real exam. The scoring follows the official formula: +1 for correct answers, -0.25 for incorrect answers, and 0 for unanswered questions.',
+          'After completing a mock, you receive a detailed score report showing your raw score, section-wise performance, and time spent per question. This helps you identify weak areas and adjust your study plan accordingly.',
+        ],
+      },
+      {
+        heading: 'Why Practice with Timed Mocks',
+        paragraphs: [
+          'Time management is one of the biggest challenges on the TOLC. The TOLC-F gives you only 72 minutes for 50 questions (about 1.4 minutes each), while the TOLC-I allows 110 minutes for 50 questions (2.2 minutes each). Practicing under real time constraints builds the pacing instincts you need on exam day.',
+          'Mock tests also help you develop a negative-marking strategy. Since incorrect answers cost 0.25 points, you need to learn when to guess and when to skip. Our analytics track your guessing accuracy so you can make data-driven decisions about your approach.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Are the mock test questions the same as the real TOLC?',
+        answer: 'The questions are original but designed to match the difficulty, topic distribution, and format of real CISIA TOLC exams. CISIA does not publicly release past papers, so our questions are based on the official syllabus and question style guidelines.',
+      },
+      {
+        question: 'How many times can I take the free TOLC mock test?',
+        answer: 'Unlimited. You can retake the mock as many times as you want. Each attempt generates a fresh set of questions so you get varied practice every time.',
+      },
+      {
+        question: 'Do I need to create an account to take the mock test?',
+        answer: 'Basic access is free without any account. Creating a free ItaloStudy account lets you save your score history and track improvement over time.',
+      },
+    ],
   },
   'tolc-exam-pattern-2027': {
     title: 'TOLC Exam Pattern 2027: Sections, Questions, Time & Scoring | ItaloStudy',
@@ -1967,6 +2060,32 @@ const PAGE_SEO = {
       'TOLC-E: 36 questions in 90 minutes across Math, Logic, Reading',
       'Scoring: +1 correct, -0.25 incorrect, 0 unanswered',
     ],
+    sections: [
+      {
+        heading: 'Understanding TOLC Scoring and Negative Marking',
+        paragraphs: [
+          'All TOLC variants use the same scoring formula: +1 point for each correct answer, -0.25 points for each incorrect answer, and 0 points for unanswered questions. This negative marking system means blind guessing is statistically neutral (expected value of a random guess among 4 options is zero), but eliminating even one wrong option makes an educated guess worthwhile.',
+          'Your raw score is the sum of all section scores. Universities then use this raw score for ranking. Some universities also set minimum section scores — for example, a minimum of 8 out of 20 in Mathematics to avoid OFA (Obblighi Formativi Aggiuntivi, additional educational obligations).',
+        ],
+      },
+      {
+        heading: 'Time Management Across TOLC Variants',
+        paragraphs: [
+          'Time pressure varies significantly by TOLC type. TOLC-I gives 110 minutes for 50 questions (2.2 min/question), which is relatively generous. TOLC-E allows 90 minutes for 36 questions (2.5 min/question). The TOLC-F is the tightest at 72 minutes for 50 questions (1.4 min/question).',
+          'On test day, you can move freely between questions within each section but cannot return to a completed section. Mark uncertain questions for review and return to them if time permits rather than spending too long on a single problem.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Is there a penalty for leaving questions unanswered on the TOLC?',
+        answer: 'No. Unanswered questions receive 0 points with no penalty. If you cannot eliminate any options, leaving a question blank is a valid strategy to protect your score.',
+      },
+      {
+        question: 'Can I go back to previous questions during the TOLC?',
+        answer: 'You can navigate freely within each section, but once you submit a section and move to the next, you cannot return to it. Plan your time within each section carefully.',
+      },
+    ],
   },
   'tolc-eligibility-criteria-2027': {
     title: 'TOLC Eligibility Criteria 2027: Who Can Take the TOLC? | ItaloStudy',
@@ -1983,6 +2102,32 @@ const PAGE_SEO = {
       'Open to any student with a completed or in-progress high school diploma',
       'International students can sit the English TOLC at participating universities',
       'No age limit — registration requires a valid CISIA account and €30 fee',
+    ],
+    sections: [
+      {
+        heading: 'Who Can Register for the TOLC',
+        paragraphs: [
+          'The CISIA TOLC is open to anyone who has completed secondary education (high school diploma or equivalent) or is currently in their final year of secondary school. There is no age limit and no nationality restriction. Both EU and non-EU citizens can register and take the exam.',
+          'Final-year students can take the TOLC before graduating. Their scores remain valid and can be used for university applications once they provide proof of their completed diploma. This allows students to secure their admission ranking early.',
+        ],
+      },
+      {
+        heading: 'Registration Requirements and Documentation',
+        paragraphs: [
+          'To register, you need a valid email address and a government-issued identity document (passport, national ID card, or residence permit). International students should use the same name and document they will use for university enrollment.',
+          'Registration is done through the official CISIA portal at cisiaonline.it. After creating an account, you select the TOLC type, choose a test date and location, and pay the €30 exam fee online. Non-EU students planning to study in Italy should also complete pre-enrollment on Universitaly, which is a separate requirement from the TOLC.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can I take the TOLC if I am still in high school?',
+        answer: 'Yes. Students in their final year of secondary education can register for and take the TOLC. The score is valid for university applications once you provide your diploma upon graduation.',
+      },
+      {
+        question: 'Do I need IELTS or TOEFL to take the English TOLC?',
+        answer: 'No. The English TOLC does not require a separate English language certification. The exam itself is conducted in English, and your performance on it serves as proof of English proficiency for many Italian universities.',
+      },
     ],
   },
   'tolc-previous-year-papers-pdf': {
@@ -2704,6 +2849,24 @@ const PAGE_SEO = {
       'Available for IMAT, CEnT-S, TOLC, and TIL-I exams',
       'Pair with ItaloStudy practice questions for maximum results',
     ],
+    extraSchema: {
+      "@context": "https://schema.org",
+      "@type": "Course",
+      "name": "Italian University Entrance Exam Preparation",
+      "description": "Expert-led online courses covering IMAT, CEnT-S, TOLC, and TIL-I Italian university entrance exams with structured video lectures and practice materials.",
+      "provider": {
+        "@type": "Organization",
+        "name": "ItaloStudy",
+        "url": "https://italostudy.com"
+      },
+      "hasCourseInstance": [
+        {
+          "@type": "CourseInstance",
+          "courseMode": "online",
+          "courseWorkload": "PT40H"
+        }
+      ]
+    },
   },
   'method': {
     title: 'ItaloStudy Method | How We Help You Score Higher | ItaloStudy',
@@ -2874,6 +3037,35 @@ export default async function handler(req, res) {
       if (pageMeta.extraSchema) {
         jsonLdScripts += `\n  <script data-ssr-schema="extra" type="application/ld+json">${JSON.stringify(pageMeta.extraSchema)}</script>`;
       }
+      // Article schema with author for E-E-A-T (YMYL exam content)
+      const articleLd = {
+        '@context': 'https://schema.org',
+        '@type': 'Article',
+        'headline': pageMeta.h1 || pageMeta.title.split('|')[0].trim(),
+        'description': pageMeta.description,
+        'url': pageMeta.canonical,
+        'dateModified': '2026-12-21',
+        'author': [
+          {
+            '@type': 'Person',
+            'name': 'Utkarsh Sharma',
+            'jobTitle': 'Founder & CEO',
+            'url': 'https://italostudy.com/about',
+          },
+          {
+            '@type': 'Organization',
+            'name': 'ItaloStudy Editorial Team',
+            'url': 'https://italostudy.com/about',
+          },
+        ],
+        'publisher': {
+          '@type': 'Organization',
+          'name': 'ItaloStudy',
+          'url': 'https://italostudy.com',
+          'logo': { '@type': 'ImageObject', 'url': 'https://italostudy.com/logo.webp' },
+        },
+      };
+      jsonLdScripts += `\n  <script data-ssr-schema="article" type="application/ld+json">${JSON.stringify(articleLd)}</script>`;
       html = html.replace('</head>', `${jsonLdScripts}\n</head>`);
 
       // Inject visible SSR content block inside #root before React hydration
@@ -2910,9 +3102,11 @@ export default async function handler(req, res) {
           }).join('\n')}\n      </ul>\n    </section>`
         : '';
 
+      const authorHtml = `\n    <p class="ssr-byline">By <a href="https://italostudy.com/about">Utkarsh Sharma</a>, ItaloStudy Editorial Team · Last updated December 2026</p>`;
+
       const ssrContent = `<div id="root">
   <article id="ssr-page-content" class="ssr-page-shell">
-    <h1>${safeH1}</h1>
+    <h1>${safeH1}</h1>${authorHtml}
     <p class="ssr-intro">${safeIntro}</p>${keyPointsHtml}${tableHtml}${sectionsHtml}${faqsHtml}${relatedLinksHtml}
   </article>
 </div>`;
