@@ -109,8 +109,8 @@ const FAQSection = () => {
                                 transition={{ duration: 0.4, ease: "easeOut" }}
                             >
                                 <FAQItem
-                                    questionKey={`faq_2026_q${index + 1}`}
-                                    answerKey={`faq_2026_a${index + 1}`}
+                                    questionKey={`faq_2027_q${index + 1}`}
+                                    answerKey={`faq_2027_a${index + 1}`}
                                     fallbackQuestion={t(`landing.faq.q${index + 1}`)}
                                     fallbackAnswer={t(`landing.faq.a${index + 1}`)}
                                     isOpen={openIndex === index}

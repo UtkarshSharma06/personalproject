@@ -45,7 +45,7 @@ const faqs = [
 ];
 
 export default function TolcCutoffTrends() {
-    const { getField } = usePageContent('tolc-cutoff-trends-2026');
+    const { getField } = usePageContent('tolc-cutoff-trends-2027');
     const [activeSection, setActiveSection] = useState('overview');
 
     useEffect(() => {
@@ -64,7 +64,7 @@ export default function TolcCutoffTrends() {
     }, []);
 
     return (
-        <CmsPageWrapper slug="tolc-cutoff-trends-2026">
+        <CmsPageWrapper slug="tolc-cutoff-trends-2027">
             <Layout
                 variant="public"
                 subNavigation={

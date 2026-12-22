@@ -46,7 +46,7 @@ const faqs = [
 ];
 
 export default function TolcVsImat() {
-    const { getField } = usePageContent('tolc-vs-imat-2026');
+    const { getField } = usePageContent('tolc-vs-imat-2027');
     const [activeSection, setActiveSection] = useState('overview');
 
     useEffect(() => {
@@ -65,7 +65,7 @@ export default function TolcVsImat() {
     }, []);
 
     return (
-        <CmsPageWrapper slug="tolc-vs-imat-2026">
+        <CmsPageWrapper slug="tolc-vs-imat-2027">
             <Layout
                 variant="public"
                 subNavigation={

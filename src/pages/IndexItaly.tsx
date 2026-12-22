@@ -40,7 +40,7 @@ import PWNavbar from '@/components/home/PWNavbar';
 import PWStudyResources from '@/components/home/PWStudyResources';
 import PWCourses from '@/components/home/PWCourses';
 
-import faqData from '@/data/italy-faqs-2026.json';
+import faqData from '@/data/italy-faqs-2027.json';
 import seoData from '@/data/seo/seo-it.json';
 
 const AcademicBackground = memo(() => {

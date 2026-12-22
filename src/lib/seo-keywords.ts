@@ -39,7 +39,7 @@ export const CORE_KEYWORDS =
     "imat syllabus 2027 pdf free download, imat syllabus pdf free download, imat 2027 syllabus pdf, imat syllabus 2027 pdf, " +
     "imat 2027 biology chemistry physics mathematics, imat 2027 date, imat date 2027, imat exam date 2027, imat dates 2027, imat exam dates 2027, imat 2027 dates, data imat 2027, " +
     "imat registration 2027, imat 2027 registration, imat application 2027, imat 2027 registration date, imat exam 2027 registration date, imat 2027 iscrizione, imat 2027 deadline, universitaly imat 2027, " +
-    "imat test centers 2027, when is imat 2027, when is imat exam 2027, when is the imat exam 2027, expect the imat test in the first half of september 2026, " +
+    "imat test centers 2027, when is imat 2027, when is imat exam 2027, when is the imat exam 2027, expect the imat test in the first half of september 2027, " +
     "imat exam fee 2027, imat exam fees, imat italy 2027, imat exam italy, imat test 2027, " +
     "imat vs neet, is imat easier than neet, is imat difficult than neet, imat stands for, inat 2027 syllabus, " +
     "imat critical thinking, imat study plan, imat preparation course rome, imat preparation course milan, " +

@@ -24,7 +24,7 @@ import PWNavbar from '@/components/home/PWNavbar';
 const PWStudyResources = lazy(() => import('@/components/home/PWStudyResources'));
 const PWCourses = lazy(() => import('@/components/home/PWCourses'));
 const GlobalPlusPassPromo = lazy(() => import('@/components/pricing/GlobalPlusPassPromo'));
-import faqData from '@/data/italy-faqs-2026.json';
+import faqData from '@/data/italy-faqs-2027.json';
 
 
 // Non-critical components — lazy loaded

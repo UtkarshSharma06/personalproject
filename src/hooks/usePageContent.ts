@@ -18,8 +18,8 @@ interface UsePageContentReturn {
  * Falls back to hardcoded defaults when no DB record exists.
  *
  * Usage:
- *   const { getField, loading } = usePageContent('cent-s-syllabus-2026');
- *   <h1>{getField('hero_headline', 'CENT-S Detailed Syllabus 2026')}</h1>
+ *   const { getField, loading } = usePageContent('cent-s-syllabus-2027');
+ *   <h1>{getField('hero_headline', 'CENT-S Detailed Syllabus 2027')}</h1>
  */
 export function usePageContent(pageSlug: string): UsePageContentReturn {
     const [content, setContent] = useState<Record<string, string>>({});

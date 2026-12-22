@@ -45,7 +45,7 @@ const faqs = [
 ];
 
 export default function TolcDifficultyAnalysis() {
-    const { getField } = usePageContent('tolc-difficulty-2026');
+    const { getField } = usePageContent('tolc-difficulty-2027');
     const [activeSection, setActiveSection] = useState('overview');
 
     useEffect(() => {
@@ -64,7 +64,7 @@ export default function TolcDifficultyAnalysis() {
     }, []);
 
     return (
-        <CmsPageWrapper slug="tolc-difficulty-2026">
+        <CmsPageWrapper slug="tolc-difficulty-2027">
             <Layout
                 variant="public"
                 subNavigation={

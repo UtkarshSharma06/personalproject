@@ -23,7 +23,7 @@ export default function PWHeroSlider() {
             title: "IMAT Cut-offs Analysis - Milan 74.9, Cagliari 65.1",
             imageMobile: "/mobile-1-cutoffs.webp",
             imageDesktop: "/desktop-1-cutoffs.webp",
-            link: "https://italostudy.com/blog/imat-2026-cut-off-scores-expected-final-by-university"
+            link: "https://italostudy.com/blog/imat-2027-cut-off-scores-expected-final-by-university"
         },
         {
             id: 3,
@@ -37,7 +37,7 @@ export default function PWHeroSlider() {
             title: "CEnT-S 2027 Reasoning on Texts & Data Course",
             imageMobile: "/mobile-3-rtd-course.webp",
             imageDesktop: "/desktop-3-rtd-course.webp",
-            link: "https://italostudy.com/courses/cent-s-2026-video-course"
+            link: "https://italostudy.com/courses/cent-s-2027-video-course"
         },
         {
             id: 5,
@@ -51,7 +51,7 @@ export default function PWHeroSlider() {
             title: "Reasoning on Texts & Data Full Course - Save €5",
             imageMobile: "/mobile-5-rtd-price.webp",
             imageDesktop: "/desktop-5-rtd-price.webp",
-            link: "https://italostudy.com/courses/cent-s-2026-video-course"
+            link: "https://italostudy.com/courses/cent-s-2027-video-course"
         },
         {
             id: 7,

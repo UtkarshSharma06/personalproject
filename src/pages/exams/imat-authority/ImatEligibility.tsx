@@ -57,7 +57,7 @@ const faqs = [
 
 export default function ImatEligibility() {
     const navigate = useNavigate();
-    const { getField } = usePageContent('imat-eligibility-criteria-2026');
+    const { getField } = usePageContent('imat-eligibility-criteria-2027');
     const [activeSection, setActiveSection] = useState('overview');
 
     useEffect(() => {
@@ -76,7 +76,7 @@ export default function ImatEligibility() {
     }, []);
 
     return (
-        <CmsPageWrapper slug="imat-eligibility-criteria-2026">
+        <CmsPageWrapper slug="imat-eligibility-criteria-2027">
             <Layout
                 variant="public"
                 subNavigation={

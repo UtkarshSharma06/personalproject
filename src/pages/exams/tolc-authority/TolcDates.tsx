@@ -48,7 +48,7 @@ const faqs = [
 ];
 
 export default function TolcDates() {
-    const { getField } = usePageContent('tolc-dates-2026');
+    const { getField } = usePageContent('tolc-dates-2027');
     const [activeSection, setActiveSection] = useState('overview');
 
     useEffect(() => {
@@ -67,7 +67,7 @@ export default function TolcDates() {
     }, []);
 
     return (
-        <CmsPageWrapper slug="tolc-dates-2026">
+        <CmsPageWrapper slug="tolc-dates-2027">
             <Layout
                 variant="public"
                 subNavigation={

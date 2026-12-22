@@ -57,7 +57,7 @@ const faqs = [
 
 export default function ImatCutoffTrends() {
     const navigate = useNavigate();
-    const { getField } = usePageContent('imat-cutoff-trends-2026');
+    const { getField } = usePageContent('imat-cutoff-trends-2027');
     const [activeSection, setActiveSection] = useState('overview');
 
     useEffect(() => {
@@ -76,7 +76,7 @@ export default function ImatCutoffTrends() {
     }, []);
 
     return (
-        <CmsPageWrapper slug="imat-cutoff-trends-2026">
+        <CmsPageWrapper slug="imat-cutoff-trends-2027">
             <Layout
                 variant="public"
                 subNavigation={

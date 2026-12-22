@@ -56,7 +56,7 @@ const faqs = [
 
 export default function ImatDifficultyAnalysis() {
     const navigate = useNavigate();
-    const { getField } = usePageContent('imat-exam-difficulty-2026');
+    const { getField } = usePageContent('imat-exam-difficulty-2027');
     const [activeSection, setActiveSection] = useState('overview');
 
     useEffect(() => {
@@ -82,7 +82,7 @@ export default function ImatDifficultyAnalysis() {
     };
 
     return (
-        <CmsPageWrapper slug="imat-exam-difficulty-2026">
+        <CmsPageWrapper slug="imat-exam-difficulty-2027">
             <Layout
                 variant="public"
                 subNavigation={

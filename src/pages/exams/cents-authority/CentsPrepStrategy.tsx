@@ -64,7 +64,7 @@ const strategySteps = [
 ];
 
 export default function CentsPrepStrategy() {
-    const { getField } = usePageContent('cent-s-preparation-strategy-2026');
+    const { getField } = usePageContent('cent-s-preparation-strategy-2027');
     const [activeSection, setActiveSection] = React.useState('overview');
 
     React.useEffect(() => {
@@ -84,7 +84,7 @@ export default function CentsPrepStrategy() {
     }, []);
 
     return (
-        <CmsPageWrapper slug="cent-s-preparation-strategy-2026">
+        <CmsPageWrapper slug="cent-s-preparation-strategy-2027">
             <Layout
                 variant="public"
                 subNavigation={

@@ -47,7 +47,7 @@ const faqs = [
 ];
 
 export default function CentsPatternGuide() {
-    const { getField } = usePageContent('cent-s-exam-pattern-2026');
+    const { getField } = usePageContent('cent-s-exam-pattern-2027');
     const [activeSection, setActiveSection] = React.useState('overview');
 
     React.useEffect(() => {
@@ -67,7 +67,7 @@ export default function CentsPatternGuide() {
     }, []);
 
     return (
-        <CmsPageWrapper slug="cent-s-exam-pattern-2026">
+        <CmsPageWrapper slug="cent-s-exam-pattern-2027">
             <Layout
                 variant="public"
                 subNavigation={

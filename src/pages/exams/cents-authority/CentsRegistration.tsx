@@ -52,7 +52,7 @@ const faqs = [
 ];
 
 export default function CentsRegistration() {
-    const { getField } = usePageContent('cent-s-registration-2026');
+    const { getField } = usePageContent('cent-s-registration-2027');
     const [activeSection, setActiveSection] = React.useState('overview');
 
     React.useEffect(() => {
@@ -78,7 +78,7 @@ export default function CentsRegistration() {
     };
 
     return (
-        <CmsPageWrapper slug="cent-s-registration-2026">
+        <CmsPageWrapper slug="cent-s-registration-2027">
             <Layout
                 variant="public"
                 subNavigation={

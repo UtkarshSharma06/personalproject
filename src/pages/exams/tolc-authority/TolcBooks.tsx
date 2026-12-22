@@ -53,7 +53,7 @@ const faqs = [
 ];
 
 export default function TolcBooks() {
-    const { getField } = usePageContent('tolc-books-2026');
+    const { getField } = usePageContent('tolc-books-2027');
     const [activeSection, setActiveSection] = useState('overview');
 
     useEffect(() => {
@@ -72,7 +72,7 @@ export default function TolcBooks() {
     }, []);
 
     return (
-        <CmsPageWrapper slug="tolc-books-2026">
+        <CmsPageWrapper slug="tolc-books-2027">
             <Layout
                 variant="public"
                 subNavigation={
