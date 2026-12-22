@@ -39,9 +39,9 @@ const sections = [
 ];
 
 const faqs = [
-    { question: 'How do I register for the CENT-S?', answer: 'Registration is done through the official CISIA portal (cisia.eu). You must create an account, select the CENT-S module, choose a date/test center (@HOME or @UNI), and pay the official €35 exam fee.' },
+    { question: 'How do I register for the CENT-S?', answer: 'Registration is done through the official CISIA portal (cisia.eu). You must create an account, select the CENT-S module, choose a date/test center (@HOME or @UNI), and pay the official €55 exam fee.' },
     { question: 'Is the CENT-S registration different from University application?', answer: "Yes. Registering for the CENT-S only books the exam. You must also apply to your specific university's 'Bando' (Call for Admission) separately." },
-    { question: 'What is the registration fee for CENT-S?', answer: 'The standardized official fee is €35 per attempt for both EU and Non-EU candidates. This is paid securely via international credit card (Visa/Mastercard) or PagoPA on the CISIA portal.' },
+    { question: 'What is the registration fee for CENT-S?', answer: 'The standardized official fee is €55 per attempt for both EU and Non-EU candidates. This is paid securely via international credit card (Visa/Mastercard) or PagoPA on the CISIA portal.' },
     { question: 'Can I register for multiple dates at once?', answer: 'No. You can only have one active CENT-S registration at a time. After sitting the exam, you can register for a new date in the following macro-period.' },
     { question: 'Do I need my passport to register?', answer: 'Yes. You will need your passport number (or EU identity card) to create your CISIA profile.' },
     { question: 'What is a "Codice Fiscale"?', answer: 'It is an Italian tax code. International students can often generate a temporary one on the CISIA portal during registration.' },
@@ -90,8 +90,8 @@ export default function CentsRegistration() {
                 }
             >
                 <SEOHead
-                    title="CEnT-S Registration & Exam Fee 2027: €35 Fee, CISIA Portal & Dates"
-                    description="Official CEnT-S exam fee is €35 per test. Complete step-by-step registration guide on the CISIA portal, payment methods (Credit Card / PagoPA), and deadlines."
+                    title="CEnT-S Registration & Exam Fee 2027: €55 Fee, CISIA Portal & Dates"
+                    description="Official CEnT-S exam fee is €55 per test. Complete step-by-step registration guide on the CISIA portal, payment methods (Credit Card / PagoPA), and deadlines."
                     keywords="cents exam fee, cent-s fee, cent-s exam cost, cent-s registration 2027, cent-s registration 2027, cisia portal registration, cent-s fee payment, study italy registration guide, tolc-s registration"
                 />
 
@@ -224,14 +224,14 @@ export default function CentsRegistration() {
                                                 Exam Fees & Payment Modes
                                             </h2>
                                             <p className="text-lg text-slate-300 leading-relaxed font-normal mb-8 max-w-3xl">
-                                                The standardized registration fee for the CEnT-S is <strong className="text-white font-semibold">€35.00 per attempt</strong> for both EU and international candidates. Payments are processed securely via the official CISIA portal using PagoPA or international credit/debit cards.
+                                                The standardized registration fee for the CEnT-S is <strong className="text-white font-semibold">€55.00 per attempt</strong> for both EU and international candidates. Payments are processed securely via the official CISIA portal using PagoPA or international credit/debit cards.
                                             </p>
 
                                             {/* Apple-grade Fee Overview Card */}
                                             <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-8">
                                                 <div className="p-6 bg-white/[0.04] rounded-2xl border border-white/10 backdrop-blur-md">
                                                     <div className="text-xs uppercase tracking-wider text-slate-400 font-semibold mb-1">Standardized Fee</div>
-                                                    <div className="text-3xl font-extrabold text-white mb-1">€35.00</div>
+                                                    <div className="text-3xl font-extrabold text-white mb-1">€55.00</div>
                                                     <div className="text-xs text-slate-400">Per exam session attempt</div>
                                                 </div>
                                                 <div className="p-6 bg-white/[0.04] rounded-2xl border border-white/10 backdrop-blur-md">

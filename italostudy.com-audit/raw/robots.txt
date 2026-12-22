@@ -1,0 +1,91 @@
+User-agent: *
+Allow: /
+
+# App routes — not indexable public content
+Disallow: /dashboard
+Disallow: /admin
+Disallow: /api/
+Disallow: /mobile/
+Disallow: /auth
+Disallow: /auth/
+Disallow: /settings
+Disallow: /billing
+Disallow: /onboarding
+Disallow: /community
+Disallow: /reset-password
+Disallow: /subjects
+Disallow: /practice
+Disallow: /mock-exams
+Disallow: /learning
+Disallow: /answers
+Disallow: /answers/
+
+# Block noisy query parameters while allowing clean pagination, discovery, and tracking
+Disallow: /*?*search=*
+Disallow: /*?*q=*
+Disallow: /*?*sort=*
+Disallow: /*?*filter=*
+Disallow: /*?*session=*
+Disallow: /*?*token=*
+Disallow: /*?country=*
+
+User-agent: Googlebot
+Allow: /
+Disallow: /api/
+Disallow: /mobile/
+Disallow: /dashboard
+Disallow: /auth
+Disallow: /learning
+Disallow: /answers
+Disallow: /*?*search=*
+Disallow: /*?*q=*
+Disallow: /*?*sort=*
+Disallow: /*?*filter=*
+Disallow: /*?*session=*
+Disallow: /*?*token=*
+Disallow: /*?country=*
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: YandexBot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: CCBot
+Allow: /                                                                    
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+User-agent: Mercury
+Allow: /
+
+# Sitemap Index
+Sitemap: https://italostudy.com/sitemap.xml

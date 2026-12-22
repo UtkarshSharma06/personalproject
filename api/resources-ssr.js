@@ -128,7 +128,18 @@ export default async function handler(req, res) {
       html = html.replace('</head>', `${ogTags}\n</head>`);
     }
 
-    // 4. Inject ItemList schema
+    // 4. Inject BreadcrumbList schema
+    const breadcrumbLd = JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://italostudy.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Free Study Resources", "item": "https://italostudy.com/resources" }
+      ]
+    });
+    html = html.replace('</head>', `  <script type="application/ld+json">${breadcrumbLd}</script>\n</head>`);
+
+    // 5. Inject ItemList schema
     if (resources && resources.length > 0) {
       const schema = JSON.stringify(buildItemListSchema(resources), null, 2);
       html = html.replace('</head>', `  <script type="application/ld+json">\n${schema}\n  </script>\n</head>`);

@@ -50,7 +50,7 @@ const sections = [
 const faqs = [
     {
         question: "What exactly is the CENT-S Exam?",
-        answer: "The CENT-S (CISIA English Test – Science) is the standardized entrance exam for English-taught Bachelor's degrees in scientific, technological, and economic fields in Italy. It has replaced the English TOLC-I, TOLC-E, and TOLC-F for many universities."
+        answer: "The CENT-S (CISIA English Test – Science) is the standardized entrance exam for English-taught Bachelor's degrees in scientific, technological, and economic fields in Italy. It is administered by CISIA and is used by many universities for admission to English-taught STEM and Science programs."
     },
     {
         question: "Is CENT-S mandatory for international students?",
@@ -125,8 +125,8 @@ export default function CentsUltimateGuide() {
                 }
             >
                 <SEOHead
-                    title="CEnT-S Exam 2027: Syllabus, Exam Dates, Fees (€35) & Free Mocks | ItaloStudy"
-                    description="Master the Italian CEnT-S 2027 entrance exam. Download official CISIA syllabus, check registration dates, exam fee (€35), and take free full-length simulated mocks."
+                    title="CEnT-S Exam 2027: Syllabus, Exam Dates, Fees (€55) & Free Mocks | ItaloStudy"
+                    description="Master the Italian CEnT-S 2027 entrance exam. Download official CISIA syllabus, check registration dates, exam fee (€55), and take free full-length simulated mocks."
                     keywords="cent-s exam, cents exam 2027, cent-s syllabus, cents exam fee, cent-s registration, cisia english test science, cent-s mock test, cent-s past papers, italostudy"
                     faqs={faqs}
                     schemas={[

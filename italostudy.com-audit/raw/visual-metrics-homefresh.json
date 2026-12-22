@@ -1,0 +1,6006 @@
+{
+ "home-fresh_desktop": {
+  "errs": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "WebSocket connection to 'wss://jyjhpqtqbwtxxgijxetq.supabase.co/realtime/v1/websocket?apikey=sb_publishable_LZduUlJ96GYtgyo0l-iTzw_P-8Glk_v&vsn=1.0.0' failed: Establishing a tunnel via proxy server fa",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Connecting to 'https://get.geojs.io/v1/ip/country.json' violates the following Content Security Policy directive: \"connect-src 'self' blob: https://*.supabase.co wss://*.supabase.co https://*.google-a",
+   "Fetch API cannot load https://get.geojs.io/v1/ip/country.json. Refused to connect because it violates the document's Content Security Policy.",
+   "WebSocket connection to 'wss://jyjhpqtqbwtxxgijxetq.supabase.co/realtime/v1/websocket?apikey=sb_publishable_LZduUlJ96GYtgyo0l-iTzw_P-8Glk_v&vsn=1.0.0' failed: Establishing a tunnel via proxy server fa",
+   "WebSocket connection to 'wss://jyjhpqtqbwtxxgijxetq.supabase.co/realtime/v1/websocket?apikey=sb_publishable_LZduUlJ96GYtgyo0l-iTzw_P-8Glk_v&vsn=1.0.0' failed: Establishing a tunnel via proxy server fa",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "WebSocket connection to 'wss://jyjhpqtqbwtxxgijxetq.supabase.co/realtime/v1/websocket?apikey=sb_publishable_LZduUlJ96GYtgyo0l-iTzw_P-8Glk_v&vsn=1.0.0' failed: Establishing a tunnel via proxy server fa",
+   "WebSocket connection to 'wss://jyjhpqtqbwtxxgijxetq.supabase.co/realtime/v1/websocket?apikey=sb_publishable_LZduUlJ96GYtgyo0l-iTzw_P-8Glk_v&vsn=1.0.0' failed: Establishing a tunnel via proxy server fa",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED"
+  ],
+  "fail": [
+   "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092 net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://www.googletagmanager.com/gtag/js?id=G-534CETZ7YR net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://res.cloudinary.com/dy1w1to9c/image/upload/v1772358507/f6qjs0abjlpew5zidj3n.png net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://jyjhpqtqbwtxxgijxetq.supabase.co/rest/v1/system_settings?select=value&key=eq.pricing_plans net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://api.exchangerate-api.com/v4/latest/EUR net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://ipapi.co/json/ net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://res.cloudinary.com/dy1w1to9c/image/upload/v1772358507/f6qjs0abjlpew5zidj3n.png net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://www.youtube.com/embed/Q5-m1_gZoJI?autoplay=0&mute=0&loop=1&playlist=Q5-m1_gZoJI&controls=1&modestbranding=1&rel=0 net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://api.country.is/ net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://jyjhpqtqbwtxxgijxetq.supabase.co/rest/v1/site_announcements?select=*&is_active=eq.true&order=created_at.desc net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://jyjhpqtqbwtxxgijxetq.supabase.co/rest/v1/courses?select=*&is_active=eq.true net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://jyjhpqtqbwtxxgijxetq.supabase.co/rest/v1/system_settings?select=value&key=eq.pricing_coupon_message net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://ipwho.is/ net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://ipapi.co/json/ net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7472926437419938 net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://res.cloudinary.com/dy1w1to9c/image/upload/f_auto,q_auto:good,w_80,c_limit/v1772044186/site-reviews/k3soqxcxrgw9jboricl4.png net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://res.cloudinary.com/dy1w1to9c/image/upload/f_auto,q_auto:good,w_80,c_limit/v1772044123/site-reviews/emckjlgxgamcnuzbafcd.png net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://res.cloudinary.com/dy1w1to9c/image/upload/f_auto,q_auto:good,w_80,c_limit/v1772044075/site-reviews/ejvnkhahqn1eptjgkzbg.png net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://res.cloudinary.com/dy1w1to9c/image/upload/f_auto,q_auto:good,w_80,c_limit/v1772043950/site-reviews/bcdnb6oudeb3ksb70otj.png net::ERR_TUNNEL_CONNECTION_FAILED"
+  ],
+  "timeline": [
+   {
+    "ms": 324,
+    "txt": "",
+    "skel": 0,
+    "rootKids": 0
+   },
+   {
+    "ms": 854,
+    "txt": "ItaloStudy — Europe's Trusted Platform for Italian University Admissions & Exam Prep Exams Mocks Res",
+    "h1": "ItaloStudy — Europe's Trusted Platform for Italian University Admissions & Exam Prep",
+    "skel": 3,
+    "rootKids": 3
+   },
+   {
+    "ms": 1504,
+    "txt": "ItaloStudy — Europe's Trusted Platform for Italian University Admissions & Exam Prep Exams Mocks Res",
+    "h1": "ItaloStudy — Europe's Trusted Platform for Italian University Admissions & Exam Prep",
+    "skel": 3,
+    "rootKids": 3
+   },
+   {
+    "ms": 3011,
+    "txt": "ItaloStudy — Europe's Trusted Platform for Italian University Admissions & Exam Prep Exams Mocks Res",
+    "h1": "ItaloStudy — Europe's Trusted Platform for Italian University Admissions & Exam Prep",
+    "skel": 3,
+    "rootKids": 3
+   }
+  ],
+  "status": 200,
+  "m": {
+   "title": "ItaloStudy | Free CEnT-S & IMAT Prep 2027: Unlimited Mocks & Lectures",
+   "vw": 1280,
+   "scrollW": 1280,
+   "scrollH": 13625,
+   "overflow": [
+    {
+     "tag": "DIV",
+     "text": "",
+     "x": 1280,
+     "y": 80,
+     "w": 1280,
+     "h": 242
+    },
+    {
+     "tag": "A",
+     "text": "",
+     "x": 1280,
+     "y": 80,
+     "w": 1280,
+     "h": 242
+    },
+    {
+     "tag": "DIV",
+     "text": "",
+     "x": 1280,
+     "y": 80,
+     "w": 1280,
+     "h": 242
+    },
+    {
+     "tag": "PICTURE",
+     "text": "",
+     "x": 1280,
+     "y": 80,
+     "w": 1280,
+     "h": 242
+    },
+    {
+     "tag": "IMG",
+     "text": "IMAT Cut-offs Analysis - Milan 74.9, Cagliari 65.1",
+     "x": 1280,
+     "y": 80,
+     "w": 1280,
+     "h": 242
+    },
+    {
+     "tag": "DIV",
+     "text": "",
+     "x": 2560,
+     "y": 80,
+     "w": 1280,
+     "h": 242
+    },
+    {
+     "tag": "A",
+     "text": "",
+     "x": 2560,
+     "y": 80,
+     "w": 1280,
+     "h": 242
+    },
+    {
+     "tag": "DIV",
+     "text": "",
+     "x": 2560,
+     "y": 80,
+     "w": 1280,
+     "h": 242
+    }
+   ],
+   "h1": [
+    {
+     "tag": "H1",
+     "text": "ItaloStudy — Europe's Trusted Platform for Italian",
+     "x": -1,
+     "y": -1,
+     "w": 1,
+     "h": 1,
+     "fs": "16px",
+     "vis": true,
+     "ff": "\"Plus Jakarta Sans\", Inter, system-ui, sans-serif"
+    }
+   ],
+   "foldInter": [
+    {
+     "tag": "A",
+     "text": "",
+     "x": 32,
+     "y": 20,
+     "w": 170,
+     "h": 40
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Exams",
+     "x": 234,
+     "y": 18,
+     "w": 113,
+     "h": 45
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Mocks",
+     "x": 379,
+     "y": 28,
+     "w": 70,
+     "h": 24
+    },
+    {
+     "tag": "A",
+     "text": "Resources FREE",
+     "x": 468,
+     "y": 28,
+     "w": 120,
+     "h": 24
+    },
+    {
+     "tag": "A",
+     "text": "Pricing",
+     "x": 608,
+     "y": 28,
+     "w": 52,
+     "h": 24
+    },
+    {
+     "tag": "A",
+     "text": "Courses",
+     "x": 680,
+     "y": 28,
+     "w": 62,
+     "h": 24
+    },
+    {
+     "tag": "A",
+     "text": "Blog",
+     "x": 762,
+     "y": 28,
+     "w": 33,
+     "h": 24
+    },
+    {
+     "tag": "A",
+     "text": "About",
+     "x": 815,
+     "y": 28,
+     "w": 45,
+     "h": 24
+    },
+    {
+     "tag": "A",
+     "text": "Store",
+     "x": 880,
+     "y": 28,
+     "w": 39,
+     "h": 24
+    },
+    {
+     "tag": "A",
+     "text": "Contact",
+     "x": 939,
+     "y": 28,
+     "w": 58,
+     "h": 24
+    },
+    {
+     "tag": "A",
+     "text": "Doubtster",
+     "x": 876,
+     "y": 22,
+     "w": 127,
+     "h": 36
+    },
+    {
+     "tag": "BUTTON",
+     "text": "",
+     "x": 1020,
+     "y": 24,
+     "w": 72,
+     "h": 32
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Login / Register",
+     "x": 1108,
+     "y": 19,
+     "w": 140,
+     "h": 42
+    },
+    {
+     "tag": "A",
+     "text": "",
+     "x": 0,
+     "y": 80,
+     "w": 1280,
+     "h": 241
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Go to slide 1",
+     "x": 581,
+     "y": 337,
+     "w": 10,
+     "h": 10
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Go to slide 2",
+     "x": 600,
+     "y": 338,
+     "w": 8,
+     "h": 8
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Go to slide 3",
+     "x": 618,
+     "y": 338,
+     "w": 8,
+     "h": 8
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Go to slide 4",
+     "x": 636,
+     "y": 338,
+     "w": 8,
+     "h": 8
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Go to slide 5",
+     "x": 654,
+     "y": 338,
+     "w": 8,
+     "h": 8
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Go to slide 6",
+     "x": 672,
+     "y": 338,
+     "w": 8,
+     "h": 8
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Go to slide 7",
+     "x": 690,
+     "y": 338,
+     "w": 8,
+     "h": 8
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Get Started Now",
+     "x": 32,
+     "y": 695,
+     "w": 201,
+     "h": 48
+    }
+   ],
+   "interN": 134,
+   "small24": [
+    {
+     "tag": "BUTTON",
+     "text": "Go to slide 1",
+     "x": 581,
+     "y": 337,
+     "w": 10,
+     "h": 10
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Go to slide 2",
+     "x": 600,
+     "y": 338,
+     "w": 8,
+     "h": 8
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Go to slide 3",
+     "x": 618,
+     "y": 338,
+     "w": 8,
+     "h": 8
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Go to slide 4",
+     "x": 636,
+     "y": 338,
+     "w": 8,
+     "h": 8
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Go to slide 5",
+     "x": 654,
+     "y": 338,
+     "w": 8,
+     "h": 8
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Go to slide 6",
+     "x": 672,
+     "y": 338,
+     "w": 8,
+     "h": 8
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Go to slide 7",
+     "x": 690,
+     "y": 338,
+     "w": 8,
+     "h": 8
+    },
+    {
+     "tag": "A",
+     "text": "About Us",
+     "x": 278,
+     "y": 13235,
+     "w": 54,
+     "h": 16
+    },
+    {
+     "tag": "A",
+     "text": "Blog & News",
+     "x": 278,
+     "y": 13269,
+     "w": 73,
+     "h": 16
+    },
+    {
+     "tag": "A",
+     "text": "ItaloStudy Store",
+     "x": 278,
+     "y": 13303,
+     "w": 92,
+     "h": 16
+    },
+    {
+     "tag": "A",
+     "text": "Pricing Plans",
+     "x": 278,
+     "y": 13337,
+     "w": 75,
+     "h": 16
+    },
+    {
+     "tag": "A",
+     "text": "Contact Us",
+     "x": 278,
+     "y": 13371,
+     "w": 64,
+     "h": 16
+    },
+    {
+     "tag": "A",
+     "text": "Status",
+     "x": 278,
+     "y": 13405,
+     "w": 36,
+     "h": 16
+    },
+    {
+     "tag": "A",
+     "text": "Ultimate Guide 2027",
+     "x": 533,
+     "y": 13235,
+     "w": 118,
+     "h": 16
+    },
+    {
+     "tag": "A",
+     "text": "Exam Fees (€35 Guide)",
+     "x": 533,
+     "y": 13269,
+     "w": 135,
+     "h": 16
+    },
+    {
+     "tag": "A",
+     "text": "Free Practice Test",
+     "x": 533,
+     "y": 13303,
+     "w": 104,
+     "h": 16
+    },
+    {
+     "tag": "A",
+     "text": "For Turkish Students",
+     "x": 533,
+     "y": 13337,
+     "w": 119,
+     "h": 16
+    },
+    {
+     "tag": "A",
+     "text": "Detailed Syllabus 2027",
+     "x": 533,
+     "y": 13371,
+     "w": 132,
+     "h": 16
+    },
+    {
+     "tag": "A",
+     "text": "Exam Pattern & Scoring",
+     "x": 533,
+     "y": 13405,
+     "w": 136,
+     "h": 16
+    },
+    {
+     "tag": "A",
+     "text": "Ultimate Guide 2027",
+     "x": 787,
+     "y": 13235,
+     "w": 118,
+     "h": 16
+    },
+    {
+     "tag": "A",
+     "text": "Past Papers (2016-2026)",
+     "x": 787,
+     "y": 13269,
+     "w": 144,
+     "h": 16
+    },
+    {
+     "tag": "A",
+     "text": "Free Practice Test",
+     "x": 787,
+     "y": 13303,
+     "w": 104,
+     "h": 16
+    },
+    {
+     "tag": "A",
+     "text": "Score Calculator",
+     "x": 787,
+     "y": 13337,
+     "w": 95,
+     "h": 16
+    },
+    {
+     "tag": "A",
+     "text": "Cutoff Estimator",
+     "x": 787,
+     "y": 13371,
+     "w": 93,
+     "h": 16
+    },
+    {
+     "tag": "A",
+     "text": "Question Bank (2000+)",
+     "x": 787,
+     "y": 13405,
+     "w": 135,
+     "h": 16
+    },
+    {
+     "tag": "A",
+     "text": "Study in Italy Guide 2027",
+     "x": 1042,
+     "y": 13235,
+     "w": 144,
+     "h": 16
+    },
+    {
+     "tag": "A",
+     "text": "Universitaly Pre-Enrollment Guide",
+     "x": 1042,
+     "y": 13269,
+     "w": 194,
+     "h": 16
+    },
+    {
+     "tag": "A",
+     "text": "Study from Pakistan",
+     "x": 1042,
+     "y": 13303,
+     "w": 116,
+     "h": 16
+    },
+    {
+     "tag": "A",
+     "text": "Study from Bangladesh",
+     "x": 1042,
+     "y": 13337,
+     "w": 135,
+     "h": 16
+    },
+    {
+     "tag": "A",
+     "text": "Study from India",
+     "x": 1042,
+     "y": 13371,
+     "w": 95,
+     "h": 16
+    },
+    {
+     "tag": "A",
+     "text": "Top Universities List",
+     "x": 1042,
+     "y": 13405,
+     "w": 116,
+     "h": 16
+    },
+    {
+     "tag": "A",
+     "text": "Privacy",
+     "x": 24,
+     "y": 13557,
+     "w": 43,
+     "h": 20
+    },
+    {
+     "tag": "A",
+     "text": "Terms",
+     "x": 91,
+     "y": 13557,
+     "w": 36,
+     "h": 20
+    },
+    {
+     "tag": "A",
+     "text": "Refunds",
+     "x": 151,
+     "y": 13557,
+     "w": 48,
+     "h": 20
+    }
+   ],
+   "small48": 61,
+   "fixed": [
+    {
+     "tag": "OL",
+     "text": "",
+     "x": 860,
+     "y": 688,
+     "w": 420,
+     "h": 32
+    },
+    {
+     "tag": "HEADER",
+     "text": "Exams Mocks Resources FREE Pricing Courses Blog Ab",
+     "x": 0,
+     "y": 0,
+     "w": 1280,
+     "h": 80
+    }
+   ],
+   "sizes": {
+    "7": 2,
+    "9": 1,
+    "10": 8,
+    "11": 15,
+    "12": 52,
+    "13": 41,
+    "14": 115,
+    "15": 14,
+    "16": 34,
+    "17": 1,
+    "18": 31,
+    "20": 4,
+    "22": 3,
+    "24": 8,
+    "34": 6,
+    "36": 2,
+    "40": 6,
+    "48": 6,
+    "56": 1,
+    "80": 1
+   },
+   "checked": 346,
+   "skipped": 5,
+   "lowN": 46,
+   "low": [
+    {
+     "tag": "SPAN",
+     "text": "×",
+     "x": 635,
+     "y": 1747,
+     "w": 13,
+     "h": 28,
+     "cr": 1.48,
+     "need": 4.5,
+     "fs": 20,
+     "fg": [
+      203,
+      213,
+      225,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "Question 14 of 55",
+     "x": 221,
+     "y": 2213,
+     "w": 391,
+     "h": 17,
+     "cr": 4.47,
+     "need": 4.5,
+     "fs": 11,
+     "fg": [
+      99,
+      102,
+      241,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "A",
+     "x": 234,
+     "y": 2333,
+     "w": 20,
+     "h": 20,
+     "cr": 3.67,
+     "need": 4.5,
+     "fs": 10,
+     "fg": [
+      255,
+      255,
+      255,
+      1
+     ],
+     "bg": [
+      244,
+      63,
+      94
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "B",
+     "x": 234,
+     "y": 2389,
+     "w": 20,
+     "h": 20,
+     "cr": 3.77,
+     "need": 4.5,
+     "fs": 10,
+     "fg": [
+      255,
+      255,
+      255,
+      1
+     ],
+     "bg": [
+      5,
+      150,
+      105
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "C",
+     "x": 234,
+     "y": 2445,
+     "w": 20,
+     "h": 20,
+     "cr": 4.34,
+     "need": 4.5,
+     "fs": 10,
+     "fg": [
+      100,
+      116,
+      139,
+      1
+     ],
+     "bg": [
+      241,
+      245,
+      249
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "D",
+     "x": 234,
+     "y": 2501,
+     "w": 20,
+     "h": 20,
+     "cr": 4.34,
+     "need": 4.5,
+     "fs": 10,
+     "fg": [
+      100,
+      116,
+      139,
+      1
+     ],
+     "bg": [
+      241,
+      245,
+      249
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "Question 14",
+     "x": 1001,
+     "y": 2213,
+     "w": 58,
+     "h": 17,
+     "cr": 2.47,
+     "need": 4.5,
+     "fs": 11,
+     "fg": [
+      148,
+      163,
+      184,
+      1
+     ],
+     "bg": [
+      250,
+      251,
+      252
+     ]
+    },
+    {
+     "tag": "P",
+     "text": "Doubtster explanations follow the CEnT-S, IMAT and",
+     "x": 96,
+     "y": 2813,
+     "w": 1088,
+     "h": 17,
+     "cr": 2.56,
+     "need": 4.5,
+     "fs": 11,
+     "fg": [
+      148,
+      163,
+      184,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "Trustpilot",
+     "x": 628,
+     "y": 3713,
+     "w": 85,
+     "h": 28,
+     "cr": 2.57,
+     "need": 4.5,
+     "fs": 18,
+     "fg": [
+      0,
+      182,
+      122,
+      1
+     ],
+     "bg": [
+      252,
+      252,
+      252
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "100+ REVIEWS",
+     "x": 777,
+     "y": 3719,
+     "w": 85,
+     "h": 15,
+     "cr": 2.5,
+     "need": 4.5,
+     "fs": 10,
+     "fg": [
+      148,
+      163,
+      184,
+      1
+     ],
+     "bg": [
+      252,
+      252,
+      252
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "2 days ago",
+     "x": -140,
+     "y": 3955,
+     "w": 58,
+     "h": 18,
+     "cr": 3.54,
+     "need": 4.5,
+     "fs": 12,
+     "fg": [
+      136,
+      136,
+      136,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "DIV",
+     "text": "A",
+     "x": 216,
+     "y": 3798,
+     "w": 40,
+     "h": 40,
+     "cr": 3.92,
+     "need": 4.5,
+     "fs": 16,
+     "fg": [
+      255,
+      255,
+      255,
+      1
+     ],
+     "bg": [
+      234,
+      67,
+      53
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "1 week ago",
+     "x": 216,
+     "y": 3955,
+     "w": 59,
+     "h": 18,
+     "cr": 3.54,
+     "need": 4.5,
+     "fs": 12,
+     "fg": [
+      136,
+      136,
+      136,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "3 days ago",
+     "x": 572,
+     "y": 3955,
+     "w": 58,
+     "h": 18,
+     "cr": 3.54,
+     "need": 4.5,
+     "fs": 12,
+     "fg": [
+      136,
+      136,
+      136,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "Just now",
+     "x": 928,
+     "y": 3955,
+     "w": 48,
+     "h": 18,
+     "cr": 3.54,
+     "need": 4.5,
+     "fs": 12,
+     "fg": [
+      136,
+      136,
+      136,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "3 days ago",
+     "x": 1284,
+     "y": 3955,
+     "w": 58,
+     "h": 18,
+     "cr": 3.54,
+     "need": 4.5,
+     "fs": 12,
+     "fg": [
+      136,
+      136,
+      136,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "Feb 15, 2026",
+     "x": 1640,
+     "y": 3955,
+     "w": 68,
+     "h": 18,
+     "cr": 3.54,
+     "need": 4.5,
+     "fs": 12,
+     "fg": [
+      136,
+      136,
+      136,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "Feb 14, 2026",
+     "x": 1996,
+     "y": 3955,
+     "w": 68,
+     "h": 18,
+     "cr": 3.54,
+     "need": 4.5,
+     "fs": 12,
+     "fg": [
+      136,
+      136,
+      136,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "3 days ago",
+     "x": 2352,
+     "y": 3955,
+     "w": 58,
+     "h": 18,
+     "cr": 3.54,
+     "need": 4.5,
+     "fs": 12,
+     "fg": [
+      136,
+      136,
+      136,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "3 days ago",
+     "x": 2708,
+     "y": 3955,
+     "w": 58,
+     "h": 18,
+     "cr": 3.54,
+     "need": 4.5,
+     "fs": 12,
+     "fg": [
+      136,
+      136,
+      136,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "2 days ago",
+     "x": 3064,
+     "y": 3955,
+     "w": 58,
+     "h": 18,
+     "cr": 3.54,
+     "need": 4.5,
+     "fs": 12,
+     "fg": [
+      136,
+      136,
+      136,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "DIV",
+     "text": "A",
+     "x": 3420,
+     "y": 3798,
+     "w": 40,
+     "h": 40,
+     "cr": 3.92,
+     "need": 4.5,
+     "fs": 16,
+     "fg": [
+      255,
+      255,
+      255,
+      1
+     ],
+     "bg": [
+      234,
+      67,
+      53
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "1 week ago",
+     "x": 3420,
+     "y": 3955,
+     "w": 59,
+     "h": 18,
+     "cr": 3.54,
+     "need": 4.5,
+     "fs": 12,
+     "fg": [
+      136,
+      136,
+      136,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "3 days ago",
+     "x": 3776,
+     "y": 3955,
+     "w": 58,
+     "h": 18,
+     "cr": 3.54,
+     "need": 4.5,
+     "fs": 12,
+     "fg": [
+      136,
+      136,
+      136,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "Just now",
+     "x": 4132,
+     "y": 3955,
+     "w": 48,
+     "h": 18,
+     "cr": 3.54,
+     "need": 4.5,
+     "fs": 12,
+     "fg": [
+      136,
+      136,
+      136,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "3 days ago",
+     "x": 4488,
+     "y": 3955,
+     "w": 58,
+     "h": 18,
+     "cr": 3.54,
+     "need": 4.5,
+     "fs": 12,
+     "fg": [
+      136,
+      136,
+      136,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "Feb 15, 2026",
+     "x": 4844,
+     "y": 3955,
+     "w": 68,
+     "h": 18,
+     "cr": 3.54,
+     "need": 4.5,
+     "fs": 12,
+     "fg": [
+      136,
+      136,
+      136,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "Feb 14, 2026",
+     "x": 5200,
+     "y": 3955,
+     "w": 68,
+     "h": 18,
+     "cr": 3.54,
+     "need": 4.5,
+     "fs": 12,
+     "fg": [
+      136,
+      136,
+      136,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "3 days ago",
+     "x": 5556,
+     "y": 3955,
+     "w": 58,
+     "h": 18,
+     "cr": 3.54,
+     "need": 4.5,
+     "fs": 12,
+     "fg": [
+      136,
+      136,
+      136,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "3 days ago",
+     "x": 5912,
+     "y": 3955,
+     "w": 58,
+     "h": 18,
+     "cr": 3.54,
+     "need": 4.5,
+     "fs": 12,
+     "fg": [
+      136,
+      136,
+      136,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "P",
+     "text": "Part of the University of Padua",
+     "x": 161,
+     "y": 4483,
+     "w": 167,
+     "h": 18,
+     "cr": 4.48,
+     "need": 4.5,
+     "fs": 12,
+     "fg": [
+      119,
+      119,
+      119,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "Source: ItaloStudy Internal Data 2025",
+     "x": 873,
+     "y": 6917,
+     "w": 200,
+     "h": 15,
+     "cr": 3.54,
+     "need": 4.5,
+     "fs": 12,
+     "fg": [
+      136,
+      136,
+      136,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "VERIFIED QUESTIONS",
+     "x": 123,
+     "y": 10277,
+     "w": 149,
+     "h": 15,
+     "cr": 2.56,
+     "need": 4.5,
+     "fs": 12,
+     "fg": [
+      148,
+      163,
+      184,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "Live Challenge",
+     "x": 729,
+     "y": 9771,
+     "w": 81,
+     "h": 15,
+     "cr": 3.63,
+     "need": 4.5,
+     "fs": 12,
+     "fg": [
+      232,
+      75,
+      60,
+      1
+     ],
+     "bg": [
+      248,
+      249,
+      254
+     ]
+    },
+    {
+     "tag": "DIV",
+     "text": "A",
+     "x": 730,
+     "y": 10009,
+     "w": 32,
+     "h": 32,
+     "cr": 3.54,
+     "need": 4.5,
+     "fs": 14,
+     "fg": [
+      136,
+      136,
+      136,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "DIV",
+     "text": "B",
+     "x": 730,
+     "y": 10087,
+     "w": 32,
+     "h": 32,
+     "cr": 3.54,
+     "need": 4.5,
+     "fs": 14,
+     "fg": [
+      136,
+      136,
+      136,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "DIV",
+     "text": "C",
+     "x": 730,
+     "y": 10165,
+     "w": 32,
+     "h": 32,
+     "cr": 3.54,
+     "need": 4.5,
+     "fs": 14,
+     "fg": [
+      136,
+      136,
+      136,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "DIV",
+     "text": "D",
+     "x": 730,
+     "y": 10243,
+     "w": 32,
+     "h": 32,
+     "cr": 3.54,
+     "need": 4.5,
+     "fs": 14,
+     "fg": [
+      136,
+      136,
+      136,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "👆 Try the live simulation",
+     "x": 849,
+     "y": 10443,
+     "w": 191,
+     "h": 44,
+     "cr": 3.54,
+     "need": 4.5,
+     "fs": 12,
+     "fg": [
+      136,
+      136,
+      136,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "Try the live simulation",
+     "x": 896,
+     "y": 10457,
+     "w": 118,
+     "h": 15,
+     "cr": 3.54,
+     "need": 4.5,
+     "fs": 12,
+     "fg": [
+      136,
+      136,
+      136,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    }
+   ],
+   "imgs": [
+    {
+     "src": "https://italostudy.com/logo.webp",
+     "alt": "ItaloStudy Logo",
+     "nw": 1024,
+     "nh": 241,
+     "rw": 170,
+     "rh": 40,
+     "attrW": "136",
+     "attrH": "32",
+     "loading": "auto",
+     "srcset": false,
+     "top": 20,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/doubtster-icon.svg",
+     "alt": "Doubtster",
+     "nw": 512,
+     "nh": 512,
+     "rw": 20,
+     "rh": 20,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 30,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/italostudy-doubtster-slider-desktop.webp",
+     "alt": "ItaloStudy × Doubtster - Every Doubt Answered Right Where You Study",
+     "nw": 1920,
+     "nh": 362,
+     "rw": 1280,
+     "rh": 241,
+     "attrW": "1920",
+     "attrH": "362",
+     "loading": "eager",
+     "srcset": true,
+     "top": 80,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/desktop-1-cutoffs.webp",
+     "alt": "IMAT Cut-offs Analysis - Milan 74.9, Cagliari 65.1",
+     "nw": 2560,
+     "nh": 483,
+     "rw": 1280,
+     "rh": 242,
+     "attrW": "2560",
+     "attrH": "483",
+     "loading": "lazy",
+     "srcset": true,
+     "top": 80,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/desktop-2-til-i.webp",
+     "alt": "TIL-I Prep Now Live - Politecnico di Torino",
+     "nw": 2560,
+     "nh": 483,
+     "rw": 1280,
+     "rh": 242,
+     "attrW": "2560",
+     "attrH": "483",
+     "loading": "lazy",
+     "srcset": true,
+     "top": 80,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/desktop-3-rtd-course.webp",
+     "alt": "CEnT-S 2027 Reasoning on Texts & Data Course",
+     "nw": 2560,
+     "nh": 483,
+     "rw": 1280,
+     "rh": 242,
+     "attrW": "2560",
+     "attrH": "483",
+     "loading": "lazy",
+     "srcset": true,
+     "top": 80,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/desktop-4-cent-s-prep.webp",
+     "alt": "CEnT-S 2027 Preparation - All in One Place",
+     "nw": 2560,
+     "nh": 483,
+     "rw": 1280,
+     "rh": 242,
+     "attrW": "2560",
+     "attrH": "483",
+     "loading": "lazy",
+     "srcset": true,
+     "top": 80,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/desktop-5-rtd-price.webp",
+     "alt": "Reasoning on Texts & Data Full Course - Save €5",
+     "nw": 2560,
+     "nh": 483,
+     "rw": 1280,
+     "rh": 242,
+     "attrW": "2560",
+     "attrH": "483",
+     "loading": "lazy",
+     "srcset": true,
+     "top": 80,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/desktop-6-costs.webp",
+     "alt": "Study in Italy - Costs & Scholarships from €156",
+     "nw": 2560,
+     "nh": 483,
+     "rw": 1280,
+     "rh": 242,
+     "attrW": "2560",
+     "attrH": "483",
+     "loading": "lazy",
+     "srcset": true,
+     "top": 80,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/pwtrust.webp",
+     "alt": "ItaloStudy Trusted Platform",
+     "nw": 1024,
+     "nh": 571,
+     "rw": 610,
+     "rh": 350,
+     "attrW": "1024",
+     "attrH": "571",
+     "loading": "auto",
+     "srcset": false,
+     "top": 381,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/Spienza.webp",
+     "alt": "Sapienza Rome",
+     "nw": 400,
+     "nh": 119,
+     "rw": 215,
+     "rh": 64,
+     "attrW": "400",
+     "attrH": "119",
+     "loading": "lazy",
+     "srcset": false,
+     "top": 1553,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/milano.webp",
+     "alt": "Uni of Milan",
+     "nw": 400,
+     "nh": 148,
+     "rw": 173,
+     "rh": 64,
+     "attrW": "400",
+     "attrH": "148",
+     "loading": "lazy",
+     "srcset": false,
+     "top": 1553,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/bologana.webp",
+     "alt": "Uni of Bologna",
+     "nw": 400,
+     "nh": 106,
+     "rw": 242,
+     "rh": 64,
+     "attrW": "400",
+     "attrH": "106",
+     "loading": "lazy",
+     "srcset": false,
+     "top": 1553,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/Pavia.webp",
+     "alt": "Uni of Pavia",
+     "nw": 400,
+     "nh": 145,
+     "rw": 177,
+     "rh": 64,
+     "attrW": "400",
+     "attrH": "145",
+     "loading": "lazy",
+     "srcset": false,
+     "top": 1553,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/Padua.webp",
+     "alt": "Uni of Padua",
+     "nw": 400,
+     "nh": 173,
+     "rw": 148,
+     "rh": 64,
+     "attrW": "400",
+     "attrH": "173",
+     "loading": "lazy",
+     "srcset": false,
+     "top": 1553,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/Spienza.webp",
+     "alt": "Sapienza Rome",
+     "nw": 400,
+     "nh": 119,
+     "rw": 215,
+     "rh": 64,
+     "attrW": "400",
+     "attrH": "119",
+     "loading": "lazy",
+     "srcset": false,
+     "top": 1553,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/milano.webp",
+     "alt": "Uni of Milan",
+     "nw": 400,
+     "nh": 148,
+     "rw": 173,
+     "rh": 64,
+     "attrW": "400",
+     "attrH": "148",
+     "loading": "lazy",
+     "srcset": false,
+     "top": 1553,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/bologana.webp",
+     "alt": "Uni of Bologna",
+     "nw": 400,
+     "nh": 106,
+     "rw": 242,
+     "rh": 64,
+     "attrW": "400",
+     "attrH": "106",
+     "loading": "lazy",
+     "srcset": false,
+     "top": 1553,
+     "ok": false
+    },
+    {
+     "src": "https://italostudy.com/Pavia.webp",
+     "alt": "Uni of Pavia",
+     "nw": 400,
+     "nh": 145,
+     "rw": 177,
+     "rh": 64,
+     "attrW": "400",
+     "attrH": "145",
+     "loading": "lazy",
+     "srcset": false,
+     "top": 1553,
+     "ok": false
+    },
+    {
+     "src": "https://italostudy.com/Padua.webp",
+     "alt": "Uni of Padua",
+     "nw": 400,
+     "nh": 173,
+     "rw": 148,
+     "rh": 64,
+     "attrW": "400",
+     "attrH": "173",
+     "loading": "lazy",
+     "srcset": false,
+     "top": 1553,
+     "ok": false
+    },
+    {
+     "src": "https://italostudy.com/Spienza.webp",
+     "alt": "Sapienza Rome",
+     "nw": 400,
+     "nh": 119,
+     "rw": 215,
+     "rh": 64,
+     "attrW": "400",
+     "attrH": "119",
+     "loading": "lazy",
+     "srcset": false,
+     "top": 1553,
+     "ok": false
+    },
+    {
+     "src": "https://italostudy.com/milano.webp",
+     "alt": "Uni of Milan",
+     "nw": 400,
+     "nh": 148,
+     "rw": 173,
+     "rh": 64,
+     "attrW": "400",
+     "attrH": "148",
+     "loading": "lazy",
+     "srcset": false,
+     "top": 1553,
+     "ok": false
+    },
+    {
+     "src": "https://italostudy.com/bologana.webp",
+     "alt": "Uni of Bologna",
+     "nw": 400,
+     "nh": 106,
+     "rw": 242,
+     "rh": 64,
+     "attrW": "400",
+     "attrH": "106",
+     "loading": "lazy",
+     "srcset": false,
+     "top": 1553,
+     "ok": false
+    },
+    {
+     "src": "https://italostudy.com/Pavia.webp",
+     "alt": "Uni of Pavia",
+     "nw": 400,
+     "nh": 145,
+     "rw": 177,
+     "rh": 64,
+     "attrW": "400",
+     "attrH": "145",
+     "loading": "lazy",
+     "srcset": false,
+     "top": 1553,
+     "ok": false
+    },
+    {
+     "src": "https://italostudy.com/Padua.webp",
+     "alt": "Uni of Padua",
+     "nw": 400,
+     "nh": 173,
+     "rw": 148,
+     "rh": 64,
+     "attrW": "400",
+     "attrH": "173",
+     "loading": "lazy",
+     "srcset": false,
+     "top": 1553,
+     "ok": false
+    },
+    {
+     "src": "https://italostudy.com/logo.webp",
+     "alt": "ItaloStudy",
+     "nw": 1024,
+     "nh": 241,
+     "rw": 119,
+     "rh": 28,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 1747,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/doubtster-icon.svg",
+     "alt": "Doubtster",
+     "nw": 512,
+     "nh": 512,
+     "rw": 24,
+     "rh": 24,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 1749,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/logo.webp",
+     "alt": "ItaloStudy",
+     "nw": 1024,
+     "nh": 241,
+     "rw": 68,
+     "rh": 16,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 2156,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/doubtster-icon.svg",
+     "alt": "Doubtster",
+     "nw": 512,
+     "nh": 512,
+     "rw": 16,
+     "rh": 16,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 2573,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/doubtster-icon.svg",
+     "alt": "Doubtster",
+     "nw": 512,
+     "nh": 512,
+     "rw": 16,
+     "rh": 16,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 2214,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/images/prep_books.webp",
+     "alt": "Preparation Books",
+     "nw": 512,
+     "nh": 512,
+     "rw": 199,
+     "rh": 199,
+     "attrW": "512",
+     "attrH": "512",
+     "loading": "lazy",
+     "srcset": false,
+     "top": 3364,
+     "ok": false
+    },
+    {
+     "src": "https://italostudy.com/images/prep_books_mobile.webp",
+     "alt": "Preparation Books",
+     "nw": 360,
+     "nh": 360,
+     "rw": 0,
+     "rh": 0,
+     "attrW": "360",
+     "attrH": "360",
+     "loading": "lazy",
+     "srcset": false,
+     "top": 0,
+     "ok": false
+    },
+    {
+     "src": "https://italostudy.com/images/past_papers.webp",
+     "alt": "Past Papers & Solutions",
+     "nw": 512,
+     "nh": 512,
+     "rw": 199,
+     "rh": 199,
+     "attrW": "512",
+     "attrH": "512",
+     "loading": "lazy",
+     "srcset": false,
+     "top": 3364,
+     "ok": false
+    },
+    {
+     "src": "https://italostudy.com/images/past_papers_mobile.webp",
+     "alt": "Past Papers & Solutions",
+     "nw": 360,
+     "nh": 360,
+     "rw": 0,
+     "rh": 0,
+     "attrW": "360",
+     "attrH": "360",
+     "loading": "lazy",
+     "srcset": false,
+     "top": 0,
+     "ok": false
+    },
+    {
+     "src": "https://italostudy.com/images/revision_notes.webp",
+     "alt": "Revision Notes",
+     "nw": 512,
+     "nh": 512,
+     "rw": 199,
+     "rh": 199,
+     "attrW": "512",
+     "attrH": "512",
+     "loading": "lazy",
+     "srcset": false,
+     "top": 3364,
+     "ok": false
+    },
+    {
+     "src": "https://italostudy.com/images/revision_notes_mobile.webp",
+     "alt": "Revision Notes",
+     "nw": 360,
+     "nh": 360,
+     "rw": 0,
+     "rh": 0,
+     "attrW": "360",
+     "attrH": "360",
+     "loading": "lazy",
+     "srcset": false,
+     "top": 0,
+     "ok": false
+    },
+    {
+     "src": "https://res.cloudinary.com/dy1w1to9c/image/upload/f_auto,q_auto:good,w_80,c_limit/v1772044186/site-reviews/k3soqxcxrgw9jboricl4.png",
+     "alt": " Rexy",
+     "nw": 0,
+     "nh": 0,
+     "rw": 40,
+     "rh": 40,
+     "attrW": null,
+     "attrH": null,
+     "loading": "lazy",
+     "srcset": false,
+     "top": 3798,
+     "ok": false
+    },
+    {
+     "src": "https://res.cloudinary.com/dy1w1to9c/image/upload/f_auto,q_auto:good,w_80,c_limit/v1772044123/site-reviews/emckjlgxgamcnuzbafcd.png",
+     "alt": "Sadrish Veliyath",
+     "nw": 0,
+     "nh": 0,
+     "rw": 40,
+     "rh": 40,
+     "attrW": null,
+     "attrH": null,
+     "loading": "lazy",
+     "srcset": false,
+     "top": 3798,
+     "ok": false
+    },
+    {
+     "src": "https://res.cloudinary.com/dy1w1to9c/image/upload/f_auto,q_auto:good,w_80,c_limit/v1772044075/site-reviews/ejvnkhahqn1eptjgkzbg.png",
+     "alt": "galuh iswardani",
+     "nw": 0,
+     "nh": 0,
+     "rw": 40,
+     "rh": 40,
+     "attrW": null,
+     "attrH": null,
+     "loading": "lazy",
+     "srcset": false,
+     "top": 3798,
+     "ok": false
+    },
+    {
+     "src": "https://res.cloudinary.com/dy1w1to9c/image/upload/f_auto,q_auto:good,w_80,c_limit/v1772043950/site-reviews/bcdnb6oudeb3ksb70otj.png",
+     "alt": " Devashish Parihar",
+     "nw": 0,
+     "nh": 0,
+     "rw": 40,
+     "rh": 40,
+     "attrW": null,
+     "attrH": null,
+     "loading": "lazy",
+     "srcset": false,
+     "top": 3798,
+     "ok": false
+    },
+    {
+     "src": "https://res.cloudinary.com/dy1w1to9c/image/upload/f_auto,q_auto:good,w_80,c_limit/v1772041500/site-reviews/hycmrrgsugvbao7kyfdy.png",
+     "alt": "Sadia Sultana",
+     "nw": 0,
+     "nh": 0,
+     "rw": 40,
+     "rh": 40,
+     "attrW": null,
+     "attrH": null,
+     "loading": "lazy",
+     "srcset": false,
+     "top": 3798,
+     "ok": false
+    },
+    {
+     "src": "https://res.cloudinary.com/dy1w1to9c/image/upload/f_auto,q_auto:good,w_80,c_limit/v1772044186/site-reviews/k3soqxcxrgw9jboricl4.png",
+     "alt": " Rexy",
+     "nw": 0,
+     "nh": 0,
+     "rw": 40,
+     "rh": 40,
+     "attrW": null,
+     "attrH": null,
+     "loading": "lazy",
+     "srcset": false,
+     "top": 3798,
+     "ok": false
+    },
+    {
+     "src": "https://res.cloudinary.com/dy1w1to9c/image/upload/f_auto,q_auto:good,w_80,c_limit/v1772044123/site-reviews/emckjlgxgamcnuzbafcd.png",
+     "alt": "Sadrish Veliyath",
+     "nw": 0,
+     "nh": 0,
+     "rw": 40,
+     "rh": 40,
+     "attrW": null,
+     "attrH": null,
+     "loading": "lazy",
+     "srcset": false,
+     "top": 3798,
+     "ok": false
+    },
+    {
+     "src": "https://res.cloudinary.com/dy1w1to9c/image/upload/f_auto,q_auto:good,w_80,c_limit/v1772044075/site-reviews/ejvnkhahqn1eptjgkzbg.png",
+     "alt": "galuh iswardani",
+     "nw": 0,
+     "nh": 0,
+     "rw": 40,
+     "rh": 40,
+     "attrW": null,
+     "attrH": null,
+     "loading": "lazy",
+     "srcset": false,
+     "top": 3798,
+     "ok": false
+    },
+    {
+     "src": "https://res.cloudinary.com/dy1w1to9c/image/upload/f_auto,q_auto:good,w_80,c_limit/v1772043950/site-reviews/bcdnb6oudeb3ksb70otj.png",
+     "alt": " Devashish Parihar",
+     "nw": 0,
+     "nh": 0,
+     "rw": 40,
+     "rh": 40,
+     "attrW": null,
+     "attrH": null,
+     "loading": "lazy",
+     "srcset": false,
+     "top": 3798,
+     "ok": false
+    },
+    {
+     "src": "https://res.cloudinary.com/dy1w1to9c/image/upload/f_auto,q_auto:good,w_80,c_limit/v1772041500/site-reviews/hycmrrgsugvbao7kyfdy.png",
+     "alt": "Sadia Sultana",
+     "nw": 0,
+     "nh": 0,
+     "rw": 40,
+     "rh": 40,
+     "attrW": null,
+     "attrH": null,
+     "loading": "lazy",
+     "srcset": false,
+     "top": 3798,
+     "ok": false
+    },
+    {
+     "src": "https://res.cloudinary.com/dy1w1to9c/image/upload/v1772358507/f6qjs0abjlpew5zidj3n.png",
+     "alt": "George Sadrish",
+     "nw": 0,
+     "nh": 0,
+     "rw": 46,
+     "rh": 46,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 4459,
+     "ok": false
+    },
+    {
+     "src": "https://italostudy.com/logo.webp",
+     "alt": "Italostudy Logo",
+     "nw": 1024,
+     "nh": 241,
+     "rw": 136,
+     "rh": 32,
+     "attrW": "140",
+     "attrH": "35",
+     "loading": "lazy",
+     "srcset": false,
+     "top": 13185,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/payments/visa.webp",
+     "alt": "visa",
+     "nw": 811,
+     "nh": 276,
+     "rw": 59,
+     "rh": 20,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 13531,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/payments/mastercard.webp",
+     "alt": "mastercard",
+     "nw": 757,
+     "nh": 536,
+     "rw": 28,
+     "rh": 20,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 13531,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/payments/amex.webp",
+     "alt": "amex",
+     "nw": 524,
+     "nh": 469,
+     "rw": 22,
+     "rh": 20,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 13531,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/payments/paypal.webp",
+     "alt": "paypal",
+     "nw": 753,
+     "nh": 219,
+     "rw": 69,
+     "rh": 20,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 13531,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/payments/applepay.webp",
+     "alt": "applepay",
+     "nw": 644,
+     "nh": 292,
+     "rw": 44,
+     "rh": 20,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 13531,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/payments/googlepay.webp",
+     "alt": "googlepay",
+     "nw": 582,
+     "nh": 233,
+     "rw": 50,
+     "rh": 20,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 13531,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/payments/ideal.webp",
+     "alt": "ideal",
+     "nw": 281,
+     "nh": 267,
+     "rw": 21,
+     "rh": 20,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 13531,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/payments/pix.webp",
+     "alt": "pix",
+     "nw": 541,
+     "nh": 200,
+     "rw": 54,
+     "rh": 20,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 13531,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/payments/upi.webp",
+     "alt": "upi",
+     "nw": 1088,
+     "nh": 396,
+     "rw": 55,
+     "rh": 20,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 13531,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/payments/cashapp.webp",
+     "alt": "cashapp",
+     "nw": 624,
+     "nh": 162,
+     "rw": 77,
+     "rh": 20,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 13531,
+     "ok": true
+    }
+   ],
+   "noName": [
+    "<button class=\"flex items-center gap-1 sm:gap-2 text-slate-600 hover:text-[#5a4bda] transition-colors py-1.5 px-1 sm:px-2\"><svg xmlns=\"http://www.w3.org/2000/sv"
+   ],
+   "font": {
+    "body": "Outfit, Inter, sans-serif",
+    "faces": [
+     "Outfit 400 unloaded",
+     "Outfit 400 unloaded",
+     "Outfit 500 unloaded",
+     "Outfit 500 unloaded",
+     "Outfit 600 unloaded",
+     "Outfit 600 unloaded",
+     "Outfit 700 unloaded",
+     "Outfit 700 unloaded",
+     "Outfit 800 unloaded",
+     "Outfit 800 unloaded"
+    ],
+    "outfit": false
+   },
+   "htmlClass": "",
+   "bodyBg": "rgb(255, 255, 255)",
+   "themeMeta": "#6366f1",
+   "cls": 0,
+   "shifts": [],
+   "lcp": {
+    "t": 864,
+    "el": "<img src=\"/italostudy-doubtster-slider-desktop.webp\" width=\"1920\" height=\"362\" class=\"w-full h-auto object-contain block transition-transform duration-300 group-hover:scale-[1.002]\" fetchpriority=\"hig",
+    "url": "https://italostudy.com/italostudy-doubtster-slider-desktop.webp"
+   },
+   "fcp": 864,
+   "landmarks": {
+    "main": 0,
+    "nav": 1,
+    "headings": [
+     "H1 ItaloStudy — Europe's Trusted Platform for Italian",
+     "H2 Europe's Trusted & Affordable Educational Platform",
+     "H3 Video Lectures",
+     "H3 100+",
+     "H3 100+",
+     "H3 24 x 7 support",
+     "H2 Exam Categories",
+     "H3 IMAT",
+     "H3 CEnT-S",
+     "H3 TOLC",
+     "H2 Every doubt answered. Right where you study.",
+     "H3 A sealed rigid container of volume 4.0 L holds 2.0",
+     "H4 Ask from any question",
+     "H4 Steps first, then a video",
+     "H4 One account",
+     "H2 Study Resources",
+     "H3 Preparation Books",
+     "H3 Past Papers & Solutions",
+     "H3 Revision Notes",
+     "H2 Success In Real Time Real Time",
+     "H2 Why Top Students Choose ItaloStudy",
+     "H3 2027 Session Calibration",
+     "H3 Adaptive Learning Suite",
+     "H3 10,000+ Practice Question Bank",
+     "H3 True Mock Simulation",
+     "H3 Concept Video Lessons",
+     "H3 Free High-Quality Education",
+     "H2 One Ecosystem. Total Mastery.",
+     "H3 Registration",
+     "H3 AI Diagnostic",
+     "H3 Concept Mastery",
+     "H3 Practice Bank",
+     "H3 Proctored Mocks",
+     "H3 Final Precision",
+     "H2 85% of Students Struggle with Logic & Reasoning",
+     "H2 CENT-S 2027 Resource Pilar",
+     "H3 CEnT-S 2027 Master Hub",
+     "H3 IMAT 2027 Authority Pillar",
+     "H2 Your Roadmap to Study in Italy",
+     "H3 Admissions Strategy",
+     "H3 University Selection",
+     "H3 Financial Planning",
+     "H3 Visa Protocol",
+     "H2 Join the Global League",
+     "H4 Which cellular organelle is responsible for the sy",
+     "H2 Frequently Asked Questions",
+     "H3 How does ItaloStudy help me prepare for the CENT-S",
+     "H3 Is the ItaloStudy simulator really free for intern",
+     "H3 How accurate are the ItaloStudy mock exams compare",
+     "H3 What are the requirements for international studen",
+     "H3 Is it possible to study in Italy for free or with ",
+     "H3 What is the ISEE and how does it reduce my tuition",
+     "H3 How do I apply for a student visa for Italy in 202",
+     "H3 Are there English-taught degrees in Italy for inte",
+     "H3 Can I work part-time while studying in Italy in 20",
+     "H3 When do applications open for Italian universities",
+     "H4 Still have questions?",
+     "H2 Ready to Secure Your Spot in Italy?",
+     "H4 Company",
+     "H4 CENT-S 2027",
+     "H4 IMAT 2027",
+     "H4 Study in Italy"
+    ]
+   }
+  },
+  "net": [
+   {
+    "t": "document",
+    "s": 200,
+    "ct": "text/html; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/?nocache=audit1"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/chunk-radix-B3dp0M1S.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/chunk-utils-DQrhjS03.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/chunk-router-CeJD1MQA.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/chunk-react-D-EhYK55.js"
+   },
+   {
+    "t": "stylesheet",
+    "s": 200,
+    "ct": "text/css; charset=utf-8",
+    "len": null,
+    "u": "https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/main-iYBkJjp7.js"
+   },
+   {
+    "t": "stylesheet",
+    "s": 200,
+    "ct": "text/css; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/main-DCUarysp.css"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 24072,
+    "u": "https://italostudy.com/logo.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 37548,
+    "u": "https://italostudy.com/italostudy-doubtster-slider-desktop.webp"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/chunk-motion-BFPeU7_x.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/chunk-vendor--EfeBgrD.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/chunk-supabase-BHdqzC_u.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/i18n-CZcEuaqc.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/chunk-i18n-DO5AbFGT.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/Index-KOe0Bb2O.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/EditableText-CxByd0Hx.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/PWNavbar-ByYoTCOU.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/SEOHead-OheMFcmq.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/nav-links-DWnqYidM.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/SEO-B85X-S4s.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/FAQSchema-CQoa1wsQ.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/seo-schemas-Vpnv4BRp.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/chunk-markdown-BSqxEq3a.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/_vercel/speed-insights/script.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/PWExamCategories-De8qwd70.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/_vercel/insights/script.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/AnnouncementBar-Bkx61GRZ.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/UniversityMarquee-DS-WC9tT.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/TrustpilotSection-CIuBKuwO.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/PWStudyResources-DJtc2EcM.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/image-optimizer-D4JV9LJN.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/VideoReviewSection-D3c7sKbr.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/HomeInsights-CbM3v1wq.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/HomeHowItWorks-COlQq9da.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/StudyItalyClusterSection-Ditek5HE.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/HomeWhyChooseUs-CS_95vWo.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/GlobalPlusPassPromo-CVp1zJRO.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/useCurrency-BWyGZ7Zw.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/HomeSEOHub-BNmZRJXK.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/Footer-DBEWq7Yz.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/GlobalChallenge-CWSGLS_Y.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/DoubtsterPartnershipSection-DAaTxQHe.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/PWCourses-ClRt-X_Y.js"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 139432,
+    "u": "https://italostudy.com/pwtrust.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 33828,
+    "u": "https://italostudy.com/desktop-5-rtd-price.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 52382,
+    "u": "https://italostudy.com/desktop-3-rtd-course.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 31546,
+    "u": "https://italostudy.com/desktop-6-costs.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 33766,
+    "u": "https://italostudy.com/desktop-2-til-i.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 46574,
+    "u": "https://italostudy.com/desktop-4-cent-s-prep.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/svg+xml",
+    "len": null,
+    "u": "https://italostudy.com/doubtster-icon.svg"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 21040,
+    "u": "https://italostudy.com/bologana.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 36074,
+    "u": "https://italostudy.com/Padua.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 21866,
+    "u": "https://italostudy.com/Spienza.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 28652,
+    "u": "https://italostudy.com/Pavia.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 36818,
+    "u": "https://italostudy.com/milano.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 28328,
+    "u": "https://italostudy.com/images/prep_books.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 57078,
+    "u": "https://italostudy.com/images/revision_notes.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 20740,
+    "u": "https://italostudy.com/images/prep_books_mobile.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 42124,
+    "u": "https://italostudy.com/images/past_papers.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 48666,
+    "u": "https://italostudy.com/desktop-1-cutoffs.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 11718,
+    "u": "https://italostudy.com/images/revision_notes_mobile.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 7716,
+    "u": "https://italostudy.com/images/past_papers_mobile.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 49200,
+    "u": "https://italostudy.com/payments/visa.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 69602,
+    "u": "https://italostudy.com/payments/amex.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 22372,
+    "u": "https://italostudy.com/payments/cashapp.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 31018,
+    "u": "https://italostudy.com/payments/applepay.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 19476,
+    "u": "https://italostudy.com/payments/upi.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 26534,
+    "u": "https://italostudy.com/payments/pix.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 24848,
+    "u": "https://italostudy.com/payments/ideal.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 35488,
+    "u": "https://italostudy.com/payments/paypal.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 28294,
+    "u": "https://italostudy.com/payments/googlepay.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 96652,
+    "u": "https://italostudy.com/payments/mastercard.webp"
+   }
+  ]
+ },
+ "home-fresh_mobile": {
+  "errs": [
+   "WebSocket connection to 'wss://jyjhpqtqbwtxxgijxetq.supabase.co/realtime/v1/websocket?apikey=sb_publishable_LZduUlJ96GYtgyo0l-iTzw_P-8Glk_v&vsn=1.0.0' failed: Establishing a tunnel via proxy server fa",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "WebSocket connection to 'wss://jyjhpqtqbwtxxgijxetq.supabase.co/realtime/v1/websocket?apikey=sb_publishable_LZduUlJ96GYtgyo0l-iTzw_P-8Glk_v&vsn=1.0.0' failed: Establishing a tunnel via proxy server fa",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Connecting to 'https://get.geojs.io/v1/ip/country.json' violates the following Content Security Policy directive: \"connect-src 'self' blob: https://*.supabase.co wss://*.supabase.co https://*.google-a",
+   "Fetch API cannot load https://get.geojs.io/v1/ip/country.json. Refused to connect because it violates the document's Content Security Policy.",
+   "WebSocket connection to 'wss://jyjhpqtqbwtxxgijxetq.supabase.co/realtime/v1/websocket?apikey=sb_publishable_LZduUlJ96GYtgyo0l-iTzw_P-8Glk_v&vsn=1.0.0' failed: Establishing a tunnel via proxy server fa",
+   "WebSocket connection to 'wss://jyjhpqtqbwtxxgijxetq.supabase.co/realtime/v1/websocket?apikey=sb_publishable_LZduUlJ96GYtgyo0l-iTzw_P-8Glk_v&vsn=1.0.0' failed: Establishing a tunnel via proxy server fa",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "WebSocket connection to 'wss://jyjhpqtqbwtxxgijxetq.supabase.co/realtime/v1/websocket?apikey=sb_publishable_LZduUlJ96GYtgyo0l-iTzw_P-8Glk_v&vsn=1.0.0' failed: Establishing a tunnel via proxy server fa",
+   "WebSocket connection to 'wss://jyjhpqtqbwtxxgijxetq.supabase.co/realtime/v1/websocket?apikey=sb_publishable_LZduUlJ96GYtgyo0l-iTzw_P-8Glk_v&vsn=1.0.0' failed: Establishing a tunnel via proxy server fa",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "WebSocket connection to 'wss://jyjhpqtqbwtxxgijxetq.supabase.co/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imp5amhwcXRxYnd0eHhnaWp4ZXRxIiwicm9sZS"
+  ],
+  "fail": [
+   "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092 net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://www.youtube.com/embed/Q5-m1_gZoJI?autoplay=0&mute=0&loop=1&playlist=Q5-m1_gZoJI&controls=1&modestbranding=1&rel=0 net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://jyjhpqtqbwtxxgijxetq.supabase.co/rest/v1/system_settings?select=value&key=eq.pricing_plans net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://res.cloudinary.com/dy1w1to9c/image/upload/v1772358507/f6qjs0abjlpew5zidj3n.png net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://ipapi.co/json/ net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://api.exchangerate-api.com/v4/latest/EUR net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://api.country.is/ net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://jyjhpqtqbwtxxgijxetq.supabase.co/rest/v1/site_announcements?select=*&is_active=eq.true&order=created_at.desc net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://jyjhpqtqbwtxxgijxetq.supabase.co/rest/v1/courses?select=*&is_active=eq.true net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://www.googletagmanager.com/gtag/js?id=G-534CETZ7YR net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://jyjhpqtqbwtxxgijxetq.supabase.co/rest/v1/system_settings?select=value&key=eq.pricing_coupon_message net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://ipwho.is/ net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://ipapi.co/json/ net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7472926437419938 net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://res.cloudinary.com/dy1w1to9c/image/upload/f_auto,q_auto:good,w_80,c_limit/v1772044186/site-reviews/k3soqxcxrgw9jboricl4.png net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://res.cloudinary.com/dy1w1to9c/image/upload/f_auto,q_auto:good,w_80,c_limit/v1772044123/site-reviews/emckjlgxgamcnuzbafcd.png net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://res.cloudinary.com/dy1w1to9c/image/upload/f_auto,q_auto:good,w_80,c_limit/v1772044075/site-reviews/ejvnkhahqn1eptjgkzbg.png net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://res.cloudinary.com/dy1w1to9c/image/upload/f_auto,q_auto:good,w_80,c_limit/v1772043950/site-reviews/bcdnb6oudeb3ksb70otj.png net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://res.cloudinary.com/dy1w1to9c/image/upload/f_auto,q_auto:good,w_80,c_limit/v1772041500/site-reviews/hycmrrgsugvbao7kyfdy.png net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://www.googletagmanager.com/gtag/js?id=G-J5413GXYKK net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://jyjhpqtqbwtxxgijxetq.supabase.co/rest/v1/exams?select=* net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://jyjhpqtqbwtxxgijxetq.supabase.co/rest/v1/system_settings?select=key%2Cvalue net::ERR_TUNNEL_CONNECTION_FAILED"
+  ],
+  "timeline": [
+   {
+    "ms": 386,
+    "txt": "",
+    "skel": 0,
+    "rootKids": 0
+   },
+   {
+    "ms": 805,
+    "txt": "",
+    "skel": 0,
+    "rootKids": 2
+   },
+   {
+    "ms": 1507,
+    "txt": "ItaloStudy — Europe's Trusted Platform for Italian University Admissions & Exam Prep Log In Europe's",
+    "h1": "ItaloStudy — Europe's Trusted Platform for Italian University Admissions & Exam Prep",
+    "skel": 3,
+    "rootKids": 3
+   },
+   {
+    "ms": 3004,
+    "txt": "ItaloStudy — Europe's Trusted Platform for Italian University Admissions & Exam Prep Log In Europe's",
+    "h1": "ItaloStudy — Europe's Trusted Platform for Italian University Admissions & Exam Prep",
+    "skel": 3,
+    "rootKids": 3
+   }
+  ],
+  "status": 200,
+  "m": {
+   "title": "ItaloStudy | Free CEnT-S & IMAT Prep 2027: Unlimited Mocks & Lectures",
+   "vw": 375,
+   "scrollW": 375,
+   "scrollH": 22903,
+   "overflow": [
+    {
+     "tag": "DIV",
+     "text": "",
+     "x": 375,
+     "y": 80,
+     "w": 375,
+     "h": 166
+    },
+    {
+     "tag": "A",
+     "text": "",
+     "x": 375,
+     "y": 80,
+     "w": 375,
+     "h": 166
+    },
+    {
+     "tag": "DIV",
+     "text": "",
+     "x": 375,
+     "y": 80,
+     "w": 375,
+     "h": 166
+    },
+    {
+     "tag": "PICTURE",
+     "text": "",
+     "x": 375,
+     "y": 80,
+     "w": 375,
+     "h": 166
+    },
+    {
+     "tag": "IMG",
+     "text": "IMAT Cut-offs Analysis - Milan 74.9, Cagliari 65.1",
+     "x": 375,
+     "y": 80,
+     "w": 375,
+     "h": 166
+    },
+    {
+     "tag": "DIV",
+     "text": "",
+     "x": 750,
+     "y": 80,
+     "w": 375,
+     "h": 166
+    },
+    {
+     "tag": "A",
+     "text": "",
+     "x": 750,
+     "y": 80,
+     "w": 375,
+     "h": 166
+    },
+    {
+     "tag": "DIV",
+     "text": "",
+     "x": 750,
+     "y": 80,
+     "w": 375,
+     "h": 166
+    }
+   ],
+   "h1": [
+    {
+     "tag": "H1",
+     "text": "ItaloStudy — Europe's Trusted Platform for Italian",
+     "x": -1,
+     "y": -1,
+     "w": 1,
+     "h": 1,
+     "fs": "16px",
+     "vis": true,
+     "ff": "\"Plus Jakarta Sans\", Inter, system-ui, sans-serif"
+    }
+   ],
+   "foldInter": [
+    {
+     "tag": "BUTTON",
+     "text": "Open navigation menu",
+     "x": 16,
+     "y": 26,
+     "w": 28,
+     "h": 28
+    },
+    {
+     "tag": "A",
+     "text": "",
+     "x": 60,
+     "y": 24,
+     "w": 136,
+     "h": 32
+    },
+    {
+     "tag": "A",
+     "text": "",
+     "x": 210,
+     "y": 29,
+     "w": 38,
+     "h": 22
+    },
+    {
+     "tag": "BUTTON",
+     "text": "",
+     "x": 254,
+     "y": 27,
+     "w": 46,
+     "h": 26
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Log In",
+     "x": 306,
+     "y": 31,
+     "w": 53,
+     "h": 18
+    },
+    {
+     "tag": "A",
+     "text": "",
+     "x": 0,
+     "y": 80,
+     "w": 375,
+     "h": 166
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Go to slide 1",
+     "x": 129,
+     "y": 261,
+     "w": 10,
+     "h": 10
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Go to slide 2",
+     "x": 148,
+     "y": 262,
+     "w": 8,
+     "h": 8
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Go to slide 3",
+     "x": 166,
+     "y": 262,
+     "w": 8,
+     "h": 8
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Go to slide 4",
+     "x": 184,
+     "y": 262,
+     "w": 8,
+     "h": 8
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Go to slide 5",
+     "x": 202,
+     "y": 262,
+     "w": 8,
+     "h": 8
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Go to slide 6",
+     "x": 220,
+     "y": 262,
+     "w": 8,
+     "h": 8
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Go to slide 7",
+     "x": 238,
+     "y": 262,
+     "w": 8,
+     "h": 8
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Get Started Now",
+     "x": 16,
+     "y": 606,
+     "w": 343,
+     "h": 48
+    }
+   ],
+   "interN": 126,
+   "small24": [
+    {
+     "tag": "A",
+     "text": "",
+     "x": 210,
+     "y": 29,
+     "w": 38,
+     "h": 22
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Log In",
+     "x": 306,
+     "y": 31,
+     "w": 53,
+     "h": 18
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Go to slide 1",
+     "x": 129,
+     "y": 261,
+     "w": 10,
+     "h": 10
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Go to slide 2",
+     "x": 148,
+     "y": 262,
+     "w": 8,
+     "h": 8
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Go to slide 3",
+     "x": 166,
+     "y": 262,
+     "w": 8,
+     "h": 8
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Go to slide 4",
+     "x": 184,
+     "y": 262,
+     "w": 8,
+     "h": 8
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Go to slide 5",
+     "x": 202,
+     "y": 262,
+     "w": 8,
+     "h": 8
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Go to slide 6",
+     "x": 220,
+     "y": 262,
+     "w": 8,
+     "h": 8
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Go to slide 7",
+     "x": 238,
+     "y": 262,
+     "w": 8,
+     "h": 8
+    },
+    {
+     "tag": "A",
+     "text": "About Us",
+     "x": 24,
+     "y": 22070,
+     "w": 54,
+     "h": 16
+    },
+    {
+     "tag": "A",
+     "text": "Blog & News",
+     "x": 24,
+     "y": 22104,
+     "w": 73,
+     "h": 16
+    },
+    {
+     "tag": "A",
+     "text": "ItaloStudy Store",
+     "x": 24,
+     "y": 22138,
+     "w": 92,
+     "h": 16
+    },
+    {
+     "tag": "A",
+     "text": "Pricing Plans",
+     "x": 24,
+     "y": 22172,
+     "w": 75,
+     "h": 16
+    },
+    {
+     "tag": "A",
+     "text": "Contact Us",
+     "x": 24,
+     "y": 22206,
+     "w": 64,
+     "h": 16
+    },
+    {
+     "tag": "A",
+     "text": "Status",
+     "x": 24,
+     "y": 22240,
+     "w": 36,
+     "h": 16
+    },
+    {
+     "tag": "A",
+     "text": "Ultimate Guide 2027",
+     "x": 208,
+     "y": 22070,
+     "w": 118,
+     "h": 16
+    },
+    {
+     "tag": "A",
+     "text": "Exam Fees (€35 Guide)",
+     "x": 208,
+     "y": 22104,
+     "w": 135,
+     "h": 16
+    },
+    {
+     "tag": "A",
+     "text": "Free Practice Test",
+     "x": 208,
+     "y": 22138,
+     "w": 104,
+     "h": 16
+    },
+    {
+     "tag": "A",
+     "text": "For Turkish Students",
+     "x": 208,
+     "y": 22172,
+     "w": 119,
+     "h": 16
+    },
+    {
+     "tag": "A",
+     "text": "Detailed Syllabus 2027",
+     "x": 208,
+     "y": 22206,
+     "w": 132,
+     "h": 16
+    },
+    {
+     "tag": "A",
+     "text": "Exam Pattern & Scoring",
+     "x": 208,
+     "y": 22240,
+     "w": 136,
+     "h": 16
+    },
+    {
+     "tag": "A",
+     "text": "Ultimate Guide 2027",
+     "x": 24,
+     "y": 22349,
+     "w": 118,
+     "h": 16
+    },
+    {
+     "tag": "A",
+     "text": "Free Practice Test",
+     "x": 24,
+     "y": 22441,
+     "w": 104,
+     "h": 16
+    },
+    {
+     "tag": "A",
+     "text": "Score Calculator",
+     "x": 24,
+     "y": 22475,
+     "w": 95,
+     "h": 16
+    },
+    {
+     "tag": "A",
+     "text": "Cutoff Estimator",
+     "x": 24,
+     "y": 22509,
+     "w": 93,
+     "h": 16
+    },
+    {
+     "tag": "A",
+     "text": "Question Bank (2000+)",
+     "x": 24,
+     "y": 22543,
+     "w": 135,
+     "h": 16
+    },
+    {
+     "tag": "A",
+     "text": "Study from Pakistan",
+     "x": 208,
+     "y": 22465,
+     "w": 116,
+     "h": 16
+    },
+    {
+     "tag": "A",
+     "text": "Study from Bangladesh",
+     "x": 208,
+     "y": 22499,
+     "w": 135,
+     "h": 16
+    },
+    {
+     "tag": "A",
+     "text": "Study from India",
+     "x": 208,
+     "y": 22533,
+     "w": 95,
+     "h": 16
+    },
+    {
+     "tag": "A",
+     "text": "Top Universities List",
+     "x": 208,
+     "y": 22567,
+     "w": 116,
+     "h": 16
+    },
+    {
+     "tag": "A",
+     "text": "Privacy",
+     "x": 100,
+     "y": 22755,
+     "w": 43,
+     "h": 20
+    },
+    {
+     "tag": "A",
+     "text": "Terms",
+     "x": 167,
+     "y": 22755,
+     "w": 36,
+     "h": 20
+    },
+    {
+     "tag": "A",
+     "text": "Refunds",
+     "x": 227,
+     "y": 22755,
+     "w": 48,
+     "h": 20
+    }
+   ],
+   "small48": 53,
+   "fixed": [
+    {
+     "tag": "OL",
+     "text": "",
+     "x": 0,
+     "y": 780,
+     "w": 375,
+     "h": 32
+    },
+    {
+     "tag": "HEADER",
+     "text": "Log In",
+     "x": 0,
+     "y": 0,
+     "w": 375,
+     "h": 80
+    }
+   ],
+   "sizes": {
+    "7": 2,
+    "10": 8,
+    "11": 21,
+    "12": 53,
+    "13": 39,
+    "14": 114,
+    "15": 14,
+    "16": 33,
+    "18": 20,
+    "20": 6,
+    "22": 3,
+    "24": 4,
+    "28": 8,
+    "30": 1,
+    "32": 6,
+    "48": 6,
+    "64": 1
+   },
+   "checked": 334,
+   "skipped": 5,
+   "lowN": 46,
+   "low": [
+    {
+     "tag": "SPAN",
+     "text": "×",
+     "x": 182,
+     "y": 2472,
+     "w": 11,
+     "h": 28,
+     "cr": 1.48,
+     "need": 4.5,
+     "fs": 18,
+     "fg": [
+      203,
+      213,
+      225,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "Question 14 of 55",
+     "x": 37,
+     "y": 2906,
+     "w": 301,
+     "h": 17,
+     "cr": 4.47,
+     "need": 4.5,
+     "fs": 11,
+     "fg": [
+      99,
+      102,
+      241,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "A",
+     "x": 48,
+     "y": 3038,
+     "w": 20,
+     "h": 20,
+     "cr": 3.67,
+     "need": 4.5,
+     "fs": 10,
+     "fg": [
+      255,
+      255,
+      255,
+      1
+     ],
+     "bg": [
+      244,
+      63,
+      94
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "B",
+     "x": 48,
+     "y": 3090,
+     "w": 20,
+     "h": 20,
+     "cr": 3.77,
+     "need": 4.5,
+     "fs": 10,
+     "fg": [
+      255,
+      255,
+      255,
+      1
+     ],
+     "bg": [
+      5,
+      150,
+      105
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "C",
+     "x": 48,
+     "y": 3142,
+     "w": 20,
+     "h": 20,
+     "cr": 4.34,
+     "need": 4.5,
+     "fs": 10,
+     "fg": [
+      100,
+      116,
+      139,
+      1
+     ],
+     "bg": [
+      241,
+      245,
+      249
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "D",
+     "x": 48,
+     "y": 3194,
+     "w": 20,
+     "h": 20,
+     "cr": 4.34,
+     "need": 4.5,
+     "fs": 10,
+     "fg": [
+      100,
+      116,
+      139,
+      1
+     ],
+     "bg": [
+      241,
+      245,
+      249
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "Question 14",
+     "x": 280,
+     "y": 3328,
+     "w": 58,
+     "h": 17,
+     "cr": 2.47,
+     "need": 4.5,
+     "fs": 11,
+     "fg": [
+      148,
+      163,
+      184,
+      1
+     ],
+     "bg": [
+      250,
+      251,
+      252
+     ]
+    },
+    {
+     "tag": "P",
+     "text": "Doubtster explanations follow the CEnT-S, IMAT and",
+     "x": 16,
+     "y": 4053,
+     "w": 343,
+     "h": 33,
+     "cr": 2.56,
+     "need": 4.5,
+     "fs": 11,
+     "fg": [
+      148,
+      163,
+      184,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "Trustpilot",
+     "x": 191,
+     "y": 4891,
+     "w": 85,
+     "h": 28,
+     "cr": 2.57,
+     "need": 4.5,
+     "fs": 18,
+     "fg": [
+      0,
+      182,
+      122,
+      1
+     ],
+     "bg": [
+      252,
+      252,
+      252
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "100+ REVIEWS",
+     "x": 340,
+     "y": 4890,
+     "w": 53,
+     "h": 30,
+     "cr": 2.5,
+     "need": 4.5,
+     "fs": 10,
+     "fg": [
+      148,
+      163,
+      184,
+      1
+     ],
+     "bg": [
+      252,
+      252,
+      252
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "2 days ago",
+     "x": -216,
+     "y": 5134,
+     "w": 58,
+     "h": 18,
+     "cr": 3.54,
+     "need": 4.5,
+     "fs": 12,
+     "fg": [
+      136,
+      136,
+      136,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "DIV",
+     "text": "A",
+     "x": 80,
+     "y": 4977,
+     "w": 40,
+     "h": 40,
+     "cr": 3.92,
+     "need": 4.5,
+     "fs": 16,
+     "fg": [
+      255,
+      255,
+      255,
+      1
+     ],
+     "bg": [
+      234,
+      67,
+      53
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "1 week ago",
+     "x": 80,
+     "y": 5134,
+     "w": 59,
+     "h": 18,
+     "cr": 3.54,
+     "need": 4.5,
+     "fs": 12,
+     "fg": [
+      136,
+      136,
+      136,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "3 days ago",
+     "x": 376,
+     "y": 5134,
+     "w": 58,
+     "h": 18,
+     "cr": 3.54,
+     "need": 4.5,
+     "fs": 12,
+     "fg": [
+      136,
+      136,
+      136,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "Just now",
+     "x": 672,
+     "y": 5134,
+     "w": 48,
+     "h": 18,
+     "cr": 3.54,
+     "need": 4.5,
+     "fs": 12,
+     "fg": [
+      136,
+      136,
+      136,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "3 days ago",
+     "x": 968,
+     "y": 5134,
+     "w": 58,
+     "h": 18,
+     "cr": 3.54,
+     "need": 4.5,
+     "fs": 12,
+     "fg": [
+      136,
+      136,
+      136,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "Feb 15, 2026",
+     "x": 1264,
+     "y": 5134,
+     "w": 68,
+     "h": 18,
+     "cr": 3.54,
+     "need": 4.5,
+     "fs": 12,
+     "fg": [
+      136,
+      136,
+      136,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "Feb 14, 2026",
+     "x": 1560,
+     "y": 5134,
+     "w": 68,
+     "h": 18,
+     "cr": 3.54,
+     "need": 4.5,
+     "fs": 12,
+     "fg": [
+      136,
+      136,
+      136,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "3 days ago",
+     "x": 1856,
+     "y": 5134,
+     "w": 58,
+     "h": 18,
+     "cr": 3.54,
+     "need": 4.5,
+     "fs": 12,
+     "fg": [
+      136,
+      136,
+      136,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "3 days ago",
+     "x": 2152,
+     "y": 5134,
+     "w": 58,
+     "h": 18,
+     "cr": 3.54,
+     "need": 4.5,
+     "fs": 12,
+     "fg": [
+      136,
+      136,
+      136,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "2 days ago",
+     "x": 2448,
+     "y": 5134,
+     "w": 58,
+     "h": 18,
+     "cr": 3.54,
+     "need": 4.5,
+     "fs": 12,
+     "fg": [
+      136,
+      136,
+      136,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "DIV",
+     "text": "A",
+     "x": 2744,
+     "y": 4977,
+     "w": 40,
+     "h": 40,
+     "cr": 3.92,
+     "need": 4.5,
+     "fs": 16,
+     "fg": [
+      255,
+      255,
+      255,
+      1
+     ],
+     "bg": [
+      234,
+      67,
+      53
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "1 week ago",
+     "x": 2744,
+     "y": 5134,
+     "w": 59,
+     "h": 18,
+     "cr": 3.54,
+     "need": 4.5,
+     "fs": 12,
+     "fg": [
+      136,
+      136,
+      136,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "3 days ago",
+     "x": 3040,
+     "y": 5134,
+     "w": 58,
+     "h": 18,
+     "cr": 3.54,
+     "need": 4.5,
+     "fs": 12,
+     "fg": [
+      136,
+      136,
+      136,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "Just now",
+     "x": 3336,
+     "y": 5134,
+     "w": 48,
+     "h": 18,
+     "cr": 3.54,
+     "need": 4.5,
+     "fs": 12,
+     "fg": [
+      136,
+      136,
+      136,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "3 days ago",
+     "x": 3632,
+     "y": 5134,
+     "w": 58,
+     "h": 18,
+     "cr": 3.54,
+     "need": 4.5,
+     "fs": 12,
+     "fg": [
+      136,
+      136,
+      136,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "Feb 15, 2026",
+     "x": 3928,
+     "y": 5134,
+     "w": 68,
+     "h": 18,
+     "cr": 3.54,
+     "need": 4.5,
+     "fs": 12,
+     "fg": [
+      136,
+      136,
+      136,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "Feb 14, 2026",
+     "x": 4224,
+     "y": 5134,
+     "w": 68,
+     "h": 18,
+     "cr": 3.54,
+     "need": 4.5,
+     "fs": 12,
+     "fg": [
+      136,
+      136,
+      136,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "3 days ago",
+     "x": 4520,
+     "y": 5134,
+     "w": 58,
+     "h": 18,
+     "cr": 3.54,
+     "need": 4.5,
+     "fs": 12,
+     "fg": [
+      136,
+      136,
+      136,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "3 days ago",
+     "x": 4816,
+     "y": 5134,
+     "w": 58,
+     "h": 18,
+     "cr": 3.54,
+     "need": 4.5,
+     "fs": 12,
+     "fg": [
+      136,
+      136,
+      136,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "P",
+     "text": "Part of the University of Padua",
+     "x": 121,
+     "y": 5719,
+     "w": 167,
+     "h": 18,
+     "cr": 4.48,
+     "need": 4.5,
+     "fs": 12,
+     "fg": [
+      119,
+      119,
+      119,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "Source: ItaloStudy Internal Data 2025",
+     "x": 114,
+     "y": 11103,
+     "w": 169,
+     "h": 33,
+     "cr": 3.54,
+     "need": 4.5,
+     "fs": 12,
+     "fg": [
+      136,
+      136,
+      136,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "VERIFIED QUESTIONS",
+     "x": 65,
+     "y": 18047,
+     "w": 149,
+     "h": 15,
+     "cr": 2.56,
+     "need": 4.5,
+     "fs": 12,
+     "fg": [
+      148,
+      163,
+      184,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "Live Challenge",
+     "x": 73,
+     "y": 18170,
+     "w": 81,
+     "h": 15,
+     "cr": 3.63,
+     "need": 4.5,
+     "fs": 12,
+     "fg": [
+      232,
+      75,
+      60,
+      1
+     ],
+     "bg": [
+      248,
+      249,
+      254
+     ]
+    },
+    {
+     "tag": "DIV",
+     "text": "A",
+     "x": 74,
+     "y": 18419,
+     "w": 32,
+     "h": 32,
+     "cr": 3.54,
+     "need": 4.5,
+     "fs": 14,
+     "fg": [
+      136,
+      136,
+      136,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "DIV",
+     "text": "B",
+     "x": 74,
+     "y": 18497,
+     "w": 32,
+     "h": 32,
+     "cr": 3.54,
+     "need": 4.5,
+     "fs": 14,
+     "fg": [
+      136,
+      136,
+      136,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "DIV",
+     "text": "C",
+     "x": 74,
+     "y": 18581,
+     "w": 32,
+     "h": 32,
+     "cr": 3.54,
+     "need": 4.5,
+     "fs": 14,
+     "fg": [
+      136,
+      136,
+      136,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "DIV",
+     "text": "D",
+     "x": 74,
+     "y": 18666,
+     "w": 32,
+     "h": 32,
+     "cr": 3.54,
+     "need": 4.5,
+     "fs": 14,
+     "fg": [
+      136,
+      136,
+      136,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "👆 Try the live simulation",
+     "x": 92,
+     "y": 18858,
+     "w": 191,
+     "h": 44,
+     "cr": 3.54,
+     "need": 4.5,
+     "fs": 12,
+     "fg": [
+      136,
+      136,
+      136,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "tag": "SPAN",
+     "text": "Try the live simulation",
+     "x": 140,
+     "y": 18872,
+     "w": 118,
+     "h": 15,
+     "cr": 3.54,
+     "need": 4.5,
+     "fs": 12,
+     "fg": [
+      136,
+      136,
+      136,
+      1
+     ],
+     "bg": [
+      255,
+      255,
+      255
+     ]
+    }
+   ],
+   "imgs": [
+    {
+     "src": "https://italostudy.com/logo.webp",
+     "alt": "ItaloStudy Logo",
+     "nw": 1024,
+     "nh": 241,
+     "rw": 136,
+     "rh": 32,
+     "attrW": "136",
+     "attrH": "32",
+     "loading": "auto",
+     "srcset": false,
+     "top": 24,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/doubtster-icon.svg",
+     "alt": "Doubtster",
+     "nw": 512,
+     "nh": 512,
+     "rw": 20,
+     "rh": 20,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 30,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/italostudy-doubtster-slider-mobile.webp",
+     "alt": "ItaloStudy × Doubtster - Every Doubt Answered Right Where You Study",
+     "nw": 900,
+     "nh": 399,
+     "rw": 375,
+     "rh": 166,
+     "attrW": "1920",
+     "attrH": "362",
+     "loading": "eager",
+     "srcset": true,
+     "top": 80,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/mobile-1-cutoffs.webp",
+     "alt": "IMAT Cut-offs Analysis - Milan 74.9, Cagliari 65.1",
+     "nw": 1080,
+     "nh": 479,
+     "rw": 375,
+     "rh": 166,
+     "attrW": "2560",
+     "attrH": "483",
+     "loading": "lazy",
+     "srcset": true,
+     "top": 80,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/mobile-2-til-i.webp",
+     "alt": "TIL-I Prep Now Live - Politecnico di Torino",
+     "nw": 1080,
+     "nh": 479,
+     "rw": 375,
+     "rh": 166,
+     "attrW": "2560",
+     "attrH": "483",
+     "loading": "lazy",
+     "srcset": true,
+     "top": 80,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/desktop-3-rtd-course.webp",
+     "alt": "CEnT-S 2027 Reasoning on Texts & Data Course",
+     "nw": 0,
+     "nh": 0,
+     "rw": 375,
+     "rh": 166,
+     "attrW": "2560",
+     "attrH": "483",
+     "loading": "lazy",
+     "srcset": true,
+     "top": 80,
+     "ok": false
+    },
+    {
+     "src": "https://italostudy.com/desktop-4-cent-s-prep.webp",
+     "alt": "CEnT-S 2027 Preparation - All in One Place",
+     "nw": 0,
+     "nh": 0,
+     "rw": 375,
+     "rh": 166,
+     "attrW": "2560",
+     "attrH": "483",
+     "loading": "lazy",
+     "srcset": true,
+     "top": 80,
+     "ok": false
+    },
+    {
+     "src": "https://italostudy.com/desktop-5-rtd-price.webp",
+     "alt": "Reasoning on Texts & Data Full Course - Save €5",
+     "nw": 0,
+     "nh": 0,
+     "rw": 375,
+     "rh": 166,
+     "attrW": "2560",
+     "attrH": "483",
+     "loading": "lazy",
+     "srcset": true,
+     "top": 80,
+     "ok": false
+    },
+    {
+     "src": "https://italostudy.com/desktop-6-costs.webp",
+     "alt": "Study in Italy - Costs & Scholarships from €156",
+     "nw": 0,
+     "nh": 0,
+     "rw": 375,
+     "rh": 166,
+     "attrW": "2560",
+     "attrH": "483",
+     "loading": "lazy",
+     "srcset": true,
+     "top": 80,
+     "ok": false
+    },
+    {
+     "src": "https://italostudy.com/pwtrust.webp",
+     "alt": "ItaloStudy Trusted Platform",
+     "nw": 1024,
+     "nh": 571,
+     "rw": 343,
+     "rh": 200,
+     "attrW": "1024",
+     "attrH": "571",
+     "loading": "auto",
+     "srcset": false,
+     "top": 694,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/Spienza.webp",
+     "alt": "Sapienza Rome",
+     "nw": 400,
+     "nh": 119,
+     "rw": 161,
+     "rh": 48,
+     "attrW": "400",
+     "attrH": "119",
+     "loading": "lazy",
+     "srcset": false,
+     "top": 2310,
+     "ok": false
+    },
+    {
+     "src": "https://italostudy.com/milano.webp",
+     "alt": "Uni of Milan",
+     "nw": 400,
+     "nh": 148,
+     "rw": 130,
+     "rh": 48,
+     "attrW": "400",
+     "attrH": "148",
+     "loading": "lazy",
+     "srcset": false,
+     "top": 2310,
+     "ok": false
+    },
+    {
+     "src": "https://italostudy.com/bologana.webp",
+     "alt": "Uni of Bologna",
+     "nw": 400,
+     "nh": 106,
+     "rw": 181,
+     "rh": 48,
+     "attrW": "400",
+     "attrH": "106",
+     "loading": "lazy",
+     "srcset": false,
+     "top": 2310,
+     "ok": false
+    },
+    {
+     "src": "https://italostudy.com/Pavia.webp",
+     "alt": "Uni of Pavia",
+     "nw": 400,
+     "nh": 145,
+     "rw": 132,
+     "rh": 48,
+     "attrW": "400",
+     "attrH": "145",
+     "loading": "lazy",
+     "srcset": false,
+     "top": 2310,
+     "ok": false
+    },
+    {
+     "src": "https://italostudy.com/Padua.webp",
+     "alt": "Uni of Padua",
+     "nw": 400,
+     "nh": 173,
+     "rw": 111,
+     "rh": 48,
+     "attrW": "400",
+     "attrH": "173",
+     "loading": "lazy",
+     "srcset": false,
+     "top": 2310,
+     "ok": false
+    },
+    {
+     "src": "https://italostudy.com/Spienza.webp",
+     "alt": "Sapienza Rome",
+     "nw": 400,
+     "nh": 119,
+     "rw": 161,
+     "rh": 48,
+     "attrW": "400",
+     "attrH": "119",
+     "loading": "lazy",
+     "srcset": false,
+     "top": 2310,
+     "ok": false
+    },
+    {
+     "src": "https://italostudy.com/milano.webp",
+     "alt": "Uni of Milan",
+     "nw": 400,
+     "nh": 148,
+     "rw": 130,
+     "rh": 48,
+     "attrW": "400",
+     "attrH": "148",
+     "loading": "lazy",
+     "srcset": false,
+     "top": 2310,
+     "ok": false
+    },
+    {
+     "src": "https://italostudy.com/bologana.webp",
+     "alt": "Uni of Bologna",
+     "nw": 400,
+     "nh": 106,
+     "rw": 181,
+     "rh": 48,
+     "attrW": "400",
+     "attrH": "106",
+     "loading": "lazy",
+     "srcset": false,
+     "top": 2310,
+     "ok": false
+    },
+    {
+     "src": "https://italostudy.com/Pavia.webp",
+     "alt": "Uni of Pavia",
+     "nw": 400,
+     "nh": 145,
+     "rw": 132,
+     "rh": 48,
+     "attrW": "400",
+     "attrH": "145",
+     "loading": "lazy",
+     "srcset": false,
+     "top": 2310,
+     "ok": false
+    },
+    {
+     "src": "https://italostudy.com/Padua.webp",
+     "alt": "Uni of Padua",
+     "nw": 400,
+     "nh": 173,
+     "rw": 111,
+     "rh": 48,
+     "attrW": "400",
+     "attrH": "173",
+     "loading": "lazy",
+     "srcset": false,
+     "top": 2310,
+     "ok": false
+    },
+    {
+     "src": "https://italostudy.com/Spienza.webp",
+     "alt": "Sapienza Rome",
+     "nw": 400,
+     "nh": 119,
+     "rw": 161,
+     "rh": 48,
+     "attrW": "400",
+     "attrH": "119",
+     "loading": "lazy",
+     "srcset": false,
+     "top": 2310,
+     "ok": false
+    },
+    {
+     "src": "https://italostudy.com/milano.webp",
+     "alt": "Uni of Milan",
+     "nw": 400,
+     "nh": 148,
+     "rw": 130,
+     "rh": 48,
+     "attrW": "400",
+     "attrH": "148",
+     "loading": "lazy",
+     "srcset": false,
+     "top": 2310,
+     "ok": false
+    },
+    {
+     "src": "https://italostudy.com/bologana.webp",
+     "alt": "Uni of Bologna",
+     "nw": 400,
+     "nh": 106,
+     "rw": 181,
+     "rh": 48,
+     "attrW": "400",
+     "attrH": "106",
+     "loading": "lazy",
+     "srcset": false,
+     "top": 2310,
+     "ok": false
+    },
+    {
+     "src": "https://italostudy.com/Pavia.webp",
+     "alt": "Uni of Pavia",
+     "nw": 400,
+     "nh": 145,
+     "rw": 132,
+     "rh": 48,
+     "attrW": "400",
+     "attrH": "145",
+     "loading": "lazy",
+     "srcset": false,
+     "top": 2310,
+     "ok": false
+    },
+    {
+     "src": "https://italostudy.com/Padua.webp",
+     "alt": "Uni of Padua",
+     "nw": 400,
+     "nh": 173,
+     "rw": 111,
+     "rh": 48,
+     "attrW": "400",
+     "attrH": "173",
+     "loading": "lazy",
+     "srcset": false,
+     "top": 2310,
+     "ok": false
+    },
+    {
+     "src": "https://italostudy.com/logo.webp",
+     "alt": "ItaloStudy",
+     "nw": 1024,
+     "nh": 241,
+     "rw": 102,
+     "rh": 24,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 2474,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/doubtster-icon.svg",
+     "alt": "Doubtster",
+     "nw": 512,
+     "nh": 512,
+     "rw": 20,
+     "rh": 20,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 2476,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/logo.webp",
+     "alt": "ItaloStudy",
+     "nw": 1024,
+     "nh": 241,
+     "rw": 68,
+     "rh": 16,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 2849,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/doubtster-icon.svg",
+     "alt": "Doubtster",
+     "nw": 512,
+     "nh": 512,
+     "rw": 16,
+     "rh": 16,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 3264,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/doubtster-icon.svg",
+     "alt": "Doubtster",
+     "nw": 512,
+     "nh": 512,
+     "rw": 16,
+     "rh": 16,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 3328,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/images/prep_books.webp",
+     "alt": "Preparation Books",
+     "nw": 0,
+     "nh": 0,
+     "rw": 0,
+     "rh": 0,
+     "attrW": "512",
+     "attrH": "512",
+     "loading": "lazy",
+     "srcset": false,
+     "top": 0,
+     "ok": false
+    },
+    {
+     "src": "https://italostudy.com/images/prep_books_mobile.webp",
+     "alt": "Preparation Books",
+     "nw": 0,
+     "nh": 0,
+     "rw": 255,
+     "rh": 140,
+     "attrW": "360",
+     "attrH": "360",
+     "loading": "lazy",
+     "srcset": false,
+     "top": 4569,
+     "ok": false
+    },
+    {
+     "src": "https://italostudy.com/images/past_papers.webp",
+     "alt": "Past Papers & Solutions",
+     "nw": 0,
+     "nh": 0,
+     "rw": 0,
+     "rh": 0,
+     "attrW": "512",
+     "attrH": "512",
+     "loading": "lazy",
+     "srcset": false,
+     "top": 0,
+     "ok": false
+    },
+    {
+     "src": "https://italostudy.com/images/past_papers_mobile.webp",
+     "alt": "Past Papers & Solutions",
+     "nw": 0,
+     "nh": 0,
+     "rw": 255,
+     "rh": 140,
+     "attrW": "360",
+     "attrH": "360",
+     "loading": "lazy",
+     "srcset": false,
+     "top": 4569,
+     "ok": false
+    },
+    {
+     "src": "https://italostudy.com/images/revision_notes.webp",
+     "alt": "Revision Notes",
+     "nw": 0,
+     "nh": 0,
+     "rw": 0,
+     "rh": 0,
+     "attrW": "512",
+     "attrH": "512",
+     "loading": "lazy",
+     "srcset": false,
+     "top": 0,
+     "ok": false
+    },
+    {
+     "src": "https://italostudy.com/images/revision_notes_mobile.webp",
+     "alt": "Revision Notes",
+     "nw": 0,
+     "nh": 0,
+     "rw": 255,
+     "rh": 140,
+     "attrW": "360",
+     "attrH": "360",
+     "loading": "lazy",
+     "srcset": false,
+     "top": 4569,
+     "ok": false
+    },
+    {
+     "src": "https://res.cloudinary.com/dy1w1to9c/image/upload/f_auto,q_auto:good,w_80,c_limit/v1772044186/site-reviews/k3soqxcxrgw9jboricl4.png",
+     "alt": " Rexy",
+     "nw": 0,
+     "nh": 0,
+     "rw": 40,
+     "rh": 40,
+     "attrW": null,
+     "attrH": null,
+     "loading": "lazy",
+     "srcset": false,
+     "top": 4977,
+     "ok": false
+    },
+    {
+     "src": "https://res.cloudinary.com/dy1w1to9c/image/upload/f_auto,q_auto:good,w_80,c_limit/v1772044123/site-reviews/emckjlgxgamcnuzbafcd.png",
+     "alt": "Sadrish Veliyath",
+     "nw": 0,
+     "nh": 0,
+     "rw": 40,
+     "rh": 40,
+     "attrW": null,
+     "attrH": null,
+     "loading": "lazy",
+     "srcset": false,
+     "top": 4977,
+     "ok": false
+    },
+    {
+     "src": "https://res.cloudinary.com/dy1w1to9c/image/upload/f_auto,q_auto:good,w_80,c_limit/v1772044075/site-reviews/ejvnkhahqn1eptjgkzbg.png",
+     "alt": "galuh iswardani",
+     "nw": 0,
+     "nh": 0,
+     "rw": 40,
+     "rh": 40,
+     "attrW": null,
+     "attrH": null,
+     "loading": "lazy",
+     "srcset": false,
+     "top": 4977,
+     "ok": false
+    },
+    {
+     "src": "https://res.cloudinary.com/dy1w1to9c/image/upload/f_auto,q_auto:good,w_80,c_limit/v1772043950/site-reviews/bcdnb6oudeb3ksb70otj.png",
+     "alt": " Devashish Parihar",
+     "nw": 0,
+     "nh": 0,
+     "rw": 40,
+     "rh": 40,
+     "attrW": null,
+     "attrH": null,
+     "loading": "lazy",
+     "srcset": false,
+     "top": 4977,
+     "ok": false
+    },
+    {
+     "src": "https://res.cloudinary.com/dy1w1to9c/image/upload/f_auto,q_auto:good,w_80,c_limit/v1772041500/site-reviews/hycmrrgsugvbao7kyfdy.png",
+     "alt": "Sadia Sultana",
+     "nw": 0,
+     "nh": 0,
+     "rw": 40,
+     "rh": 40,
+     "attrW": null,
+     "attrH": null,
+     "loading": "lazy",
+     "srcset": false,
+     "top": 4977,
+     "ok": false
+    },
+    {
+     "src": "https://res.cloudinary.com/dy1w1to9c/image/upload/f_auto,q_auto:good,w_80,c_limit/v1772044186/site-reviews/k3soqxcxrgw9jboricl4.png",
+     "alt": " Rexy",
+     "nw": 0,
+     "nh": 0,
+     "rw": 40,
+     "rh": 40,
+     "attrW": null,
+     "attrH": null,
+     "loading": "lazy",
+     "srcset": false,
+     "top": 4977,
+     "ok": false
+    },
+    {
+     "src": "https://res.cloudinary.com/dy1w1to9c/image/upload/f_auto,q_auto:good,w_80,c_limit/v1772044123/site-reviews/emckjlgxgamcnuzbafcd.png",
+     "alt": "Sadrish Veliyath",
+     "nw": 0,
+     "nh": 0,
+     "rw": 40,
+     "rh": 40,
+     "attrW": null,
+     "attrH": null,
+     "loading": "lazy",
+     "srcset": false,
+     "top": 4977,
+     "ok": false
+    },
+    {
+     "src": "https://res.cloudinary.com/dy1w1to9c/image/upload/f_auto,q_auto:good,w_80,c_limit/v1772044075/site-reviews/ejvnkhahqn1eptjgkzbg.png",
+     "alt": "galuh iswardani",
+     "nw": 0,
+     "nh": 0,
+     "rw": 40,
+     "rh": 40,
+     "attrW": null,
+     "attrH": null,
+     "loading": "lazy",
+     "srcset": false,
+     "top": 4977,
+     "ok": false
+    },
+    {
+     "src": "https://res.cloudinary.com/dy1w1to9c/image/upload/f_auto,q_auto:good,w_80,c_limit/v1772043950/site-reviews/bcdnb6oudeb3ksb70otj.png",
+     "alt": " Devashish Parihar",
+     "nw": 0,
+     "nh": 0,
+     "rw": 40,
+     "rh": 40,
+     "attrW": null,
+     "attrH": null,
+     "loading": "lazy",
+     "srcset": false,
+     "top": 4977,
+     "ok": false
+    },
+    {
+     "src": "https://res.cloudinary.com/dy1w1to9c/image/upload/f_auto,q_auto:good,w_80,c_limit/v1772041500/site-reviews/hycmrrgsugvbao7kyfdy.png",
+     "alt": "Sadia Sultana",
+     "nw": 0,
+     "nh": 0,
+     "rw": 40,
+     "rh": 40,
+     "attrW": null,
+     "attrH": null,
+     "loading": "lazy",
+     "srcset": false,
+     "top": 4977,
+     "ok": false
+    },
+    {
+     "src": "https://res.cloudinary.com/dy1w1to9c/image/upload/v1772358507/f6qjs0abjlpew5zidj3n.png",
+     "alt": "George Sadrish",
+     "nw": 0,
+     "nh": 0,
+     "rw": 46,
+     "rh": 46,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 5694,
+     "ok": false
+    },
+    {
+     "src": "https://italostudy.com/logo.webp",
+     "alt": "Italostudy Logo",
+     "nw": 1024,
+     "nh": 241,
+     "rw": 136,
+     "rh": 32,
+     "attrW": "140",
+     "attrH": "35",
+     "loading": "lazy",
+     "srcset": false,
+     "top": 21805,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/payments/visa.webp",
+     "alt": "visa",
+     "nw": 811,
+     "nh": 276,
+     "rw": 47,
+     "rh": 16,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 22807,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/payments/mastercard.webp",
+     "alt": "mastercard",
+     "nw": 757,
+     "nh": 536,
+     "rw": 23,
+     "rh": 16,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 22807,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/payments/amex.webp",
+     "alt": "amex",
+     "nw": 524,
+     "nh": 469,
+     "rw": 18,
+     "rh": 16,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 22807,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/payments/paypal.webp",
+     "alt": "paypal",
+     "nw": 753,
+     "nh": 219,
+     "rw": 55,
+     "rh": 16,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 22807,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/payments/applepay.webp",
+     "alt": "applepay",
+     "nw": 644,
+     "nh": 292,
+     "rw": 35,
+     "rh": 16,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 22807,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/payments/googlepay.webp",
+     "alt": "googlepay",
+     "nw": 582,
+     "nh": 233,
+     "rw": 40,
+     "rh": 16,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 22807,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/payments/ideal.webp",
+     "alt": "ideal",
+     "nw": 281,
+     "nh": 267,
+     "rw": 17,
+     "rh": 16,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 22839,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/payments/pix.webp",
+     "alt": "pix",
+     "nw": 541,
+     "nh": 200,
+     "rw": 43,
+     "rh": 16,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 22839,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/payments/upi.webp",
+     "alt": "upi",
+     "nw": 1088,
+     "nh": 396,
+     "rw": 44,
+     "rh": 16,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 22839,
+     "ok": true
+    },
+    {
+     "src": "https://italostudy.com/payments/cashapp.webp",
+     "alt": "cashapp",
+     "nw": 624,
+     "nh": 162,
+     "rw": 62,
+     "rh": 16,
+     "attrW": null,
+     "attrH": null,
+     "loading": "auto",
+     "srcset": false,
+     "top": 22839,
+     "ok": true
+    }
+   ],
+   "noName": [
+    "<button class=\"flex items-center gap-1 sm:gap-2 text-slate-600 hover:text-[#5a4bda] transition-colors py-1.5 px-1 sm:px-2\"><svg xmlns=\"http://www.w3.org/2000/sv"
+   ],
+   "font": {
+    "body": "Outfit, Inter, sans-serif",
+    "faces": [
+     "Outfit 400 unloaded",
+     "Outfit 400 unloaded",
+     "Outfit 500 unloaded",
+     "Outfit 500 unloaded",
+     "Outfit 600 unloaded",
+     "Outfit 600 unloaded",
+     "Outfit 700 unloaded",
+     "Outfit 700 unloaded",
+     "Outfit 800 unloaded",
+     "Outfit 800 unloaded"
+    ],
+    "outfit": false
+   },
+   "htmlClass": "",
+   "bodyBg": "rgb(255, 255, 255)",
+   "themeMeta": "#6366f1",
+   "cls": 0,
+   "shifts": [],
+   "lcp": {
+    "t": 1088,
+    "el": "<img src=\"/italostudy-doubtster-slider-desktop.webp\" width=\"1920\" height=\"362\" class=\"w-full h-auto object-contain block transition-transform duration-300 group-hover:scale-[1.002]\" fetchpriority=\"hig",
+    "url": "https://italostudy.com/italostudy-doubtster-slider-mobile.webp"
+   },
+   "fcp": 1088,
+   "landmarks": {
+    "main": 0,
+    "nav": 1,
+    "headings": [
+     "H1 ItaloStudy — Europe's Trusted Platform for Italian",
+     "H2 Europe's Trusted & Affordable Educational Platform",
+     "H3 Video Lectures",
+     "H3 100+",
+     "H3 100+",
+     "H3 24 x 7 support",
+     "H2 Exam Categories",
+     "H3 IMAT",
+     "H3 CEnT-S",
+     "H3 TOLC",
+     "H2 Every doubt answered. Right where you study.",
+     "H3 A sealed rigid container of volume 4.0 L holds 2.0",
+     "H4 Ask from any question",
+     "H4 Steps first, then a video",
+     "H4 One account",
+     "H2 Study Resources",
+     "H3 Preparation Books",
+     "H3 Past Papers & Solutions",
+     "H3 Revision Notes",
+     "H2 Success In Real Time Real Time",
+     "H2 Why Top Students Choose ItaloStudy",
+     "H3 2027 Session Calibration",
+     "H3 Adaptive Learning Suite",
+     "H3 10,000+ Practice Question Bank",
+     "H3 True Mock Simulation",
+     "H3 Concept Video Lessons",
+     "H3 Free High-Quality Education",
+     "H2 One Ecosystem. Total Mastery.",
+     "H3 Registration",
+     "H3 AI Diagnostic",
+     "H3 Concept Mastery",
+     "H3 Practice Bank",
+     "H3 Proctored Mocks",
+     "H3 Final Precision",
+     "H2 85% of Students Struggle with Logic & Reasoning",
+     "H2 CENT-S 2027 Resource Pilar",
+     "H3 CEnT-S 2027 Master Hub",
+     "H3 IMAT 2027 Authority Pillar",
+     "H2 Your Roadmap to Study in Italy",
+     "H3 Admissions Strategy",
+     "H3 University Selection",
+     "H3 Financial Planning",
+     "H3 Visa Protocol",
+     "H2 Join the Global League",
+     "H4 Which cellular organelle is responsible for the sy",
+     "H2 Frequently Asked Questions",
+     "H3 How does ItaloStudy help me prepare for the CENT-S",
+     "H3 Is the ItaloStudy simulator really free for intern",
+     "H3 How accurate are the ItaloStudy mock exams compare",
+     "H3 What are the requirements for international studen",
+     "H3 Is it possible to study in Italy for free or with ",
+     "H3 What is the ISEE and how does it reduce my tuition",
+     "H3 How do I apply for a student visa for Italy in 202",
+     "H3 Are there English-taught degrees in Italy for inte",
+     "H3 Can I work part-time while studying in Italy in 20",
+     "H3 When do applications open for Italian universities",
+     "H4 Still have questions?",
+     "H2 Ready to Secure Your Spot in Italy?",
+     "H4 Company",
+     "H4 CENT-S 2027",
+     "H4 IMAT 2027",
+     "H4 Study in Italy"
+    ]
+   }
+  },
+  "net": [
+   {
+    "t": "document",
+    "s": 200,
+    "ct": "text/html; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/?nocache=audit1"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/chunk-radix-B3dp0M1S.js"
+   },
+   {
+    "t": "stylesheet",
+    "s": 200,
+    "ct": "text/css; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/main-DCUarysp.css"
+   },
+   {
+    "t": "stylesheet",
+    "s": 200,
+    "ct": "text/css; charset=utf-8",
+    "len": null,
+    "u": "https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/main-iYBkJjp7.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/chunk-react-D-EhYK55.js"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 24072,
+    "u": "https://italostudy.com/logo.webp"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/chunk-utils-DQrhjS03.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/chunk-vendor--EfeBgrD.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/chunk-router-CeJD1MQA.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/chunk-supabase-BHdqzC_u.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/chunk-motion-BFPeU7_x.js"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 23514,
+    "u": "https://italostudy.com/italostudy-doubtster-slider-mobile.webp"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/chunk-i18n-DO5AbFGT.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/i18n-CZcEuaqc.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/SEOHead-OheMFcmq.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/Index-KOe0Bb2O.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/PWNavbar-ByYoTCOU.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/PWExamCategories-De8qwd70.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/EditableText-CxByd0Hx.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/FAQSchema-CQoa1wsQ.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/_vercel/insights/script.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/seo-schemas-Vpnv4BRp.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/_vercel/speed-insights/script.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/chunk-markdown-BSqxEq3a.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/SEO-B85X-S4s.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/nav-links-DWnqYidM.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/AnnouncementBar-Bkx61GRZ.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/UniversityMarquee-DS-WC9tT.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/HomeInsights-CbM3v1wq.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/HomeSEOHub-BNmZRJXK.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/PWStudyResources-DJtc2EcM.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/image-optimizer-D4JV9LJN.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/TrustpilotSection-CIuBKuwO.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/PWCourses-ClRt-X_Y.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/DoubtsterPartnershipSection-DAaTxQHe.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/StudyItalyClusterSection-Ditek5HE.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/HomeHowItWorks-COlQq9da.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/HomeWhyChooseUs-CS_95vWo.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/GlobalChallenge-CWSGLS_Y.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/useCurrency-BWyGZ7Zw.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/GlobalPlusPassPromo-CVp1zJRO.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/Footer-DBEWq7Yz.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://italostudy.com/assets/VideoReviewSection-D3c7sKbr.js"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 139432,
+    "u": "https://italostudy.com/pwtrust.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/svg+xml",
+    "len": null,
+    "u": "https://italostudy.com/doubtster-icon.svg"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 35488,
+    "u": "https://italostudy.com/payments/paypal.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 28294,
+    "u": "https://italostudy.com/payments/googlepay.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 69602,
+    "u": "https://italostudy.com/payments/amex.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 96652,
+    "u": "https://italostudy.com/payments/mastercard.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 26534,
+    "u": "https://italostudy.com/payments/pix.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 31018,
+    "u": "https://italostudy.com/payments/applepay.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 22372,
+    "u": "https://italostudy.com/payments/cashapp.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 19476,
+    "u": "https://italostudy.com/payments/upi.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 49200,
+    "u": "https://italostudy.com/payments/visa.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 24848,
+    "u": "https://italostudy.com/payments/ideal.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 21866,
+    "u": "https://italostudy.com/Spienza.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 36818,
+    "u": "https://italostudy.com/milano.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 28652,
+    "u": "https://italostudy.com/Pavia.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 21040,
+    "u": "https://italostudy.com/bologana.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 36074,
+    "u": "https://italostudy.com/Padua.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 23278,
+    "u": "https://italostudy.com/mobile-1-cutoffs.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 20570,
+    "u": "https://italostudy.com/mobile-2-til-i.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 28296,
+    "u": "https://italostudy.com/mobile-3-rtd-course.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 20740,
+    "u": "https://italostudy.com/images/prep_books_mobile.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 11718,
+    "u": "https://italostudy.com/images/revision_notes_mobile.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 7716,
+    "u": "https://italostudy.com/images/past_papers_mobile.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 23932,
+    "u": "https://italostudy.com/mobile-4-cent-s-prep.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 20326,
+    "u": "https://italostudy.com/mobile-6-costs.webp"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 19946,
+    "u": "https://italostudy.com/mobile-5-rtd-price.webp"
+   },
+   {
+    "t": "document",
+    "s": 200,
+    "ct": "text/html; charset=utf-8",
+    "len": null,
+    "u": "https://app.italostudy.com/auth"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": 134,
+    "u": "https://app.italostudy.com/registerSW.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://app.italostudy.com/assets/main-Cdt79sx_.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://app.italostudy.com/assets/chunk-i18n-DS4YZdbT.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://app.italostudy.com/js/doubtster-intro.js?v=2"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://app.italostudy.com/assets/vendor-BpBw05r0.js"
+   },
+   {
+    "t": "stylesheet",
+    "s": 200,
+    "ct": "text/css; charset=utf-8",
+    "len": null,
+    "u": "https://app.italostudy.com/assets/main-Dg-TeU26.css"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://app.italostudy.com/assets/chunk-motion-B7OU6_v0.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://app.italostudy.com/assets/vendor-ui-DNsyC7xE.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://app.italostudy.com/assets/chunk-supabase-CJnx3MzK.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://app.italostudy.com/js/store-intro.js?v=3"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://app.italostudy.com/assets/chunk-pdf-BPwMw7P4.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://app.italostudy.com/assets/web-CGL5QaZB.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://app.italostudy.com/_vercel/speed-insights/script.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://app.italostudy.com/_vercel/insights/script.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://app.italostudy.com/assets/i18n-B5C0ofe9.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://app.italostudy.com/assets/SecurityEnforcer-BDjoxuWU.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://app.italostudy.com/assets/web-CNMiBWp_.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://app.italostudy.com/assets/AppUpdateChecker-Df2URPvK.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://app.italostudy.com/assets/MobileAuth-DUdKIF2c.js"
+   },
+   {
+    "t": "script",
+    "s": 200,
+    "ct": "application/javascript; charset=utf-8",
+    "len": null,
+    "u": "https://app.italostudy.com/assets/input-otp-C3cYaeH5.js"
+   },
+   {
+    "t": "image",
+    "s": 200,
+    "ct": "image/webp",
+    "len": 24072,
+    "u": "https://app.italostudy.com/logo.webp"
+   }
+  ],
+  "menuBtn": "<button class=\"bg-gradient-to-r from-[#5a4bda] to-indigo-600 hover:from-[#4a3eb3] hover:to-indigo-700 text-white font-bold rounded-lg px-2.5 sm:px-4 xl:px-5 h-8.5 sm:h-9 md:h-[42px] flex items-center justify-center shadow-[0_4px_14px_0_rgba(90,75,218"
+ }
+}

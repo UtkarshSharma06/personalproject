@@ -12,9 +12,9 @@ function getRelatedLinks(slug) {
 
   // CEnT-S cluster
   if (s.includes('cent-s') || s.includes('cents') || s.includes('cent_s')) {
-    links.push({ href: '/cent-s-exam-ultimate-guide', label: 'CEnT-S Exam Ultimate Guide 2027' });
+    links.push({ href: '/cent-s', label: 'CEnT-S Exam Ultimate Guide 2027' });
     links.push({ href: '/cent-s-syllabus-2027', label: 'CEnT-S Syllabus 2027' });
-    links.push({ href: '/cent-s-mock-test-free-2027', label: 'Free CEnT-S Mock Test 2027' });
+    links.push({ href: '/cent-s-mock', label: 'Free CEnT-S Mock Test 2027' });
     links.push({ href: '/cent-s-cutoff-2027', label: 'CEnT-S Cutoff Scores 2027' });
     if (s.includes('syllabus') || s.includes('subject')) {
       links.push({ href: '/cent-s-exam-pattern-2027', label: 'CEnT-S Exam Pattern 2027' });
@@ -36,9 +36,9 @@ function getRelatedLinks(slug) {
 
   // IMAT cluster
   if (s.includes('imat')) {
-    links.push({ href: '/imat-exam-ultimate-guide-2027', label: 'IMAT Exam Ultimate Guide 2027' });
+    links.push({ href: '/imat', label: 'IMAT Exam Ultimate Guide 2027' });
     links.push({ href: '/imat-syllabus-2027', label: 'IMAT Syllabus 2027' });
-    links.push({ href: '/imat-mock-test-free-2027', label: 'Free IMAT Mock Test 2027' });
+    links.push({ href: '/imat-mock', label: 'Free IMAT Mock Test 2027' });
     links.push({ href: '/imat-cutoff-trends-2027', label: 'IMAT Cutoff Scores 2027' });
     if (s.includes('registr') || s.includes('date') || s.includes('deadline')) {
       links.push({ href: '/imat-registration-2027', label: 'IMAT Registration Guide 2027' });
@@ -48,7 +48,7 @@ function getRelatedLinks(slug) {
       links.push({ href: '/imat-preparation-strategy-2027', label: 'IMAT Preparation Strategy 2027' });
     }
     if (s.includes('book') || s.includes('resource') || s.includes('material')) {
-      links.push({ href: '/imat-best-books-2027', label: 'Best Books for IMAT 2027' });
+      links.push({ href: '/imat-preparation-books', label: 'Best Books for IMAT 2027' });
     }
     if (s.includes('neet') || s.includes('vs') || s.includes('compar')) {
       links.push({ href: '/imat-vs-cents-2027', label: 'IMAT vs CEnT-S Comparison' });
@@ -72,8 +72,8 @@ function getRelatedLinks(slug) {
 
   // Always add these as baseline links
   if (!s.includes('imat') && !s.includes('cent-s')) {
-    links.push({ href: '/imat-exam-ultimate-guide-2027', label: 'IMAT Exam Ultimate Guide 2027' });
-    links.push({ href: '/cent-s-exam-ultimate-guide', label: 'CEnT-S Exam Ultimate Guide 2027' });
+    links.push({ href: '/imat', label: 'IMAT Exam Ultimate Guide 2027' });
+    links.push({ href: '/cent-s', label: 'CEnT-S Exam Ultimate Guide 2027' });
   }
   links.push({ href: '/resources', label: 'Free Study Resources - ItaloStudy' });
   links.push({ href: '/blog', label: 'ItaloStudy Blog' });
@@ -165,7 +165,13 @@ export default async function handler(req, res) {
       return String(val);
     };
     const body = recursiveUnwrap(post.content);
-    const processedContent = body.includes('<') ? body : body.replace(/\n/g, '<br />');
+    // Strip stray <head>, <title>, <link rel=canonical> from CMS body to avoid dual canonicals
+    let cleanBody = body
+      .replace(/<head[\s>][\s\S]*?<\/head>/gi, '')
+      .replace(/<title[\s>][\s\S]*?<\/title>/gi, '')
+      .replace(/<link\s+rel=["']canonical["'][^>]*\/?>/gi, '')
+      .replace(/<meta\s+(?:name|property)=["'][^"']*["'][^>]*\/?>/gi, '');
+    const processedContent = cleanBody.includes('<') ? cleanBody : cleanBody.replace(/\n/g, '<br />');
     const readTime = Math.max(1, Math.ceil(processedContent.split(/\s+/).length / 225));
 
     // Build FAQ schema for server-side injection (needed for Google to detect it

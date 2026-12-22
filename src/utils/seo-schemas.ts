@@ -10,7 +10,7 @@ export const getEducationalOrganizationSchema = () => ({
   "legalName": "ITALOSTUDY PRIVATE LIMITED",
   "url": "https://italostudy.com",
   "logo": "https://italostudy.com/logo.webp",
-  "description": "Italy's most advanced study simulator for CEnT-S, IMAT, SAT and IELTS entrance exam preparation. Join 5,000+ students with a 98% pass rate.",
+  "description": "Italy's most advanced study simulator for CEnT-S, IMAT, SAT and IELTS entrance exam preparation.",
   "sameAs": [
     "https://www.instagram.com/italostudycom",
     "https://chat.whatsapp.com/JZxQCS4A4ZO8k7bOEMYtTz",
@@ -19,7 +19,7 @@ export const getEducationalOrganizationSchema = () => ({
     "https://www.youtube.com/@italostudy",
     "https://x.com/italostudy"
   ],
-  "teaches": ["CEnT-S", "IMAT", "SAT", "IELTS"],
+  "knowsAbout": ["CEnT-S", "IMAT", "TOLC", "TIL-I", "SAT", "IELTS"],
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
     "name": "Exam Preparation Courses",
@@ -33,7 +33,7 @@ export const getEducationalOrganizationSchema = () => ({
       {
         "@type": "Course",
         "name": "IMAT Exam Preparation",
-        "url": "https://italostudy.com/imat-exam-ultimate-guide-2027",
+        "url": "https://italostudy.com/imat",
         "description": "Complete IMAT preparation with 100+ mock exams, proctored simulations and past papers."
       }
     ]

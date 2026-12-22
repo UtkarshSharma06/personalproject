@@ -1,0 +1,238 @@
+{
+ "category": "AI Search Readiness",
+ "score": 49,
+ "score_type": "heuristic",
+ "dimensions": {
+  "citability": 45,
+  "structure": 62,
+  "multimodal": 35,
+  "authority_brand": 30,
+  "technical": 72
+ },
+ "crawlers": {
+  "search_bots_allowed": [
+   "OAI-SearchBot",
+   "Claude-SearchBot",
+   "PerplexityBot",
+   "Googlebot",
+   "Bingbot"
+  ],
+  "training_bots_allowed": [
+   "GPTBot",
+   "ClaudeBot",
+   "Google-Extended",
+   "CCBot",
+   "cohere-ai",
+   "Applebot-Extended"
+  ],
+  "blocked": []
+ },
+ "llms_txt": {
+  "present": true,
+  "path": "/llms.txt",
+  "well_known": false
+ },
+ "rsl": false,
+ "findings": [
+  {
+   "severity": "Critical",
+   "surface": "Codebase/CMS",
+   "title": "Contradictory exam facts (CEnT-S name, fee, format; IMAT sections and administrator; free mock limits; student counts; past dates)"
+  },
+  {
+   "severity": "High",
+   "surface": "Codebase/CMS",
+   "title": "Homepage and 32 other sitemap URLs have under 50 words of server-rendered body text"
+  },
+  {
+   "severity": "High",
+   "surface": "Codebase/CMS",
+   "title": "76 of 165 sitemap URLs under 200 words"
+  },
+  {
+   "severity": "High",
+   "surface": "Off-Site Accounts",
+   "title": "Weak entity footprint; domain returned in 0 of 7 proxy queries"
+  },
+  {
+   "severity": "Medium",
+   "surface": "Codebase/CMS",
+   "title": "/imat and /cent-s lack JSON-LD and named author"
+  },
+  {
+   "severity": "Medium",
+   "surface": "Codebase/CMS",
+   "title": "Keyword-stuffed blog title"
+  },
+  {
+   "severity": "Low",
+   "surface": "Codebase/CMS",
+   "title": "Named robots groups do not inherit app-route disallows"
+  }
+ ],
+ "assistant_visibility": {
+  "label": "Search & Entity Grounding Check (WebSearch Proxy)",
+  "tested_date": "2026-12-21",
+  "recheck_date": "2027-01-20",
+  "disclaimer": "Point-in-time, non-deterministic, US-only proxy; Google AI Overviews not tested.",
+  "queries": [
+   {
+    "query": "ItaloStudy",
+    "query_type": "Brand",
+    "appeared": true,
+    "domain_cited": false,
+    "sources_cited": [
+     "de.trustpilot.com"
+    ],
+    "factual_errors": "None observed"
+   },
+   {
+    "query": "\"ItaloStudy\" review reddit OR trustpilot OR linkedin OR youtube",
+    "query_type": "Brand",
+    "appeared": true,
+    "domain_cited": false,
+    "sources_cited": [
+     "trustpilot.com",
+     "ch.trustpilot.com"
+    ],
+    "factual_errors": "Review counts differ (49 vs 63)"
+   },
+   {
+    "query": "CEnT-S exam preparation 2027",
+    "query_type": "Category",
+    "appeared": false,
+    "domain_cited": false,
+    "sources_cited": [
+     "cisiaonline.it",
+     "pavaedu.com",
+     "medium.com",
+     "gradding.com",
+     "go2tr.com",
+     "apps.apple.com"
+    ],
+    "factual_errors": "n/a"
+   },
+   {
+    "query": "IMAT mock test free",
+    "query_type": "Category",
+    "appeared": false,
+    "domain_cited": false,
+    "sources_cited": [
+     "leapscholar.com",
+     "thisislocomotive.com",
+     "testmocks.com",
+     "medschool.it",
+     "meditaliano.vercel.app",
+     "practicetestgeeks.com"
+    ],
+    "factual_errors": "n/a"
+   },
+   {
+    "query": "study medicine in Italy entrance exam",
+    "query_type": "Use-Case",
+    "appeared": false,
+    "domain_cited": false,
+    "sources_cited": [
+     "wikipedia.org",
+     "unimi.it",
+     "uniroma1.it",
+     "unicatt.it",
+     "unipv.it",
+     "unipd.it",
+     "hunimed.eu"
+    ],
+    "factual_errors": "n/a"
+   },
+   {
+    "query": "Italian university admission test prep",
+    "query_type": "Category",
+    "appeared": false,
+    "domain_cited": false,
+    "sources_cited": [
+     "unimi.it",
+     "unipd.it",
+     "uniroma1.it",
+     "unicatt.it",
+     "unifi.it",
+     "unige.it",
+     "cisiaonline.it"
+    ],
+    "factual_errors": "n/a"
+   },
+   {
+    "query": "IMAT vs CEnT-S",
+    "query_type": "Use-Case",
+    "appeared": false,
+    "domain_cited": false,
+    "sources_cited": [
+     "en.wikipedia.org",
+     "radiotherapy pages"
+    ],
+    "factual_errors": "n/a"
+   }
+  ]
+ },
+ "offsite_entity": {
+  "profiles_verified": false,
+  "reason": "social and Trustpilot hosts blocked by session network settings",
+  "matrix": [
+   {
+    "platform": "Trustpilot",
+    "url": "https://www.trustpilot.com/review/italostudy.com",
+    "links_to_site": "unverified",
+    "name_match": "yes",
+    "facts_status": "unverified",
+    "notes": "4.1 / 49 reviews per search summary; not in sameAs"
+   },
+   {
+    "platform": "Instagram",
+    "url": "https://www.instagram.com/italostudycom",
+    "links_to_site": "unverified",
+    "name_match": "partial",
+    "facts_status": "unverified",
+    "notes": "com suffix"
+   },
+   {
+    "platform": "Facebook",
+    "url": "https://www.facebook.com/italostudy",
+    "links_to_site": "unverified",
+    "name_match": "yes",
+    "facts_status": "unverified",
+    "notes": ""
+   },
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/company/italostudy",
+    "links_to_site": "unverified",
+    "name_match": "yes",
+    "facts_status": "unverified",
+    "notes": ""
+   },
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/@italostudy",
+    "links_to_site": "unverified",
+    "name_match": "yes",
+    "facts_status": "unverified",
+    "notes": ""
+   },
+   {
+    "platform": "X",
+    "url": "https://x.com/italostudy",
+    "links_to_site": "unverified",
+    "name_match": "yes",
+    "facts_status": "unverified",
+    "notes": ""
+   }
+  ],
+  "fact_contradictions": [
+   "CEnT-S expansion: three versions",
+   "CEnT-S fee: 35 vs 30-50 EUR",
+   "CEnT-S format: 55/110 vs 50/100",
+   "IMAT sections: 4/5/23/15/13 vs 12/8/18/12/10",
+   "IMAT administrator: MUR vs Cambridge",
+   "Unlimited free mocks vs 1 free on /pricing",
+   "Students: 12,000+ vs 15,000+"
+  ]
+ }
+}

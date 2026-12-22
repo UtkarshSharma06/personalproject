@@ -1,0 +1,90 @@
+{
+ "sxo": {
+  "date": "2026-12-21",
+  "label": "SXO Gap Score",
+  "scores": {
+   "/cent-s": 48,
+   "/": 40
+  },
+  "page_type_mismatch": [
+   {
+    "query": "CEnT-S exam 2027 preparation",
+    "severity": "ALIGNED",
+    "serp_type": "guide",
+    "consensus": 0.7
+   },
+   {
+    "query": "IMAT mock test free",
+    "severity": "MEDIUM",
+    "serp_type": "tool",
+    "consensus": 0.8
+   },
+   {
+    "query": "free mock test 2027 stubs",
+    "severity": "CRITICAL",
+    "serp_type": "tool"
+   },
+   {
+    "query": "study medicine in Italy 2027",
+    "severity": "HIGH",
+    "serp_type": "guide",
+    "consensus": 0.7
+   }
+  ],
+  "findings": [
+   {
+    "severity": "critical",
+    "title": "Contradictory CEnT-S format and fee (50/55/65 questions; EUR 35/55/30-50)"
+   },
+   {
+    "severity": "critical",
+    "title": "False claim that CEnT-S replaced or will replace IMAT (/cent-s-for-turkish-students, /tolc-med-vs-imat)"
+   },
+   {
+    "severity": "critical",
+    "title": "Free mock stub pages have no test"
+   },
+   {
+    "severity": "high",
+    "title": "Raw SSR and React render state different facts"
+   },
+   {
+    "severity": "high",
+    "title": "43 of 84 core/authority URLs 50-199 words; 9 under 50 (raw HTML)"
+   }
+  ],
+  "personas": {
+   "turkish_student": 40,
+   "indian_medical_aspirant": 46,
+   "mock_test_seeker": 46,
+   "eu_student": 53,
+   "cent_s_applicant": 56
+  },
+  "question_signals": {
+   "source": "Question-mining fallback (live Google PAA box hidden in WebSearch), inferred from result titles",
+   "questions": [
+    "What changed in the 2027 CEnT-S format?",
+    "How do I book CEnT-S and what does it cost?",
+    "CEnT-S vs TOLC?",
+    "Can I study medicine in Italy without IMAT?"
+   ]
+  },
+  "signup_drop": {
+   "causation": "unproven",
+   "candidates": [
+    "December 2026 spam update (from Dec 8)",
+    "pricing redesign commit 2026-12-07"
+   ],
+   "needed": [
+    "GSC",
+    "GA4"
+   ]
+  },
+  "limitations": [
+   "WebSearch is not live Google",
+   "CISIA host blocked",
+   "no rendered DOM",
+   "no GSC/GA4"
+  ]
+ }
+}

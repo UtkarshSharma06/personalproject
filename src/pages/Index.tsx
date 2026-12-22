@@ -25,7 +25,7 @@ const PWStudyResources = lazy(() => import('@/components/home/PWStudyResources')
 const PWCourses = lazy(() => import('@/components/home/PWCourses'));
 const GlobalPlusPassPromo = lazy(() => import('@/components/pricing/GlobalPlusPassPromo'));
 import faqData from '@/data/italy-faqs-2026.json';
-import { getEducationalOrganizationSchema } from '@/utils/seo-schemas';
+
 
 // Non-critical components — lazy loaded
 const Footer = lazy(() => import('@/components/Footer'));
@@ -226,7 +226,7 @@ export default function Index() {
                 description={getField('seo_description', t('landing.seo.description', 'Free preparation for CEnT-S, IMAT, TOLC, TIL-I, SAT & IELTS. Unlimited simulated mock tests, past papers with solutions, cutoff score analyzers & direct admission support for Italian universities.'))}
                 keywords={getField('seo_keywords', t('landing.seo.keywords', 'italostudy, IMAT preparation, CEnT-S exam guide, European admissions, global study prep'))}
                 locale={currentLocale}
-                schema={getEducationalOrganizationSchema()}
+                schema={null}
             />
             
             {/* Global Announcement System (Banners & Popups) */}
