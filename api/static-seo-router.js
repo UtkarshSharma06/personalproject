@@ -79,7 +79,7 @@ const PAGE_SEO = {
     description: 'Master the Italian CEnT-S 2027 entrance exam. Download official CISIA syllabus, check registration dates, exam fee (€55), and take free full-length simulated mocks.',
     canonical: 'https://italostudy.com/cent-s',
     h1: 'CEnT-S Exam 2027 — Syllabus, Exam Dates, Fees (€55) & Free Mocks',
-    intro: 'The CEnT-S (CISIA English Test for Science) is the official English-language entrance examination for STEM, Engineering, and Science Bachelor\'s degrees at top Italian universities. Prepare with authentic CISIA-style full-length simulated mocks, subject breakdowns, official registration guidelines, and historical cutoff benchmarks.',
+    intro: 'The CEnT-S (CISIA English Test for Science) is a 65-question, 140-minute multiple-choice entrance exam required for English-taught STEM, Engineering, and Science Bachelor\'s degrees at Italian public universities. The exam costs €55, covers Biology, Chemistry, Physics, Mathematics, and Logical Reasoning, and uses +1/−0.25 scoring. ItaloStudy offers free full-length CEnT-S mock tests, subject-by-subject syllabus breakdowns, and historical cutoff data to help you prepare.',
     relatedLinks: [
       { href: '/cent-s-syllabus-2027', label: 'CEnT-S Syllabus Breakdown & PDF' },
       { href: '/cent-s-registration-process-2027', label: 'CEnT-S Registration & €55 Fee Guide' },
@@ -92,10 +92,14 @@ const PAGE_SEO = {
       { href: '/cent-s-exam-fees', label: 'CEnT-S Exam Fees (€55 Guide)' },
       { href: '/cent-s-mock', label: 'Free CEnT-S Practice Test' },
       { href: '/cent-s-for-turkish-students', label: 'CEnT-S Guide for Turkish Students' },
+      { href: '/tolc-exam-ultimate-guide-2027', label: 'TOLC Exam Guide 2027' },
+      { href: '/study-in-italy-guide-2027', label: 'Study in Italy Complete Guide' },
+      { href: '/universitaly-pre-enrollment-guide', label: 'Universitaly Pre-Enrollment Steps' },
+      { href: '/study-in-italy/tuition-fees-2027', label: 'Italian University Tuition Fees & Scholarships' },
     ],
     keyPoints: [
       'Exam Language: 100% in English for English-taught Italian Bachelor programs',
-      'Format: 50–55 multiple-choice questions across Mathematics, Logic & Text Reasoning, and Sciences',
+      'Format: 65 multiple-choice questions in 140 minutes across Biology, Chemistry, Physics, Mathematics, and Logical Reasoning',
       'Standardized Exam Fee: €55 per attempt paid securely via CISIA portal (PagoPA or Credit Card)',
       'Multiple Exam Sessions: Held across Macro-Periods throughout spring, summer, and autumn',
       'Negative Marking: +1 for correct answers, -0.25 for incorrect answers, 0 for unattempted questions',
@@ -551,6 +555,10 @@ const PAGE_SEO = {
       { href: '/cent-s-previous-year-papers-pdf', label: 'CEnT-S Previous Year Papers PDF' },
       { href: '/cent-s-preparation-strategy-2027', label: 'CEnT-S Preparation Strategy 2027' },
       { href: '/imat-mock', label: 'Free IMAT Mock Test 2027' },
+      { href: '/tolc-exam-ultimate-guide-2027', label: 'TOLC Exam Guide 2027' },
+      { href: '/imat-vs-cents-2027', label: 'IMAT vs CEnT-S — Which to Take?' },
+      { href: '/study-in-italy-guide-2027', label: 'Complete Study in Italy Guide' },
+      { href: '/universitaly-pre-enrollment-guide', label: 'Universitaly Pre-Enrollment Guide' },
       { href: '/resources', label: 'Free Study Resources — ItaloStudy' },
     ],
     keyPoints: [
@@ -1184,12 +1192,12 @@ const PAGE_SEO = {
   // ─── IMAT Cluster ─────────────────────────────────────────────────
   'imat': {
     title: 'IMAT Exam 2027: Complete Medical Entrance Guide, Dates & Free Mocks | ItaloStudy',
-    description: 'Ace the Italian IMAT exam 2027. Official MUR syllabus, past papers with solutions (2011–2025), university cutoffs, and free full-length simulated mocks.',
+    description: 'Ace the Italian IMAT exam 2027. Official MUR syllabus, past papers with solutions (2011–2026), university cutoffs, and free full-length simulated mocks.',
     canonical: 'https://italostudy.com/imat',
     h1: 'IMAT Exam 2027 — Medical Entrance Guide, Dates & Free Mocks',
-    intro: 'The International Medical Admissions Test (IMAT) is the mandatory entrance exam for studying Medicine and Surgery (MBBS) in English at top Italian public universities. Prepare with verified past papers, realistic full-length computer simulations, ministerial scoring analytics, and university cutoff benchmarks.',
+    intro: 'The IMAT (International Medical Admissions Test) is a 60-question, 100-minute multiple-choice exam administered by Italy\'s Ministry of University and Research (MUR) for admission to English-taught Medicine & Surgery (MBBS) programs at Italian public universities. Scoring uses +1.5 for correct, −0.4 for wrong, and 0 for blank answers. From November 2026, MUR replaced the IMAT with the CEnT-S exam for most programs, but IMAT past papers (2011–2026) remain essential study material. ItaloStudy provides free mock tests, past papers with worked solutions, and university cutoff benchmarks.',
     relatedLinks: [
-      { href: '/imat-past-papers', label: 'IMAT Past Papers with Worked Solutions (2011–2025)' },
+      { href: '/imat-past-papers', label: 'IMAT Past Papers with Worked Solutions (2011–2026)' },
       { href: '/imat-mock', label: 'Free IMAT Mock Exam Simulator' },
       { href: '/imat-dates-2027', label: 'IMAT Exam Dates & Schedule 2027' },
       { href: '/imat-syllabus-2027', label: 'Official IMAT Syllabus Breakdown' },
@@ -1208,6 +1216,12 @@ const PAGE_SEO = {
       { href: '/imat-from-india', label: 'IMAT Guide for Indian Students' },
       { href: '/study-medicine-italy-from-pakistan', label: 'Study Medicine in Italy from Pakistan' },
       { href: '/study-medicine-italy-from-bangladesh', label: 'Study Medicine in Italy from Bangladesh' },
+      { href: '/cent-s', label: 'CEnT-S Exam Guide (IMAT Replacement)' },
+      { href: '/imat-vs-cents-2027', label: 'IMAT vs CEnT-S — What Changed' },
+      { href: '/tolc-exam-ultimate-guide-2027', label: 'TOLC Exam Guide 2027' },
+      { href: '/study-in-italy-guide-2027', label: 'Complete Study in Italy Guide' },
+      { href: '/study-in-italy/tuition-fees-2027', label: 'Tuition Fees & DSU Scholarships' },
+      { href: '/universitaly-pre-enrollment-guide', label: 'Universitaly Pre-Enrollment Guide' },
     ],
     keyPoints: [
       'Exam Format: 60 multiple-choice questions in 100 minutes (MUR format)',
@@ -1305,7 +1319,7 @@ const PAGE_SEO = {
   },
   'imat-exam-ultimate-guide-2027': {
     title: 'IMAT Exam 2027: Complete Medical Entrance Guide, Dates & Free Mocks | ItaloStudy',
-    description: 'Ace the Italian IMAT exam 2027. Official MUR syllabus, past papers with solutions (2011–2025), university cutoffs, and free full-length simulated mocks.',
+    description: 'Ace the Italian IMAT exam 2027. Official MUR syllabus, past papers with solutions (2011–2026), university cutoffs, and free full-length simulated mocks.',
     canonical: 'https://italostudy.com/imat-exam-ultimate-guide-2027',
     h1: 'IMAT Exam 2027 — The Definitive Preparation Guide',
     intro: 'The IMAT (International Medical Admissions Test) is the official gateway to studying Medicine in English at Italian public universities. This comprehensive guide covers every aspect of IMAT 2027 preparation.',
@@ -1334,7 +1348,7 @@ const PAGE_SEO = {
       'IMAT exam date: mid-September annually across international and Italian test centers',
       'Official MUR format: 60 questions in 100 minutes (+1.5 correct, -0.4 incorrect)',
       'Public university tuition: €156–€3,500/year with regional DSU scholarship support',
-      'Free full-length mock tests and 2011–2025 past papers with worked solutions on ItaloStudy',
+      'Free full-length mock tests and 2011–2026 past papers with worked solutions on ItaloStudy',
       'Degrees recognized worldwide: WHO, NMC India, GMC UK, USMLE/ECFMG USA',
     ],
     table: {
@@ -1456,11 +1470,11 @@ const PAGE_SEO = {
     ],
   },
   'imat-exam-dates-2027': {
-    title: 'IMAT Exam Dates 2027: Official Schedule, Deadlines & Test Centres | ItaloStudy',
+    title: 'IMAT Exam Dates 2027: When Is the IMAT? Official Schedule & Deadlines | ItaloStudy',
     description: 'Official IMAT 2027 exam dates released by MUR. Registration schedule on Universitaly, global test center locations, results announcement & enrollment timeline.',
     canonical: 'https://italostudy.com/imat-exam-dates-2027',
-    h1: 'IMAT Exam Dates 2027 — Official MUR Schedule & Deadlines',
-    intro: 'The official IMAT examination is scheduled annually by the Italian Ministry of University and Research (MUR) in mid-September. Check the complete timeline from Universitaly pre-enrollment to exam day, results release, and university rankings.',
+    h1: 'IMAT Exam Dates 2027 — When Is the IMAT? Official MUR Schedule',
+    intro: 'The IMAT 2027 exam is expected in mid-September 2027, based on the historical pattern set by Italy\'s Ministry of University and Research (MUR). Exact dates are confirmed when MUR publishes the annual ministerial decree (Bando) in spring. Universitaly pre-enrollment typically opens 60 days before the exam, and results are released 2–3 weeks after test day. This page tracks the full 2027 timeline as official dates are announced.',
     relatedLinks: [
       { href: '/imat', label: 'IMAT Exam Ultimate Guide 2027' },
       { href: '/imat-registration-2027', label: 'IMAT Registration Step-by-Step' },
@@ -1589,11 +1603,11 @@ const PAGE_SEO = {
     ],
   },
   'imat-registration-2027': {
-    title: 'IMAT Registration 2027 | How to Register Step-by-Step | ItaloStudy',
+    title: 'IMAT Registration 2027: How to Register Online Step-by-Step | ItaloStudy',
     description: 'Complete guide to IMAT 2027 registration: Universitaly account, exam booking, payment, and document checklist.',
     canonical: 'https://italostudy.com/imat-registration-2027',
-    h1: 'IMAT Registration 2027 — Step-by-Step Registration Guide',
-    intro: 'IMAT registration is done entirely through Universitaly (universitaly.it). Missing the deadline means waiting a full year. Follow these steps carefully.',
+    h1: 'IMAT Registration 2027 — How to Register Online Step-by-Step',
+    intro: 'IMAT registration is done entirely online through the Universitaly portal (universitaly.it), Italy\'s official university application system. You must create an account, select up to 3 university preferences, upload identity documents, and pay the exam fee before the deadline. Missing the registration window means waiting a full year — there is no late registration. This guide walks through every step from account creation to confirmation.',
     relatedLinks: [
       { href: '/imat-exam-dates-2027', label: 'IMAT Exam Dates & Deadlines 2027' },
       { href: '/imat-dates-2027', label: 'IMAT Key Dates & Schedule 2027' },
@@ -1747,7 +1761,13 @@ const PAGE_SEO = {
       { href: '/imat', label: 'IMAT Exam Ultimate Guide 2027' },
       { href: '/imat-past-papers', label: 'IMAT Previous Year Papers PDF' },
       { href: '/imat-preparation-strategy-2027', label: 'IMAT Preparation Strategy 2027' },
+      { href: '/imat-vs-cents-2027', label: 'IMAT vs CEnT-S — Key Differences' },
+      { href: '/imat-vs-neet', label: 'IMAT vs NEET — Comparison for Indian Students' },
       { href: '/cent-s-mock', label: 'Free CEnT-S Mock Test 2027' },
+      { href: '/tolc-exam-ultimate-guide-2027', label: 'TOLC Exam Guide 2027' },
+      { href: '/study-in-italy-guide-2027', label: 'Study in Italy Guide 2027' },
+      { href: '/universitaly-pre-enrollment-guide', label: 'Universitaly Pre-Enrollment Steps' },
+      { href: '/study-in-italy/tuition-fees-2027', label: 'Tuition Fees & Scholarships in Italy' },
       { href: '/resources', label: 'Free Study Resources — ItaloStudy' },
     ],
     keyPoints: [
@@ -1812,27 +1832,31 @@ const PAGE_SEO = {
     ],
   },
   'imat-previous-year-papers-pdf': {
-    title: 'IMAT Past Papers PDF (2011–2025) with Worked Solutions & Answer Keys | Free Download',
-    description: 'Download official IMAT past papers (2011–2025) in PDF with verified answer keys and step-by-step worked solutions. 100% free master download & online mock simulator.',
+    title: 'IMAT Past Papers PDF (2011–2026) with Worked Solutions & Answer Keys | Free Download',
+    description: 'Download official IMAT past papers (2011–2026) in PDF with verified answer keys and step-by-step worked solutions. 100% free master download & online mock simulator.',
     canonical: 'https://italostudy.com/imat-previous-year-papers-pdf',
-    h1: 'IMAT Past Papers PDF (2011–2025) — Free Download with Worked Solutions',
-    intro: 'Master the IMAT with official question booklets and answer keys from 2011 to 2025. Access free PDF downloads for printing and practice with our interactive online exam simulator that replicates real MUR timing and scoring.',
+    h1: 'IMAT Past Papers PDF (2011–2026) — Free Download with Worked Solutions',
+    intro: 'Download all official IMAT past papers from 2011 to 2026 as free PDFs with verified answer keys and step-by-step worked solutions. The IMAT was replaced by the CEnT-S exam from November 2026, but past papers remain essential practice material for the new format. Use our interactive online simulator to practice under real MUR timing and scoring conditions.',
     relatedLinks: [
       { href: '/imat', label: 'IMAT Exam Ultimate Guide 2027' },
       { href: '/imat-mock', label: 'Free Online IMAT Mock Simulator' },
       { href: '/imat-syllabus-2027', label: 'Official IMAT Syllabus Breakdown' },
       { href: '/imat-cutoff-trends-2027', label: 'IMAT University Cutoff Trends' },
+      { href: '/imat-vs-cents-2027', label: 'IMAT vs CEnT-S — What Changed' },
+      { href: '/cent-s', label: 'CEnT-S Exam Guide (IMAT Replacement)' },
+      { href: '/cent-s-mock', label: 'Free CEnT-S Mock Test' },
+      { href: '/study-in-italy-guide-2027', label: 'Study in Italy Guide 2027' },
       { href: '/resources', label: 'Free Study Materials & Question Bank' },
     ],
     keyPoints: [
-      'Complete archive: All 15 official IMAT exam papers from 2011 through 2024/2025',
+      'Complete archive: All 16 official IMAT exam papers from 2011 through 2026 (final IMAT)',
       'Official answer keys: Verified against the Italian Ministry (MUR) answer releases',
       'Step-by-step worked solutions for challenging Math, Physics, and Logical Reasoning questions',
       'Instant Master ZIP download available for easy offline printing and practice',
       'Interactive CBT simulator mode: Practice on screen under genuine 100-minute time limits',
     ],
     table: {
-          "caption": "Official IMAT Past Papers (2011–2025) Archive & Answer Keys",
+          "caption": "Official IMAT Past Papers (2011–2026) Archive & Answer Keys",
           "headers": [
                 "Exam Year",
                 "Paper Format & Administering Body",
@@ -1890,10 +1914,10 @@ const PAGE_SEO = {
     ],
   },
   'imat-past-papers': {
-    title: 'IMAT Past Papers PDF (2011–2025) with Worked Solutions & Answer Keys | Free Download',
-    description: 'Download official IMAT past papers (2011–2025) in PDF with verified answer keys and step-by-step worked solutions. 100% free master download & online mock simulator.',
+    title: 'IMAT Past Papers PDF (2011–2026) with Worked Solutions & Answer Keys | Free Download',
+    description: 'Download official IMAT past papers (2011–2026) in PDF with verified answer keys and step-by-step worked solutions. 100% free master download & online mock simulator.',
     canonical: 'https://italostudy.com/imat-previous-year-papers-pdf',
-    h1: 'IMAT Past Papers PDF (2011–2025) — Free Download with Worked Solutions',
+    h1: 'IMAT Past Papers PDF (2011–2026) — Free Download with Worked Solutions',
     intro: 'Master the IMAT with official question booklets and answer keys from 2011 to 2025. Access free PDF downloads for printing and practice with our interactive online exam simulator that replicates real MUR timing and scoring.',
     relatedLinks: [
       { href: '/imat-past-papers', label: 'IMAT Previous Year Papers Master Archive' },
@@ -1906,7 +1930,7 @@ const PAGE_SEO = {
       '100% free instant access — no credit card or paywall',
     ],
     table: {
-          "caption": "Official IMAT Past Papers (2011–2025) Archive & Answer Keys",
+          "caption": "Official IMAT Past Papers (2011–2026) Archive & Answer Keys",
           "headers": [
                 "Exam Year",
                 "Paper Format & Administering Body",
@@ -2304,13 +2328,18 @@ const PAGE_SEO = {
     description: 'Is IMAT easier than NEET? Comprehensive comparison of difficulty, syllabus, negative marking, tuition fees (€150–€3,000/yr), and European medical degree validity.',
     canonical: 'https://italostudy.com/imat-vs-neet-2027',
     h1: 'IMAT vs NEET 2027: The Definitive Comparison for Indian Students',
-    intro: 'With over 2.4 million candidates competing for limited government medical seats in India, the Italian IMAT has emerged as a premier, affordable gateway to a world-class European medical degree (MD/MBBS). Here is a data-driven breakdown of difficulty, syllabus differences, tuition costs, and international degree recognition.',
+    intro: 'The IMAT has 60 questions in 100 minutes while NEET has 200 questions in 200 minutes. IMAT tuition at Italian public universities costs €150–€4,000 per year (income-based), compared to ₹5–25 lakh per year at Indian private colleges. NEET sees 2.4 million+ applicants for ~55,000 government seats; IMAT offers direct admission to English-taught MBBS programs at universities in Milan, Bologna, Rome, and Pavia. Italian medical degrees are recognized across the EU and by WHO. This guide compares difficulty, syllabus overlap, fees, and career prospects.',
     relatedLinks: [
       { href: '/imat', label: 'IMAT Exam Ultimate Guide 2027' },
       { href: '/imat-past-papers', label: 'IMAT Past Papers with Worked Solutions' },
       { href: '/study-in-italy/tuition-fees-2027', label: 'Italy Medical Tuition Fees & DSU Scholarships' },
       { href: '/study-in-italy/how-to-apply', label: 'Universitaly Pre-Enrollment Guide' },
       { href: '/imat-mock', label: 'Free IMAT Mock Exam Simulator' },
+      { href: '/cent-s', label: 'CEnT-S Exam Guide (IMAT Replacement 2027)' },
+      { href: '/imat-vs-cents-2027', label: 'IMAT vs CEnT-S Comparison' },
+      { href: '/imat-from-india', label: 'IMAT Guide for Indian Students' },
+      { href: '/study-in-italy-guide-2027', label: 'Study in Italy Guide 2027' },
+      { href: '/courses', label: 'ItaloStudy Video Prep Courses' },
     ],
     keyPoints: [
       'Competition Ratio: NEET has 2,400,000+ applicants for ~55,000 government seats; IMAT offers direct English-taught public seats at Milan, Bologna, Rome, and Pavia',
@@ -2560,7 +2589,7 @@ const PAGE_SEO = {
     description: 'Complete guide to CISIA TOLC exams (TOLC-I, TOLC-E, TOLC-F, English TOLC). Syllabus, dates, €30 registration fee, cutoffs & free simulated mock tests.',
     canonical: 'https://italostudy.com/tolc-exam-ultimate-guide-2027',
     h1: 'TOLC Exam 2027 — Complete Guide for All CISIA TOLC Types',
-    intro: 'The TOLC (Test OnLine CISIA) is Italy\'s standardized computer-based entrance examination required for Engineering (TOLC-I), Economics (TOLC-E), Pharmacy (TOLC-F), and other undergraduate degrees across Italy. Prepare with authentic online mocks and complete topic breakdowns.',
+    intro: 'The TOLC (Test OnLine CISIA) is a 50-question computer-based entrance exam required for Engineering (TOLC-I), Economics (TOLC-E), Pharmacy (TOLC-F), and other undergraduate programs at Italian universities. Registration costs €30 through the CISIA portal, and the exam can be taken multiple times per year at authorized test centres or online. TOLC scores are valid for two years and accepted by most Italian public universities. ItaloStudy offers free TOLC mock tests, syllabus breakdowns, and preparation strategies for every TOLC variant.',
     relatedLinks: [
       { href: '/tolc-syllabus-2027', label: 'TOLC Syllabus Breakdown & PDF' },
       { href: '/tolc-mock-test-free-2027', label: 'Free Online TOLC Mock Simulator' },
@@ -3374,6 +3403,13 @@ const PAGE_SEO = {
       { href: '/cent-s', label: 'CEnT-S Exam Ultimate Guide 2027' },
       { href: '/universitaly-pre-enrollment-guide', label: 'Universitaly Pre-Enrollment Guide' },
       { href: '/til-i-exam-guide-2027', label: 'TIL-I Exam Guide (Politecnico Torino)' },
+      { href: '/tolc-exam-ultimate-guide-2027', label: 'TOLC Exam Guide 2027' },
+      { href: '/cent-s-mock', label: 'Free CEnT-S Mock Test' },
+      { href: '/imat-mock', label: 'Free IMAT Mock Test' },
+      { href: '/imat-vs-cents-2027', label: 'IMAT vs CEnT-S Comparison' },
+      { href: '/imat-vs-neet', label: 'IMAT vs NEET for Indian Students' },
+      { href: '/courses', label: 'ItaloStudy Prep Courses' },
+      { href: '/pricing', label: 'ItaloStudy Plans & Pricing' },
     ],
     keyPoints: [
       'Italy has 3 universities in the QS World Top 200 (Bologna, Politecnico Milan, Sapienza)',
@@ -3564,11 +3600,11 @@ const PAGE_SEO = {
     ],
   },
   'study-in-italy/how-to-apply': {
-    title: 'Universitaly Pre-Enrollment 2027: Step-by-Step Guide, Documents & Deadlines',
+    title: 'Universitaly Pre-Enrollment 2027: How to Apply Step-by-Step | ItaloStudy',
     description: 'Complete official Universitaly pre-enrollment guide for 2027. Step-by-step tutorial: portal registration, CIMEA comparability, summary A/B form, visa & deadlines.',
     canonical: 'https://italostudy.com/study-in-italy/how-to-apply',
-    h1: 'Universitaly Pre-Enrollment 2027 — Official Step-by-Step Guide',
-    intro: 'Pre-enrollment on the official Universitaly portal (universitaly.it) is a mandatory requirement by the Italian Ministry of Foreign Affairs (MAECI) and MUR for all international students applying to Italian universities and securing an Italian Type D study visa. Follow this definitive guide to navigate the portal smoothly.',
+    h1: 'Universitaly Pre-Enrollment 2027 — How to Apply Step-by-Step',
+    intro: 'Universitaly pre-enrollment is mandatory for all international students applying to Italian universities. You must register on universitaly.it, upload your academic transcripts with CIMEA comparability, complete Summary Form A and B, and submit before the deadline set by Italy\'s Ministry of Foreign Affairs (MAECI). Pre-enrollment is also required to obtain your Italian Type D student visa. This guide covers every step, document, and deadline for the 2027 academic year.',
     relatedLinks: [
       { href: '/study-in-italy-guide-2027', label: 'Study in Italy Complete Guide' },
       { href: '/study-in-italy/universities-2027', label: 'Top Italian Universities for International Students' },
@@ -3581,6 +3617,12 @@ const PAGE_SEO = {
       { href: '/study-medicine-italy-from-pakistan', label: 'Study Medicine from Pakistan' },
       { href: '/study-medicine-italy-from-bangladesh', label: 'Study Medicine from Bangladesh' },
       { href: '/imat-from-india', label: 'Study Medicine from India' },
+      { href: '/cent-s', label: 'CEnT-S Exam Guide 2027' },
+      { href: '/imat', label: 'IMAT Exam Guide 2027' },
+      { href: '/cent-s-mock', label: 'Free CEnT-S Mock Test' },
+      { href: '/imat-mock', label: 'Free IMAT Mock Test' },
+      { href: '/tolc-exam-ultimate-guide-2027', label: 'TOLC Exam Guide 2027' },
+      { href: '/courses', label: 'ItaloStudy Prep Courses' },
     ],
     keyPoints: [
       'Step 1: Create and verify your account on universitaly.it using your official passport details',
@@ -4189,6 +4231,33 @@ export default async function handler(req, res) {
         },
       };
       jsonLdScripts += `\n  <script data-ssr-schema="article" type="application/ld+json">${JSON.stringify(articleLd)}</script>`;
+
+      // SpeakableSpecification for key exam pages (AI search citation)
+      const speakablePages = [
+        'cent-s', 'cent-s-exam-ultimate-guide', 'cent-s-syllabus-2027', 'cent-s-mock',
+        'cent-s-exam-dates-2027', 'cent-s-registration-process-2027', 'cent-s-exam-pattern-2027',
+        'cent-s-passing-score-2027', 'cent-s-cutoff-2027',
+        'imat', 'imat-exam-ultimate-guide-2027', 'imat-syllabus-2027', 'imat-mock',
+        'imat-exam-dates-2027', 'imat-registration-2027', 'imat-past-papers',
+        'imat-passing-score-2027', 'imat-cutoff-trends-2027',
+        'imat-vs-neet', 'imat-vs-cents-2027',
+        'tolc-exam-ultimate-guide-2027', 'tolc-syllabus-2027', 'tolc-mock',
+        'universitaly-pre-enrollment-guide', 'study-in-italy-guide-2027',
+      ];
+      if (speakablePages.includes(slug)) {
+        const speakableLd = {
+          '@context': 'https://schema.org',
+          '@type': 'WebPage',
+          'name': pageMeta.h1 || pageMeta.title.split('|')[0].trim(),
+          'url': pageMeta.canonical,
+          'speakable': {
+            '@type': 'SpeakableSpecification',
+            'cssSelector': ['.ssr-intro', '.ssr-keypoints', 'h1'],
+          },
+        };
+        jsonLdScripts += `\n  <script data-ssr-schema="speakable" type="application/ld+json">${JSON.stringify(speakableLd)}</script>`;
+      }
+
       html = html.replace('</head>', `${jsonLdScripts}\n</head>`);
 
       // Inject visible SSR content block inside #root before React hydration

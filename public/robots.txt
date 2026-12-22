@@ -58,3 +58,7 @@ Disallow: /*?country=*
 
 # Sitemap Index
 Sitemap: https://italostudy.com/sitemap.xml
+
+# AI Crawler Discovery
+# llms.txt provides structured site information for AI assistants
+# See https://italostudy.com/llms.txt
