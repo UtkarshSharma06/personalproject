@@ -193,7 +193,7 @@ const PAGE_SEO = {
   },
   'cent-s-exam-ultimate-guide': {
     title: 'CEnT-S Exam 2027: Complete Preparation Guide & Free Resources | ItaloStudy',
-    description: 'Definitive CEnT-S 2027 preparation guide: official CISIA syllabus, question structure (55 MCQs), €55 fee, university cutoffs, and free full-length mocks.',
+    description: 'Definitive CEnT-S 2027 preparation guide: official CISIA syllabus, question structure (65 MCQs in 140 min), €55 fee, university cutoffs, and free full-length mocks.',
     canonical: 'https://italostudy.com/cent-s-exam-ultimate-guide',
     h1: 'CEnT-S Exam 2027 — The Ultimate Preparation Guide',
     intro: 'The CEnT-S (CISIA English Test — Sciences) is the official Italian university entrance exam for English-taught science and engineering programs. This guide covers everything you need: syllabus breakdown, important dates, registration steps, cutoff scores, and free mock tests on ItaloStudy.',
@@ -1130,10 +1130,10 @@ const PAGE_SEO = {
     ],
   },
   'cent-s-passing-score-explained': {
-    title: 'CEnT-S Passing Score Explained 2027 | What Score Do You Need? | ItaloStudy',
-    description: 'What is the CEnT-S passing score? Score ranges, university-specific requirements, and how scores are calculated explained.',
+    title: 'CEnT-S Passing Score 2027 — What Score Do You Need to Pass? | ItaloStudy',
+    description: 'What is the CEnT-S passing score in 2027? University-specific cutoffs, score ranges (35–55+ out of 65), and how the merit-based ranking system works.',
     canonical: 'https://italostudy.com/cent-s-passing-score-explained',
-    h1: 'CEnT-S Passing Score Explained — What Score Do You Really Need?',
+    h1: 'CEnT-S Passing Score 2027: What Score Do You Need?',
     intro: 'There is no single "passing score" in CEnT-S — admission depends on your score relative to other applicants and the specific university quota. This page explains how it works.',
     relatedLinks: [
       { href: '/cent-s-cutoff-2027', label: 'CEnT-S Cutoff Scores 2027' },
@@ -1905,7 +1905,7 @@ const PAGE_SEO = {
     faqs: [
           {
                 "question": "Where can I download authentic IMAT past papers?",
-                "answer": "All official IMAT past papers from 2011 to 2025 with official keys and solutions are available for free download on ItaloStudy."
+                "answer": "All official IMAT past papers from 2011 to 2026 with official keys and solutions are available for free download on ItaloStudy."
           },
           {
                 "question": "Are Cambridge IMAT papers still relevant for the current exam?",
@@ -1918,14 +1918,14 @@ const PAGE_SEO = {
     description: 'Download official IMAT past papers (2011–2026) in PDF with verified answer keys and step-by-step worked solutions. 100% free master download & online mock simulator.',
     canonical: 'https://italostudy.com/imat-previous-year-papers-pdf',
     h1: 'IMAT Past Papers PDF (2011–2026) — Free Download with Worked Solutions',
-    intro: 'Master the IMAT with official question booklets and answer keys from 2011 to 2025. Access free PDF downloads for printing and practice with our interactive online exam simulator that replicates real MUR timing and scoring.',
+    intro: 'Master the IMAT with official question booklets and answer keys from 2011 to 2026. Access free PDF downloads for printing and practice with our interactive online exam simulator that replicates real MUR timing and scoring.',
     relatedLinks: [
       { href: '/imat-past-papers', label: 'IMAT Previous Year Papers Master Archive' },
       { href: '/imat-mock', label: 'Free Online IMAT Mock Simulator' },
       { href: '/imat', label: 'IMAT Exam Ultimate Guide 2027' },
     ],
     keyPoints: [
-      'Official papers from 2011 to 2025 with official answer keys',
+      'Official papers from 2011 to 2026 with official answer keys',
       'Worked solutions for numerical and logic problems',
       '100% free instant access — no credit card or paywall',
     ],
@@ -1979,7 +1979,7 @@ const PAGE_SEO = {
     faqs: [
           {
                 "question": "Where can I download authentic IMAT past papers?",
-                "answer": "All official IMAT past papers from 2011 to 2025 with official keys and solutions are available for free download on ItaloStudy."
+                "answer": "All official IMAT past papers from 2011 to 2026 with official keys and solutions are available for free download on ItaloStudy."
           },
           {
                 "question": "Are Cambridge IMAT papers still relevant for the current exam?",
@@ -2327,7 +2327,7 @@ const PAGE_SEO = {
     title: 'IMAT vs NEET 2027: Difficulty, Fees, Syllabus & MBBS in Italy Compared',
     description: 'Is IMAT easier than NEET? Comprehensive comparison of difficulty, syllabus, negative marking, tuition fees (€150–€3,000/yr), and European medical degree validity.',
     canonical: 'https://italostudy.com/imat-vs-neet-2027',
-    h1: 'IMAT vs NEET 2027: The Definitive Comparison for Indian Students',
+    h1: 'IMAT vs NEET 2027: Which Should Indian Students Choose?',
     intro: 'The IMAT has 60 questions in 100 minutes while NEET has 200 questions in 200 minutes. IMAT tuition at Italian public universities costs €150–€4,000 per year (income-based), compared to ₹5–25 lakh per year at Indian private colleges. NEET sees 2.4 million+ applicants for ~55,000 government seats; IMAT offers direct admission to English-taught MBBS programs at universities in Milan, Bologna, Rome, and Pavia. Italian medical degrees are recognized across the EU and by WHO. This guide compares difficulty, syllabus overlap, fees, and career prospects.',
     relatedLinks: [
       { href: '/imat', label: 'IMAT Exam Ultimate Guide 2027' },
@@ -3756,10 +3756,10 @@ const PAGE_SEO = {
     ],
   },
   'universitaly-pre-enrollment-guide': {
-    title: 'Universitaly Pre-Enrollment 2027: Step-by-Step Guide, Documents & Deadlines',
-    description: 'Complete official Universitaly pre-enrollment guide for 2027. Step-by-step tutorial: portal registration, CIMEA comparability, summary A/B form, visa & deadlines.',
+    title: 'Universitaly Pre-Enrollment 2027 — How to Apply Step-by-Step | ItaloStudy',
+    description: 'How to apply on Universitaly 2027: step-by-step portal registration, CIMEA comparability, summary A/B form, visa & deadlines for international students.',
     canonical: 'https://italostudy.com/study-in-italy/how-to-apply',
-    h1: 'Universitaly Pre-Enrollment 2027 — Official Step-by-Step Guide',
+    h1: 'Universitaly Pre-Enrollment 2027: How to Apply Step-by-Step',
     intro: 'Pre-enrollment on the official Universitaly portal (universitaly.it) is a mandatory requirement by the Italian Ministry of Foreign Affairs (MAECI) and MUR for all international students applying to Italian universities and securing an Italian Type D study visa.',
     relatedLinks: [
       { href: '/study-in-italy/how-to-apply', label: 'Universitaly Pre-Enrollment Walkthrough' },
