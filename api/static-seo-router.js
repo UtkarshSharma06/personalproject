@@ -4117,70 +4117,176 @@ const PAGE_SEO = {
     ],
   },
   'universitaly-pre-enrollment-guide': {
-    title: 'Universitaly Pre-Enrollment 2027 — How to Apply Step-by-Step | ItaloStudy',
-    description: 'How to apply on Universitaly 2027: step-by-step portal registration, CIMEA comparability, summary A/B form, visa & deadlines for international students.',
+    title: 'Universitaly Pre-Enrollment 2027: Complete Step-by-Step Guide for Non-EU Students | ItaloStudy',
+    description: 'Complete Universitaly 2027 pre-enrollment guide for non-EU students: portal registration, CIMEA credential evaluation, documents checklist, Summary Sheet, Type D visa, timelines, and common mistakes to avoid.',
     canonical: 'https://italostudy.com/study-in-italy/how-to-apply',
-    h1: 'Universitaly Pre-Enrollment 2027: How to Apply Step-by-Step',
-    intro: 'Pre-enrollment on the official Universitaly portal (universitaly.it) is a mandatory requirement by the Italian Ministry of Foreign Affairs (MAECI) and MUR for all international students applying to Italian universities and securing an Italian Type D study visa.',
+    h1: 'Universitaly Pre-Enrollment 2027 — Complete Guide for International Students',
+    intro: 'Pre-enrollment on the official Universitaly portal (universitaly.it) is a mandatory procedure required by the Italian Ministry of Foreign Affairs (MAECI) and the Ministry of University and Research (MUR) for all non-EU international students applying to Italian universities. Without completing this process, you cannot obtain a Type D student visa to study in Italy. This guide covers every step of the Universitaly pre-enrollment process for the 2027-2028 academic year: creating your account, submitting documents, getting your credential evaluation through CIMEA, downloading the Summary Sheet, applying for your student visa, and arriving in Italy. Follow this guide carefully — missing a single step or deadline can delay your admission by an entire year.',
     relatedLinks: [
-      { href: '/study-in-italy/how-to-apply', label: 'Universitaly Pre-Enrollment Walkthrough' },
-      { href: '/study-in-italy/tuition-fees-2027', label: 'Italian Tuition & DSU Scholarships' },
+      { href: '/study-in-italy-guide-2027', label: 'Study in Italy 2027 Complete Guide' },
+      { href: '/study-in-italy/tuition-fees-2027', label: 'Italian Tuition Fees & Scholarships' },
+      { href: '/study-in-italy/universities-2027', label: 'Top Universities in Italy 2027' },
+      { href: '/study-in-italy/without-ielts', label: 'Study in Italy Without IELTS' },
+      { href: '/cent-s', label: 'CEnT-S Exam Guide 2027' },
+      { href: '/imat', label: 'IMAT Exam Guide 2027' },
+      { href: '/tolc-exam-ultimate-guide-2027', label: 'TOLC Exam Guide 2027' },
+      { href: '/courses', label: 'ItaloStudy Prep Courses' },
+      { href: '/exams', label: 'All Italian University Entrance Exams' },
     ],
     keyPoints: [
-      'Mandatory registration for non-EU students applying to Italian universities',
-      'Required documentation checklist and official deadlines',
-      'Embassy visa validation and Summary Form download',
+      'Universitaly pre-enrollment is MANDATORY for all non-EU students applying to Italian universities',
+      'The portal is at universitaly.it — it is the only official channel for international student pre-enrollment',
+      'You need: passport, high school diploma (apostilled/legalized), transcripts, CIMEA credential evaluation, and language certificate',
+      'Start the process in February-March to have enough time before visa deadlines',
+      'Deadlines vary by university and program type — check your target university\'s specific dates',
+      'The Italian Embassy/Consulate in your country must validate your pre-enrollment before issuing a student visa',
+      'You need proof of financial means (minimum ~€6,000/year) for the student visa application',
+      'EU/EEA students do NOT need Universitaly pre-enrollment — they apply directly to universities',
+      'The process typically takes 3-6 months from start to visa issuance',
     ],
-    table: {
-          "caption": "Universitaly Pre-Enrollment & Visa Roadmap (2027–2028 Academic Year)",
-          "headers": [
-                "Stage & Milestone",
-                "Key Timeline",
-                "Action Required",
-                "Required Documents"
-          ],
-          "rows": [
-                [
-                      "1. Account Registration",
-                      "February – April",
-                      "Register profile on universitaly.it",
-                      "Valid Passport, Personal Info"
-                ],
-                [
-                      "2. Course Selection & Application",
-                      "April – June",
-                      "Choose University & Degree Program; submit pre-enrollment",
-                      "Transcripts, High School Diploma, CIMEA / DoV"
-                ],
-                [
-                      "3. University Verification",
-                      "May – July",
-                      "University reviews dossier and issues Summary Sheet (Riepilogo)",
-                      "Confirmed academic documents"
-                ],
-                [
-                      "4. Student Visa (Type D) Filing",
-                      "June – August",
-                      "Submit visa dossier at Italian Embassy or VFS Global consulate",
-                      "Summary Sheet, Proof of Funds (€6k+/yr), Housing, Insurance"
-                ],
-                [
-                      "5. Matriculation & Arrival",
-                      "September – October",
-                      "Arrive in Italy, take entrance exam (if required), finalize enrollment",
-                      "Original authenticated documents, Codice Fiscale"
-                ]
-          ]
+    tableData: {
+      headers: ['Stage', 'Timeline', 'Action Required', 'Key Documents'],
+      rows: [
+        ['1. Account Setup', 'Feb – Mar', 'Register on universitaly.it, complete profile', 'Passport, personal details, email'],
+        ['2. CIMEA Evaluation', 'Feb – Apr', 'Submit credentials to CIMEA for evaluation', 'High school diploma, transcripts, apostille'],
+        ['3. Course Selection', 'Apr – Jun', 'Select university & program, submit pre-enrollment', 'CIMEA statement, diploma, transcripts, language cert'],
+        ['4. University Review', 'May – Jul', 'University verifies documents, issues Summary Sheet', 'All academic documents confirmed'],
+        ['5. Visa Application', 'Jun – Aug', 'File Type D visa at Italian Embassy/Consulate', 'Summary Sheet, proof of funds (€6K+), housing, insurance'],
+        ['6. Arrival & Enrollment', 'Sep – Oct', 'Travel to Italy, complete enrollment, get Permesso di Soggiorno', 'Original documents, Codice Fiscale, visa'],
+      ],
     },
+    sections: [
+      {
+        heading: 'What Is Universitaly Pre-Enrollment?',
+        paragraphs: [
+          'Universitaly (universitaly.it) is the official Italian government portal for managing university admissions for international students. Pre-enrollment is the mandatory first step for any non-EU student who wants to study at an Italian university. The process serves multiple purposes: it verifies that your foreign academic credentials are equivalent to Italian requirements, it creates an official record of your application with the Italian government, it triggers the university\'s review of your dossier, and it generates the Summary Sheet (Riepilogo) that you need for your student visa application.',
+          'The portal is managed jointly by MAECI (Ministry of Foreign Affairs and International Cooperation) and MUR (Ministry of University and Research). It is NOT the same as individual university application portals — many universities also have their own separate online application systems where you must apply in addition to Universitaly. For example, applying to Politecnico di Milano requires both Universitaly pre-enrollment AND a separate application through their Apply@PoliMi portal.',
+          'Important distinction: EU/EEA students (citizens of EU member states, Norway, Iceland, Liechtenstein, and Switzerland) do NOT need to use Universitaly. They apply directly to Italian universities through each university\'s own admission system. Universitaly is specifically for non-EU students who need a student visa to study in Italy. If you have dual citizenship with an EU country, you can apply as an EU student and skip the Universitaly process.',
+        ],
+      },
+      {
+        heading: 'Who Needs Universitaly Pre-Enrollment?',
+        paragraphs: [
+          'You MUST complete Universitaly pre-enrollment if: you are a citizen of a non-EU country (India, Pakistan, Turkey, Bangladesh, Egypt, Nigeria, Iran, China, etc.), you are applying to a Bachelor\'s, Master\'s, or single-cycle degree program at an Italian public or accredited private university, and you need a Type D student visa to enter Italy for study purposes.',
+          'You do NOT need Universitaly pre-enrollment if: you are an EU/EEA citizen (or Swiss citizen), you have a valid Italian or EU residence permit (Permesso di Soggiorno) for a qualifying reason (e.g., family reunification, long-term residency), you are applying to a short-term program (under 90 days) that does not require a student visa, or you already hold Italian citizenship.',
+          'Special cases: some private universities (like Bocconi, LUISS, or Humanitas) may have their own international admission processes that run parallel to or instead of Universitaly. Always check directly with your target university. Students already in Italy with a valid residence permit for another reason (e.g., work, family) may also have modified procedures — consult your university\'s international admissions office.',
+        ],
+      },
+      {
+        heading: 'Step 1: Create Your Universitaly Account',
+        paragraphs: [
+          'Visit universitaly.it and click "Register" or "Create Account." You will need to provide your full legal name (exactly as it appears on your passport), date and place of birth, nationality, passport number and expiration date, a valid email address (use one you check regularly — important updates come by email), and a phone number.',
+          'After registration, you will receive a verification email. Click the link to activate your account. Log in and complete your personal profile with additional details: current address, emergency contact information, and your educational background (name of your high school, years attended, expected or actual graduation date).',
+          'Pro tip: use a Gmail or other major email provider — some country-specific email services may have delivery issues with Italian government portals. Keep your login credentials safe and write them down somewhere physical in case you get locked out. The portal interface is in Italian and English — make sure to select English in the language toggle at the top right.',
+        ],
+      },
+      {
+        heading: 'Step 2: Get Your CIMEA Credential Evaluation',
+        paragraphs: [
+          'CIMEA (Centro di Informazione sulla Mobilità e le Equivalenze Accademiche) is the Italian national information centre for credential recognition. For Universitaly pre-enrollment, you need a CIMEA "Statement of Comparability" or "Declaration of Value" (DoV) for your high school diploma. This document confirms that your foreign qualification is equivalent to the Italian diploma di maturità (high school diploma).',
+          'To obtain a CIMEA evaluation: visit the CIMEA website (cimea.it) and create an account on their ENIC-NARIC portal. Submit digital copies of your high school diploma (translated into Italian or English by a certified translator), your complete high school transcripts (all years, with grades), an Apostille or legalization stamp on your diploma (the type depends on whether your country is a member of the Hague Convention — Hague members use the Apostille; others use consular legalization), and your passport copy.',
+          'The CIMEA evaluation typically takes 2-4 weeks and costs approximately €100-200 depending on the service level (standard or express). Start this process early — it is one of the most common bottlenecks for international students. Without the CIMEA statement, your Universitaly pre-enrollment cannot proceed. Some countries have specific additional requirements — check the CIMEA website for country-specific guidance.',
+          'Alternative to CIMEA: some Italian embassies still issue the Declaration of Value (Dichiarazione di Valore) directly. However, the CIMEA Statement of Comparability is now accepted by all Italian universities and is often faster and easier to obtain, especially if you are not physically near your country\'s Italian embassy.',
+        ],
+      },
+      {
+        heading: 'Step 3: Select Your University and Program on Universitaly',
+        paragraphs: [
+          'Once your profile is complete and your CIMEA evaluation is ready, log in to Universitaly and navigate to the "Pre-enrollment" section. You will see a list of Italian universities and their programs that are open for international student applications. Select your target university and specific degree program.',
+          'You can typically pre-enroll for up to 2-3 programs at different universities (the exact limit may vary by year — check the current ministerial decree). For each program, you must upload the required documents: your CIMEA Statement of Comparability or Declaration of Value, your high school diploma (original and certified translation), complete transcripts (all years), a valid passport copy, a passport-sized photo, your entrance exam score (CEnT-S, TOLC, or other, if already taken), and an English or Italian language certificate (B1/B2 level minimum, depending on the program).',
+          'Language requirements vary by program: English-taught programs typically require IELTS 5.5-6.5 or TOEFL iBT 80-100. Italian-taught programs require a CILS B2 or equivalent Italian language certificate. Some universities waive the language requirement if you are from an English-speaking country or if your high school instruction was in English — check your target university\'s specific policy.',
+        ],
+      },
+      {
+        heading: 'Step 4: University Review and Summary Sheet',
+        paragraphs: [
+          'After you submit your pre-enrollment application, the target university reviews your dossier. This review process typically takes 2-6 weeks depending on the university. The university checks that your documents are complete and authentic, your academic qualifications meet their minimum requirements, your entrance exam score (if applicable) qualifies you for the program, and your language proficiency meets their standards.',
+          'If everything is in order, the university approves your pre-enrollment and generates a Summary Sheet (Riepilogo or Foglio Riepilogativo). This is a critical document — it summarizes your pre-enrollment status, the university and program you have been accepted to, and serves as proof of your admission for the visa application. Download this Summary Sheet from the Universitaly portal and print multiple copies.',
+          'If the university requests additional documents or finds an issue with your application, you will be notified by email through the Universitaly portal. Respond promptly — delays in providing additional documents can push your timeline past visa deadlines. Common reasons for additional requests: unclear transcripts (need course-by-course breakdown), missing Apostille or legalization, language certificate not meeting minimum requirements, or discrepancies between your CIMEA evaluation and your original documents.',
+        ],
+      },
+      {
+        heading: 'Step 5: Apply for Your Type D Student Visa',
+        paragraphs: [
+          'With your Universitaly Summary Sheet in hand, you can now apply for an Italian Type D student visa at the Italian Embassy or Consulate in your country (or at a VFS Global centre, which handles Italian visa processing in many countries). The student visa application requires: your Universitaly Summary Sheet (printed), a valid passport (with at least 2 blank pages and validity extending 3+ months beyond your intended stay), proof of financial means — typically a bank statement or scholarship letter showing you have access to at least €6,000 per year (some embassies require €6,300 or more), proof of accommodation in Italy (rental contract, university housing confirmation, or a letter of hospitality from someone in Italy), health insurance valid in Italy (you can purchase travel health insurance initially and switch to the Italian SSN after arrival), your original educational documents (diploma, transcripts, CIMEA statement — bring both originals and copies), and two passport-sized photos.',
+          'The visa processing time varies significantly by country and embassy: some process visas in 2-3 weeks, while others take 6-8 weeks or longer. During peak season (June-August), processing times are typically longer due to high volume. We strongly recommend applying for your visa as early as possible — ideally by June or early July — to have your visa before the academic year starts in September/October.',
+          'Important visa tips: some embassies require an appointment booked weeks in advance — check and book early. Make sure all documents are in Italian or English (or officially translated). The embassy may call you for a brief interview — be prepared to explain your study plans and financial situation. Visa fees are approximately €50-100 depending on the country. If your visa is denied, you can appeal within 60 days — the appeal letter should address the specific reason for denial.',
+        ],
+      },
+      {
+        heading: 'Step 6: Arriving in Italy and Completing Enrollment',
+        paragraphs: [
+          'Once you receive your student visa and arrive in Italy, you must complete several administrative steps within the first few weeks. Within 8 days of arrival, apply for a Permesso di Soggiorno (residence permit) at the local Post Office (Poste Italiane) using the "kit" available there. You will receive a receipt (ricevuta) which serves as temporary proof of your legal stay while the permit is processed (processing takes 1-3 months).',
+          'Get your Codice Fiscale (Italian tax identification number) at the nearest Agenzia delle Entrate office. This number is required for virtually everything in Italy — opening a bank account, signing a rental contract, registering with the university, accessing healthcare, and more. The process is free and takes about 15-30 minutes.',
+          'Complete your university enrollment (immatricolazione): visit your university\'s student services office (Segreteria Studenti) with your original documents, Codice Fiscale, Permesso di Soggiorno receipt, and passport. Pay the first installment of tuition fees and register for courses. If you have not yet taken your entrance exam (CEnT-S, TOLC, etc.), this is when you will schedule it.',
+          'Open an Italian bank account (Conto Corrente) — you will need your passport, Codice Fiscale, Permesso di Soggiorno receipt, and proof of enrollment. Major banks with student-friendly accounts include Intesa Sanpaolo, UniCredit, and Banco BPM. Some digital banks like N26 or Revolut work in Italy and can be opened faster.',
+          'Register for the Servizio Sanitario Nazionale (SSN) — the Italian national health service — at the local ASL (Azienda Sanitaria Locale). With SSN registration, you get a health card (Tessera Sanitaria) and access to the same healthcare as Italian citizens, including a free general practitioner, specialist referrals, and emergency care. The annual SSN registration fee for students is approximately €150.',
+        ],
+      },
+      {
+        heading: 'Common Mistakes to Avoid',
+        paragraphs: [
+          'Mistake 1: Starting too late. The Universitaly pre-enrollment process takes 3-6 months from start to visa issuance. If you start in June, you may not have your visa by September when classes begin. Begin in February or March at the latest.',
+          'Mistake 2: Not getting the Apostille or legalization. Your high school diploma must be authenticated for use in a foreign country. If your country is a member of the Hague Convention (most countries are), you need an Apostille stamp — this is obtained from a designated government office in your country (varies by country). If your country is NOT a Hague member, you need consular legalization from the Italian Embassy. This process can take weeks, so start early.',
+          'Mistake 3: Incorrect or incomplete translations. All documents not in Italian or English must be officially translated by a certified translator. Machine translations or informal translations are not accepted. Keep the original documents and translations together as a set.',
+          'Mistake 4: Not checking university-specific deadlines. While Universitaly has general deadlines, each university may have its own earlier deadlines for specific programs. For example, some Medicine programs close earlier than Engineering programs at the same university. Always check the specific deadlines on your target university\'s website.',
+          'Mistake 5: Insufficient proof of financial means. The minimum financial requirement (~€6,000/year) is per year, not per month. Your bank statement should show this amount as available funds (not just total transactions). Some embassies require the funds to have been in your account for at least 3 months — do not deposit a large sum right before your visa appointment.',
+          'Mistake 6: Forgetting to apply for DSU scholarships. Regional right-to-study agencies (like EDISU, ER.GO, DSU Toscana) offer generous scholarships including tuition waivers, monthly stipends, meal plans, and university housing. These have separate application deadlines (usually June-August) and are based on family income. Many international students qualify but fail to apply because they do not know these exist. Check the DSU agency in the region of your target university.',
+        ],
+      },
+      {
+        heading: 'Universitaly Timeline for 2027-2028 Academic Year',
+        paragraphs: [
+          'January-February 2027: Begin gathering and apostilling your documents. Start the CIMEA credential evaluation process. Research your target universities and programs. Register on universitaly.it and complete your profile.',
+          'March-April 2027: Receive your CIMEA Statement of Comparability. Submit your Universitaly pre-enrollment application with all required documents. Take your entrance exam (CEnT-S or TOLC) if you have not already.',
+          'May-June 2027: University reviews your dossier. Receive your Summary Sheet (Riepilogo). Apply for DSU scholarships if eligible (deadline varies by region). Book your student visa appointment at the Italian Embassy.',
+          'July-August 2027: Attend your student visa appointment. Wait for visa processing (2-6 weeks). Confirm your university enrollment. Arrange accommodation in Italy.',
+          'September-October 2027: Receive your student visa. Travel to Italy. Complete administrative steps (Permesso di Soggiorno, Codice Fiscale, bank account, SSN registration). Start classes (most universities begin in late September or early October).',
+          'Note: these timelines are approximate and can vary significantly by country and university. Some universities have earlier deadlines for specific programs. The Italian Embassy\'s visa processing time varies greatly — in some countries (India, Pakistan, Bangladesh), appointments may need to be booked months in advance. Always check your specific Embassy\'s scheduling availability.',
+        ],
+      },
+    ],
     faqs: [
-          {
-                "question": "What is Universitaly pre-enrollment?",
-                "answer": "It is the official governmental procedure for non-EU students to gain university approval and study visa clearance for Italy."
-          },
-          {
-                "question": "When should I start my Universitaly application?",
-                "answer": "Begin preparing documents as early as February/March so you can submit your application as soon as the university portal opens."
-          }
+      {
+        question: 'What is Universitaly pre-enrollment and is it mandatory?',
+        answer: 'Universitaly pre-enrollment is the official Italian government procedure through which non-EU international students apply to Italian universities and obtain clearance for a Type D student visa. Yes, it is mandatory for all non-EU students. Without completing the Universitaly process, the Italian Embassy will not issue a student visa. EU/EEA citizens are exempt and apply directly to universities.',
+      },
+      {
+        question: 'When should I start the Universitaly pre-enrollment process?',
+        answer: 'Start as early as February or March of the year you want to enroll. The entire process (document preparation, CIMEA evaluation, portal submission, university review, and visa application) takes 3-6 months. Starting late is the number one reason students miss enrollment deadlines.',
+      },
+      {
+        question: 'What documents do I need for Universitaly pre-enrollment?',
+        answer: 'You need: a valid passport, your high school diploma with an Apostille or consular legalization, complete high school transcripts (all years), a CIMEA Statement of Comparability or Declaration of Value, an English/Italian language certificate (IELTS, TOEFL, CILS, etc.), your entrance exam score (CEnT-S, TOLC, etc.), a passport-sized photo, and any additional documents your specific university requires.',
+      },
+      {
+        question: 'What is a CIMEA credential evaluation and how do I get one?',
+        answer: 'CIMEA (Centro di Informazione sulla Mobilità e le Equivalenze Accademiche) evaluates whether your foreign academic qualifications are equivalent to Italian standards. Apply on the CIMEA website (cimea.it), upload your apostilled diploma and transcripts (with certified translations if not in English/Italian), and pay the fee (€100-200). Processing takes 2-4 weeks. This document is essential — your Universitaly application cannot proceed without it.',
+      },
+      {
+        question: 'How much money do I need to show for the student visa?',
+        answer: 'You need to demonstrate access to at least approximately €6,000 per year of study (some embassies require €6,300 or more). This can be shown through a personal bank statement, a family sponsor\'s bank statement with a letter of support, or a scholarship award letter. Some embassies require the funds to have been in the account for at least 3 months before the visa application.',
+      },
+      {
+        question: 'Can I apply to multiple universities through Universitaly?',
+        answer: 'Yes, you can typically pre-enroll for 2-3 programs at different universities (the exact limit is set by the annual ministerial decree). You must complete a separate application for each program, with the same set of documents. Keep in mind that each university may have different deadlines and additional requirements beyond Universitaly.',
+      },
+      {
+        question: 'What is the Summary Sheet (Riepilogo) and why is it important?',
+        answer: 'The Summary Sheet is an official document generated by the university through the Universitaly portal after they approve your pre-enrollment application. It confirms your acceptance and is a mandatory document for your student visa application at the Italian Embassy. Without the Summary Sheet, the Embassy cannot process your visa. Download it from Universitaly and print multiple copies.',
+      },
+      {
+        question: 'How long does the student visa take to process?',
+        answer: 'Processing times vary significantly by country and embassy: typically 2-6 weeks, but during peak season (June-August) it can take longer. Some embassies (particularly in India, Pakistan, and Bangladesh) have very limited appointment slots and long waiting lists — book your appointment as early as possible. Apply no later than July to ensure you have your visa before classes start in September/October.',
+      },
+      {
+        question: 'What do I do when I arrive in Italy?',
+        answer: 'Within 8 days: apply for a Permesso di Soggiorno (residence permit) at the Post Office. Then: get your Codice Fiscale at Agenzia delle Entrate, complete university enrollment (immatricolazione) at the student services office, open an Italian bank account, and register with the SSN (national health service) at the local ASL. All of these require your passport, Codice Fiscale, and Permesso di Soggiorno receipt.',
+      },
+      {
+        question: 'Do EU students need to use Universitaly?',
+        answer: 'No. EU/EEA citizens and Swiss nationals apply directly to Italian universities through each university\'s own application portal. They do not need Universitaly pre-enrollment, CIMEA evaluation, or a student visa. They may still need an entrance exam (CEnT-S, TOLC, etc.) depending on the program.',
+      },
     ],
   },
 
