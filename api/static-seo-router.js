@@ -2675,65 +2675,180 @@ const PAGE_SEO = {
     ],
   },
   'tolc-exam-ultimate-guide-2027': {
-    title: 'TOLC Exam 2027 Ultimate Guide | TOLC-E, TOLC-I & Free Mocks | ItaloStudy',
-    description: 'Complete TOLC 2027 guide: TOLC-I, TOLC-E, TOLC-F explained with registration steps, syllabus, €30 fee, cutoffs, and free full-length simulated mock tests.',
+    title: 'TOLC Exam 2027: Complete Guide — TOLC-I, TOLC-E, TOLC-F, Dates & Free Mocks | ItaloStudy',
+    description: 'Complete TOLC 2027 guide: TOLC-I (Engineering, 50 Qs/110 min), TOLC-E (Economics, 36 Qs/90 min), TOLC-F (Pharmacy, 50 Qs/72 min). Registration on CISIA for €30, scoring (+1/−0.25), cutoffs, and free mock tests.',
     canonical: 'https://italostudy.com/tolc-exam-ultimate-guide-2027',
-    h1: 'TOLC Exam 2027 — Ultimate Guide for All TOLC Types',
-    intro: 'TOLC (Test OnLine CISIA) is Italy\'s computer-based university entrance exam, available in multiple versions for different academic disciplines. This guide covers TOLC-I (Engineering), TOLC-E (Economics), TOLC-F (Pharmacy), and more.',
+    h1: 'TOLC Exam 2027 — Complete Guide to TOLC-I, TOLC-E & TOLC-F',
+    intro: 'The TOLC (Test OnLine CISIA) is Italy\'s standardized computer-based university entrance exam, used by over 70 Italian public universities for admission to Engineering, Economics, Pharmacy, Sciences, and other undergraduate programs. The exam costs €30 per attempt, can be taken multiple times per year, and your score is valid across all participating universities for 12-18 months. There are three main English-language variants: TOLC-I (50 questions in 110 minutes for Engineering), TOLC-E (36 questions in 90 minutes for Economics), and TOLC-F (50 questions in 72 minutes for Pharmacy). This is the most comprehensive TOLC guide available, covering every variant, the registration process, full syllabus, scoring system, cutoff analysis, and preparation strategy.',
     relatedLinks: [
       { href: '/tolc-syllabus-2027', label: 'TOLC Syllabus 2027' },
       { href: '/tolc-mock-test-free-2027', label: 'Free TOLC Mock Test' },
       { href: '/tolc-exam-dates-2027', label: 'TOLC Exam Dates & Schedule' },
       { href: '/tolc-registration-2027', label: 'TOLC Registration Guide' },
+      { href: '/tolc-exam-pattern-2027', label: 'TOLC Exam Pattern & Marking' },
+      { href: '/tolc-cutoff-trends-2027', label: 'TOLC Cutoff Trends by University' },
+      { href: '/tolc-best-books-2027', label: 'Best Books for TOLC Preparation' },
+      { href: '/tolc-preparation-strategy-2027', label: 'TOLC Study Plan & Strategy' },
+      { href: '/tolc-eligibility-criteria-2027', label: 'TOLC Eligibility Criteria' },
+      { href: '/tolc-previous-year-papers-pdf', label: 'TOLC Practice Papers & Questions' },
+      { href: '/tolc-vs-imat-2027', label: 'TOLC vs IMAT Comparison' },
+      { href: '/tolc-med-vs-imat', label: 'TOLC-Med vs IMAT' },
+      { href: '/til-i-exam-guide-2027', label: 'TIL-I Exam Guide (Politecnico Torino)' },
       { href: '/imat', label: 'IMAT Exam Ultimate Guide' },
       { href: '/cent-s', label: 'CEnT-S Exam Ultimate Guide' },
+      { href: '/courses', label: 'ItaloStudy Prep Courses' },
     ],
     keyPoints: [
-      'TOLC-I: Engineering, Computer Science & STEM degrees',
-      'TOLC-E: Economics, Business Administration & Finance',
-      'TOLC-F: Pharmacy, Biotechnology & Chemistry programs',
-      'Standardized €30 fee per session on the CISIA portal',
-      'One score accepted by multiple universities across Italy',
-      'Free practice tests and question banks on ItaloStudy',
+      'TOLC is administered by CISIA (Consorzio Interuniversitario Sistemi Integrati per l\'Accesso) — a consortium of Italian universities',
+      'TOLC-I: 50 questions in 110 minutes — for Engineering, Computer Science, Mathematics & STEM programs',
+      'TOLC-E: 36 questions in 90 minutes — for Economics, Business Administration, Finance & Management',
+      'TOLC-F: 50 questions in 72 minutes — for Pharmacy, Biotechnology, Chemistry & Life Sciences',
+      'Standardized fee of €30 per attempt on the official CISIA portal (cisiaonline.it)',
+      'Take it @UNI (at a university test centre) or @CASA (online from home with proctoring)',
+      'Scoring: +1 for correct, −0.25 for incorrect, 0 for unanswered — strategic guessing matters',
+      'Score valid across all participating universities for 12–18 months — one exam, many applications',
+      'You can retake the TOLC once per calendar month — only your best score counts at most universities',
+      'All English TOLC variants include an additional 30-question English Language section (not scored at all universities)',
     ],
-    table: {
-          "caption": "Overview of CISIA TOLC Examinations for Italian Universities",
-          "headers": [
-                "TOLC Type",
-                "Eligible Programs",
-                "Structure & Duration",
-                "Key Subjects Tested"
-          ],
-          "rows": [
-                [
-                      "English TOLC-E",
-                      "Economics, Business & Finance",
-                      "36 Questions in 90 Minutes",
-                      "Logic (13 Qs), Reading (10 Qs), Mathematics (13 Qs)"
-                ],
-                [
-                      "English TOLC-I",
-                      "Engineering & Applied Sciences",
-                      "50 Questions in 110 Minutes",
-                      "Mathematics (20 Qs), Logic (10 Qs), Science (10 Qs), Reading (10 Qs)"
-                ],
-                [
-                      "English TOLC-F",
-                      "Pharmacy, Biotech & Life Sciences",
-                      "50 Questions in 72 Minutes",
-                      "Biology (15 Qs), Chemistry (15 Qs), Math (7 Qs), Physics (7 Qs), Logic (6 Qs)"
-                ]
-          ]
+    tableData: {
+      headers: ['TOLC Type', 'Programs', 'Questions', 'Time', 'Sections', 'Scoring'],
+      rows: [
+        ['English TOLC-I', 'Engineering, CS, Maths, STEM', '50', '110 min', 'Maths (20), Logic (10), Sciences (10), Reading (10)', '+1 correct, −0.25 wrong'],
+        ['English TOLC-E', 'Economics, Business, Finance', '36', '90 min', 'Logic (13), Reading (10), Maths (13)', '+1 correct, −0.25 wrong'],
+        ['English TOLC-F', 'Pharmacy, Biotech, Life Sci', '50', '72 min', 'Biology (15), Chemistry (15), Maths (7), Physics (7), Logic (6)', '+1 correct, −0.25 wrong'],
+        ['TOLC-MED/VET', 'Italian Medicine & Veterinary', 'Per decree', 'Per decree', 'Per current ministerial call', 'Per decree'],
+      ],
     },
+    sections: [
+      {
+        heading: 'What Is the TOLC Exam?',
+        paragraphs: [
+          'The TOLC (Test OnLine CISIA) is a family of standardized computer-based entrance exams used by over 70 Italian public universities to evaluate prospective undergraduate students. CISIA (Consorzio Interuniversitario Sistemi Integrati per l\'Accesso) is a consortium of Italian universities that designs, administers, and manages the TOLC system. The TOLC replaced the older university-specific entrance tests that each institution used to create independently, bringing standardization, transparency, and portability to Italian university admissions.',
+          'The key advantage of the TOLC system is portability: a single TOLC score is accepted by all universities that participate in the CISIA consortium for the relevant program type. For example, one TOLC-I score can be used to apply to Politecnico di Milano, University of Bologna, Sapienza University of Rome, University of Padova, University of Trento, and dozens of other engineering faculties across Italy. This saves students from having to take separate entrance exams at each university.',
+          'For international students applying to English-taught programs, CISIA offers dedicated English-language variants: English TOLC-I (for Engineering and STEM), English TOLC-E (for Economics and Business), and English TOLC-F (for Pharmacy and Life Sciences). These are identical in structure and difficulty to the Italian versions — only the language changes. The English TOLC has become the standard gateway for international students seeking to study Engineering or Economics at Italian universities.',
+        ],
+      },
+      {
+        heading: 'TOLC-I: Engineering, Computer Science & STEM Programs',
+        paragraphs: [
+          'The TOLC-I is the most commonly taken English TOLC variant, used for admission to Engineering, Computer Science, Mathematics, Physics, and other STEM programs. It consists of 50 multiple-choice questions divided into 4 sections with a total time of 110 minutes. The sections are: Mathematics (20 questions, 50 minutes), Logical Reasoning (10 questions, 20 minutes), Sciences (10 questions, 20 minutes), and Reading Comprehension (10 questions, 20 minutes). An additional English Language section (30 questions, 15 minutes) is included but scored separately and not used by all universities.',
+          'Mathematics is the dominant section, covering algebra (equations, inequalities, polynomials, logarithms, exponentials), geometry (plane and solid geometry, coordinate geometry), trigonometry, functions and graphs, basic probability and statistics, and introductory concepts of limits. The Sciences section covers physics (mechanics, thermodynamics, electromagnetism) and chemistry (atomic structure, chemical bonds, stoichiometry, solutions). Logical Reasoning tests critical thinking, pattern recognition, and data interpretation. Reading Comprehension evaluates your ability to understand and analyze English-language passages.',
+          'Universities that accept the TOLC-I for Engineering include Politecnico di Milano (ranked #1 in Italy for Engineering), University of Bologna, Sapienza University of Rome, University of Padova, University of Trento, University of Turin, University of Naples Federico II, University of Pisa, and many more. Some universities use TOLC-I scores as the sole admission criterion, while others combine it with high school grades or additional interviews.',
+        ],
+      },
+      {
+        heading: 'TOLC-E: Economics, Business & Finance Programs',
+        paragraphs: [
+          'The TOLC-E is designed for admission to Economics, Business Administration, Finance, Management, and related social science programs. It is shorter than the TOLC-I, consisting of 36 multiple-choice questions divided into 3 sections with a total time of 90 minutes. The sections are: Logic (13 questions, 30 minutes), Reading Comprehension (10 questions, 30 minutes), and Mathematics (13 questions, 30 minutes). The same 30-question English Language section is included.',
+          'The Mathematics section in TOLC-E is less advanced than in TOLC-I — it focuses on arithmetic, basic algebra, percentages, proportions, graphs, and elementary statistics. The Logic section tests verbal reasoning, numerical reasoning, and abstract pattern recognition. Reading Comprehension involves analyzing passages about economics, business, or general academic topics. Overall, the TOLC-E is considered less mathematically demanding than the TOLC-I but requires strong reading and reasoning skills.',
+          'Major universities accepting the TOLC-E for Economics programs include Bocconi University (which also has its own test), University of Bologna, Ca\' Foscari University of Venice, University of Turin, University of Milan-Bicocca, and many others. For top Economics programs like those at Bocconi or LUISS, students often need scores in the top 20-30% to be competitive.',
+        ],
+      },
+      {
+        heading: 'TOLC-F: Pharmacy, Biotechnology & Life Sciences',
+        paragraphs: [
+          'The TOLC-F covers admission to Pharmacy, Pharmaceutical Chemistry and Technology (CTF), Biotechnology, and other Life Science programs. It consists of 50 multiple-choice questions in 72 minutes (the shortest per-question time of any TOLC variant), divided into 5 sections: Biology (15 questions, 20 minutes), Chemistry (15 questions, 20 minutes), Mathematics (7 questions, 12 minutes), Physics (7 questions, 12 minutes), and Logic (6 questions, 8 minutes).',
+          'Biology covers cell biology, genetics, molecular biology, human anatomy and physiology, ecology, and evolution. Chemistry covers general chemistry (atomic structure, periodic table, chemical bonds), organic chemistry (functional groups, reactions, nomenclature), and physical chemistry basics. The Biology and Chemistry sections together make up 60% of the exam, so they should be your primary focus. Mathematics and Physics are at a basic level, and Logic is similar to the other TOLC variants.',
+          'Universities using the TOLC-F include the University of Bologna, University of Padova, University of Naples Federico II, University of Milan, and others with Pharmacy or Biotechnology faculties. Some universities also accept TOLC-F scores for admission to Biology, Environmental Sciences, or Nutrition programs. The TOLC-F is distinct from the TOLC-MED (used for Italian-taught Medicine programs), which follows ministerial decree specifications.',
+        ],
+      },
+      {
+        heading: 'TOLC Scoring System: How It Works',
+        paragraphs: [
+          'All TOLC variants use the same scoring formula: +1 point for each correct answer, −0.25 points for each wrong answer, and 0 points for each unanswered question. This negative marking system means that random guessing has an expected value of zero (for a 5-option question: 1/5 × 1 + 4/5 × (−0.25) = 0). However, if you can eliminate even one wrong option, the expected value of guessing becomes positive, making educated guessing a valuable strategy.',
+          'The maximum possible score for TOLC-I is 50 points, for TOLC-E is 36 points, and for TOLC-F is 50 points. Your raw score is what universities use for ranking — there is no normalization or curve. Some universities set a minimum threshold score (e.g., 15/50 for TOLC-I) below which students are not admitted regardless of available seats. Others use a pure ranking system where all applicants are ranked by score and seats are filled from highest to lowest.',
+          'The English Language section (30 questions, 15 minutes) is scored separately: +1 for correct, 0 for wrong. Its score is used by some universities to place students into English language courses (B1 or B2 level) but is generally not part of the admission score. If you score above a certain threshold (usually 24/30), you may be exempted from the university\'s English language requirement. Check your target university\'s specific policies.',
+          'Importantly, most universities consider only your highest TOLC score from the valid period (usually 12-18 months). If you take the TOLC three times and score 28, 35, and 32, universities will use your 35. There is no penalty for retaking, and you can take the TOLC once per calendar month. This "best score" policy makes retaking a no-risk strategy.',
+        ],
+      },
+      {
+        heading: 'TOLC Registration: Step-by-Step Guide',
+        paragraphs: [
+          'Step 1: Create a CISIA account. Visit cisiaonline.it and click "Registration." Fill in your personal details (name, date of birth, nationality), create a username and password, and verify your email address. You will need a valid identity document (passport or national ID). Keep your CISIA credentials safe — you will use them for all TOLC-related activities.',
+          'Step 2: Choose your TOLC type. From your CISIA dashboard, select which TOLC variant you want to take (English TOLC-I, English TOLC-E, or English TOLC-F). Make sure you select the correct English variant, not the Italian one, unless you are fluent in Italian.',
+          'Step 3: Select a test session. CISIA publishes a calendar of available TOLC sessions throughout the year. Each session is hosted by a specific university and can be either @UNI (at the university\'s computer lab — you must travel to the location) or @CASA (online from home with proctoring software). Choose a session that works for your schedule and location. Sessions fill up quickly, so book early — especially for popular months like March-June.',
+          'Step 4: Pay the €30 fee. Payment is made online through the CISIA portal via credit/debit card or bank transfer. The fee is per attempt and is non-refundable. It covers the exam administration, scoring, and score transmission to all universities you apply to.',
+          'Step 5: Prepare your testing setup (for @CASA sessions). If taking the TOLC online from home, you need a computer with a webcam and microphone, a stable internet connection (minimum 1 Mbps), a clean desk in a quiet room with no other people present, and the CISIA proctoring software installed (ProctorExam or similar). Test your setup using the CISIA system check tool at least 24 hours before the exam.',
+          'Step 6: Take the TOLC. On test day, log in to your CISIA account 15-30 minutes before the scheduled start time. For @CASA sessions, the proctoring software will verify your identity and room environment before the exam begins. Once started, you cannot pause the exam. Each section is timed independently — when the section timer expires, you are automatically moved to the next section.',
+          'Step 7: Receive your score. Your TOLC score is available immediately after completing the exam (you see it on-screen) and is also emailed to you and stored in your CISIA account. The score is automatically made available to all universities in the CISIA consortium — you do not need to send it manually. When applying to specific universities, you simply declare your CISIA ID, and they retrieve your score directly.',
+        ],
+      },
+      {
+        heading: 'TOLC Cutoff Scores by University',
+        paragraphs: [
+          'TOLC cutoffs vary significantly by university, program, and year. Competitive programs at prestigious universities require higher scores. Here is a general guide based on historical data for the TOLC-I (Engineering). Politecnico di Milano: one of the most competitive — typical effective cutoff is 30-35/50 for the most popular specializations (Computer Engineering, Aerospace Engineering). Programs like Biomedical Engineering or Management Engineering may require 35+. University of Bologna: moderate competition — cutoffs typically range from 20-28/50 depending on the specific engineering program. University of Padova: similar to Bologna — 22-30/50 for most engineering programs. University of Trento: slightly lower competition — 18-25/50 for most programs.',
+          'For the TOLC-E (Economics), cutoffs are generally lower in absolute terms but the exam is also shorter (36 questions). Bocconi University (which uses its own test but accepts TOLC-E as an alternative at some stages) looks for scores of 28+/36. University of Bologna Economics faculty typically requires 18-24/36. Ca\' Foscari Venice requires around 16-22/36.',
+          'These cutoffs are estimates and change each year based on the applicant pool. The safest strategy is to aim for the 75th percentile or above for your target TOLC variant: 35+ for TOLC-I, 27+ for TOLC-E, 35+ for TOLC-F. This gives you a strong chance at virtually any Italian university. ItaloStudy tracks historical cutoffs on our TOLC Cutoff Trends page.',
+        ],
+      },
+      {
+        heading: 'TOLC @UNI vs @CASA: Which Should You Choose?',
+        paragraphs: [
+          'TOLC@UNI is taken at a university\'s physical computer lab. The advantages are: reliable testing environment with university-provided computers, no technical issues with your own equipment, and in-person identity verification. The disadvantage is that you must be physically present at the university on the test day, which requires travel for international students or those living far from a test centre. @UNI sessions are available at universities across Italy and at some partner institutions abroad.',
+          'TOLC@CASA is taken online from your home using proctoring software. The advantages are: no travel required (take it from anywhere in the world), more flexible scheduling, and comfort of your own environment. The disadvantages are: you need a reliable computer and internet connection, the proctoring software can be strict (flagging you for looking away from the screen, background noise, etc.), and any technical issues during the exam are your responsibility. If your internet drops mid-exam, you may lose that session.',
+          'Our recommendation: if you are already in Italy or near a test centre, choose @UNI for the most reliable experience. If you are in your home country or far from a test centre, @CASA is the practical choice — just make sure to test your setup thoroughly in advance and have a backup internet connection ready. The exam content and difficulty are identical in both formats.',
+        ],
+      },
+      {
+        heading: 'TOLC Preparation Strategy: 6-Week Study Plan',
+        paragraphs: [
+          'Weeks 1-2: Diagnostic Test and Foundation Building. Start by taking ItaloStudy\'s free TOLC mock test to assess your current level. Identify your strongest and weakest sections. If preparing for TOLC-I, begin with Mathematics (the largest section at 20 questions). Cover algebra, geometry, and trigonometry first, as these form the foundation for more advanced topics. Spend 2-3 hours daily on structured study.',
+          'Weeks 3-4: Core Subject Mastery. For TOLC-I: complete the Mathematics syllabus (functions, calculus basics, probability) and begin Sciences (physics and chemistry). For TOLC-E: focus on Logic (practice critical reasoning and pattern recognition) and Mathematics. For TOLC-F: prioritize Biology and Chemistry (they make up 60% of the exam). Start timing yourself on practice questions — aim for the per-question pace required in the actual exam.',
+          'Weeks 5-6: Mock Tests and Strategic Refinement. Take at least 3 full-length timed mock tests under exam conditions. Practice the negative-marking strategy: if you can eliminate at least one option, guess; if you have no idea, leave it blank. Review every wrong answer and understand the underlying concept. Focus your final revision on high-yield topics — the 20% of topics that appear in 80% of questions. For TOLC-I, that means algebra, kinematics, and chemical bonding. For TOLC-E, that means numerical reasoning, graphs, and percentages.',
+          'Key resources: ItaloStudy TOLC mock tests (free, with detailed explanations), Alpha Test TOLC preparation books (available for TOLC-I, TOLC-E, and TOLC-F), official CISIA practice tests (available after registration on cisiaonline.it), and Khan Academy for concept review (Mathematics, Physics, Chemistry).',
+        ],
+      },
+      {
+        heading: 'TOLC vs Other Italian Entrance Exams',
+        paragraphs: [
+          'TOLC vs IMAT: The IMAT is specifically for Medicine and Surgery (MBBS) programs at Italian public universities. It is administered by Cambridge Assessment (not CISIA), held once per year (September), and costs €160. The TOLC is for Engineering, Economics, Pharmacy, and Sciences, administered by CISIA, held multiple times per year, and costs only €30. You cannot use a TOLC score for Medicine, and you cannot use an IMAT score for Engineering.',
+          'TOLC vs CEnT-S: The CEnT-S replaced the IMAT starting from November 2026 as the new entrance exam for English-taught Medicine and Healthcare programs. Like the IMAT, the CEnT-S is specifically for medical programs and cannot be substituted with a TOLC. If you want to study Medicine in Italy, take the CEnT-S. If you want to study Engineering, Economics, or Pharmacy, take the TOLC.',
+          'TOLC vs TIL-I: The TIL-I is specific to Politecnico di Torino for Engineering programs. If Politecnico di Torino is your only choice, take the TIL-I. If you want to apply to multiple universities (or if Politecnico di Torino is just one of your options), take both the TOLC-I and the TIL-I. The content overlaps significantly. See our detailed TIL-I vs TOLC comparison.',
+          'TOLC vs SAT: Some Italian universities (notably Bocconi, Politecnico di Milano for select programs, and LUISS) accept SAT scores as an alternative to the TOLC. If you have a strong SAT score (1400+ for Engineering, 1300+ for Economics), check whether your target university accepts it. However, the TOLC is accepted by far more universities and is often preferred because it was designed specifically for the Italian university system.',
+        ],
+      },
+    ],
     faqs: [
-          {
-                "question": "What is the fee for taking a TOLC test?",
-                "answer": "The official CISIA fee for any TOLC or English TOLC exam is €30 per attempt."
-          },
-          {
-                "question": "Can international students take English TOLC from outside Italy?",
-                "answer": "Yes! When universities schedule TOLC@CASA (at home) sessions, students worldwide can sit the exam from their home computer."
-          }
+      {
+        question: 'What is the TOLC exam and who needs to take it?',
+        answer: 'The TOLC (Test OnLine CISIA) is a standardized computer-based entrance exam required for admission to most Italian public university undergraduate programs in Engineering (TOLC-I), Economics (TOLC-E), Pharmacy (TOLC-F), and other disciplines. International students applying to English-taught programs at participating universities must take the English TOLC variant corresponding to their chosen field of study.',
+      },
+      {
+        question: 'How much does the TOLC exam cost?',
+        answer: 'The official CISIA fee is €30 per attempt, regardless of which TOLC variant you take. This is significantly cheaper than other entrance exams like the IMAT (€160) or CEnT-S (€55). Payment is made online through the CISIA portal. The fee is non-refundable.',
+      },
+      {
+        question: 'Can I take the TOLC from outside Italy?',
+        answer: 'Yes. When universities schedule TOLC@CASA (at-home) sessions, students worldwide can take the exam online from their home computer with proctoring software. You need a webcam, microphone, stable internet, and a quiet room. Not all sessions are available @CASA — check the CISIA calendar for available online sessions.',
+      },
+      {
+        question: 'How many times can I take the TOLC?',
+        answer: 'You can retake the TOLC once per calendar month. There is no limit on the total number of attempts. Most universities consider only your highest score from the valid period (12-18 months), so retaking is a risk-free way to improve your score.',
+      },
+      {
+        question: 'Is there negative marking on the TOLC?',
+        answer: 'Yes. The TOLC awards +1 point for each correct answer, deducts 0.25 points for each wrong answer, and gives 0 points for unanswered questions. This means random guessing has zero expected value, but educated guessing (after eliminating at least one option) has a positive expected value. If you are completely clueless, it is better to leave the question blank.',
+      },
+      {
+        question: 'How long is a TOLC score valid?',
+        answer: 'TOLC scores are typically valid for 12-18 months, depending on the university. Most universities accept scores from the current and previous calendar year. For example, a TOLC taken in March 2027 would typically be valid for admission in the 2027-2028 academic year. Always check your target university\'s specific score validity policy.',
+      },
+      {
+        question: 'Which universities accept the TOLC?',
+        answer: 'Over 70 Italian public universities accept TOLC scores through the CISIA consortium. Major universities include Politecnico di Milano, University of Bologna, Sapienza University of Rome, University of Padova, University of Trento, University of Turin, University of Naples Federico II, and Ca\' Foscari Venice. The full list is available on the CISIA website (cisiaonline.it).',
+      },
+      {
+        question: 'What is the difference between TOLC-I and English TOLC-I?',
+        answer: 'The content and difficulty are identical — the only difference is the language. TOLC-I is in Italian and English TOLC-I is in English. If you are applying to an English-taught Engineering program, take the English TOLC-I. If applying to an Italian-taught program, take the standard TOLC-I. Some universities accept either version regardless of program language — check with your target institution.',
+      },
+      {
+        question: 'Do I need the TOLC for a Master\'s degree in Italy?',
+        answer: 'No. The TOLC is for Bachelor\'s degree (undergraduate) admission only. Master\'s programs (Laurea Magistrale) have separate admission criteria, which typically include your undergraduate transcript, a motivation letter, and sometimes a university-specific interview or test. Some universities use the GRE for certain Master\'s programs.',
+      },
+      {
+        question: 'Can I use a TOLC score for Politecnico di Torino?',
+        answer: 'No. Politecnico di Torino uses its own entrance exam called the TIL-I (Test in Lingua Inglese). The TOLC-I is not accepted for admission to Politecnico di Torino. If you want to apply there, you must take the TIL-I. Many students take both the TOLC-I and TIL-I to keep their options open across multiple universities.',
+      },
     ],
   },
   'tolc-syllabus-2027': {
