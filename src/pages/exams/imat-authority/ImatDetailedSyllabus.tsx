@@ -56,7 +56,7 @@ const faqs = [
 
 export default function ImatDetailedSyllabus() {
     const navigate = useNavigate();
-    const { getField } = usePageContent('imat-detailed-syllabus-2026');
+    const { getField } = usePageContent('imat-detailed-syllabus-2027');
     const [activeSection, setActiveSection] = useState('overview');
 
     useEffect(() => {
@@ -82,7 +82,7 @@ export default function ImatDetailedSyllabus() {
     };
 
     return (
-        <CmsPageWrapper slug="imat-detailed-syllabus-2026">
+        <CmsPageWrapper slug="imat-detailed-syllabus-2027">
             <Layout
                 variant="public"
                 subNavigation={

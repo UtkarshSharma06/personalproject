@@ -49,7 +49,7 @@ const faqs = [
 ];
 
 export default function CentsDifficultyAnalysis() {
-    const { getField } = usePageContent('cent-s-difficulty-2026');
+    const { getField } = usePageContent('cent-s-difficulty-2027');
     const [activeSection, setActiveSection] = React.useState('overview');
 
     React.useEffect(() => {
@@ -75,7 +75,7 @@ export default function CentsDifficultyAnalysis() {
     };
 
     return (
-        <CmsPageWrapper slug="cent-s-difficulty-2026">
+        <CmsPageWrapper slug="cent-s-difficulty-2027">
             <Layout
                 variant="public"
                 subNavigation={

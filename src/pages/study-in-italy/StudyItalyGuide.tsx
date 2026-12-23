@@ -32,7 +32,7 @@ import FAQSchema from '@/components/seo/FAQSchema';
 import { getBreadcrumbSchema } from '@/utils/seo-schemas';
 import KnowledgeHubSidebar from '@/components/exams/KnowledgeHubSidebar';
 import PageNavigation from '@/components/exams/PageNavigation';
-import faqData from '@/data/italy-faqs-2026.json';
+import faqData from '@/data/italy-faqs-2027.json';
 
 const sections = [
     { id: 'overview', label: 'Overview' },
@@ -347,13 +347,13 @@ export default function StudyItalyGuide() {
                                             <div key={i} className="bg-white p-6 md:p-8 rounded-[2rem] md:rounded-3xl border-2 border-slate-900 shadow-[8px_8px_0px_0px_rgba(15,23,42,1)] transition-shadow">
                                                 <div className="text-lg md:text-xl font-black text-slate-900 mb-4 flex gap-3 md:gap-4">
                                                     <span className="text-indigo-600 shrink-0">Q{i + 1}:</span>
-                                                    <EditableText fieldKey={`faq_2026_q${i + 1}`} as="div">
-                                                        {getField(`faq_2026_q${i + 1}`, faq.question)}
+                                                    <EditableText fieldKey={`faq_2027_q${i + 1}`} as="div">
+                                                        {getField(`faq_2027_q${i + 1}`, faq.question)}
                                                     </EditableText>
                                                 </div>
                                                 <div className="text-slate-600 leading-relaxed font-medium pl-8 md:pl-12 border-l-2 border-slate-50 text-sm md:text-base">
-                                                    <EditableText fieldKey={`faq_2026_a${i + 1}`} multiline as="div">
-                                                        {getField(`faq_2026_a${i + 1}`, faq.answer)}
+                                                    <EditableText fieldKey={`faq_2027_a${i + 1}`} multiline as="div">
+                                                        {getField(`faq_2027_a${i + 1}`, faq.answer)}
                                                     </EditableText>
                                                 </div>
                                             </div>

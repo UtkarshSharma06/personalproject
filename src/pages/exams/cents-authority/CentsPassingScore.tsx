@@ -49,7 +49,7 @@ const faqs = [
 ];
 
 export default function CentsPassingScore() {
-    const { getField } = usePageContent('cent-s-passing-score-2026');
+    const { getField } = usePageContent('cent-s-passing-score-2027');
     const [activeSection, setActiveSection] = React.useState('overview');
 
     React.useEffect(() => {
@@ -75,7 +75,7 @@ export default function CentsPassingScore() {
     };
 
     return (
-        <CmsPageWrapper slug="cent-s-passing-score-2026">
+        <CmsPageWrapper slug="cent-s-passing-score-2027">
             <Layout
                 variant="public"
                 subNavigation={

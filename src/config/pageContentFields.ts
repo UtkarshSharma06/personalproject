@@ -30,7 +30,7 @@ export const PAGE_CONTENT_DEFINITIONS: PageDefinition[] = [
         title: 'CENT-S Ultimate Guide (Pillar)',
         path: '/cent-s-exam-ultimate-guide',
         fields: [
-            { key: 'hero_headline', label: 'Hero Headline', type: 'text', placeholder: 'CENT-S 2026 Ultimate Guide' },
+            { key: 'hero_headline', label: 'Hero Headline', type: 'text', placeholder: 'CENT-S 2027 Ultimate Guide' },
             { key: 'hero_subheadline', label: 'Hero Sub-headline', type: 'textarea', placeholder: 'Everything you need to know...' },
             { key: 'overview_body', label: 'Overview Section Body', type: 'textarea' },
             { key: 'stat_applicants', label: 'Stat: Applicants', type: 'text', placeholder: '12,400+' },
@@ -40,8 +40,8 @@ export const PAGE_CONTENT_DEFINITIONS: PageDefinition[] = [
         ],
     },
     {
-        slug: 'cent-s-syllabus-2026',
-        title: 'Detailed Syllabus 2026',
+        slug: 'cent-s-syllabus-2027',
+        title: 'Detailed Syllabus 2027',
         path: '/cent-s-syllabus-2027',
         fields: [
             { key: 'hero_headline', label: 'Page Headline', type: 'text' },
@@ -68,7 +68,7 @@ export const PAGE_CONTENT_DEFINITIONS: PageDefinition[] = [
         ],
     },
     {
-        slug: 'cent-s-exam-pattern-2026',
+        slug: 'cent-s-exam-pattern-2027',
         title: 'Exam Pattern & Scoring',
         path: '/cent-s-exam-pattern-2027',
         fields: [
@@ -82,13 +82,13 @@ export const PAGE_CONTENT_DEFINITIONS: PageDefinition[] = [
         ],
     },
     {
-        slug: 'cent-s-cutoff-2026',
+        slug: 'cent-s-cutoff-2027',
         title: 'Cutoff Trends',
         path: '/cent-s-cutoff-2027',
         fields: [
             { key: 'hero_headline', label: 'Page Headline', type: 'text' },
             { key: 'hero_subheadline', label: 'Page Sub-headline', type: 'textarea' },
-            { key: 'safe_score_2026', label: 'Predicted Safe Score 2026', type: 'text', placeholder: '620+' },
+            { key: 'safe_score_2026', label: 'Predicted Safe Score 2027', type: 'text', placeholder: '620+' },
             { key: 'cutoff_2025', label: 'Cutoff 2025', type: 'text', placeholder: '585' },
             { key: 'cutoff_2024', label: 'Cutoff 2024', type: 'text', placeholder: '558' },
             { key: 'cutoff_2023', label: 'Cutoff 2023', type: 'text', placeholder: '512' },
@@ -97,7 +97,7 @@ export const PAGE_CONTENT_DEFINITIONS: PageDefinition[] = [
         ],
     },
     {
-        slug: 'cent-s-mock-test-free-2026',
+        slug: 'cent-s-mock-test-free-2027',
         title: 'Free Mock Test',
         path: '/cent-s-mock-test-free-2027',
         fields: [
@@ -108,7 +108,7 @@ export const PAGE_CONTENT_DEFINITIONS: PageDefinition[] = [
         ],
     },
     {
-        slug: 'cent-s-preparation-strategy-2026',
+        slug: 'cent-s-preparation-strategy-2027',
         title: 'Preparation Strategy',
         path: '/cent-s-preparation-strategy-2027',
         fields: [
@@ -123,7 +123,7 @@ export const PAGE_CONTENT_DEFINITIONS: PageDefinition[] = [
         ],
     },
     {
-        slug: 'best-books-for-cent-s-2026',
+        slug: 'best-books-for-cent-s-2027',
         title: 'Best Books For CEnT-S 2027',
         path: '/best-books-for-cent-s-2027',
         fields: [
@@ -181,8 +181,8 @@ export const PAGE_CONTENT_DEFINITIONS: PageDefinition[] = [
         ],
     },
     {
-        slug: 'imat-best-books-2026',
-        title: 'Best Books For IMAT 2026',
+        slug: 'imat-best-books-2027',
+        title: 'Best Books For IMAT 2027',
         path: '/imat-best-books-2027',
         fields: [
             { key: 'hero_headline', label: 'Page Headline', type: 'text' },
@@ -246,7 +246,7 @@ export const PAGE_CONTENT_DEFINITIONS: PageDefinition[] = [
         ],
     },
     {
-        slug: 'cent-s-registration-process-2026',
+        slug: 'cent-s-registration-process-2027',
         title: 'Registration Process',
         path: '/cent-s-registration-process-2027',
         fields: [
@@ -261,17 +261,17 @@ export const PAGE_CONTENT_DEFINITIONS: PageDefinition[] = [
         ],
     },
     {
-        slug: 'cent-s-important-dates-2026',
+        slug: 'cent-s-important-dates-2027',
         title: 'Important Dates',
         path: '/cent-s-important-dates-2027',
         fields: [
             { key: 'hero_headline', label: 'Page Headline', type: 'text' },
             { key: 'hero_subheadline', label: 'Page Sub-headline', type: 'textarea' },
-            { key: 'registration_opens', label: 'Registration Opens Date', type: 'text', placeholder: 'February 2026' },
-            { key: 'session1_date', label: 'Session 1 (Spring) Date', type: 'text', placeholder: 'April 2026' },
-            { key: 'session2_date', label: 'Session 2 (Summer) Date', type: 'text', placeholder: 'July 2026' },
+            { key: 'registration_opens', label: 'Registration Opens Date', type: 'text', placeholder: 'February 2027' },
+            { key: 'session1_date', label: 'Session 1 (Spring) Date', type: 'text', placeholder: 'April 2027' },
+            { key: 'session2_date', label: 'Session 2 (Summer) Date', type: 'text', placeholder: 'July 2027' },
             { key: 'result_date', label: 'Result Publication Date', type: 'text', placeholder: '15 Days After Exam' },
-            { key: 'enrollment_date', label: 'University Enrollment Date', type: 'text', placeholder: 'August - September 2026' },
+            { key: 'enrollment_date', label: 'University Enrollment Date', type: 'text', placeholder: 'August - September 2027' },
             { key: 'strategy_tip', label: 'Double Attempt Strategy Tip', type: 'textarea' },
         ],
     },

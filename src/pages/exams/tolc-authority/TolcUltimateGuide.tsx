@@ -79,7 +79,7 @@ const faqs = [
 ];
 
 export default function TolcUltimateGuide() {
-    const { getField } = usePageContent('tolc-exam-ultimate-guide-2026');
+    const { getField } = usePageContent('tolc-exam-ultimate-guide-2027');
     const [activeSection, setActiveSection] = useState('overview');
 
     useEffect(() => {
@@ -98,7 +98,7 @@ export default function TolcUltimateGuide() {
     }, []);
 
     return (
-        <CmsPageWrapper slug="tolc-exam-ultimate-guide-2026">
+        <CmsPageWrapper slug="tolc-exam-ultimate-guide-2027">
             <Layout
                 variant="public"
                 subNavigation={

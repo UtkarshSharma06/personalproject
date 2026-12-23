@@ -53,7 +53,7 @@ const faqs = [
 ];
 
 export default function TolcPatternGuide() {
-    const { getField } = usePageContent('tolc-pattern-2026');
+    const { getField } = usePageContent('tolc-pattern-2027');
     const [activeSection, setActiveSection] = useState('overview');
 
     useEffect(() => {
@@ -72,7 +72,7 @@ export default function TolcPatternGuide() {
     }, []);
 
     return (
-        <CmsPageWrapper slug="tolc-pattern-2026">
+        <CmsPageWrapper slug="tolc-pattern-2027">
             <Layout
                 variant="public"
                 subNavigation={

@@ -64,14 +64,14 @@ const faqs = [
 
 export default function ImatBooks() {
     return (
-        <CmsPageWrapper slug="imat-best-books-2026">
+        <CmsPageWrapper slug="imat-best-books-2027">
             <ImatBooksContent />
         </CmsPageWrapper>
     );
 }
 
 function ImatBooksContent() {
-    const { getField } = usePageContent('imat-best-books-2026');
+    const { getField } = usePageContent('imat-best-books-2027');
     const { isEditMode } = useLiveEdit();
     const [activeSection, setActiveSection] = useState('overview');
 

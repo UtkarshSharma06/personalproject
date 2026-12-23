@@ -78,7 +78,7 @@ const faqs = [
 ];
 
 export default function CentsPreviousPapers() {
-    const { getField } = usePageContent('cent-s-previous-papers-2026');
+    const { getField } = usePageContent('cent-s-previous-papers-2027');
     const [activeSection, setActiveSection] = useState('overview');
     const [liveProducts, setLiveProducts] = useState<Record<string, { price?: number; image?: string }>>({});
 
@@ -169,7 +169,7 @@ export default function CentsPreviousPapers() {
     ];
 
     return (
-        <CmsPageWrapper slug="cent-s-previous-papers-2026">
+        <CmsPageWrapper slug="cent-s-previous-papers-2027">
             <Layout
                 variant="public"
                 subNavigation={

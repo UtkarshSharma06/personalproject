@@ -57,7 +57,7 @@ const faqs = [
 
 export default function ImatPatternGuide() {
     const navigate = useNavigate();
-    const { getField } = usePageContent('imat-exam-pattern-2026');
+    const { getField } = usePageContent('imat-exam-pattern-2027');
     const [activeSection, setActiveSection] = useState('overview');
 
     useEffect(() => {
@@ -76,7 +76,7 @@ export default function ImatPatternGuide() {
     }, []);
 
     return (
-        <CmsPageWrapper slug="imat-exam-pattern-2026">
+        <CmsPageWrapper slug="imat-exam-pattern-2027">
             <Layout
                 variant="public"
                 showHeader={true}

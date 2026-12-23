@@ -343,6 +343,11 @@
             "permanent": true
         },
         {
+            "source": "/cent-s-exam-ultimate-guide-2027",
+            "destination": "/cent-s",
+            "permanent": true
+        },
+        {
             "source": "/imat-mock-test-free-2027",
             "destination": "/imat-mock",
             "permanent": true
@@ -529,7 +534,7 @@
         },
         {
             "source": "/(.*)",
-            "destination": "/index.html"
+            "destination": "/api/static-seo-router"
         }
     ],
     "headers": [

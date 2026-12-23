@@ -60,7 +60,7 @@ const faqs = [
 
 export default function ImatMockTest() {
     const navigate = useNavigate();
-    const { getField } = usePageContent('imat-mock-test-free-2026');
+    const { getField } = usePageContent('imat-mock-test-free-2027');
     const [activeSection, setActiveSection] = useState('overview');
 
     useEffect(() => {
@@ -79,7 +79,7 @@ export default function ImatMockTest() {
     }, []);
 
     return (
-        <CmsPageWrapper slug="imat-mock-test-free-2026">
+        <CmsPageWrapper slug="imat-mock-test-free-2027">
             <Layout
                 variant="public"
                 subNavigation={

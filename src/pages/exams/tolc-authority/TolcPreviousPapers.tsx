@@ -46,7 +46,7 @@ const faqs = [
 ];
 
 export default function TolcPreviousPapers() {
-    const { getField } = usePageContent('tolc-previous-papers-2026');
+    const { getField } = usePageContent('tolc-previous-papers-2027');
     const [activeSection, setActiveSection] = useState('overview');
 
     useEffect(() => {
@@ -65,7 +65,7 @@ export default function TolcPreviousPapers() {
     }, []);
 
     return (
-        <CmsPageWrapper slug="tolc-previous-papers-2026">
+        <CmsPageWrapper slug="tolc-previous-papers-2027">
             <Layout
                 variant="public"
                 subNavigation={

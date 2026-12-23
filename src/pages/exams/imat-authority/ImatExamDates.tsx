@@ -57,7 +57,7 @@ const faqs = [
 
 export default function ImatExamDates() {
     const navigate = useNavigate();
-    const { getField } = usePageContent('imat-exam-dates-2026');
+    const { getField } = usePageContent('imat-exam-dates-2027');
     const [activeSection, setActiveSection] = useState('overview');
 
     useEffect(() => {
@@ -83,7 +83,7 @@ export default function ImatExamDates() {
     };
 
     return (
-        <CmsPageWrapper slug="imat-exam-dates-2026">
+        <CmsPageWrapper slug="imat-exam-dates-2027">
             <Layout
                 variant="public"
                 subNavigation={

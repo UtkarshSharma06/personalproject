@@ -52,7 +52,7 @@ const faqs = [
 ];
 
 export default function CentsFreeMockTest() {
-    const { getField } = usePageContent('cent-s-mock-test-2026');
+    const { getField } = usePageContent('cent-s-mock-test-2027');
     const [activeSection, setActiveSection] = React.useState('overview');
 
     React.useEffect(() => {
@@ -78,7 +78,7 @@ export default function CentsFreeMockTest() {
     };
 
     return (
-        <CmsPageWrapper slug="cent-s-mock-test-2026">
+        <CmsPageWrapper slug="cent-s-mock-test-2027">
             <Layout
                 variant="public"
                 subNavigation={

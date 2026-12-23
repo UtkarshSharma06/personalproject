@@ -48,7 +48,7 @@ const faqs = [
 ];
 
 export default function TolcEligibility() {
-    const { getField } = usePageContent('tolc-eligibility-2026');
+    const { getField } = usePageContent('tolc-eligibility-2027');
     const [activeSection, setActiveSection] = useState('overview');
 
     useEffect(() => {
@@ -67,7 +67,7 @@ export default function TolcEligibility() {
     }, []);
 
     return (
-        <CmsPageWrapper slug="tolc-eligibility-2026">
+        <CmsPageWrapper slug="tolc-eligibility-2027">
             <Layout
                 variant="public"
                 subNavigation={

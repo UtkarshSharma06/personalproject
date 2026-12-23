@@ -47,7 +47,7 @@ const faqs = [
 ];
 
 export default function TolcPassingScore() {
-    const { getField } = usePageContent('tolc-passing-score-2026');
+    const { getField } = usePageContent('tolc-passing-score-2027');
     const [activeSection, setActiveSection] = useState('overview');
 
     useEffect(() => {
@@ -66,7 +66,7 @@ export default function TolcPassingScore() {
     }, []);
 
     return (
-        <CmsPageWrapper slug="tolc-passing-score-2026">
+        <CmsPageWrapper slug="tolc-passing-score-2027">
             <Layout
                 variant="public"
                 subNavigation={
