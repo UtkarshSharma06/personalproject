@@ -391,81 +391,149 @@ const PAGE_SEO = {
     ],
   },
   'cent-s-syllabus-2027': {
-    title: 'CEnT-S Syllabus 2027: Official CISIA Subject Breakdown & PDF Download',
-    description: 'Official CEnT-S exam syllabus 2027 by CISIA. Subject-wise topic breakdown for Math (15 Qs), Text & Data Reasoning (15 Qs), Biology, Chemistry & Physics + Free PDF.',
+    title: 'CEnT-S Syllabus 2027: Complete Topic-by-Topic Breakdown — All 6 Sections | ItaloStudy',
+    description: 'Complete CEnT-S syllabus 2027: topic-by-topic breakdown of all 6 sections (65 questions/140 minutes). Reading Comprehension, Mathematics, Text & Data Reasoning, Biology, Chemistry, Physics with study priorities.',
     canonical: 'https://italostudy.com/cent-s-syllabus-2027',
-    h1: 'CEnT-S Syllabus 2027 — Complete Subject Breakdown & PDF',
-    intro: 'The official CEnT-S syllabus covers five core modules designed by CISIA for English-taught STEM and Science degrees. Master the exact topic weightages, sample questions, and essential formulas.',
+    h1: 'CEnT-S Syllabus 2027 — Complete Topic-by-Topic Breakdown',
+    intro: 'The CEnT-S (Centro di Eccellenza Nazionale per i Test di Selezione) has 65 questions in 140 minutes across six sections: Reading Comprehension (10 questions), Mathematics (15 questions), Reasoning on Texts & Data (15 questions), Biology (10 questions), Chemistry (10 questions), and Physics (5 questions). Scoring is +1 for correct answers, -0.25 for incorrect answers, and 0 for blank answers. No calculator is permitted. This guide provides a detailed, topic-by-topic breakdown of every section with study priorities, high-yield topics, and preparation advice based on official CISIA guidelines.',
     relatedLinks: [
       { href: '/cent-s', label: 'CEnT-S Exam Ultimate Guide 2027' },
       { href: '/cent-s-exam-pattern-2027', label: 'CEnT-S Exam Pattern & Format' },
+      { href: '/cent-s-preparation-strategy-2027', label: 'CEnT-S Preparation Strategy' },
       { href: '/best-books-for-cent-s-2027', label: 'Best Books for CEnT-S 2027' },
-      { href: '/cent-s-preparation-strategy-2027', label: 'CEnT-S Preparation Strategy 2027' },
-      { href: '/cent-s-difficulty-level-analysis', label: 'CEnT-S Difficulty Level Analysis' },
-      { href: '/cent-s-mock', label: 'Free CEnT-S Mock Test 2027' },
+      { href: '/cent-s-difficulty-level-analysis', label: 'CEnT-S Difficulty Analysis' },
+      { href: '/cent-s-mock', label: 'Free CEnT-S Mock Test' },
+      { href: '/cent-s-registration-process-2027', label: 'CEnT-S Registration Guide' },
+      { href: '/courses', label: 'ItaloStudy Prep Courses' },
     ],
     keyPoints: [
-      'Mathematics (15 questions): Algebra, functions, coordinate geometry, trigonometry, logarithms, probability and calculus fundamentals',
-      'Reasoning on Texts & Data (15 questions): Scientific literacy, graph and chart interpretation, logical deduction, and argument analysis',
-      'Biology: Cytology, genetics, cellular respiration, Mendelian inheritance, human physiology basics',
-      'Chemistry: Periodic trends, stoichiometry, chemical bonds, acid-base equilibrium, introductory organic nomenclature',
-      'Physics: Mechanics, kinematics, thermodynamics, electromagnetism, and wave optics',
-      'No calculator permitted — mental math and approximation shortcuts are essential',
+      'Total: 65 questions in 140 minutes (~2.15 minutes per question)',
+      'Reading Comprehension: 10 questions — scientific passages and data extraction',
+      'Mathematics: 15 questions — algebra, functions, trigonometry, logarithms, probability, basic calculus',
+      'Text & Data Reasoning: 15 questions — logical deduction, graph interpretation, argument analysis',
+      'Biology: 10 questions — cell biology, genetics, molecular biology, human physiology',
+      'Chemistry: 10 questions — atomic structure, bonding, stoichiometry, organic chemistry, acids/bases',
+      'Physics: 5 questions — mechanics, thermodynamics, waves, electromagnetism',
+      'Scoring: +1 correct, -0.25 wrong, 0 blank — no calculator allowed',
     ],
-    table: {
-          "caption": "Official CEnT-S Syllabus & Subject Weightage Breakdown",
-          "headers": [
-                "Subject Section",
-                "Question Count",
-                "Key Topic Areas Covered",
-                "Difficulty Level"
-          ],
-          "rows": [
-                [
-                      "Mathematics",
-                      "15 Questions",
-                      "Algebra, Functions, Coordinate Geometry, Trigonometry, Exponentials & Logarithms, Probability, Intro Calculus",
-                      "High / Core"
-                ],
-                [
-                      "Text & Data Reasoning",
-                      "15 Questions",
-                      "Scientific Graph Interpretation, Tabular Data Deduction, Logical Fallacies, Critical Reading",
-                      "High / Analytical"
-                ],
-                [
-                      "Chemistry",
-                      "10 Questions",
-                      "Atomic Structure, Periodic Trends, Stoichiometry, Chemical Equilibrium, Redox, Acid-Base, Organic Functional Groups",
-                      "Medium-High"
-                ],
-                [
-                      "Physics",
-                      "10 Questions",
-                      "Kinematics, Dynamics, Work & Energy, Thermodynamics, Hydrostatics, Electromagnetism, Wave Phenomena",
-                      "Medium-High"
-                ],
-                [
-                      "Biology",
-                      "5 Questions",
-                      "Cell Structure, Molecular Genetics, Photosynthesis, Cellular Respiration, Human Body System Basics",
-                      "Medium"
-                ]
-          ]
+    tableData: {
+      headers: ['Section', 'Questions', 'Time (Approx.)', 'Key Topics', 'Study Priority'],
+      rows: [
+        ['Reading Comprehension', '10', '~20 min', 'Scientific passages, data extraction, inference', 'High — 15% of exam'],
+        ['Mathematics', '15', '~35 min', 'Algebra, functions, trigonometry, probability, calculus', 'High — 23% of exam'],
+        ['Text & Data Reasoning', '15', '~30 min', 'Logical deduction, graphs, tables, argument analysis', 'High — 23% of exam'],
+        ['Biology', '10', '~20 min', 'Cell bio, genetics, molecular bio, physiology', 'High — 15% of exam'],
+        ['Chemistry', '10', '~20 min', 'Atomic structure, bonding, stoichiometry, organic', 'Medium-High — 15% of exam'],
+        ['Physics', '5', '~15 min', 'Mechanics, thermo, waves, E&M', 'Medium — 8% of exam'],
+      ],
     },
+    sections: [
+      {
+        heading: 'Section 1: Reading Comprehension (10 Questions)',
+        paragraphs: [
+          'The Reading Comprehension section presents scientific or academic passages in English and asks you to extract specific information, make inferences, identify the main argument, and evaluate evidence. This section tests your English reading ability in an academic context — it is not a general English test, but rather a test of whether you can read and understand university-level scientific writing in English.',
+          'Topics include: identifying the main idea and supporting details of a scientific passage, drawing logical conclusions from presented evidence, understanding vocabulary in context (particularly scientific terminology), evaluating the strength of arguments presented in a text, distinguishing between facts, opinions, and hypotheses in scientific writing, and interpreting data presented alongside text (figures, tables referenced in passages).',
+          'Preparation strategy: read scientific articles regularly (Nature News, New Scientist, Scientific American). Practice extracting key information from long passages under time pressure. Focus on understanding the structure of scientific arguments (hypothesis, evidence, conclusion, limitations). The BMAT Section 1 and TSA (Thinking Skills Assessment) papers from Cambridge Assessment provide excellent practice material for this question type.',
+        ],
+      },
+      {
+        heading: 'Section 2: Mathematics (15 Questions)',
+        paragraphs: [
+          'Mathematics is one of the two largest sections on the CEnT-S and tests concepts at a solid high school level (comparable to A-level or IB SL Mathematics). No calculator is permitted, so mental math, estimation, and algebraic simplification skills are essential. The topics are more advanced than what the old IMAT tested in Math.',
+          'Algebra and equations: solving linear and quadratic equations, systems of equations (2-3 variables), inequalities, absolute value equations, polynomial factoring, and rational expressions. Functions: domain and range, composition of functions, inverse functions, polynomial functions, rational functions, exponential and logarithmic functions. You should be comfortable graphing these functions and identifying key features (intercepts, asymptotes, maximum/minimum).',
+          'Trigonometry: trigonometric ratios (sin, cos, tan), unit circle, trigonometric identities (Pythagorean, double angle, sum/difference), solving trigonometric equations, and applications to triangles. Coordinate geometry: distance formula, midpoint, equation of a line, equation of a circle, intersection of lines and circles.',
+          'Probability and statistics: basic probability (union, intersection, complementary events), conditional probability, permutations and combinations, mean, median, mode, and standard deviation. Introduction to calculus: concept of limits, derivatives of basic functions (polynomial, exponential, trigonometric), applications of derivatives (finding maximum/minimum, tangent lines), and basic integration (area under a curve).',
+        ],
+      },
+      {
+        heading: 'Section 3: Text & Data Reasoning (15 Questions)',
+        paragraphs: [
+          'This section tests your ability to reason logically and interpret data presented in various formats. It is one of the most distinctive sections of the CEnT-S, sharing similarities with the IMAT Logic section but with a stronger emphasis on data interpretation. This section rewards consistent practice more than content knowledge — it is a skill-based section.',
+          'Logical reasoning: identifying assumptions in arguments, strengthening and weakening arguments, logical deductions from given premises (if-then, all-some-none), syllogisms, and identifying logical fallacies. These questions present a short argument or scenario and ask you to evaluate it logically.',
+          'Data interpretation: reading and interpreting bar graphs, line graphs, pie charts, scatter plots, and complex tables. Questions typically ask you to calculate percentages, compare values, identify trends, and make predictions based on graphical data. You may need to combine information from multiple data sources (e.g., a graph and a table) to answer a single question.',
+          'Critical analysis: evaluating the validity of conclusions drawn from experimental data, identifying confounding variables in research studies, distinguishing correlation from causation, and assessing whether sample sizes are adequate. These questions test your scientific reasoning ability rather than your knowledge of specific scientific facts.',
+          'Preparation: practice daily with BMAT Section 1, TSA, and UCAT/UKCAT Abstract Reasoning papers. Work through data interpretation exercises from CISIA practice tests. Time yourself — aim to answer each question in under 2 minutes. The key to improvement is consistent practice (30 minutes daily) over several months.',
+        ],
+      },
+      {
+        heading: 'Section 4: Biology (10 Questions)',
+        paragraphs: [
+          'Biology on the CEnT-S covers core concepts at a high school level with emphasis on molecular and cellular biology. The question count was increased from the IMAT\'s 18 biology questions to 10 on the CEnT-S, but the importance remains high as Biology questions tend to be knowledge-intensive and reward systematic study.',
+          'Cell biology: cell structure and organelles (nucleus, mitochondria, ribosomes, endoplasmic reticulum, Golgi apparatus, lysosomes, chloroplasts), cell membrane structure and transport mechanisms (diffusion, osmosis, active transport, endocytosis/exocytosis), cell division (mitosis phases, meiosis phases, comparison between the two), and cell cycle regulation.',
+          'Molecular biology and genetics: DNA structure and replication, transcription (RNA synthesis), translation (protein synthesis), gene regulation, mutations (point mutations, frameshift, chromosomal), Mendelian genetics (dominance, co-dominance, incomplete dominance, sex-linked traits), pedigree analysis, and Hardy-Weinberg equilibrium.',
+          'Human physiology: cardiovascular system (heart structure, blood circulation, blood pressure), respiratory system (gas exchange, ventilation), digestive system (enzymes, nutrient absorption), nervous system (neurons, synapses, reflexes), endocrine system (hormones, feedback loops), immune system (innate vs adaptive, antibodies, vaccination), and reproductive system basics. Ecology: food chains and webs, energy flow, population dynamics, ecosystems, and biodiversity.',
+        ],
+      },
+      {
+        heading: 'Section 5: Chemistry (10 Questions)',
+        paragraphs: [
+          'Chemistry on the CEnT-S tests fundamental concepts that every science student should know. The focus is on conceptual understanding and application rather than complex calculations (remember: no calculator). Questions tend to test whether you understand why chemical phenomena occur, not just what happens.',
+          'Atomic structure and periodicity: atomic models, electron configuration, quantum numbers, periodic trends (atomic radius, ionization energy, electronegativity, electron affinity), and properties of elements by group (alkali metals, halogens, noble gases, transition metals).',
+          'Chemical bonding: ionic bonds, covalent bonds (sigma and pi), metallic bonds, hydrogen bonds, van der Waals forces, bond polarity, molecular geometry (VSEPR theory), and hybridization (sp, sp2, sp3). Understanding how bond type affects physical properties (melting point, solubility, conductivity) is frequently tested.',
+          'Stoichiometry and reactions: mole concept, Avogadro\'s number, balanced chemical equations, limiting reagent calculations, percent yield, concentration units (molarity, molality), and types of reactions (synthesis, decomposition, single/double displacement, combustion). Acids and bases: Brønsted-Lowry definitions, pH calculations, strong vs weak acids/bases, buffers, and titration concepts. Oxidation-reduction: identifying oxidation states, balancing redox equations, electrochemical cells.',
+          'Organic chemistry fundamentals: naming and identifying functional groups (alkanes, alkenes, alkynes, alcohols, aldehydes, ketones, carboxylic acids, esters, amines, amides), isomerism (structural and stereoisomerism), and basic organic reactions (addition, substitution, elimination). Thermochemistry: enthalpy, entropy, Gibbs free energy, exothermic vs endothermic reactions, and Hess\'s Law.',
+        ],
+      },
+      {
+        heading: 'Section 6: Physics (5 Questions)',
+        paragraphs: [
+          'Physics carries the fewest questions (5) on the CEnT-S, but each question carries the same weight (+1/-0.25). The topics are tested at a high school level, and the key to scoring well is understanding core concepts deeply rather than memorizing many formulas.',
+          'Mechanics: kinematics (displacement, velocity, acceleration, equations of motion), Newton\'s laws of motion, forces (friction, normal, tension, gravitational), work, energy and power, conservation of energy, momentum and impulse, circular motion, and basic rotational dynamics. These are the most frequently tested physics topics.',
+          'Thermodynamics: temperature and heat, specific heat capacity, latent heat, heat transfer mechanisms (conduction, convection, radiation), ideal gas law (PV = nRT), and the laws of thermodynamics (zeroth, first, second). Waves and optics: wave properties (wavelength, frequency, amplitude, speed), electromagnetic spectrum, reflection, refraction (Snell\'s law), diffraction, and interference.',
+          'Electricity and magnetism: electric charge, Coulomb\'s law, electric field and potential, capacitance, current, resistance, Ohm\'s law, circuits (series and parallel), power, magnetic fields, electromagnetic induction (Faraday\'s law). Some questions may also cover fluid statics (pressure, Pascal\'s law, Archimedes\' principle).',
+          'Preparation tip: since only 5 questions come from Physics, focus your study time on the highest-yield topics (mechanics and waves/optics account for most Physics questions). Know the key formulas and understand how to apply them without a calculator. Practice quick mental arithmetic for unit conversions and calculations.',
+        ],
+      },
+      {
+        heading: 'Study Strategy: How to Cover the CEnT-S Syllabus Efficiently',
+        paragraphs: [
+          'Given the 65-question, 6-section structure of the CEnT-S, here is how to allocate your study time effectively. The two reasoning sections (Reading Comprehension + Text & Data Reasoning) together account for 25 questions (38% of the exam). These sections reward daily practice over months, not intensive study sessions. Dedicate 30-40% of your total study time to reasoning practice, starting from the first month of preparation.',
+          'Mathematics (15 questions, 23%) deserves significant attention, especially if your math background is weak. Work through each topic systematically and practice without a calculator from day one. Biology and Chemistry (10 questions each, 15% each) require knowledge-based study — use textbooks, flashcards, and topic-wise question practice. Physics (5 questions, 8%) requires the least time investment — focus on high-yield topics (mechanics, waves) and core formula applications.',
+          'Recommended monthly allocation for a 6-month preparation plan: months 1-2: Biology + Chemistry content coverage (60% of time) with daily reasoning practice (40%). Months 3-4: Mathematics deep dive + Physics basics + mock tests begin. Months 5-6: intensive mock testing (2/week), targeted revision of weak areas, and reading comprehension practice with scientific articles.',
+        ],
+      },
+    ],
     faqs: [
-          {
-                "question": "What subjects are included in the CEnT-S syllabus?",
-                "answer": "From November 2026, the CEnT-S has 65 questions in 140 minutes across six sections: Reading Comprehension, Mathematics, Reasoning on Texts & Data, Biology, Chemistry, and Physics. Scoring: +1 correct, 0 blank, -0.25 incorrect."
-          },
-          {
-                "question": "Are calculators allowed in the CEnT-S exam?",
-                "answer": "No calculators are permitted. All arithmetic, fractions, approximations, and unit conversions must be calculated by hand."
-          },
-          {
-                "question": "Where can I download the official CEnT-S syllabus PDF?",
-                "answer": "You can download the full syllabus topic breakdown and formula sheets directly on ItaloStudy for free."
-          }
+      {
+        question: 'What subjects are on the CEnT-S exam?',
+        answer: 'The CEnT-S has 65 questions across 6 sections: Reading Comprehension (10 Qs), Mathematics (15 Qs), Text & Data Reasoning (15 Qs), Biology (10 Qs), Chemistry (10 Qs), and Physics (5 Qs). Total time is 140 minutes. Scoring: +1 correct, -0.25 wrong, 0 blank.',
+      },
+      {
+        question: 'Are calculators allowed on the CEnT-S?',
+        answer: 'No. Calculators are not permitted on the CEnT-S. All arithmetic, fractions, approximations, and unit conversions must be done mentally or by hand. Practice mental math and estimation techniques during your preparation.',
+      },
+      {
+        question: 'How does the CEnT-S syllabus differ from the IMAT syllabus?',
+        answer: 'The CEnT-S has a Reading Comprehension section (10 questions) that the IMAT did not have. It has fewer Biology questions (10 vs 18) but more Mathematics questions (15 vs 8). There is no General Knowledge section on the CEnT-S (the IMAT had 12 GK questions). The reasoning section is larger (15 vs 10 questions).',
+      },
+      {
+        question: 'Which section is the hardest on the CEnT-S?',
+        answer: 'Students typically find Mathematics and Text & Data Reasoning the most challenging sections. Mathematics because no calculator is allowed and the topics (trigonometry, calculus basics) are advanced for some international curricula. Reasoning because it requires skill-based practice rather than content knowledge, and many students underestimate the preparation needed.',
+      },
+      {
+        question: 'How much does NEET preparation overlap with the CEnT-S syllabus?',
+        answer: 'Approximately 60-70% of CEnT-S Biology and Chemistry content overlaps with NEET. The core science topics are similar. However, the CEnT-S has significantly more Mathematics (15 questions vs NEET\'s limited math) and Reading Comprehension/Reasoning sections (25 questions) that NEET does not test at all.',
+      },
+      {
+        question: 'What level of calculus is tested on the CEnT-S?',
+        answer: 'The CEnT-S tests introductory calculus only: concept of limits, derivatives of basic functions (polynomials, exponentials, trigonometric), applications of derivatives (finding max/min, tangent lines), and basic integration (area under a curve). This is comparable to AP Calculus AB or IB SL Mathematics.',
+      },
+      {
+        question: 'Is organic chemistry heavily tested on the CEnT-S?',
+        answer: 'Organic chemistry appears in the Chemistry section but is not the dominant topic. Expect 2-3 questions on organic chemistry fundamentals: functional group identification, naming conventions, isomerism, and basic reactions (addition, substitution). The majority of Chemistry questions cover general and inorganic chemistry.',
+      },
+      {
+        question: 'What is the best way to prepare for the Reading Comprehension section?',
+        answer: 'Read scientific articles daily from Nature News, New Scientist, or Scientific American. Practice extracting key information and identifying main arguments under time pressure. BMAT Section 1 and TSA papers from Cambridge Assessment provide excellent practice material in a similar format.',
+      },
+      {
+        question: 'How many marks is each CEnT-S question worth?',
+        answer: 'Each correct answer earns +1 point. Each incorrect answer deducts -0.25 points. Blank answers earn 0 points. Maximum possible score is 65 points (all 65 questions correct). This scoring structure makes educated guessing (after eliminating 1-2 options) slightly profitable.',
+      },
+      {
+        question: 'Is the CEnT-S Physics section difficult?',
+        answer: 'Physics is the smallest section (5 questions) and covers standard high school topics: mechanics, thermodynamics, waves, and basic electricity. The questions test conceptual understanding and formula application without complex calculations. Focus on mechanics (most frequently tested) and core formulas for efficient preparation.',
+      },
     ],
   },
   'cent-s-syllabus': {
