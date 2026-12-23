@@ -960,70 +960,139 @@ const PAGE_SEO = {
     ],
   },
   'cent-s-registration-process-2027': {
-    title: 'CEnT-S Registration & Exam Fee 2027: €55 Fee, CISIA Portal & Dates',
-    description: 'Official CEnT-S exam fee is €55 per test. Complete step-by-step registration guide on the CISIA portal, payment methods (Credit Card / PagoPA), and deadlines.',
+    title: 'CEnT-S Registration 2027: Complete Guide — CISIA Portal, €55 Fee, Documents & Deadlines | ItaloStudy',
+    description: 'Complete CEnT-S registration guide 2027: CISIA portal walkthrough, €55 exam fee, @UNI vs @HOME modes, test session dates, Universitaly pre-enrollment for non-EU, and document checklist.',
     canonical: 'https://italostudy.com/cent-s-registration-process-2027',
-    h1: 'CEnT-S Registration Process & Exam Fee (€55) — Official 2027 Guide',
-    intro: 'Registering for the CEnT-S requires booking your test session through the official CISIA portal (cisia.eu). The standardized registration fee is exactly €55.00 per attempt. Follow this step-by-step walkthrough to register properly and avoid common account errors.',
+    h1: 'CEnT-S Registration 2027 — Complete CISIA Portal Guide',
+    intro: 'The CEnT-S (Centro di Eccellenza Nazionale per i Test di Selezione) is administered by CISIA and replaces the IMAT as the primary entrance exam for English-taught Medicine and other health science programs at Italian public universities from 2027. Registration is handled exclusively through the CISIA portal (cisia.it/cisia.eu), not through Universitaly. The exam fee is a fixed €55 per attempt, significantly cheaper than the old IMAT. This guide walks through every step of the registration process, including account creation, test session booking, payment, document requirements, and the separate Universitaly pre-enrollment that non-EU students must also complete.',
     relatedLinks: [
+      { href: '/cent-s', label: 'CEnT-S Exam Ultimate Guide 2027' },
       { href: '/cent-s-important-dates-2027', label: 'CEnT-S Important Dates & Deadlines' },
       { href: '/cent-s-eligibility-criteria', label: 'CEnT-S Eligibility Criteria' },
-      { href: '/cent-s', label: 'CEnT-S Exam Ultimate Guide 2027' },
-      { href: '/study-in-italy/how-to-apply', label: 'Universitaly Pre-Enrollment Guide' },
+      { href: '/cent-s-syllabus-2027', label: 'CEnT-S Syllabus 2027' },
+      { href: '/cent-s-preparation-strategy-2027', label: 'CEnT-S Preparation Strategy' },
+      { href: '/cent-s-mock', label: 'Free CEnT-S Mock Test' },
       { href: '/cent-s-cutoff-2027', label: 'CEnT-S Cutoff Scores 2027' },
+      { href: '/study-in-italy/how-to-apply', label: 'Universitaly Pre-Enrollment Guide' },
+      { href: '/courses', label: 'ItaloStudy Prep Courses' },
     ],
     keyPoints: [
-      'Standardized Exam Fee: Exactly €55.00 per test attempt, payable on the CISIA portal',
-      'Accepted Payment Modes: Visa/Mastercard credit cards, international debit cards, or Italian PagoPA',
-      'Step 1: Create your student profile on cisia.eu with your passport or EU ID card',
-      'Step 2: Select the CEnT-S exam and choose between @UNI (university center) or @HOME (remote proctoring)',
-      'Step 3: Pay the €55 fee and immediately download your "Ricevuta di Pagamento" (Payment Receipt)',
-      'Step 4: Non-EU international students must complete Universitaly pre-enrollment alongside CISIA registration',
+      'Exam fee: exactly €55.00 per attempt — fixed for all candidates (EU and non-EU)',
+      'Registration portal: CISIA (cisia.it/cisia.eu) — NOT Universitaly',
+      'Two test modes: @UNI (at a university test center) or @HOME (remote proctored)',
+      'Multiple test sessions: April-July 2027 — you can retake to improve your score',
+      'Best score policy: universities consider your highest CEnT-S score across all attempts',
+      'Payment methods: Visa/Mastercard credit cards, international debit cards, or Italian PagoPA',
+      'Non-EU students: must ALSO complete Universitaly pre-enrollment separately (for student visa)',
+      'Start CIMEA credential evaluation 6-8 weeks before pre-enrollment deadline',
     ],
-    table: {
-          "caption": "Italian Entrance Exam Fees Comparison (2027)",
-          "headers": [
-                "Exam Name",
-                "Official Registration Fee",
-                "Administering Body",
-                "Accepted Payment Methods"
-          ],
-          "rows": [
-                [
-                      "CEnT-S (Sciences & STEM)",
-                      "€55.00 per attempt",
-                      "CISIA",
-                      "Credit/Debit Card (Visa/Mastercard), PagoPA"
-                ],
-                [
-                      "TOLC (TOLC-E, TOLC-I, TOLC-F)",
-                      "€30.00 per attempt",
-                      "CISIA",
-                      "Credit/Debit Card, PagoPA, MAV"
-                ],
-                [
-                      "IMAT (Medicine & Surgery)",
-                      "€156.00 per attempt",
-                      "MUR / Cineca",
-                      "Universitaly Portal (PagoPA / Credit Card)"
-                ],
-                [
-                      "TIL-I (Engineering)",
-                      "€50.00 per attempt",
-                      "Politecnico di Torino",
-                      "Apply@PoliTo Platform"
-                ]
-          ]
+    tableData: {
+      headers: ['Exam', 'Fee', 'Administering Body', 'Payment Methods'],
+      rows: [
+        ['CEnT-S', '€55/attempt', 'CISIA', 'Credit/Debit Card, PagoPA'],
+        ['TOLC (I/E/F)', '€30/attempt', 'CISIA', 'Credit/Debit Card, PagoPA, MAV'],
+        ['IMAT (legacy)', '€100-€160/attempt', 'MUR/Cineca', 'Universitaly Portal (PagoPA/Card)'],
+        ['TIL-I', '€50/attempt', 'Politecnico di Torino', 'Apply@PoliTo Platform'],
+      ],
     },
+    sections: [
+      {
+        heading: 'Step 1: Create Your CISIA Account',
+        paragraphs: [
+          'The first step is creating a student account on the CISIA portal (cisia.it or cisia.eu for the English version). Click "Register" and fill in your personal details: full name (must exactly match your passport), date of birth, nationality, email address, and phone number. You will need your passport number or EU ID card number for verification.',
+          'For international students: CISIA requires a codice fiscale (Italian tax code). If you do not have one (most international students won\'t), CISIA provides a tool to generate a provisional codice fiscale based on your name, date of birth, and nationality. This provisional code is sufficient for registration — you will receive your official codice fiscale when you arrive in Italy.',
+          'After completing the form, you will receive a verification email. Click the link to activate your account. Once activated, log in and complete your student profile with academic background information (high school details, expected graduation date if applicable).',
+        ],
+      },
+      {
+        heading: 'Step 2: Book Your CEnT-S Test Session',
+        paragraphs: [
+          'Once your CISIA account is active, navigate to the CEnT-S section in your student dashboard. You will see a list of available test sessions with dates, locations, and available spots. The CEnT-S is offered in multiple sessions between April and July 2027, giving you flexibility to choose the best date for your preparation.',
+          'You must choose between two test modalities: @UNI (at a university test center, supervised in person) — this is the traditional format, taken at a designated computer lab at a participating Italian university or international test center. It offers the most reliable testing environment with stable internet and standardized equipment. @HOME (remote proctored from your own computer) — this allows you to take the exam from anywhere in the world using your own computer with a webcam and microphone. The exam is monitored in real-time by an AI proctoring system and human supervisors.',
+          'For @HOME, your computer must meet minimum technical requirements: stable internet connection (minimum 1.5 Mbps upload/download), webcam with microphone, Chrome or Firefox browser with the CISIA secure browser extension installed, and a quiet private room. Test your setup on the CISIA practice environment before the exam day to avoid technical issues.',
+          'Important timing: book your test session at least 7-14 days before the desired date. Popular dates and locations fill up quickly, especially in June and July. If you plan to retake the exam, ensure there is enough time between sessions to study and improve (CEnT-S allows retakes only in different "macro-periods" — typically there are 2-3 macro-periods per year).',
+        ],
+      },
+      {
+        heading: 'Step 3: Pay the €55 Exam Fee',
+        paragraphs: [
+          'The CEnT-S registration fee is a standardized €55.00 per attempt. This fee is the same regardless of your nationality (EU or non-EU), test modality (@UNI or @HOME), or test center location. Payment is made directly through the CISIA portal using one of the following methods.',
+          'Credit/Debit Card: Visa and Mastercard are accepted. International cards work — you do not need an Italian bank account. The payment is processed immediately upon completion. This is the recommended method for international students.',
+          'PagoPA: this is the Italian electronic payment system. If you have an Italian bank account or a compatible online banking service, you can pay through PagoPA. It may take up to 24-48 hours for the payment to be confirmed on the CISIA portal.',
+          'After payment, immediately download your "Ricevuta di Pagamento" (payment receipt). Save both a digital copy and a printed copy. You will need this receipt on exam day as proof of registration, along with your photo ID. If you are taking the exam @HOME, keep the receipt accessible as the proctor may ask you to show it.',
+          'Retake costs: each additional CEnT-S attempt costs €55. There is no discount for retakes. However, €55 per attempt is significantly cheaper than the old IMAT (€100-€160), so taking the exam 2-3 times to maximize your score is financially feasible for most students.',
+        ],
+      },
+      {
+        heading: 'Step 4: Universitaly Pre-Enrollment (Non-EU Students Only)',
+        paragraphs: [
+          'If you are a non-EU citizen who needs an Italian student visa, you must complete a separate pre-enrollment application on the Universitaly portal (universitaly.it). This is MANDATORY — even if you have registered for the CEnT-S on CISIA, you cannot obtain a student visa without Universitaly pre-enrollment. EU/EEA citizens and Swiss citizens do not need to pre-enroll on Universitaly.',
+          'Pre-enrollment involves: creating a Universitaly account with your passport details, selecting your target university and degree program (Medicina e Chirurgia / Medicine and Surgery in English), uploading academic documents (high school diploma with apostille, transcripts translated into Italian, CIMEA Statement of Comparability), and submitting the application before the deadline.',
+          'The critical document for pre-enrollment is the CIMEA Statement of Comparability. Apply for this at cimea.it at least 6-8 weeks before the pre-enrollment deadline. It costs approximately €100-€150 and requires uploading your high school diploma and transcripts (original language plus English or Italian translation). CIMEA evaluates whether your secondary education qualifies you for Italian university admission.',
+          'Timeline: Universitaly pre-enrollment typically opens in March/April and closes in July/August. The exact dates are published in the annual MUR (Ministry of University and Research) decree. Start gathering, translating, and apostilling your documents well before the opening date. Many students miss the pre-enrollment deadline because they underestimate how long document preparation takes.',
+        ],
+      },
+      {
+        heading: '@UNI vs @HOME: Which Test Mode Should You Choose?',
+        paragraphs: [
+          'Choosing between @UNI (university test center) and @HOME (remote proctored) depends on your location, technical setup, and personal preference. Here are the key considerations.',
+          '@UNI advantages: standardized equipment and internet connection (no technical risk), dedicated exam environment with minimal distractions, in-person support if technical issues arise, and no risk of proctoring software flagging normal behavior as suspicious. @UNI disadvantages: limited to available test center locations (you may need to travel), fixed schedule with limited slots, and test centers may not be available in all countries.',
+          '@HOME advantages: take the exam from anywhere in the world, no travel required, more scheduling flexibility (more date options available), and comfortable in your own environment. @HOME disadvantages: requires a stable, fast internet connection (if your connection drops during the exam, you may lose time or the entire attempt), strict proctoring requirements (no other people in the room, no headphones, no second monitors, specific lighting requirements), and AI proctoring software may flag innocent behavior (looking away from screen, talking to yourself) which requires manual review.',
+          'Our recommendation: if you have access to a @UNI test center within reasonable travel distance, choose @UNI for the most reliable exam experience. If you are in a country with no @UNI center or cannot travel, @HOME is a valid option — but test your setup thoroughly on the CISIA practice platform beforehand.',
+        ],
+      },
+      {
+        heading: 'Common Registration Mistakes to Avoid',
+        paragraphs: [
+          'Mistake 1: Only registering on CISIA and forgetting Universitaly. If you are a non-EU student, you need BOTH registrations. CISIA is for the exam, Universitaly is for pre-enrollment and visa processing. Missing either one means you cannot study in Italy that year.',
+          'Mistake 2: Name mismatch between passport and CISIA account. Your name on CISIA must exactly match your passport (including order of names, middle names, and spelling). A mismatch can cause problems on exam day when ID verification occurs.',
+          'Mistake 3: Waiting too long to book a test session. Popular test dates and @UNI locations fill up weeks in advance, especially in June and July. Book your session as soon as registration opens to secure your preferred date and location.',
+          'Mistake 4: Not testing @HOME technical setup. If you choose @HOME mode, test everything beforehand on the CISIA practice environment: internet speed, webcam, microphone, browser extension, lighting, and room setup. Technical failures on exam day waste your €55 and an attempt.',
+          'Mistake 5: Not starting CIMEA evaluation early enough. The CIMEA Statement of Comparability takes 2-4 weeks to process and is required for Universitaly pre-enrollment. Start this process at least 6-8 weeks before the pre-enrollment deadline.',
+        ],
+      },
+    ],
     faqs: [
-          {
-                "question": "How much is the CEnT-S registration fee in 2027?",
-                "answer": "The CEnT-S exam fee is exactly €55.00 per attempt. It is paid directly on the CISIA portal."
-          },
-          {
-                "question": "How do I pay the CEnT-S fee?",
-                "answer": "Payment is completed online through the CISIA student area using credit card or PagoPA."
-          }
+      {
+        question: 'How much does the CEnT-S exam cost?',
+        answer: 'The CEnT-S registration fee is exactly €55.00 per attempt. This is a fixed fee for all candidates (EU and non-EU) regardless of test mode (@UNI or @HOME). Each retake costs another €55.',
+      },
+      {
+        question: 'Where do I register for the CEnT-S?',
+        answer: 'Registration is exclusively through the CISIA portal (cisia.it or cisia.eu for English). NOT through Universitaly. Create a CISIA account, book a test session, and pay the €55 fee online. Non-EU students must also separately complete pre-enrollment on Universitaly.',
+      },
+      {
+        question: 'Can I take the CEnT-S multiple times?',
+        answer: 'Yes. The CEnT-S is offered in multiple test sessions between April and July. You can retake the exam in different macro-periods (each macro-period allows one attempt). Universities consider your best score across all attempts. Each attempt costs €55.',
+      },
+      {
+        question: 'What is the difference between @UNI and @HOME modes?',
+        answer: '@UNI means taking the exam at a university test center with standardized equipment and in-person supervision. @HOME means taking it remotely from your own computer with webcam proctoring. Both test the same content and have the same scoring. Choose @UNI for reliability; @HOME for convenience if no test center is nearby.',
+      },
+      {
+        question: 'Do I need to register on Universitaly too?',
+        answer: 'Non-EU students who need a student visa: YES, you must complete Universitaly pre-enrollment in addition to CISIA exam registration. EU/EEA and Swiss citizens: Universitaly pre-enrollment is not required, but you still need CISIA registration for the exam.',
+      },
+      {
+        question: 'What payment methods are accepted for the €55 fee?',
+        answer: 'The CISIA portal accepts Visa and Mastercard credit/debit cards (including international cards) and the Italian PagoPA system. Credit card payments are processed immediately; PagoPA may take 24-48 hours to confirm.',
+      },
+      {
+        question: 'What do I need for the @HOME exam setup?',
+        answer: 'Requirements: stable internet (1.5+ Mbps), webcam with microphone, Chrome or Firefox browser with CISIA secure browser extension, a quiet private room with no other people, good lighting on your face, and no headphones or second monitors. Test everything on the CISIA practice environment before exam day.',
+      },
+      {
+        question: 'Is the €55 fee refundable if I cannot attend?',
+        answer: 'Generally, the CEnT-S registration fee is non-refundable once payment is completed. If you cannot attend your booked session, you lose the fee and must pay €55 again to book a new session. Book only when you are confident you can attend.',
+      },
+      {
+        question: 'How far in advance should I register?',
+        answer: 'Book your test session at least 7-14 days before the desired date. For CIMEA credential evaluation (non-EU students), start 6-8 weeks before the Universitaly pre-enrollment deadline. For document translation and apostille, allow 2-4 additional weeks depending on your country.',
+      },
+      {
+        question: 'What identification do I need on exam day?',
+        answer: 'Bring the same passport or EU ID card used during CISIA registration, plus your printed payment receipt (Ricevuta di Pagamento). For @HOME mode, have the same ID ready to show on camera. Name on ID must exactly match your CISIA account.',
+      },
     ],
   },
   'cent-s-exam-fee': {
