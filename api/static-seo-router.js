@@ -1315,7 +1315,7 @@ const PAGE_SEO = {
           },
           {
                 "question": "Where can I access free IMAT past papers and mock tests?",
-                "answer": "ItaloStudy provides all official IMAT past papers from 2011 to 2025 with worked solutions, plus realistic full-length timed mock exams."
+                "answer": "ItaloStudy provides all official IMAT past papers from 2011 to 2026 with worked solutions, plus realistic full-length timed mock exams."
           }
     ],
   },
