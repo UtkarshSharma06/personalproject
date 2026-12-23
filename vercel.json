@@ -534,7 +534,7 @@
         },
         {
             "source": "/(.*)",
-            "destination": "/index.html"
+            "destination": "/api/static-seo-router"
         }
     ],
     "headers": [

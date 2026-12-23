@@ -4311,12 +4311,17 @@ export default async function handler(req, res) {
 
       html = html.replace('<div id="root"></div>', ssrContent);
     } else {
-      // Unknown page — return 404 so search engines don't index thin/empty content
-      html = html.replace(/<title>.*?<\/title>/, `<title>Page Not Found | ItaloStudy</title>`);
+      // Unknown page — set self-referencing canonical + noindex so Google doesn't
+      // see 180+ pages all claiming the homepage as canonical (the main cause of
+      // "Duplicate without user-selected canonical" in GSC).
+      // Return 200 so the React SPA still works for client-side navigation.
+      const selfCanonical = `https://italostudy.com${reqUrl.pathname === '/' ? '/' : reqUrl.pathname}`;
+      html = html.replace(/<link rel="canonical" href=".*?"\s*\/>/, `<link rel="canonical" href="${escapeHtml(selfCanonical)}" />`);
       html = html.replace(/<meta name="robots" content=".*?"\s*\/>/, `<meta name="robots" content="noindex, nofollow" />`);
+      html = html.replace(/<meta property="og:url" content=".*?"\s*\/>/, `<meta property="og:url" content="${escapeHtml(selfCanonical)}" />`);
       res.setHeader('Content-Type', 'text/html; charset=utf-8');
       res.setHeader('Cache-Control', 'no-store, no-cache, must-revalidate, max-age=0');
-      return res.status(404).send(html);
+      return res.status(200).send(html);
     }
 
     const isRoot = reqUrl.pathname === '/' || reqUrl.pathname === '';
