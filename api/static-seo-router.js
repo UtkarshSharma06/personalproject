@@ -145,10 +145,16 @@ const PAGE_SEO = {
                       "+1.0 Correct, -0.25 Wrong, 0 Blank"
                 ],
                 [
+                      "Reading Comprehension",
+                      "10 Questions",
+                      "30 Minutes",
+                      "+1.0 Correct, -0.25 Wrong, 0 Blank"
+                ],
+                [
                       "Total Examination",
-                      "55 Questions",
-                      "110 Minutes",
-                      "Max 55 Points (€55 Registration Fee)"
+                      "65 Questions",
+                      "140 Minutes",
+                      "Max 65 Points (€55 Registration Fee)"
                 ]
           ]
     },
@@ -192,11 +198,11 @@ const PAGE_SEO = {
     ],
   },
   'cent-s-exam-ultimate-guide': {
-    title: 'CEnT-S Exam 2027: Complete Preparation Guide & Free Resources | ItaloStudy',
-    description: 'Definitive CEnT-S 2027 preparation guide: official CISIA syllabus, question structure (65 MCQs in 140 min), €55 fee, university cutoffs, and free full-length mocks.',
+    title: 'CEnT-S Exam 2027: Complete Guide — 65 MCQs, Syllabus, Dates & Free Mocks | ItaloStudy',
+    description: 'Complete CEnT-S 2027 guide: 65 MCQs in 140 min across 6 sections (Maths, Reading, Logic, Biology, Chemistry, Physics). €55 fee, +1/−0.25 scoring, registration steps, cutoffs, and free mock tests.',
     canonical: 'https://italostudy.com/cent-s-exam-ultimate-guide',
-    h1: 'CEnT-S Exam 2027 — The Ultimate Preparation Guide',
-    intro: 'The CEnT-S (CISIA English Test — Sciences) is the official Italian university entrance exam for English-taught science and engineering programs. This guide covers everything you need: syllabus breakdown, important dates, registration steps, cutoff scores, and free mock tests on ItaloStudy.',
+    h1: 'CEnT-S Exam 2027 — Complete Guide (65 Questions, 140 Minutes)',
+    intro: 'The CEnT-S (CISIA English Test — Sciences) replaced the IMAT as the official entrance exam for English-taught Medicine, Surgery, Dentistry, and STEM programs at Italian public universities starting from November 2026. The exam consists of 65 multiple-choice questions in 140 minutes across 6 sections: Mathematics (15 questions), Text & Data Reasoning (15 questions), Reading Comprehension (10 questions), Chemistry (10 questions), Physics (10 questions), and Biology (5 questions). The exam fee is €55 per attempt, scoring is +1 for correct and −0.25 for wrong answers, and your score is valid across all participating universities. This is the most comprehensive CEnT-S preparation guide available, covering exam format, full syllabus, registration process, scoring system, cutoff analysis, and study strategy.',
     relatedLinks: [
       { href: '/cent-s-syllabus-2027', label: 'CEnT-S Syllabus 2027 — Full Breakdown' },
       { href: '/cent-s-exam-pattern-2027', label: 'CEnT-S Exam Pattern & Marking Scheme' },
@@ -206,83 +212,182 @@ const PAGE_SEO = {
       { href: '/cent-s-important-dates-2027', label: 'CEnT-S Important Dates 2027' },
       { href: '/imat-vs-cents-2027', label: 'IMAT vs CEnT-S — Which to Choose?' },
       { href: '/study-in-italy-guide-2027', label: 'Study in Italy 2027 Ultimate Guide' },
-    
       { href: '/cent-s-exam-fees', label: 'CEnT-S Exam Fees (€55 Guide)' },
-      { href: '/cent-s-mock', label: 'Free CEnT-S Practice Test' },
       { href: '/cent-s-for-turkish-students', label: 'CEnT-S Guide for Turkish Students' },
+      { href: '/cent-s-free-practice-test', label: 'Free CEnT-S Practice Test' },
+      { href: '/best-books-for-cent-s-2027', label: 'Best Books for CEnT-S 2027' },
+      { href: '/cent-s-preparation-strategy-2027', label: 'CEnT-S Preparation Strategy' },
+      { href: '/imat', label: 'IMAT Exam Guide (Former Exam)' },
+      { href: '/courses', label: 'ItaloStudy Prep Courses' },
     ],
     keyPoints: [
-      'Official standardized exam fee is €55 per attempt on the CISIA portal',
-      'Subjects: Mathematics (15 Qs), Text & Data Reasoning (15 Qs), Biology, Chemistry, and Physics',
-      'Negative marking: -0.25 per wrong answer; +1 per correct answer',
-      'Free full-length mock tests available on ItaloStudy with instant scoring',
-      'Accepted for English-taught STEM programs at Milan, Bologna, Sapienza, Padua, and more',
+      'CEnT-S replaced the IMAT starting November 2026 as the new entrance exam for English-taught medical and STEM programs',
+      '65 multiple-choice questions in 140 minutes across 6 sections',
+      'Mathematics: 15 questions in 30 minutes (largest section by question count)',
+      'Text & Data Reasoning: 15 questions in 30 minutes (critical thinking and data analysis)',
+      'Reading Comprehension: 10 questions in 30 minutes (English passage analysis)',
+      'Chemistry: 10 questions in 20 minutes',
+      'Physics: 10 questions in 20 minutes',
+      'Biology: 5 questions in 10 minutes',
+      'Exam fee: €55 per attempt on the official CISIA portal (cisiaonline.it)',
+      'Scoring: +1 for correct, −0.25 for wrong, 0 for unanswered',
+      'No calculators permitted — all calculations must be done mentally or on scratch paper',
+      'Take it @UNI (at a university test centre) or @HOME (online with proctoring)',
+      'Score valid across all participating Italian universities',
     ],
-    table: {
-          "caption": "Official CEnT-S Exam Structure & CISIA Subject Distribution",
-          "headers": [
-                "Subject Module",
-                "Questions",
-                "Time Allotted",
-                "Scoring Model"
-          ],
-          "rows": [
-                [
-                      "Mathematics",
-                      "15 Questions",
-                      "30 Minutes",
-                      "+1.0 Correct, -0.25 Wrong, 0 Blank"
-                ],
-                [
-                      "Text & Data Reasoning",
-                      "15 Questions",
-                      "30 Minutes",
-                      "+1.0 Correct, -0.25 Wrong, 0 Blank"
-                ],
-                [
-                      "Chemistry",
-                      "10 Questions",
-                      "20 Minutes",
-                      "+1.0 Correct, -0.25 Wrong, 0 Blank"
-                ],
-                [
-                      "Physics",
-                      "10 Questions",
-                      "20 Minutes",
-                      "+1.0 Correct, -0.25 Wrong, 0 Blank"
-                ],
-                [
-                      "Biology",
-                      "5 Questions",
-                      "10 Minutes",
-                      "+1.0 Correct, -0.25 Wrong, 0 Blank"
-                ],
-                [
-                      "Total Exam",
-                      "55 Questions",
-                      "110 Minutes",
-                      "55 Max Score (€55 CISIA Fee)"
-                ]
-          ]
+    tableData: {
+      headers: ['Section', 'Questions', 'Time', 'Weight', 'Key Topics'],
+      rows: [
+        ['Mathematics', '15', '30 min', '23%', 'Algebra, Geometry, Trigonometry, Functions, Probability'],
+        ['Text & Data Reasoning', '15', '30 min', '23%', 'Data interpretation, Logical deduction, Statistical analysis'],
+        ['Reading Comprehension', '10', '30 min', '15%', 'English passages, Main idea, Inference, Vocabulary'],
+        ['Chemistry', '10', '20 min', '15%', 'General, Organic, Inorganic, Biochemistry'],
+        ['Physics', '10', '20 min', '15%', 'Mechanics, Thermodynamics, Electromagnetism, Optics'],
+        ['Biology', '5', '10 min', '8%', 'Cell biology, Genetics, Anatomy, Ecology'],
+        ['Total', '65', '140 min', '100%', 'Maximum raw score: 65 points'],
+      ],
     },
     sections: [
-          {
-                "heading": "Complete Preparation Blueprint for CEnT-S",
-                "paragraphs": [
-                      "Preparing for the CEnT-S requires mastering both scientific problem solving and high-speed data interpretation. Since each wrong answer deducts 0.25 points, strategic guessing must be strictly controlled.",
-                      "High scoring candidates prioritize Mathematics and Text & Data Reasoning, which account for over 54% of the total available points."
-                ]
-          }
+      {
+        heading: 'What Is the CEnT-S Exam?',
+        paragraphs: [
+          'The CEnT-S (CISIA English Test — Sciences) is the official English-language entrance examination introduced by CISIA (Consorzio Interuniversitario Sistemi Integrati per l\'Accesso) to replace the IMAT for admission to English-taught undergraduate programs in Medicine, Surgery, Dentistry, Biotechnology, Engineering, Computer Science, and other STEM disciplines at Italian public universities. The first CEnT-S was administered in November 2026, marking the end of the Cambridge-managed IMAT era.',
+          'The transition from IMAT to CEnT-S represents a fundamental shift in Italian university admissions. While the IMAT was designed and scored by Cambridge Assessment (with the Italian Ministry of Education), the CEnT-S is entirely managed by CISIA — the same consortium that administers the TOLC exams. This brings several advantages: multiple test sessions per year (instead of the single annual IMAT), standardized digital delivery, and consistent scoring methodology across all participating universities.',
+          'The CEnT-S is conducted in English and can be taken at university test centres in Italy (@UNI) or remotely from home (@HOME) with secure online proctoring. This makes it accessible to international students worldwide without requiring travel to Italy just for the exam. Universities that previously accepted the IMAT now accept CEnT-S scores, and the admission process remains merit-based with ranking by exam score.',
+        ],
+      },
+      {
+        heading: 'CEnT-S Exam Format: 65 Questions in 140 Minutes',
+        paragraphs: [
+          'The CEnT-S consists of 65 multiple-choice questions divided into 6 timed sections with a total duration of 140 minutes. Each section is timed independently — when the section timer expires, you are automatically moved to the next section and cannot return to previous sections. All questions have 5 answer options with exactly one correct answer.',
+          'Section 1: Mathematics (15 questions, 30 minutes). This is the joint-largest section and covers algebra (equations, inequalities, logarithms, exponentials), geometry (plane and solid geometry, coordinate geometry), trigonometry (functions, identities, equations), functions and graphs (domain, range, composition, inverse), probability and statistics (combinatorics, basic probability, descriptive statistics), and introductory concepts of limits and derivatives. Mathematics forms the backbone of the CEnT-S — a strong performance here is essential for a competitive total score.',
+          'Section 2: Text & Data Reasoning (15 questions, 30 minutes). This section tests your ability to interpret data from tables, charts, and graphs, draw logical conclusions from given information, identify patterns and relationships in datasets, evaluate arguments and evidence, and solve problems using quantitative reasoning. The questions often present real-world scenarios from scientific contexts and ask you to analyze the data critically. This section rewards careful, systematic thinking rather than subject-specific knowledge.',
+          'Section 3: Reading Comprehension (10 questions, 30 minutes). This section presents English-language passages on scientific, medical, or academic topics and asks you to identify main ideas and supporting details, make inferences from the text, understand vocabulary in context, distinguish facts from opinions, and analyze the author\'s purpose and reasoning. The passages are typically 300-500 words long, and questions test genuine comprehension rather than surface-level reading. Strong English proficiency is essential — aim for at least CEFR B2 level before sitting the exam.',
+          'Section 4: Chemistry (10 questions, 20 minutes). Covers general chemistry (atomic structure, periodic table, chemical bonds, states of matter), organic chemistry (hydrocarbons, functional groups, nomenclature, basic reactions), inorganic chemistry (acids, bases, salts, oxidation-reduction reactions, stoichiometry), and biochemistry basics (carbohydrates, lipids, proteins, nucleic acids). For Medicine applicants, biochemistry questions are particularly important.',
+          'Section 5: Physics (10 questions, 20 minutes). Covers mechanics (kinematics, Newton\'s laws, work, energy, momentum), thermodynamics (temperature, heat, ideal gas laws, thermodynamic processes), electromagnetism (electric fields, circuits, magnetic fields, electromagnetic induction), optics (reflection, refraction, lenses, mirrors), and waves (properties, sound, electromagnetic spectrum). The physics is at high school level — no university-level topics.',
+          'Section 6: Biology (5 questions, 10 minutes). Despite having the fewest questions, Biology is critical for Medicine applicants. It covers cell biology (cell structure, organelles, membrane transport, cell division), genetics (Mendelian inheritance, DNA replication, transcription, translation, mutations), human anatomy and physiology (major organ systems, homeostasis), ecology and evolution (ecosystems, population dynamics, natural selection), and molecular biology basics.',
+        ],
+      },
+      {
+        heading: 'CEnT-S Scoring System',
+        paragraphs: [
+          'The CEnT-S uses the standard CISIA scoring formula: +1 point for each correct answer, −0.25 points for each wrong answer, and 0 points for each unanswered question. With 65 questions, the maximum possible raw score is 65 points and the minimum (all wrong) is −16.25 points. This negative marking system is identical to the TOLC exams.',
+          'The expected value of random guessing (5 options per question) is zero: 1/5 × 1 + 4/5 × (−0.25) = 0. However, if you can eliminate even one option, the expected value becomes positive: 1/4 × 1 + 3/4 × (−0.25) = +0.0625. If you can eliminate two options, the value increases further: 1/3 × 1 + 2/3 × (−0.25) = +0.167. This means educated guessing is a mathematically sound strategy — always guess if you can rule out at least one option.',
+          'Universities use your raw CEnT-S score to rank applicants for admission. Some universities may apply additional weighting or combine the CEnT-S score with high school grades (like the GPA or specific science grades), but the CEnT-S score is always the primary criterion. When applying to multiple universities, your single CEnT-S score is shared across all of them through CISIA — you do not need to send scores separately.',
+        ],
+      },
+      {
+        heading: 'CEnT-S Cutoff Scores and Competition Analysis',
+        paragraphs: [
+          'Since the CEnT-S is a new exam (first administered November 2026), historical cutoff data is limited. However, based on the IMAT precedent and the exam structure, we can provide informed estimates for competitive scoring targets.',
+          'For Medicine and Surgery programs (the most competitive): expect to need 45-55+ out of 65 (70-85%) at top universities like University of Milan, Sapienza Rome, University of Bologna, and University of Padova. These programs typically have 10-15 applicants per available seat for international students. For programs at smaller or less competitive universities, 35-45 (54-69%) may be sufficient.',
+          'For Dentistry programs: competition is slightly lower than Medicine, with estimated cutoffs of 40-50 out of 65 (62-77%). For STEM programs (Engineering, Computer Science, Biotechnology): where the CEnT-S is accepted alongside or instead of the TOLC, expected cutoffs are 30-40 out of 65 (46-62%), as these programs often have more available seats.',
+          'Strategy recommendation: aim for 50+ out of 65 (77%+) regardless of your target university. A score above 50 makes you competitive at virtually every Italian university that accepts the CEnT-S. Focus your preparation time on Mathematics and Text & Data Reasoning — these two sections alone account for 46% of the total score and have the most predictable question types.',
+        ],
+      },
+      {
+        heading: 'CEnT-S Registration: Step-by-Step Process',
+        paragraphs: [
+          'Step 1: Create a CISIA account. Visit cisiaonline.it and register with your personal details, email address, and a valid identity document (passport for non-EU students). Verify your email to activate the account. If you already have a CISIA account from taking a TOLC exam, you can use the same account.',
+          'Step 2: Select CEnT-S from the available exam types. From your CISIA dashboard, choose "CEnT-S" (not TOLC-I or TOLC-F). Make sure you select the correct exam — once you book a session, the fee is non-refundable.',
+          'Step 3: Choose a test session. CISIA publishes the CEnT-S calendar showing available sessions organized into Macro-Periods (MP). Sessions are available from spring through autumn. Choose between @UNI (at a university test centre in Italy) or @HOME (online from anywhere). Earlier sessions are recommended for non-EU students who need visa processing time.',
+          'Step 4: Pay the €55 exam fee. Payment is processed online through the CISIA portal via credit/debit card or PagoPA (the Italian electronic payment system). The fee covers the exam administration, scoring, and automatic score sharing with all universities you apply to. It is non-refundable once the booking is confirmed.',
+          'Step 5: Prepare your testing setup (for @HOME sessions). You need a computer with webcam and microphone, stable internet connection (minimum 1 Mbps), a clean desk in a quiet room, and the CISIA proctoring software installed. Test your equipment at least 24 hours before the exam using the CISIA system check tool. Have a valid ID ready for identity verification.',
+          'Step 6: Take the exam. Log in 15-30 minutes before the scheduled start. The proctoring software verifies your identity and environment. The exam runs for 140 minutes with automatic section transitions. No calculators, phones, notes, or other aids are permitted.',
+          'Step 7: Receive your results. Scores are typically available within a few days on the CISIA portal. Your score is automatically shared with all participating universities. You can then proceed with university-specific application steps (Universitaly pre-enrollment for non-EU students, direct enrollment for EU students).',
+        ],
+      },
+      {
+        heading: 'CEnT-S vs IMAT: What Changed?',
+        paragraphs: [
+          'The CEnT-S replaced the IMAT starting from November 2026. Here are the key differences between the two exams. The IMAT had 60 questions in 100 minutes with sections for Logical Reasoning, General Knowledge, Biology, Chemistry, and Physics/Mathematics. The CEnT-S has 65 questions in 140 minutes with sections for Mathematics, Text & Data Reasoning, Reading Comprehension, Chemistry, Physics, and Biology.',
+          'The IMAT scored +1.5 for correct answers and −0.4 for wrong answers, with a maximum score of 90 points. The CEnT-S scores +1 for correct and −0.25 for wrong, with a maximum of 65 points. The penalty for wrong answers is proportionally lower in the CEnT-S, making educated guessing slightly more favorable.',
+          'The IMAT was held only once per year (typically in September) and was administered by Cambridge Assessment in coordination with the Italian Ministry of Education. The CEnT-S is administered by CISIA multiple times per year, can be taken online from home, and your score can be used across multiple application cycles. This is a major improvement — IMAT students had one shot per year, while CEnT-S students can retake to improve their score.',
+          'The IMAT had a prominent General Knowledge section (12 questions) that was notoriously unpredictable and difficult to study for. The CEnT-S replaces this with Text & Data Reasoning and Reading Comprehension, which are more systematic and learnable. This change benefits students who are strong in analytical reasoning and have good English skills.',
+          'What stays the same: both exams test core science subjects (Biology, Chemistry, Physics, Mathematics), both use negative marking to discourage random guessing, and both are used for merit-based ranking across Italian public universities for English-taught medical and STEM programs.',
+        ],
+      },
+      {
+        heading: 'Complete CEnT-S Syllabus Overview',
+        paragraphs: [
+          'Mathematics (15 questions): Arithmetic and Number Systems — real numbers, absolute value, powers, roots, logarithms, scientific notation. Algebra — linear and quadratic equations, inequalities, systems of equations, polynomial factoring, rational expressions, sequences and series. Geometry — plane geometry (triangles, quadrilaterals, circles, areas, perimeters), solid geometry (volumes and surface areas), coordinate geometry (distance, midpoint, slope, line equations, circle equations), vectors. Trigonometry — sine, cosine, tangent definitions, fundamental identities, trigonometric equations, sine and cosine rules, unit circle. Functions — domain, range, composition, inverse functions, polynomial/rational/exponential/logarithmic functions and their graphs. Probability and Statistics — permutations, combinations, basic probability, conditional probability, mean, median, mode, standard deviation.',
+          'Text & Data Reasoning (15 questions): Data interpretation from tables, bar charts, pie charts, line graphs, scatter plots, and Venn diagrams. Identifying trends, correlations, and anomalies in datasets. Calculating percentages, ratios, rates of change from given data. Drawing valid conclusions from quantitative evidence. Evaluating the strength of arguments based on data. Identifying logical fallacies and biases in reasoning.',
+          'Reading Comprehension (10 questions): Reading and analyzing academic and scientific English-language passages (300-500 words). Identifying main ideas, thesis statements, and topic sentences. Making inferences from explicit and implicit information. Understanding vocabulary from context (no dictionary permitted). Distinguishing between facts, opinions, and hypotheses. Analyzing text structure and the author\'s argumentative strategy.',
+          'Chemistry (10 questions): General Chemistry — atomic structure, electron configuration, periodic trends, chemical bonding (ionic, covalent, metallic, hydrogen), Lewis structures, molecular geometry (VSEPR), states of matter, solutions and concentration units, chemical equilibrium, pH and buffers. Organic Chemistry — hydrocarbons (alkanes, alkenes, alkynes, aromatics), functional groups (alcohols, aldehydes, ketones, carboxylic acids, amines, esters), IUPAC nomenclature, isomerism, basic reaction mechanisms. Biochemistry — structure and function of carbohydrates, lipids, proteins (amino acids, peptide bonds), nucleic acids (DNA/RNA structure), enzymes.',
+          'Physics (10 questions): Mechanics — displacement, velocity, acceleration, uniform and uniformly accelerated motion, projectile motion, Newton\'s laws, friction, work-energy theorem, kinetic and potential energy, conservation of energy, linear momentum, collisions. Thermodynamics — temperature, heat capacity, latent heat, heat transfer mechanisms, ideal gas laws, first and second laws of thermodynamics. Electromagnetism — Coulomb\'s law, electric field, electric potential, capacitors, DC circuits (Ohm\'s law, Kirchhoff\'s laws, series and parallel), magnetic fields, electromagnetic induction. Waves and Optics — wave properties, sound waves, electromagnetic spectrum, reflection, refraction, Snell\'s law, mirrors and lenses.',
+          'Biology (5 questions): Cell Biology — prokaryotic vs eukaryotic cells, cell organelles and their functions, cell membrane structure and transport, mitosis and meiosis, cell cycle regulation. Genetics — Mendelian inheritance, pedigree analysis, DNA structure and replication, transcription and translation, gene mutations, genetic engineering basics. Human Anatomy and Physiology — cardiovascular, respiratory, digestive, nervous, endocrine, immune, and excretory systems. Ecology — ecosystems, food chains, energy flow, nutrient cycles, population ecology. Evolution — natural selection, speciation, evidence for evolution, Hardy-Weinberg equilibrium.',
+        ],
+      },
+      {
+        heading: 'CEnT-S Preparation Strategy: 10-Week Study Plan',
+        paragraphs: [
+          'Weeks 1-2: Diagnostic Assessment and Foundation. Take a full-length CEnT-S mock test on ItaloStudy to benchmark your starting level. Identify your strongest and weakest sections. Begin with Mathematics — it has the most questions and the most predictable content. Cover algebra, equations, and basic geometry first. Spend 2-3 hours daily on structured study.',
+          'Weeks 3-4: Mathematics Completion and Text & Data Reasoning. Finish all Mathematics topics (trigonometry, functions, probability, calculus basics). Start Text & Data Reasoning practice — focus on reading graphs, interpreting tables, and drawing conclusions from data. Practice with real datasets from scientific papers or government statistics. These two sections together are 30 questions (46% of the exam), so they deserve the most preparation time.',
+          'Weeks 5-6: Science Subjects (Chemistry and Physics). Cover all Chemistry topics systematically: start with general chemistry (atomic structure, bonding, stoichiometry), then organic chemistry, then biochemistry. In parallel, work through Physics: mechanics first (most heavily tested), then thermodynamics, electromagnetism, and optics. Use textbooks at the high school level — the CEnT-S does not test university-level content.',
+          'Weeks 7-8: Biology and Reading Comprehension. Cover Biology topics (cell biology, genetics, anatomy, ecology, evolution). Despite having only 5 questions, Biology questions can be easy points if you know the material. Practice Reading Comprehension by reading one scientific article per day in English (from Nature, Scientific American, or The Lancet) and answering comprehension questions. Build your reading speed — you have only 3 minutes per question in this section.',
+          'Weeks 9-10: Full Mock Tests and Strategic Revision. Take 4-5 full-length timed mock tests under exam conditions. Practice the negative-marking strategy: guess if you can eliminate 1+ options, skip if you have zero idea. Review every mistake and understand the underlying concept. Focus your final revision on high-yield topics. Rest properly in the last 1-2 days before the exam — sleep and mental clarity are more valuable than last-minute cramming.',
+          'Key study resources: ItaloStudy CEnT-S mock tests (free, with detailed explanations), Alpha Test books for TOLC-I and IMAT (the science content overlaps significantly), official CISIA practice materials (available after registration), Khan Academy for concept review (Mathematics, Chemistry, Physics, Biology), and Cambridge IGCSE Biology/Chemistry/Physics textbooks for a solid high school foundation.',
+        ],
+      },
+      {
+        heading: 'Universities Accepting CEnT-S Scores',
+        paragraphs: [
+          'The CEnT-S is accepted by all Italian public universities that previously used the IMAT for English-taught programs. Major universities and their popular programs include: University of Milan (Medicine, Surgery) — historically one of the most competitive IMAT universities, now equally competitive for CEnT-S. Sapienza University of Rome (Medicine, Dentistry, Biotechnology) — Italy\'s largest university with significant international student enrollment. University of Bologna (Medicine, Pharmacy, Biotechnology) — one of the world\'s oldest universities with a strong research tradition.',
+          'University of Padova (Medicine, Engineering, Psychology) — consistently ranked among Italy\'s top 5 universities. University of Pavia (Medicine, Engineering) — known for its prestigious Collegio system offering merit-based residential scholarships. University of Turin (Medicine, Dentistry, Biotechnology) — a comprehensive research university in the Piedmont region. University of Naples Federico II (Medicine, Engineering, Pharmacy) — southern Italy\'s leading university.',
+          'Additional universities include: University of Bari, University of Messina, University of Campania "Luigi Vanvitelli," Humanitas University (private, Milan — may have additional requirements), University of Parma, University of Siena, and others. The full updated list of CEnT-S participating universities is published by CISIA and available on their website. Each university sets its own available seats, ranking methodology, and additional requirements (some may require specific high school subjects or minimum GPA).',
+        ],
+      },
+      {
+        heading: 'After the CEnT-S: Next Steps for Admission',
+        paragraphs: [
+          'Once you receive your CEnT-S score, the next steps depend on your nationality and chosen university. For non-EU students: complete the Universitaly pre-enrollment process (see our Universitaly Pre-Enrollment Guide). Submit your documents (high school diploma, transcript, passport, CEnT-S score) through the Universitaly portal. Apply for a student visa (Type D) at the Italian consulate in your country — this process typically takes 4-8 weeks, so plan accordingly.',
+          'For EU/EEA students: the process is simpler. Apply directly through each university\'s application portal with your CEnT-S score and academic documents. No visa is required. Enrollment is typically completed by September-October for the academic year starting in October.',
+          'Financial considerations: tuition fees at Italian public universities are income-based, ranging from approximately €200/year (for very low income) to €4,000/year (for the highest income bracket). Many universities offer fee waivers and scholarships through regional right-to-study agencies (like EDISU in Piedmont, ER.GO in Emilia-Romagna, or DSU Toscana in Tuscany). These scholarships can include tuition waiver, monthly stipend (€2,000-€5,000/year), and subsidized meals and housing. Apply for these independently — they are based on family income and academic merit.',
+          'Living costs in Italy vary by city: Milan is the most expensive (€800-€1,200/month), while cities like Bologna, Padova, Pavia, and Turin are more affordable (€600-€900/month). Southern Italian cities like Naples and Bari are the cheapest (€500-€700/month). These estimates include rent, food, transport, and basic expenses.',
+        ],
+      },
     ],
     faqs: [
-          {
-                "question": "What is the passing score for CEnT-S?",
-                "answer": "There is no fixed passing cutoff; admission is ranked based on merit relative to university seat quotas. Competitive target scores generally start at 35–42+ out of 55."
-          },
-          {
-                "question": "How do I register for CEnT-S?",
-                "answer": "Create an account on the CISIA website, select an available test session, and pay the €55 fee before the booking deadline."
-          }
+      {
+        question: 'What is the CEnT-S exam and when did it replace the IMAT?',
+        answer: 'The CEnT-S (CISIA English Test — Sciences) is the official entrance exam for English-taught Medicine, Surgery, Dentistry, and STEM programs at Italian public universities. It replaced the IMAT (International Medical Admissions Test) starting from November 2026. Unlike the IMAT, which was held once per year and managed by Cambridge Assessment, the CEnT-S is administered by CISIA multiple times per year and can be taken online from home.',
+      },
+      {
+        question: 'How many questions are on the CEnT-S and how long is the exam?',
+        answer: 'The CEnT-S has 65 multiple-choice questions with a total time limit of 140 minutes. It is divided into 6 timed sections: Mathematics (15 questions, 30 min), Text & Data Reasoning (15 questions, 30 min), Reading Comprehension (10 questions, 30 min), Chemistry (10 questions, 20 min), Physics (10 questions, 20 min), and Biology (5 questions, 10 min).',
+      },
+      {
+        question: 'How much does the CEnT-S exam cost?',
+        answer: 'The CEnT-S exam fee is €55 per attempt, payable on the CISIA portal (cisiaonline.it) via credit/debit card or PagoPA. This fee is non-refundable and covers the exam administration, scoring, and automatic score sharing with all participating universities.',
+      },
+      {
+        question: 'Is there negative marking on the CEnT-S?',
+        answer: 'Yes. The CEnT-S awards +1 point for correct answers, deducts 0.25 points for wrong answers, and gives 0 points for unanswered questions. The maximum score is 65 points. Educated guessing (after eliminating at least one option) has a positive expected value, so always guess if you can rule out at least one answer choice.',
+      },
+      {
+        question: 'Can I take the CEnT-S from outside Italy?',
+        answer: 'Yes. CISIA offers CEnT-S @HOME sessions that can be taken online from anywhere in the world with a computer, webcam, microphone, and stable internet connection. The exam is administered through proctoring software that monitors your screen and camera. Test your setup in advance using the CISIA system check tool.',
+      },
+      {
+        question: 'How many times can I take the CEnT-S?',
+        answer: 'You can take the CEnT-S multiple times across different Macro-Periods within the same academic year. CISIA typically offers sessions in spring, summer, and autumn. Most universities consider your best score, so retaking is a risk-free strategy to improve your result. We recommend taking an earlier session first so you have the option to retake.',
+      },
+      {
+        question: 'What score do I need for Medicine at top Italian universities?',
+        answer: 'For competitive Medicine and Surgery programs at universities like Milan, Bologna, Sapienza, and Padova, aim for 45-55+ out of 65 (70-85%). Programs at smaller or less competitive universities may accept scores from 35-45 (54-69%). The exact cutoff depends on the number of applicants and available seats in each intake, which varies year to year.',
+      },
+      {
+        question: 'Are calculators allowed on the CEnT-S?',
+        answer: 'No. Calculators, phones, smartwatches, and any other electronic devices are not permitted during the CEnT-S exam. All calculations must be done mentally or on the scratch paper/notepad provided (at @UNI) or on blank paper (at @HOME, as monitored by the proctor). Practice doing calculations by hand during your preparation.',
+      },
+      {
+        question: 'What is the difference between CEnT-S and TOLC?',
+        answer: 'The CEnT-S is specifically for Medicine, Surgery, Dentistry, and certain STEM programs. The TOLC family (TOLC-I, TOLC-E, TOLC-F) is for Engineering, Economics, and Pharmacy respectively. They are different exams accepted by different programs. If you want to study Medicine, take the CEnT-S. If you want to study Engineering, take the TOLC-I. Both are administered by CISIA and have similar logistics (€30 for TOLC vs €55 for CEnT-S).',
+      },
+      {
+        question: 'Can I use my old IMAT score instead of taking the CEnT-S?',
+        answer: 'IMAT scores from previous years may still be accepted during a transitional period, depending on the specific university and academic year. However, most universities are transitioning fully to CEnT-S scores. Check directly with your target university\'s admissions office for their specific policy on accepting prior IMAT scores for 2027 admission.',
+      },
     ],
   },
   'cent-s-syllabus-2027': {
