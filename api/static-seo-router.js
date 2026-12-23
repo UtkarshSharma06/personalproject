@@ -1425,104 +1425,163 @@ const PAGE_SEO = {
     ],
   },
   'imat-exam-ultimate-guide-2027': {
-    title: 'IMAT Exam 2027: Complete Medical Entrance Guide, Dates & Free Mocks | ItaloStudy',
-    description: 'Ace the Italian IMAT exam 2027. Official MUR syllabus, past papers with solutions (2011–2026), university cutoffs, and free full-length simulated mocks.',
+    title: 'IMAT Exam 2027: Complete Guide — 60 MCQs, Syllabus, Scores & Free Mocks | ItaloStudy',
+    description: 'Complete IMAT 2027 guide: 60 MCQs in 100 minutes, +1.5/−0.4 scoring, Biology (23 Qs), Chemistry (15 Qs), Physics/Maths (13 Qs), Logic (5 Qs), GK (4 Qs). Cutoffs, past papers, free mocks.',
     canonical: 'https://italostudy.com/imat-exam-ultimate-guide-2027',
-    h1: 'IMAT Exam 2027 — The Definitive Preparation Guide',
-    intro: 'The IMAT (International Medical Admissions Test) is the official gateway to studying Medicine in English at Italian public universities. This comprehensive guide covers every aspect of IMAT 2027 preparation.',
+    h1: 'IMAT Exam 2027 — Complete Guide for Medicine in Italy',
+    intro: 'The IMAT (International Medical Admissions Test) was the official entrance exam for English-taught Medicine and Surgery programs at Italian public universities from 2011 to 2026. Starting November 2026, the IMAT has been replaced by the CEnT-S (CISIA English Test — Sciences). However, understanding the IMAT remains essential because: many students still hold valid IMAT scores from 2025-2026, the core science content is virtually identical to the CEnT-S, and 16 years of IMAT past papers (960 questions) remain the best practice resource available. The IMAT consisted of 60 MCQs in 100 minutes: Biology (23 Qs), Chemistry (15 Qs), Physics & Mathematics (13 Qs), Logical Reasoning (5 Qs), and Reading Skills & General Knowledge (4 Qs), scored at +1.5 per correct and −0.4 per wrong answer, with a maximum of 90 points.',
     relatedLinks: [
       { href: '/imat-syllabus-2027', label: 'IMAT Syllabus — Full Breakdown' },
       { href: '/imat-exam-dates-2027', label: 'IMAT Exam Dates & Timeline' },
       { href: '/imat-registration-2027', label: 'IMAT Registration Guide' },
       { href: '/imat-mock', label: 'Free IMAT Mock Test Simulator' },
-      { href: '/imat-past-papers', label: 'IMAT Past Papers PDF with Solutions' },
+      { href: '/imat-past-papers', label: 'IMAT Past Papers PDF (2011-2026)' },
       { href: '/imat-cutoff-trends-2027', label: 'IMAT Cutoff Scores by University' },
       { href: '/imat-vs-neet', label: 'IMAT vs NEET Comparison' },
-    
-      { href: '/imat-past-papers', label: 'IMAT Past Papers (2016–2026)' },
-      { href: '/imat-mock', label: 'Free IMAT Practice Test (15 Questions)' },
-      { href: '/imat-score-calculator', label: 'IMAT Score Calculator' },
-      { href: '/imat-cutoff-estimator', label: 'IMAT Cutoff Estimator' },
-      { href: '/imat-question-bank', label: 'IMAT Question Bank (2000+ Qs)' },
-      { href: '/imat-preparation-books', label: 'IMAT Preparation Books' },
-      { href: '/imat-scoring-system', label: 'IMAT Scoring System (+1.5 / -0.4)' },
-      { href: '/tolc-med-vs-imat', label: 'TOLC-MED vs IMAT Guide' },
+      { href: '/imat-scoring-system', label: 'IMAT Scoring System (+1.5/−0.4)' },
+      { href: '/imat-preparation-strategy-2027', label: 'IMAT Preparation Strategy' },
+      { href: '/imat-best-books-2027', label: 'Best Books for IMAT' },
+      { href: '/imat-biology-syllabus-2027', label: 'IMAT Biology Syllabus' },
+      { href: '/imat-logical-reasoning-guide-2027', label: 'IMAT Logical Reasoning Guide' },
+      { href: '/imat-vs-cents-2027', label: 'IMAT vs CEnT-S Comparison' },
+      { href: '/cent-s', label: 'CEnT-S Exam Guide (New Exam)' },
       { href: '/imat-from-india', label: 'IMAT Guide for Indian Students' },
-      { href: '/study-medicine-italy-from-pakistan', label: 'Study Medicine in Italy from Pakistan' },
-      { href: '/study-medicine-italy-from-bangladesh', label: 'Study Medicine in Italy from Bangladesh' },
+      { href: '/study-medicine-italy-from-pakistan', label: 'Study Medicine from Pakistan' },
+      { href: '/courses', label: 'ItaloStudy Prep Courses' },
     ],
     keyPoints: [
-      'IMAT exam date: mid-September annually across international and Italian test centers',
-      'Official MUR format: 60 questions in 100 minutes (+1.5 correct, -0.4 incorrect)',
-      'Public university tuition: €156–€3,500/year with regional DSU scholarship support',
-      'Free full-length mock tests and 2011–2026 past papers with worked solutions on ItaloStudy',
-      'Degrees recognized worldwide: WHO, NMC India, GMC UK, USMLE/ECFMG USA',
+      'IMAT was held once per year in mid-September at test centers worldwide (2011-2026)',
+      '60 multiple-choice questions in 100 minutes — strict negative marking (+1.5 correct, −0.4 wrong)',
+      'Biology: 23 questions (38% of exam) — the most heavily weighted section',
+      'Chemistry: 15 questions (25%) — second most important section',
+      'Physics & Mathematics: 13 questions (22%) — calculation-heavy',
+      'Logical Reasoning: 5 questions (8%) — critical thinking and argument analysis',
+      'Reading Skills & General Knowledge: 4 questions (7%) — broad cultural knowledge',
+      'Maximum score: 90 points — competitive cutoffs: 45-55+ for top universities',
+      'Italian public university Medicine tuition: €156–€3,500/year (income-based)',
+      'Italian MD degrees recognized worldwide: WHO, NMC India, GMC UK, USMLE/ECFMG USA',
+      'IMAT replaced by CEnT-S from November 2026 — IMAT past papers still invaluable for CEnT-S prep',
+      'Free full-length mock tests and all past papers with worked solutions on ItaloStudy',
     ],
-    table: {
-          "caption": "Official IMAT Exam Structure & Marking Scheme (2027)",
-          "headers": [
-                "Subject Section",
-                "Questions",
-                "Maximum Score",
-                "Suggested Time Allocation"
-          ],
-          "rows": [
-                [
-                      "Reading Skills & General Knowledge",
-                      "4 Questions",
-                      "6.0 Points (+1.5 per correct)",
-                      "6 Minutes"
-                ],
-                [
-                      "Logical Reasoning",
-                      "5 Questions",
-                      "7.5 Points (+1.5 per correct)",
-                      "10 Minutes"
-                ],
-                [
-                      "Biology",
-                      "23 Questions",
-                      "34.5 Points (+1.5 per correct)",
-                      "35 Minutes"
-                ],
-                [
-                      "Chemistry",
-                      "15 Questions",
-                      "22.5 Points (+1.5 per correct)",
-                      "25 Minutes"
-                ],
-                [
-                      "Physics & Mathematics",
-                      "13 Questions",
-                      "19.5 Points (+1.5 per correct)",
-                      "24 Minutes"
-                ],
-                [
-                      "Total IMAT Examination",
-                      "60 Questions",
-                      "90.0 Points (-0.4 per incorrect)",
-                      "100 Minutes"
-                ]
-          ]
+    tableData: {
+      headers: ['Section', 'Questions', 'Max Score', 'Time Suggested', 'Weight'],
+      rows: [
+        ['Biology', '23', '34.5 pts', '~35 min', '38%'],
+        ['Chemistry', '15', '22.5 pts', '~25 min', '25%'],
+        ['Physics & Mathematics', '13', '19.5 pts', '~24 min', '22%'],
+        ['Logical Reasoning', '5', '7.5 pts', '~10 min', '8%'],
+        ['Reading Skills & GK', '4', '6.0 pts', '~6 min', '7%'],
+        ['Total', '60', '90.0 pts', '100 min', '100%'],
+      ],
     },
     sections: [
-          {
-                "heading": "Complete Preparation Blueprint for IMAT",
-                "paragraphs": [
-                      "High scorers allocate over 65% of study hours to Biology and Chemistry, which combine for 38 out of 60 total questions (57 points out of 90).",
-                      "With negative marking penalizing wrong answers by -0.4 points, strategic omission is essential to protect your total score."
-                ]
-          }
+      {
+        heading: 'What Is the IMAT Exam?',
+        paragraphs: [
+          'The IMAT (International Medical Admissions Test) was the standardized entrance exam for English-taught undergraduate Medicine, Surgery, and Dentistry programs at Italian public universities. It was administered annually by Cambridge Assessment (later in partnership with Cineca/MUR) from 2011 to 2026. The exam was held on a single day in mid-September, simultaneously at test centers across Italy and internationally (in countries like India, Pakistan, Turkey, Egypt, Iran, and the UK).',
+          'The IMAT served as the sole admission criterion for international students applying to English-taught medical programs at Italian public universities. Your IMAT score determined your ranking, and seats were allocated based on this ranking at each university. Students would typically list 3-4 university preferences, and the system would allocate them based on score and preference order.',
+          'Starting from November 2026, the IMAT has been replaced by the CEnT-S (CISIA English Test — Sciences). The transition was driven by the Italian government\'s decision to bring medical admissions under the CISIA consortium (which already manages TOLC exams) for digital delivery, multiple test sessions, and standardized administration. While the IMAT is no longer administered, this guide remains essential for understanding Italian medical admissions and for using IMAT past papers as preparation materials for the CEnT-S.',
+        ],
+      },
+      {
+        heading: 'IMAT Exam Format: 60 Questions in 100 Minutes',
+        paragraphs: [
+          'The IMAT consisted of 60 multiple-choice questions with 5 answer options each, to be completed in exactly 100 minutes. The questions were divided into 5 sections with specific question counts that varied slightly over the years. The most recent format (2023-2026) allocated: Reading Skills and General Knowledge (4 questions), Logical Reasoning (5 questions), Biology (23 questions), Chemistry (15 questions), and Physics and Mathematics (13 questions).',
+          'The scoring was distinctive: +1.5 points for each correct answer, −0.4 points for each wrong answer, and 0 points for unanswered questions. This created a maximum possible score of 90 points and a minimum of −24 points. The negative marking was more severe than the TOLC (−0.25) or CEnT-S (−0.25), making guessing strategy critically important. The expected value of a pure random guess (5 options) was: 1/5 × 1.5 + 4/5 × (−0.4) = −0.02, meaning random guessing had a slight negative expected value. You needed to eliminate at least 2 options before guessing became statistically favorable.',
+          'Time management was crucial. With 100 minutes for 60 questions, you had approximately 1 minute 40 seconds per question on average. However, the optimal strategy was not to spend equal time on each question. Biology and Chemistry questions (38 total) were the highest-value targets — spending more time here maximized your score. Logical Reasoning and General Knowledge (9 questions total) often contained time-consuming questions with uncertain payoffs — answer quickly or skip.',
+        ],
+      },
+      {
+        heading: 'IMAT Scoring System and Competitive Cutoffs',
+        paragraphs: [
+          'The IMAT scoring formula (+1.5/−0.4/0) created interesting strategic dynamics. A student who answered 40 questions correctly, 10 incorrectly, and left 10 blank would score: (40 × 1.5) + (10 × −0.4) + (10 × 0) = 60 − 4 = 56 points. The same student answering all 60 questions, getting 40 right and 20 wrong, would score: (40 × 1.5) + (20 × −0.4) = 60 − 8 = 52 points. This demonstrates why strategic omission (leaving uncertain questions blank) could actually improve your score.',
+          'Competitive cutoff scores varied significantly by university and year. For the most competitive universities (University of Milan, Sapienza Rome, University of Padova), the effective cutoff was typically 50-60 out of 90. For moderately competitive universities (University of Bologna, University of Pavia, University of Turin), cutoffs ranged from 40-50. For less competitive universities (Messina, Campania, Bari), cutoffs could be as low as 30-40. The minimum threshold set by MUR was 20 points — below this, you could not be admitted regardless of available seats.',
+          'Historically, the IMAT saw increasing competition year over year, with average scores rising as more international students (particularly from India, Pakistan, and Turkey) applied. In the final years (2024-2026), top universities had effective cutoffs above 55 points, requiring students to answer roughly 40+ questions correctly with very few errors. This high bar made thorough preparation essential.',
+        ],
+      },
+      {
+        heading: 'IMAT Biology: 23 Questions (The Most Important Section)',
+        paragraphs: [
+          'Biology was the dominant section of the IMAT, with 23 questions worth 34.5 points (38% of the total). The topics covered the full range of high school and introductory university biology: Cell Biology — cell structure (prokaryotic vs eukaryotic), cell membrane structure and transport (passive diffusion, osmosis, active transport, endocytosis/exocytosis), cell organelles and their functions, cell division (mitosis, meiosis, cell cycle regulation). Molecular Biology — DNA structure and replication, RNA types (mRNA, tRNA, rRNA), transcription and translation, gene regulation, mutations and genetic disorders.',
+          'Genetics — Mendelian inheritance (dominance, recessiveness, codominance, incomplete dominance), pedigree analysis, sex-linked inheritance, Hardy-Weinberg equilibrium, population genetics. Human Anatomy and Physiology — cardiovascular system (heart, blood vessels, blood), respiratory system (gas exchange, ventilation), nervous system (neurons, synapses, CNS, PNS), digestive system, excretory system (kidneys, nephron), endocrine system (hormones, feedback loops), immune system (innate and adaptive immunity, antibodies, vaccines). Ecology and Evolution — ecosystems, food chains and webs, energy flow, nutrient cycles, population dynamics, natural selection, speciation, evidence for evolution.',
+          'Recommended textbooks: "Campbell Biology" (the gold standard), "Molecular Biology of the Cell" by Alberts for molecular topics, and ItaloStudy\'s IMAT Biology module for exam-specific practice. Focus on understanding concepts rather than memorizing facts — IMAT Biology questions tested application and reasoning, not just recall.',
+        ],
+      },
+      {
+        heading: 'IMAT Chemistry, Physics & Mathematics',
+        paragraphs: [
+          'Chemistry (15 questions, 22.5 points): General Chemistry — atomic structure, electron configuration, periodic table trends (electronegativity, ionization energy, atomic radius), chemical bonding (ionic, covalent, metallic, hydrogen bonds, van der Waals forces), Lewis structures, VSEPR theory, states of matter, solutions and concentration units, chemical equilibrium and Le Chatelier\'s principle, reaction kinetics, acids and bases (Arrhenius, Brønsted-Lowry, Lewis definitions), pH calculations, buffer solutions, oxidation-reduction reactions, electrochemistry, stoichiometry. Organic Chemistry — hydrocarbons (alkanes, alkenes, alkynes, aromatics), functional groups (alcohols, aldehydes, ketones, carboxylic acids, esters, amines, amides), IUPAC nomenclature, isomerism (structural, geometric, optical), basic reaction mechanisms. Biochemistry — carbohydrates, lipids, proteins (amino acids, peptide bonds, protein structure levels), nucleic acids, enzymes.',
+          'Physics & Mathematics (13 questions, 19.5 points): Physics — kinematics (displacement, velocity, acceleration, projectile motion), dynamics (Newton\'s laws, friction, circular motion), work and energy (kinetic, potential, conservation), momentum, fluid statics (pressure, buoyancy), thermodynamics (temperature, heat, ideal gas laws), waves (properties, sound, electromagnetic spectrum), optics (reflection, refraction, lenses), electrostatics (Coulomb\'s law, electric field, potential), DC circuits (Ohm\'s law, series/parallel). Mathematics — algebra (equations, inequalities, logarithms), geometry (areas, volumes, coordinate geometry), trigonometry, functions, basic probability, and statistics.',
+          'Despite having fewer questions, Chemistry and Physics/Mathematics are where many students make costly errors due to calculation mistakes under time pressure. Practice mental arithmetic and estimation techniques — no calculators were allowed on the IMAT.',
+        ],
+      },
+      {
+        heading: 'IMAT Preparation Strategy',
+        paragraphs: [
+          'Phase 1 (Months 1-2): Foundation Building. Begin with Biology — it has the most questions and the most predictable content. Use Campbell Biology as your primary text, working through one chapter per day. Simultaneously start Chemistry (focus on general chemistry first). Take a diagnostic IMAT past paper to identify your baseline score and weak areas. Target: complete Biology and General Chemistry syllabi.',
+          'Phase 2 (Months 3-4): Advanced Content and Practice. Continue with Organic Chemistry and Biochemistry. Start Physics and Mathematics. Begin solving IMAT past papers (untimed) — aim for 2 papers per week. Focus on understanding every question, especially the ones you get wrong. Use ItaloStudy\'s question bank for targeted topic practice. Target: complete all science syllabi, solve 6-8 past papers.',
+          'Phase 3 (Months 5-6): Timed Practice and Refinement. Switch to timed past paper practice — strict 100-minute conditions. Calculate your score using real marking (+1.5/−0.4/0). Analyze mistakes categorically: content gaps vs. careless errors vs. time pressure. Focus revision on high-yield topics identified from past paper analysis. Practice Logical Reasoning with BMAT Section 1 and TSA papers. Target: consistently score 50+ on timed past papers.',
+          'Final Week: Light revision only — review your mistake notebook, do one final timed paper, and rest properly. Exam-day strategy: answer Biology and Chemistry first (highest value), then Physics/Mathematics, then Logical Reasoning, then General Knowledge. Leave genuinely unknown questions blank — do not guess randomly.',
+        ],
+      },
+      {
+        heading: 'Italian Medical Degree: Recognition and Career',
+        paragraphs: [
+          'Italian MD (Medicina e Chirurgia) degrees earned at public universities are internationally recognized by virtually all major medical regulatory bodies worldwide. The degree is automatically recognized within the European Union under EU Directive 2005/36/EC, meaning graduates can practice medicine in any EU/EEA country after completing the relevant registration process. The World Health Organization (WHO) lists Italian medical schools in the World Directory of Medical Schools.',
+          'For Indian students: the Italian MD is recognized by the National Medical Commission (NMC, formerly MCI). Graduates can sit for the FMGE (Foreign Medical Graduate Exam) or NExT (National Exit Test) to obtain a license to practice in India. For UK-bound graduates: the General Medical Council (GMC) recognizes Italian medical degrees, and graduates can apply for registration through the PLAB pathway or via full GMC registration for EU graduates (depending on current Brexit-era rules). For US-bound graduates: Italian medical degrees are recognized by ECFMG (Educational Commission for Foreign Medical Graduates), allowing graduates to apply for USMLE Steps 1, 2, and 3 and enter US residency programs.',
+          'The 6-year Italian medical program is taught entirely in English at participating universities, includes clinical rotations from the third year, and leads to a Laurea Magistrale a ciclo unico in Medicina e Chirurgia. Graduates can then specialize in Italy (through the national SSM specialty exam) or abroad. The combination of world-class education, low tuition (€156-€3,500/year at public universities), and global degree recognition makes studying Medicine in Italy one of the most cost-effective pathways to a medical career.',
+        ],
+      },
+      {
+        heading: 'From IMAT to CEnT-S: What Changed',
+        paragraphs: [
+          'The transition from IMAT to CEnT-S represents the biggest change in Italian medical admissions in over a decade. Key differences: Administration — IMAT was managed by Cambridge Assessment/Cineca, held once per year; CEnT-S is managed by CISIA, offered multiple times per year. Format — IMAT had 60 questions in 100 minutes; CEnT-S has 65 questions in 140 minutes (40% more time). Scoring — IMAT scored +1.5/−0.4; CEnT-S scores +1/−0.25 (lighter penalty for wrong answers).',
+          'Content changes: the IMAT\'s General Knowledge section (unpredictable cultural questions) is replaced by Text & Data Reasoning and Reading Comprehension in the CEnT-S. Mathematics gets more questions (15 in CEnT-S vs. shared 13 in IMAT). Biology has fewer questions (5 in CEnT-S vs. 23 in IMAT) but remains in the exam. The CEnT-S is overall more systematic and learnable than the IMAT — the removal of General Knowledge and the addition of data reasoning means that disciplined preparation is more reliably rewarded.',
+          'What stays the same: both exams test core science at the high school level, both use negative marking, both are used for merit-based ranking across Italian public universities, and both serve as the gateway to the same 6-year English-taught Medicine program. If you prepared for the IMAT, approximately 80% of your preparation transfers directly to the CEnT-S.',
+        ],
+      },
     ],
     faqs: [
-          {
-                "question": "What is the minimum passing score in IMAT?",
-                "answer": "For EU students, the statutory minimum threshold is 20 points, but competitive admission cutoffs are typically between 35 and 55+ points."
-          },
-          {
-                "question": "How do I register for the IMAT?",
-                "answer": "Registration takes place on the Universitaly portal in July, where you select your exam test center and list university choices."
-          }
+      {
+        question: 'What is the IMAT exam and is it still active?',
+        answer: 'The IMAT (International Medical Admissions Test) was the official entrance exam for English-taught Medicine and Surgery programs at Italian public universities from 2011 to 2026. It has been replaced by the CEnT-S starting November 2026. However, some students may still hold valid IMAT scores from 2025-2026, and IMAT past papers remain the best preparation resource for the CEnT-S due to significant content overlap.',
+      },
+      {
+        question: 'How many questions were on the IMAT?',
+        answer: 'The IMAT had 60 multiple-choice questions to be completed in 100 minutes. The breakdown was: Biology (23 questions), Chemistry (15 questions), Physics & Mathematics (13 questions), Logical Reasoning (5 questions), and Reading Skills & General Knowledge (4 questions). Each question had 5 answer options.',
+      },
+      {
+        question: 'What was the IMAT scoring system?',
+        answer: 'The IMAT awarded +1.5 points for each correct answer, deducted 0.4 points for each wrong answer, and gave 0 points for unanswered questions. The maximum possible score was 90 points (60 × 1.5). The negative marking was more severe than the CEnT-S (−0.25), making random guessing statistically unfavorable.',
+      },
+      {
+        question: 'What score was needed to get into Medicine in Italy through the IMAT?',
+        answer: 'The minimum threshold was 20 points, but competitive admission required much higher. For top universities (Milan, Sapienza, Padova), you typically needed 50-60+ out of 90. Mid-tier universities required 40-50, and less competitive universities 30-40. These cutoffs increased each year due to growing international interest.',
+      },
+      {
+        question: 'Is the Italian medical degree recognized internationally?',
+        answer: 'Yes. Italian MD degrees are recognized by the EU (automatic under Directive 2005/36/EC), WHO (World Directory listing), NMC India (eligible for FMGE/NExT), GMC UK (eligible for PLAB/registration), and ECFMG USA (eligible for USMLE). This makes Italian medical education one of the best value propositions globally.',
+      },
+      {
+        question: 'How much does it cost to study Medicine in Italy?',
+        answer: 'Tuition at Italian public universities is income-based, ranging from €156/year (minimum) to €3,500/year (maximum) for EU and non-EU students alike. Many students qualify for regional DSU scholarships that include full tuition waivers, monthly stipends (€2,000-€5,000/year), subsidized meals, and university housing. Living costs range from €500-€1,200/month depending on the city.',
+      },
+      {
+        question: 'Can I still use my IMAT score for admission?',
+        answer: 'IMAT scores from 2025-2026 may still be accepted during a transitional period, depending on the specific university. Check directly with your target university\'s admissions office. Going forward, all new applicants will need to take the CEnT-S exam.',
+      },
+      {
+        question: 'What is the best way to prepare for the CEnT-S using IMAT resources?',
+        answer: 'Use IMAT past papers (2011-2026) for Biology, Chemistry, and Physics practice — the content is virtually identical. For the CEnT-S-specific sections (Text & Data Reasoning and Reading Comprehension), use TOLC and CEnT-S mock tests on ItaloStudy. For Mathematics, supplement with TOLC-I materials as the CEnT-S has more Maths questions than the IMAT.',
+      },
+      {
+        question: 'Which Italian universities offered English-taught Medicine through the IMAT?',
+        answer: 'Major universities included University of Milan, Sapienza University of Rome, University of Bologna, University of Padova, University of Pavia, University of Turin, University of Naples Federico II, University of Bari, University of Messina, Humanitas University (private), and others. These same universities now accept CEnT-S scores for their English-taught Medicine programs.',
+      },
+      {
+        question: 'How long is the Medicine program in Italy?',
+        answer: 'The Italian medical program is a 6-year single-cycle degree (Laurea Magistrale a ciclo unico in Medicina e Chirurgia). It is taught entirely in English at participating universities, includes clinical rotations from the third year, and leads directly to an MD-equivalent qualification. After graduation, you can specialize in Italy (through the SSM exam) or abroad.',
+      },
     ],
   },
   'imat-syllabus-2027': {
