@@ -27,6 +27,9 @@ const PAGE_SEO = {
       { href: 'https://store.italostudy.com/', label: 'ItaloStudy Store — CEnT-S & IMAT 2027 Books & Mock Packs' },
       { href: 'https://store.italostudy.com/cent-s-2027-complete-theory-book-bundle', label: 'CEnT-S 2027 Complete Theory Textbook Bundle (6 Subjects)' },
       { href: 'https://store.italostudy.com/imat-2027-complete-book-bundle', label: 'IMAT 2027 Complete Book Bundle' },
+      { href: 'https://store.italostudy.com/guide/cent-s-preparation-guide-2027', label: 'CEnT-S 2027 Preparation Guide & Recommended Books' },
+      { href: 'https://store.italostudy.com/guide/imat-preparation-guide-2027', label: 'IMAT 2027 Preparation Guide & Study Materials' },
+      { href: 'https://store.italostudy.com/guide/cent-s-vs-imat-comparison-2027', label: 'CEnT-S vs IMAT: What Changed & What to Buy' },
       { href: '/resources', label: 'Free Study Materials & Exam Resources' },
       { href: '/pricing', label: 'ItaloStudy Platform Pricing & Free Tier' },
       { href: '/blog', label: 'ItaloStudy Admissions & Preparation Blog' },
@@ -98,6 +101,8 @@ const PAGE_SEO = {
       { href: '/study-in-italy-guide-2027', label: 'Study in Italy Complete Guide' },
       { href: '/universitaly-pre-enrollment-guide', label: 'Universitaly Pre-Enrollment Steps' },
       { href: '/study-in-italy/tuition-fees-2027', label: 'Italian University Tuition Fees & Scholarships' },
+      { href: 'https://store.italostudy.com/guide/cent-s-preparation-guide-2027', label: 'CEnT-S 2027 Preparation Guide & Books' },
+      { href: 'https://store.italostudy.com/guide/bocconi-entrance-exam-guide-2027', label: 'Bocconi Entrance Exam Guide 2027' },
     ],
     keyPoints: [
       'Exam Language: 100% in English for English-taught Italian Bachelor programs',
@@ -1554,6 +1559,8 @@ const PAGE_SEO = {
       { href: 'https://store.italostudy.com/imat-2027-complete-book-bundle', label: 'Buy IMAT 2027 Complete Book Bundle' },
       { href: 'https://store.italostudy.com/imat-2027-biology-book-pdf', label: 'IMAT 2027 Biology Book PDF' },
       { href: 'https://store.italostudy.com/products', label: 'All ItaloStudy Store Products' },
+      { href: 'https://store.italostudy.com/guide/imat-preparation-guide-2027', label: 'IMAT 2027 Preparation Guide & Books' },
+      { href: 'https://store.italostudy.com/guide/cent-s-vs-imat-comparison-2027', label: 'CEnT-S vs IMAT Comparison 2027' },
     ],
     keyPoints: [
       'Exam Format: 60 multiple-choice questions in 100 minutes (MUR format)',
@@ -4293,6 +4300,7 @@ const PAGE_SEO = {
       { href: '/tolc-syllabus-2027', label: 'TOLC Syllabus 2027' },
       { href: '/tolc-exam-pattern-2027', label: 'TOLC Exam Pattern 2027' },
       { href: '/courses', label: 'ItaloStudy Prep Courses' },
+      { href: 'https://store.italostudy.com/guide/til-i-exam-preparation-guide-2027', label: 'TIL-I Preparation Guide & Study Materials' },
     ],
     keyPoints: [
       'TIL-I is specific to Politecnico di Torino — it is NOT accepted by any other Italian university',
