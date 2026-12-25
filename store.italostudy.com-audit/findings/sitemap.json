@@ -1,0 +1,89 @@
+{
+ "category": "Sitemap",
+ "checked": "2026-12-25",
+ "sitemap_url": "https://store.italostudy.com/sitemap.xml",
+ "method": "curl + Python XML parse; sitemap_discovery.py refused to fetch (proxy safety check); no full crawl",
+ "stats": {
+  "urls": 23,
+  "unique_urls": 23,
+  "bytes": 19290,
+  "product_urls": 19,
+  "static_urls": 3,
+  "blog_posts": 1,
+  "images": 57,
+  "status_200": 23,
+  "redirected": 0,
+  "noindex": 0,
+  "non_self_canonical": 2,
+  "lastmod_present": 23,
+  "lastmod_today": 18
+ },
+ "not_verified": [
+  "image URL reachability (res.cloudinary.com blocked)",
+  "JavaScript-rendered state of canonical target",
+  "accuracy of product updated_at",
+  "full-site crawl coverage"
+ ],
+ "missing_pages": [],
+ "extra_pages": [],
+ "findings": [
+  {
+   "id": "canonical-noindex-target",
+   "severity": "critical",
+   "title": "Theory bundle canonical points to a noindex shell on italostudy.com",
+   "url": "https://store.italostudy.com/cent-s-2027-complete-theory-book-bundle",
+   "fix": "Clear canonical_url on the product"
+  },
+  {
+   "id": "blog-canonical-double-slash",
+   "severity": "medium",
+   "title": "Blog post canonical has // and 308-redirects",
+   "url": "https://store.italostudy.com/blog/best-books-for-imat-2027",
+   "fix": "Fix canonical_url in store_blog_posts"
+  },
+  {
+   "id": "sitemap-partial-on-db-error",
+   "severity": "medium",
+   "title": "Failed database fetch yields 200 with 3 URLs (code review)",
+   "url": "https://store.italostudy.com/sitemap.xml",
+   "fix": "Return 503"
+  },
+  {
+   "id": "lastmod-synthetic",
+   "severity": "low",
+   "title": "Static pages always dated today",
+   "url": "https://store.italostudy.com/sitemap.xml",
+   "fix": "Use newest item updated_at or omit"
+  },
+  {
+   "id": "ignored-tags",
+   "severity": "info",
+   "title": "priority, changefreq ignored; image:title deprecated",
+   "url": "https://store.italostudy.com/sitemap.xml",
+   "fix": "Remove"
+  }
+ ],
+ "related_findings": [
+  {
+   "id": "robots-groups-bypass-disallow",
+   "severity": "high",
+   "title": "Named bot groups do not inherit * Disallow rules",
+   "url": "https://store.italostudy.com/robots.txt",
+   "fix": "Remove named groups or repeat Disallow lines"
+  },
+  {
+   "id": "private-routes-indexable",
+   "severity": "medium",
+   "title": "/auth, /checkout, /orders serve index,follow",
+   "url": "https://store.italostudy.com/auth",
+   "fix": "X-Robots-Tag noindex"
+  },
+  {
+   "id": "public-email-template",
+   "severity": "low",
+   "title": "Email template publicly served",
+   "url": "https://store.italostudy.com/supabase_reset_password_email_embedded.html",
+   "fix": "Remove from public/"
+  }
+ ]
+}

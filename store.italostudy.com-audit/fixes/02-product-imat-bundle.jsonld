@@ -1,0 +1,91 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "IMAT 2027 Complete Book Bundle (5 PDFs)",
+  "image": [
+    "https://res.cloudinary.com/dy1w1to9c/image/upload/v1797508539/store/products/lvblworvxub5vo8wunph.jpg",
+    "https://res.cloudinary.com/dy1w1to9c/image/upload/v1797508544/store/products/hpjhoc1yyxkcfmuxggnr.jpg",
+    "https://res.cloudinary.com/dy1w1to9c/image/upload/v1797508548/store/products/bn3svcq2nmbomqb0k5dr.jpg",
+    "https://res.cloudinary.com/dy1w1to9c/image/upload/v1797508562/store/products/w69wian3yitie3lv9urf.jpg",
+    "https://res.cloudinary.com/dy1w1to9c/image/upload/v1797508567/store/products/crdeodracrqtbyqbp4rn.jpg",
+    "https://res.cloudinary.com/dy1w1to9c/image/upload/v1797508572/store/products/yejeiw8mc8n44kmyq3sd.jpg",
+    "https://res.cloudinary.com/dy1w1to9c/image/upload/v1797508577/store/products/gcdiybgxxk8mnggjicxl.jpg"
+  ],
+  "description": "All 5 IMAT 2027 prep books in one bundle: biology, chemistry, physics & maths, logic, reading. 543 pages, 1,016 IMAT-style questions, answers explained.",
+  "sku": "cc909340-7654-46f1-9337-85fd58c23e1d",
+  "category": "Bundles",
+  "brand": {
+    "@type": "Brand",
+    "name": "ItaloStudy"
+  },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://store.italostudy.com/imat-2027-complete-book-bundle",
+    "priceCurrency": "EUR",
+    "price": "49.00",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/NewCondition",
+    "seller": {
+      "@type": "Organization",
+      "@id": "https://store.italostudy.com/#store",
+      "name": "ItaloStudy Store",
+      "url": "https://store.italostudy.com/"
+    },
+    "shippingDetails": {
+      "@type": "OfferShippingDetails",
+      "shippingRate": {
+        "@type": "MonetaryAmount",
+        "value": "0",
+        "currency": "EUR"
+      },
+      "shippingDestination": {
+        "@type": "DefinedRegion",
+        "addressCountry": [
+          "IT",
+          "DE",
+          "FR",
+          "ES",
+          "GB",
+          "IN",
+          "TR",
+          "US"
+        ]
+      },
+      "deliveryTime": {
+        "@type": "ShippingDeliveryTime",
+        "handlingTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+        },
+        "transitTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+        }
+      }
+    },
+    "hasMerchantReturnPolicy": {
+      "@type": "MerchantReturnPolicy",
+      "applicableCountry": [
+        "IT",
+        "IN",
+        "DE",
+        "FR",
+        "ES",
+        "GB",
+        "US"
+      ],
+      "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted",
+      "merchantReturnLink": "https://italostudy.com/refund"
+    },
+    "priceSpecification": {
+      "@type": "UnitPriceSpecification",
+      "priceType": "https://schema.org/StrikethroughPrice",
+      "price": "60.00",
+      "priceCurrency": "EUR"
+    }
+  }
+}

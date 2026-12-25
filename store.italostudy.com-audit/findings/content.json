@@ -1,0 +1,190 @@
+{
+ "url": "https://store.italostudy.com",
+ "audited": "2026-12-25",
+ "pages_analyzed": 23,
+ "scores": {
+  "content_quality": 44,
+  "eeat": 36,
+  "ai_citation_readiness": 35
+ },
+ "eeat": {
+  "experience": 25,
+  "expertise": 35,
+  "authoritativeness": 40,
+  "trustworthiness": 42
+ },
+ "findings": [
+  {
+   "id": "C1",
+   "severity": "critical",
+   "category": "Content Quality",
+   "title": "Blog post body renders as [object Object] in SSR",
+   "recommendation": "Unwrap content.body in api/store-ssr.js"
+  },
+  {
+   "id": "C2",
+   "severity": "critical",
+   "category": "On-Page",
+   "title": "Theory bundle canonical points to a noindex app shell on italostudy.com",
+   "recommendation": "Clear canonical_url for the product"
+  },
+  {
+   "id": "C3",
+   "severity": "critical",
+   "category": "Content Quality",
+   "title": "Homepage served as empty static shell, not SSR",
+   "recommendation": "Stop static index.html taking precedence over the / rewrite"
+  },
+  {
+   "id": "C4",
+   "severity": "critical",
+   "category": "Content Quality",
+   "title": "55-question mock packs versus 65-question current format stated elsewhere",
+   "recommendation": "Update or clearly label; verify with CISIA"
+  },
+  {
+   "id": "C5",
+   "severity": "high",
+   "category": "Content Quality",
+   "title": "No named authors or editorial process",
+   "recommendation": "Add author bios, credentials, editorial page; use author_name in SSR"
+  },
+  {
+   "id": "C6",
+   "severity": "high",
+   "category": "Content Quality",
+   "title": "Refund terms contradict (14 days, 7 days, non-refundable)",
+   "recommendation": "Align schema, llms.js and UI with the actual policy"
+  },
+  {
+   "id": "C7",
+   "severity": "high",
+   "category": "Content Quality",
+   "title": "Inconsistent student counts and ratings; Trustpilot review gate in app code",
+   "recommendation": "Use one verifiable figure; remove review gating"
+  },
+  {
+   "id": "C8",
+   "severity": "high",
+   "category": "Content Quality",
+   "title": "Steep strike-through prices, inconsistent with bundle pricing",
+   "recommendation": "Show only genuine prior prices"
+  },
+  {
+   "id": "C9",
+   "severity": "high",
+   "category": "Content Quality",
+   "title": "Mismatched or duplicated What's Included blocks",
+   "recommendation": "Correct product data"
+  },
+  {
+   "id": "C10",
+   "severity": "medium",
+   "category": "Content Quality",
+   "title": "Thin product and blog index pages",
+   "recommendation": "Add TOC, samples, audience, comparisons"
+  },
+  {
+   "id": "C11",
+   "severity": "medium",
+   "category": "Content Quality",
+   "title": "Boilerplate default FAQ on most products",
+   "recommendation": "Write product-specific FAQs"
+  },
+  {
+   "id": "C12",
+   "severity": "medium",
+   "category": "Content Quality",
+   "title": "Only one blog post; no buying guides or comparisons",
+   "recommendation": "Publish format explainer, syllabus and comparison content"
+  },
+  {
+   "id": "C13",
+   "severity": "medium",
+   "category": "On-Page",
+   "title": "Double slash in blog canonical and schema URL",
+   "recommendation": "Fix canonical_url value"
+  },
+  {
+   "id": "C14",
+   "severity": "low",
+   "category": "On-Page",
+   "title": "Overlong titles, stray whitespace, short description, title echoes",
+   "recommendation": "Apply fixes/04-titles-and-descriptions.csv"
+  }
+ ],
+ "content_quality_py": {
+  "filler_score": 0,
+  "ai_pattern_score": 0,
+  "overall_quality_range": [
+   75,
+   95
+  ],
+  "thin_content_urls": 18
+ },
+ "metadata_template": {
+  "pages_checked": 23,
+  "templated_count": 0,
+  "templated_ratio": 0.0,
+  "site_risk": "low",
+  "shared_cta_phrases": {}
+ },
+ "fact_contradictions": [
+  {
+   "topic": "student_count",
+   "values": [
+    "12,000+",
+    "10,000+",
+    "5,000+"
+   ]
+  },
+  {
+   "topic": "trustpilot_rating",
+   "values": [
+    "4.8/5",
+    "4.9/5"
+   ]
+  },
+  {
+   "topic": "cent_s_mock_questions",
+   "values": [
+    "65",
+    "55"
+   ]
+  },
+  {
+   "topic": "refund_terms",
+   "values": [
+    "14-day free return (schema)",
+    "7-day (api/llms.js)",
+    "non-refundable once accessed (UI)"
+   ]
+  },
+  {
+   "topic": "physics_book_chapters",
+   "values": [
+    "16",
+    "6"
+   ]
+  },
+  {
+   "topic": "chemistry_book_chapters",
+   "values": [
+    "21",
+    "8"
+   ]
+  },
+  {
+   "topic": "product_formats",
+   "values": [
+    "digital and printed (copy)",
+    "all 19 listed products digital"
+   ]
+  }
+ ],
+ "limitations": [
+  "Blog body not readable: database host blocked by sandbox network settings",
+  "italostudy.com/refund is client-rendered; policy text unverified",
+  "Trustpilot rating, student counts and exam format not externally verified"
+ ]
+}

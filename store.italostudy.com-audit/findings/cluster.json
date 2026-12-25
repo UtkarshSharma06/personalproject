@@ -1,0 +1,619 @@
+{
+ "meta": {
+  "mode": "audit",
+  "date": "2026-12-25",
+  "websearch_queries": 12,
+  "data_source": "WebSearch result summaries (US-only, no live PAA or SERP features visible) used as a question-mining fallback; no volume, difficulty or rank data",
+  "limitations": [
+   "The crawler was blocked by a local proxy setting (0 pages); analysis uses the fetched homepage, products, bundle, blog, one mock page and sitemap",
+   "Competitor hosts not reachable: store.medschool.it, medschool.it, www.testbusters.it, eucrack.gumroad.com",
+   "Difficulty and opportunity are qualitative judgments",
+   "keyword-discovery.json returned no keywords; autocomplete not used",
+   "Store did not appear in the unrestricted search results; this is not a rank measurement"
+  ]
+ },
+ "keyword_opportunities": [
+  {
+   "keyword": "IMAT books 2027",
+   "cluster": "IMAT books",
+   "intent": "commercial",
+   "est_difficulty": "medium",
+   "opportunity": "high",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null,
+   "serp_features": null,
+   "recommended_action": "Make the bundle page the one commercial target; retarget the blog to comparison intent and link to the bundle",
+   "target_url": "https://store.italostudy.com/imat-2027-complete-book-bundle"
+  },
+  {
+   "keyword": "best IMAT preparation books",
+   "cluster": "IMAT books",
+   "intent": "commercial",
+   "est_difficulty": "medium",
+   "opportunity": "high",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null,
+   "serp_features": null,
+   "recommended_action": "Fix the blog body, then expand into an honest multi-publisher comparison with a comparison table",
+   "target_url": "https://store.italostudy.com/blog/best-books-for-imat-2027"
+  },
+  {
+   "keyword": "IMAT books PDF",
+   "cluster": "IMAT books",
+   "intent": "transactional",
+   "est_difficulty": "medium",
+   "opportunity": "high",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null,
+   "serp_features": null,
+   "recommended_action": "Put PDF format, page counts and a downloadable sample on the bundle page",
+   "target_url": "https://store.italostudy.com/imat-2027-complete-book-bundle"
+  },
+  {
+   "keyword": "IMAT preparation material",
+   "cluster": "IMAT books",
+   "intent": "commercial",
+   "est_difficulty": "medium",
+   "opportunity": "medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null,
+   "serp_features": null,
+   "recommended_action": "Create an IMAT collection page with books by subject",
+   "target_url": "new: /imat-books"
+  },
+  {
+   "keyword": "IMAT biology book",
+   "cluster": "IMAT subjects",
+   "intent": "transactional",
+   "est_difficulty": "medium",
+   "opportunity": "high",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null,
+   "serp_features": null,
+   "recommended_action": "Add sample chapter, contents list and syllabus mapping",
+   "target_url": "https://store.italostudy.com/imat-2027-biology-book-pdf"
+  },
+  {
+   "keyword": "IMAT chemistry book",
+   "cluster": "IMAT subjects",
+   "intent": "transactional",
+   "est_difficulty": "low-medium",
+   "opportunity": "high",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null,
+   "serp_features": null,
+   "recommended_action": "Same template as biology",
+   "target_url": "https://store.italostudy.com/imat-2027-chemistry-book-pdf"
+  },
+  {
+   "keyword": "IMAT physics and maths book",
+   "cluster": "IMAT subjects",
+   "intent": "transactional",
+   "est_difficulty": "low-medium",
+   "opportunity": "medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null,
+   "serp_features": null,
+   "recommended_action": "Same template as biology",
+   "target_url": "https://store.italostudy.com/imat-2027-physics-mathematics-book-pdf"
+  },
+  {
+   "keyword": "IMAT logical reasoning book",
+   "cluster": "IMAT subjects",
+   "intent": "transactional",
+   "est_difficulty": "low-medium",
+   "opportunity": "high",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null,
+   "serp_features": null,
+   "recommended_action": "Explain how it covers the post-2024 logic style; show sample questions",
+   "target_url": "https://store.italostudy.com/imat-2027-logical-reasoning-problem-solving-book-pdf"
+  },
+  {
+   "keyword": "IMAT mock test PDF",
+   "cluster": "IMAT practice",
+   "intent": "transactional",
+   "est_difficulty": "medium",
+   "opportunity": "medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null,
+   "serp_features": null,
+   "recommended_action": "No IMAT mock product seen in catalog titles; publish a free sample set first, consider a paid pack",
+   "target_url": "new: /blog/free-imat-practice-questions"
+  },
+  {
+   "keyword": "IMAT past papers with answers",
+   "cluster": "IMAT practice",
+   "intent": "informational",
+   "est_difficulty": "high",
+   "opportunity": "medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null,
+   "serp_features": null,
+   "recommended_action": "Guide to official past papers with a note on format changes; link to book pages",
+   "target_url": "new: /blog/imat-past-papers-guide"
+  },
+  {
+   "keyword": "IMAT syllabus PDF 2027",
+   "cluster": "IMAT info",
+   "intent": "informational",
+   "est_difficulty": "medium-high",
+   "opportunity": "high",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null,
+   "serp_features": null,
+   "recommended_action": "Publish a syllabus tracker: 2026 topics now, 2027 update when the MUR annex is released",
+   "target_url": "new: /blog/imat-2027-syllabus"
+  },
+  {
+   "keyword": "how to prepare for IMAT",
+   "cluster": "IMAT info",
+   "intent": "informational",
+   "est_difficulty": "high",
+   "opportunity": "medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null,
+   "serp_features": null,
+   "recommended_action": "Study plan that maps weeks to book chapters",
+   "target_url": "new: /blog/imat-study-plan"
+  },
+  {
+   "keyword": "study medicine in Italy books",
+   "cluster": "IMAT books",
+   "intent": "commercial",
+   "est_difficulty": "low-medium",
+   "opportunity": "medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null,
+   "serp_features": null,
+   "recommended_action": "Cover on the IMAT collection page; do not make a separate page",
+   "target_url": "new: /imat-books"
+  },
+  {
+   "keyword": "CEnT-S mock test",
+   "cluster": "CEnT-S mocks",
+   "intent": "transactional",
+   "est_difficulty": "medium",
+   "opportunity": "high",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null,
+   "serp_features": null,
+   "recommended_action": "One collection page comparing the 6 mock products; link a free mock",
+   "target_url": "new: /cent-s-mock-tests"
+  },
+  {
+   "keyword": "CEnT-S mock test PDF",
+   "cluster": "CEnT-S mocks",
+   "intent": "transactional",
+   "est_difficulty": "low",
+   "opportunity": "high",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null,
+   "serp_features": null,
+   "recommended_action": "Target on the collection page and the 20-mock bundle",
+   "target_url": "https://store.italostudy.com/cent-s-ultimate-20-mock-test-bundle-2027"
+  },
+  {
+   "keyword": "CEnT-S study material",
+   "cluster": "CEnT-S books",
+   "intent": "commercial",
+   "est_difficulty": "low",
+   "opportunity": "high",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null,
+   "serp_features": null,
+   "recommended_action": "Collection page for theory books plus mocks",
+   "target_url": "new: /cent-s-study-material"
+  },
+  {
+   "keyword": "CEnT-S preparation book",
+   "cluster": "CEnT-S books",
+   "intent": "transactional",
+   "est_difficulty": "low",
+   "opportunity": "high",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null,
+   "serp_features": null,
+   "recommended_action": "Strengthen bundle title, sample pages, contents",
+   "target_url": "https://store.italostudy.com/cent-s-2027-complete-theory-book-bundle"
+  },
+  {
+   "keyword": "CEnT-S biology book",
+   "cluster": "CEnT-S books",
+   "intent": "transactional",
+   "est_difficulty": "low",
+   "opportunity": "medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null,
+   "serp_features": null,
+   "recommended_action": "Sample chapter and syllabus mapping",
+   "target_url": "https://store.italostudy.com/ItaloStudy-CEnT-S-Biology-Theory-Textbook"
+  },
+  {
+   "keyword": "CEnT-S mathematics book",
+   "cluster": "CEnT-S books",
+   "intent": "transactional",
+   "est_difficulty": "low",
+   "opportunity": "medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null,
+   "serp_features": null,
+   "recommended_action": "Sample chapter and syllabus mapping",
+   "target_url": "https://store.italostudy.com/ItaloStudy-CEnT-S-Mathematics-Theory-Textbook"
+  },
+  {
+   "keyword": "CEnT-S reasoning on texts and data",
+   "cluster": "CEnT-S books",
+   "intent": "informational",
+   "est_difficulty": "low",
+   "opportunity": "medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null,
+   "serp_features": null,
+   "recommended_action": "Free question walkthrough linking to the textbook",
+   "target_url": "https://store.italostudy.com/ItaloStudy-CEnT-S-Reasoning-on-Texts-and-Data-Theory-Textbook"
+  },
+  {
+   "keyword": "CEnT-S vs IMAT",
+   "cluster": "Decision",
+   "intent": "informational",
+   "est_difficulty": "medium",
+   "opportunity": "high",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null,
+   "serp_features": null,
+   "recommended_action": "Comparison guide that routes medicine applicants to IMAT products and science applicants to CEnT-S",
+   "target_url": "new: /blog/cent-s-vs-imat"
+  }
+ ],
+ "paa_and_questions": [
+  {
+   "question": "What are the best books for IMAT 2027?",
+   "source_type": "autocomplete_or_forum",
+   "intent": "commercial",
+   "funnel_stage": "consideration",
+   "answered_on_site": "partial (FAQ schema only; visible article body is broken)",
+   "target_url": "https://store.italostudy.com/blog/best-books-for-imat-2027",
+   "serp_format": "comparison table"
+  },
+  {
+   "question": "Are high school or A-level books enough for the IMAT?",
+   "source_type": "autocomplete_or_forum",
+   "intent": "informational",
+   "funnel_stage": "consideration",
+   "answered_on_site": "unverified",
+   "target_url": "new: /blog/imat-study-plan",
+   "serp_format": "short answer + table"
+  },
+  {
+   "question": "Is there a free IMAT biology book?",
+   "source_type": "inferred_question",
+   "intent": "commercial",
+   "funnel_stage": "consideration",
+   "answered_on_site": "unverified",
+   "target_url": "https://store.italostudy.com/imat-2027-biology-book-pdf",
+   "serp_format": "sample download"
+  },
+  {
+   "question": "Where can I get IMAT past papers with answers?",
+   "source_type": "autocomplete_or_forum",
+   "intent": "informational",
+   "funnel_stage": "awareness",
+   "answered_on_site": "no page seen in sitemap",
+   "target_url": "new: /blog/imat-past-papers-guide",
+   "serp_format": "link list"
+  },
+  {
+   "question": "When is the IMAT 2027 syllabus released?",
+   "source_type": "inferred_question",
+   "intent": "informational",
+   "funnel_stage": "awareness",
+   "answered_on_site": "no page seen in sitemap",
+   "target_url": "new: /blog/imat-2027-syllabus",
+   "serp_format": "dated short answer"
+  },
+  {
+   "question": "Are these books aligned with the official syllabus?",
+   "source_type": "inferred_question",
+   "intent": "commercial",
+   "funnel_stage": "decision",
+   "answered_on_site": "yes on the bundle page; 2027 claim needs care",
+   "target_url": "https://store.italostudy.com/imat-2027-complete-book-bundle",
+   "serp_format": "FAQ"
+  },
+  {
+   "question": "What is the difference between CEnT-S and IMAT?",
+   "source_type": "autocomplete_or_forum",
+   "intent": "informational",
+   "funnel_stage": "awareness",
+   "answered_on_site": "no page seen in sitemap",
+   "target_url": "new: /blog/cent-s-vs-imat",
+   "serp_format": "comparison table"
+  },
+  {
+   "question": "Is there an official CEnT-S simulation or mock test?",
+   "source_type": "autocomplete_or_forum",
+   "intent": "informational",
+   "funnel_stage": "consideration",
+   "answered_on_site": "no page seen in sitemap",
+   "target_url": "new: /cent-s-mock-tests",
+   "serp_format": "steps list"
+  },
+  {
+   "question": "How many CEnT-S mock tests should I take?",
+   "source_type": "inferred_question",
+   "intent": "commercial",
+   "funnel_stage": "decision",
+   "answered_on_site": "unverified",
+   "target_url": "new: /cent-s-mock-tests",
+   "serp_format": "short answer + pack table"
+  },
+  {
+   "question": "Which CEnT-S mock pack should I buy (Pulse, International or Mock Ladder)?",
+   "source_type": "inferred_question",
+   "intent": "commercial",
+   "funnel_stage": "decision",
+   "answered_on_site": "no comparison seen",
+   "target_url": "new: /cent-s-mock-tests",
+   "serp_format": "comparison table"
+  },
+  {
+   "question": "How do I access the PDF after buying?",
+   "source_type": "inferred_question",
+   "intent": "transactional",
+   "funnel_stage": "decision",
+   "answered_on_site": "yes",
+   "target_url": "https://store.italostudy.com/imat-2027-complete-book-bundle",
+   "serp_format": "FAQ"
+  }
+ ],
+ "competitor_comparison": {
+  "selection_method": "Sellers that recurred on the organic results of the IMAT book and CEnT-S book queries. Competitor domains could not be fetched (not reachable from this session), so cells come from search-result summaries only.",
+  "dimensions": [
+   "landing pages",
+   "depth",
+   "proof",
+   "schema",
+   "free tools/assets",
+   "pricing clarity"
+  ],
+  "sites": [
+   {
+    "name": "ItaloStudy Store (target)",
+    "landing pages": "19 products listed; 6 IMAT and 13 CEnT-S URLs in sitemap; 1 blog post",
+    "depth": "IMAT bundle: 543 pages, 1,016 questions",
+    "proof": "No reviews, author or reviewer credentials seen in fetched pages",
+    "schema": "OnlineStore, Product, Offer, FAQPage, BreadcrumbList, Article",
+    "free tools/assets": "Blog claims a free sample; no sample link in server HTML. Parent site offers a CEnT-S mock simulator",
+    "pricing clarity": "Clear; IMAT bundle EUR 49 (was 60), singles EUR 12 (was 39)"
+   },
+   {
+    "name": "Medschool.it / Testbusters",
+    "landing pages": "Book pages, store, several IMAT guides",
+    "depth": "Theory, exercise and mock books; eBook and paperback",
+    "proof": "not verified",
+    "schema": "not verified",
+    "free tools/assets": "Blog guides and past-paper list",
+    "pricing clarity": "IMAT Essential theory ebook EUR 29.90 (snippet)"
+   },
+   {
+    "name": "EuCrack Study Abroad",
+    "landing pages": "Gumroad plus retailer listings (B&N, Booktopia, Indigo)",
+    "depth": "CEnT-S: 600+ questions, 2 mocks",
+    "proof": "Retail distribution; reviews not verified",
+    "schema": "not verified",
+    "free tools/assets": "not verified",
+    "pricing clarity": "CEnT-S ebook USD 39.99 at B&N (snippet)"
+   },
+   {
+    "name": "UniAdmissions (Ultimate IMAT Collection)",
+    "landing pages": "Retailer listings",
+    "depth": "5-in-1 paperback; edition may be old",
+    "proof": "ISBN, wide retail distribution",
+    "schema": "not verified",
+    "free tools/assets": "not verified",
+    "pricing clarity": "USD 49.99 paperback at B&N (snippet)"
+   }
+  ]
+ },
+ "content_gaps": [
+  {
+   "topic": "Blog article body renders as [object Object] in server HTML",
+   "gap_type": "technical/content",
+   "funnel_stage": "consideration",
+   "why_it_matters": "Non-JS crawlers see no article; the only content asset is effectively empty to them",
+   "recommended_format": "Fix SSR serializer",
+   "priority": "critical",
+   "effort": "low"
+  },
+  {
+   "topic": "Homepage has no server-rendered body or links; product pages link to no sibling products",
+   "gap_type": "internal linking",
+   "funnel_stage": "decision",
+   "why_it_matters": "Weak discovery and authority flow between products",
+   "recommended_format": "SSR body plus related-product links",
+   "priority": "critical",
+   "effort": "medium"
+  },
+  {
+   "topic": "Free sample chapters per book",
+   "gap_type": "trial asset",
+   "funnel_stage": "decision",
+   "why_it_matters": "No sample link visible; competitors and free books set the expectation",
+   "recommended_format": "Gated or ungated PDF preview",
+   "priority": "high",
+   "effort": "low"
+  },
+  {
+   "topic": "CEnT-S mock tests collection and pack comparison",
+   "gap_type": "collection page",
+   "funnel_stage": "decision",
+   "why_it_matters": "Six overlapping mock products with no single target",
+   "recommended_format": "Collection page with table",
+   "priority": "high",
+   "effort": "medium"
+  },
+  {
+   "topic": "CEnT-S study material and IMAT books collections",
+   "gap_type": "collection page",
+   "funnel_stage": "decision",
+   "why_it_matters": "Only ?cat= filter URLs exist for categories",
+   "recommended_format": "Clean category URLs with copy",
+   "priority": "high",
+   "effort": "medium"
+  },
+  {
+   "topic": "CEnT-S vs IMAT",
+   "gap_type": "comparison",
+   "funnel_stage": "awareness",
+   "why_it_matters": "Audience confusion decides which product line they need",
+   "recommended_format": "Guide with table",
+   "priority": "high",
+   "effort": "low"
+  },
+  {
+   "topic": "IMAT 2027 syllabus tracker",
+   "gap_type": "information",
+   "funnel_stage": "awareness",
+   "why_it_matters": "No 2027 PDF found in results; early page can be updated on release",
+   "recommended_format": "Dated guide",
+   "priority": "high",
+   "effort": "low"
+  },
+  {
+   "topic": "Reviews, author and reviewer credentials, sample solutions",
+   "gap_type": "trust/E-E-A-T",
+   "funnel_stage": "decision",
+   "why_it_matters": "None seen on fetched pages",
+   "recommended_format": "Product page blocks; real reviews only",
+   "priority": "high",
+   "effort": "medium"
+  },
+  {
+   "topic": "Third-party alternatives comparison for IMAT books",
+   "gap_type": "comparison",
+   "funnel_stage": "consideration",
+   "why_it_matters": "The current post lists only own books under a 'best books' title",
+   "recommended_format": "Honest comparison table",
+   "priority": "medium",
+   "effort": "medium"
+  },
+  {
+   "topic": "IMAT free practice questions and past-paper guide",
+   "gap_type": "lead magnet",
+   "funnel_stage": "awareness",
+   "why_it_matters": "Demand served by IMAT Buddy, Medschool.it and others",
+   "recommended_format": "Blog plus download",
+   "priority": "medium",
+   "effort": "medium"
+  },
+  {
+   "topic": "IMAT and CEnT-S study plans",
+   "gap_type": "guide",
+   "funnel_stage": "consideration",
+   "why_it_matters": "Bridges information queries to chapters and mocks",
+   "recommended_format": "Week-by-week plan",
+   "priority": "medium",
+   "effort": "medium"
+  }
+ ],
+ "findings": [
+  {
+   "severity": "Critical",
+   "title": "Blog article body is '[object Object]' in server-rendered HTML",
+   "evidence": "/blog/best-books-for-imat-2027: <p>intro</p><div>[object Object]</div>. The JavaScript-rendered view was not checked.",
+   "fix": "Serialize the article content to HTML in the SSR template."
+  },
+  {
+   "severity": "High",
+   "title": "Thin internal linking in server HTML",
+   "evidence": "Homepage has 0 <a> links; IMAT bundle and blog post link only to home or /products among catalog pages.",
+   "fix": "Add SSR related-product, category and bundle links."
+  },
+  {
+   "severity": "High",
+   "title": "Cannibalization risk (inferred, not SERP-measured)",
+   "evidence": "Blog post and IMAT bundle both target 'IMAT books 2027'; 6 CEnT-S mock products share 'CEnT-S mock test'; italostudy.com already has /best-books-for-cent-s-2027, /cent-s-mock and /imat.",
+   "fix": "One primary URL per keyword. Do not publish a second CEnT-S best-books article on the store; strengthen and interlink with the parent-site page. Keep exam information on italostudy.com or the store, not both."
+  },
+  {
+   "severity": "Medium",
+   "title": "'Updated for the 2027 syllabus' claims",
+   "evidence": "Blog FAQ and product FAQ claim 2027 / latest syllabus alignment; searches found no published MUR IMAT 2027 syllabus.",
+   "fix": "Say which syllabus version the books follow and state the update policy."
+  },
+  {
+   "severity": "Low",
+   "title": "Double slash in blog breadcrumb URL",
+   "evidence": "https://store.italostudy.com//blog/best-books-for-imat-2027 in BreadcrumbList JSON-LD.",
+   "fix": "Normalize URL joining."
+  }
+ ],
+ "hub_spoke": {
+  "note": "Proposed from intent, not from SERP overlap scoring.",
+  "hubs": [
+   {
+    "pillar": "new: /imat-books",
+    "spokes": [
+     "/blog/best-books-for-imat-2027",
+     "new: /blog/imat-2027-syllabus",
+     "new: /blog/imat-study-plan",
+     "new: /blog/imat-past-papers-guide"
+    ],
+    "products": "6 IMAT pages"
+   },
+   {
+    "pillar": "new: /cent-s-study-material",
+    "spokes": [
+     "new: /cent-s-mock-tests",
+     "new: /blog/cent-s-vs-imat",
+     "new: /blog/cent-s-study-plan"
+    ],
+    "products": "theory books and mock packs"
+   }
+  ],
+  "links": "Each spoke links to and from its pillar, to at least one sibling and to the matching product; CEnT-S vs IMAT links both pillars."
+ }
+}

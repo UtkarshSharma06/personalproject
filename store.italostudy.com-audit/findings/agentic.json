@@ -1,0 +1,86 @@
+{
+ "category": "AI Search Readiness",
+ "section": "agentic",
+ "url": "https://store.italostudy.com",
+ "checked": "2026-12-25",
+ "lighthouse_agentic": {
+  "status": "unavailable",
+  "reason": "PSI HTTP 429 quota, no API key"
+ },
+ "agent_ux": {
+  "status": "partial",
+  "reason": "Supabase blocked in sandbox",
+  "raw": {
+   "/": 100,
+   "/products": 93,
+   "product": 100,
+   "/checkout": 100
+  },
+  "browser_sandbox": false
+ },
+ "findings": [
+  {
+   "title": "Homepage has no content without JavaScript",
+   "severity": "critical",
+   "priority": "P0",
+   "description": "/ returns the static app shell with 0 visible body words; the SSR rewrite is shadowed by dist/index.html (inferred from headers and vercel.json).",
+   "recommendation": "Emit the template under another filename or rewrite / in middleware; verify on a preview deploy."
+  },
+  {
+   "title": "Live llms.txt is a stale static file",
+   "severity": "high",
+   "priority": "P1",
+   "description": "public/llms.txt shadows /api/llms: 733 bytes, no Markdown links, no products or prices; fails the Lighthouse llms.txt rules.",
+   "recommendation": "Delete public/llms.txt."
+  },
+  {
+   "title": "Contradictory refund terms",
+   "severity": "high",
+   "priority": "P1",
+   "description": "JSON-LD says 14-day free return by mail, /api/llms says 7 days, product UI says digital products are non-refundable once accessed.",
+   "recommendation": "Confirm the policy and make all three agree; vary return markup by product type."
+  },
+  {
+   "title": "No purchase path in server HTML",
+   "severity": "high",
+   "priority": "P1",
+   "description": "Product pages show price and details but no buy or cart link and no sign-in requirement.",
+   "recommendation": "Add a How to buy statement to the SSR shell and llms.txt."
+  },
+  {
+   "title": "Named robots.txt groups omit private-path rules",
+   "severity": "medium",
+   "priority": "P2",
+   "description": "Named crawler groups contain only Allow: / and do not inherit the * Disallow lines (RFC 9309).",
+   "recommendation": "Combine the agents into one group that repeats the Disallow lines; rely on sign-in for protection."
+  },
+  {
+   "title": "Unnamed controls on /products",
+   "severity": "medium",
+   "priority": "P2",
+   "description": "Sort select, price sliders and clear-search chip button lack accessible names (source).",
+   "recommendation": "Add aria-label."
+  },
+  {
+   "title": "Server content replaced by a logo while data loads",
+   "severity": "medium",
+   "priority": "P2",
+   "description": "Observed with Supabase blocked in the test sandbox; no error text appeared.",
+   "recommendation": "Keep server content until data arrives and add an error state."
+  },
+  {
+   "title": "No WebMCP tools (opportunity)",
+   "severity": "low",
+   "priority": "P2",
+   "description": "Draft standard, checked 2026-09-23; 0 registerTool call sites.",
+   "recommendation": "Optional: search, product and add-to-cart tools; keep payment user-confirmed."
+  },
+  {
+   "title": "No Markdown delivery, Content-Signal or agent discovery files (optional)",
+   "severity": "low",
+   "priority": "P3",
+   "description": "Absence is not a defect.",
+   "recommendation": "Add only if wanted or if a matching service exists."
+  }
+ ]
+}

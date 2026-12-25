@@ -1,0 +1,818 @@
+{
+ "domain": "store.italostudy.com",
+ "date": "2026-12-25",
+ "tier": 0,
+ "health_score": null,
+ "health_score_status": "INSUFFICIENT DATA",
+ "sources": {
+  "common_crawl": "not assessed: host blocked by session network policy (403)",
+  "bing": "no API key",
+  "dataforseo": "not provided",
+  "verifier": "error: SSRF guard refused session proxy"
+ },
+ "referring_domains": null,
+ "anchor_distribution_external": null,
+ "toxicity": null,
+ "parent_backlink_comparison": null,
+ "cross_domain": {
+  "source": "raw HTML parse",
+  "confidence": 0.95,
+  "parent_urls_checked": 88,
+  "parent_urls_with_store_links": 31,
+  "distinct_canonicals": 24,
+  "app_shell_urls": 56,
+  "links": 91,
+  "links_on_indexable_pages": 85,
+  "homepage_target": 91,
+  "product_targets": 0,
+  "anchors": {
+   "Store": 60,
+   "Marketplace": 31
+  },
+  "nofollow": 0,
+  "pages": [
+   {
+    "url": "https://italostudy.com/cent-s",
+    "code": "200",
+    "size": 107883,
+    "robots": [
+     "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    ],
+    "links": [
+     [
+      "https://store.italostudy.com",
+      "Store",
+      ""
+     ],
+     [
+      "https://store.italostudy.com",
+      "Store",
+      ""
+     ],
+     [
+      "https://store.italostudy.com",
+      "Marketplace",
+      ""
+     ]
+    ]
+   },
+   {
+    "url": "https://italostudy.com/cent-s-exam-fees",
+    "code": "200",
+    "size": 41094,
+    "robots": [
+     "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    ],
+    "links": [
+     [
+      "https://store.italostudy.com",
+      "Store",
+      "noopener"
+     ],
+     [
+      "https://store.italostudy.com",
+      "Store",
+      ""
+     ],
+     [
+      "https://store.italostudy.com",
+      "Marketplace",
+      "noopener"
+     ]
+    ]
+   },
+   {
+    "url": "https://italostudy.com/cent-s-exam-preparation-book-pdf-free-download",
+    "code": "200",
+    "size": 87275,
+    "robots": [
+     "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    ],
+    "links": [
+     [
+      "https://store.italostudy.com",
+      "Store",
+      ""
+     ],
+     [
+      "https://store.italostudy.com",
+      "Store",
+      ""
+     ],
+     [
+      "https://store.italostudy.com",
+      "Marketplace",
+      ""
+     ]
+    ]
+   },
+   {
+    "url": "https://italostudy.com/cent-s-exam-ultimate-guide",
+    "code": "200",
+    "size": 107883,
+    "robots": [
+     "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    ],
+    "links": [
+     [
+      "https://store.italostudy.com",
+      "Store",
+      ""
+     ],
+     [
+      "https://store.italostudy.com",
+      "Store",
+      ""
+     ],
+     [
+      "https://store.italostudy.com",
+      "Marketplace",
+      ""
+     ]
+    ]
+   },
+   {
+    "url": "https://italostudy.com/cent-s-for-turkish-students",
+    "code": "200",
+    "size": 59610,
+    "robots": [
+     "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    ],
+    "links": [
+     [
+      "https://store.italostudy.com",
+      "Store",
+      "noopener"
+     ],
+     [
+      "https://store.italostudy.com",
+      "Store",
+      ""
+     ],
+     [
+      "https://store.italostudy.com",
+      "Marketplace",
+      "noopener"
+     ]
+    ]
+   },
+   {
+    "url": "https://italostudy.com/cent-s-free-practice-test",
+    "code": "200",
+    "size": 100421,
+    "robots": [
+     "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    ],
+    "links": [
+     [
+      "https://store.italostudy.com",
+      "Store",
+      ""
+     ],
+     [
+      "https://store.italostudy.com",
+      "Store",
+      ""
+     ],
+     [
+      "https://store.italostudy.com",
+      "Marketplace",
+      ""
+     ]
+    ]
+   },
+   {
+    "url": "https://italostudy.com/cent-s-mock",
+    "code": "200",
+    "size": 100421,
+    "robots": [
+     "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    ],
+    "links": [
+     [
+      "https://store.italostudy.com",
+      "Store",
+      ""
+     ],
+     [
+      "https://store.italostudy.com",
+      "Store",
+      ""
+     ],
+     [
+      "https://store.italostudy.com",
+      "Marketplace",
+      ""
+     ]
+    ]
+   },
+   {
+    "url": "https://italostudy.com/imat",
+    "code": "200",
+    "size": 106628,
+    "robots": [
+     "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    ],
+    "links": [
+     [
+      "https://store.italostudy.com",
+      "Store",
+      ""
+     ],
+     [
+      "https://store.italostudy.com",
+      "Store",
+      ""
+     ],
+     [
+      "https://store.italostudy.com",
+      "Marketplace",
+      ""
+     ]
+    ]
+   },
+   {
+    "url": "https://italostudy.com/imat-best-books-2027",
+    "code": "200",
+    "size": 45725,
+    "robots": [
+     "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    ],
+    "links": [
+     [
+      "https://store.italostudy.com",
+      "Store",
+      "noopener"
+     ],
+     [
+      "https://store.italostudy.com",
+      "Store",
+      ""
+     ],
+     [
+      "https://store.italostudy.com",
+      "Marketplace",
+      "noopener"
+     ]
+    ]
+   },
+   {
+    "url": "https://italostudy.com/imat-cutoff-estimator",
+    "code": "200",
+    "size": 60182,
+    "robots": [
+     "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    ],
+    "links": [
+     [
+      "https://store.italostudy.com",
+      "Store",
+      "noopener"
+     ],
+     [
+      "https://store.italostudy.com",
+      "Store",
+      ""
+     ],
+     [
+      "https://store.italostudy.com",
+      "Marketplace",
+      "noopener"
+     ]
+    ]
+   },
+   {
+    "url": "https://italostudy.com/imat-exam-ultimate-guide-2027",
+    "code": "200",
+    "size": 106628,
+    "robots": [
+     "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    ],
+    "links": [
+     [
+      "https://store.italostudy.com",
+      "Store",
+      ""
+     ],
+     [
+      "https://store.italostudy.com",
+      "Store",
+      ""
+     ],
+     [
+      "https://store.italostudy.com",
+      "Marketplace",
+      ""
+     ]
+    ]
+   },
+   {
+    "url": "https://italostudy.com/imat-free-practice-test",
+    "code": "200",
+    "size": 100313,
+    "robots": [
+     "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    ],
+    "links": [
+     [
+      "https://store.italostudy.com",
+      "Store",
+      ""
+     ],
+     [
+      "https://store.italostudy.com",
+      "Store",
+      ""
+     ],
+     [
+      "https://store.italostudy.com",
+      "Marketplace",
+      ""
+     ]
+    ]
+   },
+   {
+    "url": "https://italostudy.com/imat-from-india",
+    "code": "200",
+    "size": 58894,
+    "robots": [
+     "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    ],
+    "links": [
+     [
+      "https://store.italostudy.com",
+      "Store",
+      "noopener"
+     ],
+     [
+      "https://store.italostudy.com",
+      "Store",
+      ""
+     ],
+     [
+      "https://store.italostudy.com",
+      "Marketplace",
+      "noopener"
+     ]
+    ]
+   },
+   {
+    "url": "https://italostudy.com/imat-mock",
+    "code": "200",
+    "size": 100313,
+    "robots": [
+     "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    ],
+    "links": [
+     [
+      "https://store.italostudy.com",
+      "Store",
+      ""
+     ],
+     [
+      "https://store.italostudy.com",
+      "Store",
+      ""
+     ],
+     [
+      "https://store.italostudy.com",
+      "Marketplace",
+      ""
+     ]
+    ]
+   },
+   {
+    "url": "https://italostudy.com/imat-past-papers",
+    "code": "200",
+    "size": 44733,
+    "robots": [
+     "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    ],
+    "links": [
+     [
+      "https://store.italostudy.com",
+      "Store",
+      "noopener"
+     ],
+     [
+      "https://store.italostudy.com",
+      "Store",
+      ""
+     ],
+     [
+      "https://store.italostudy.com",
+      "Marketplace",
+      "noopener"
+     ]
+    ]
+   },
+   {
+    "url": "https://italostudy.com/imat-preparation-books",
+    "code": "200",
+    "size": 45725,
+    "robots": [
+     "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    ],
+    "links": [
+     [
+      "https://store.italostudy.com",
+      "Store",
+      "noopener"
+     ],
+     [
+      "https://store.italostudy.com",
+      "Store",
+      ""
+     ],
+     [
+      "https://store.italostudy.com",
+      "Marketplace",
+      "noopener"
+     ]
+    ]
+   },
+   {
+    "url": "https://italostudy.com/imat-previous-year-papers-pdf",
+    "code": "200",
+    "size": 44733,
+    "robots": [
+     "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    ],
+    "links": [
+     [
+      "https://store.italostudy.com",
+      "Store",
+      "noopener"
+     ],
+     [
+      "https://store.italostudy.com",
+      "Store",
+      ""
+     ],
+     [
+      "https://store.italostudy.com",
+      "Marketplace",
+      "noopener"
+     ]
+    ]
+   },
+   {
+    "url": "https://italostudy.com/imat-question-bank",
+    "code": "200",
+    "size": 42993,
+    "robots": [
+     "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    ],
+    "links": [
+     [
+      "https://store.italostudy.com",
+      "Store",
+      "noopener"
+     ],
+     [
+      "https://store.italostudy.com",
+      "Store",
+      ""
+     ],
+     [
+      "https://store.italostudy.com",
+      "Marketplace",
+      "noopener"
+     ]
+    ]
+   },
+   {
+    "url": "https://italostudy.com/imat-score-calculator",
+    "code": "200",
+    "size": 63600,
+    "robots": [
+     "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    ],
+    "links": [
+     [
+      "https://store.italostudy.com",
+      "Store",
+      "noopener"
+     ],
+     [
+      "https://store.italostudy.com",
+      "Store",
+      ""
+     ],
+     [
+      "https://store.italostudy.com",
+      "Marketplace",
+      "noopener"
+     ]
+    ]
+   },
+   {
+    "url": "https://italostudy.com/imat-scoring-system",
+    "code": "200",
+    "size": 43069,
+    "robots": [
+     "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    ],
+    "links": [
+     [
+      "https://store.italostudy.com",
+      "Store",
+      "noopener"
+     ],
+     [
+      "https://store.italostudy.com",
+      "Store",
+      ""
+     ],
+     [
+      "https://store.italostudy.com",
+      "Marketplace",
+      "noopener"
+     ]
+    ]
+   },
+   {
+    "url": "https://italostudy.com/imat-vs-neet",
+    "code": "200",
+    "size": 48050,
+    "robots": [
+     "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    ],
+    "links": [
+     [
+      "https://store.italostudy.com",
+      "Store",
+      "noopener"
+     ],
+     [
+      "https://store.italostudy.com",
+      "Store",
+      ""
+     ],
+     [
+      "https://store.italostudy.com",
+      "Marketplace",
+      "noopener"
+     ]
+    ]
+   },
+   {
+    "url": "https://italostudy.com/imat-vs-neet-2027",
+    "code": "200",
+    "size": 48050,
+    "robots": [
+     "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    ],
+    "links": [
+     [
+      "https://store.italostudy.com",
+      "Store",
+      "noopener"
+     ],
+     [
+      "https://store.italostudy.com",
+      "Store",
+      ""
+     ],
+     [
+      "https://store.italostudy.com",
+      "Marketplace",
+      "noopener"
+     ]
+    ]
+   },
+   {
+    "url": "https://italostudy.com/method",
+    "code": "200",
+    "size": 53274,
+    "robots": [
+     "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    ],
+    "links": [
+     [
+      "https://store.italostudy.com",
+      "Marketplace",
+      ""
+     ]
+    ]
+   },
+   {
+    "url": "https://italostudy.com/resources",
+    "code": "200",
+    "size": 92442,
+    "robots": [
+     "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    ],
+    "links": [
+     [
+      "https://store.italostudy.com",
+      "Store",
+      ""
+     ],
+     [
+      "https://store.italostudy.com",
+      "Store",
+      ""
+     ],
+     [
+      "https://store.italostudy.com",
+      "Marketplace",
+      ""
+     ]
+    ]
+   },
+   {
+    "url": "https://italostudy.com/roadmap",
+    "code": "200",
+    "size": 81564,
+    "robots": [
+     "noindex, follow"
+    ],
+    "links": [
+     [
+      "https://store.italostudy.com",
+      "Store",
+      ""
+     ],
+     [
+      "https://store.italostudy.com",
+      "Store",
+      ""
+     ],
+     [
+      "https://store.italostudy.com",
+      "Marketplace",
+      ""
+     ]
+    ]
+   },
+   {
+    "url": "https://italostudy.com/status",
+    "code": "200",
+    "size": 103648,
+    "robots": [
+     "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    ],
+    "links": [
+     [
+      "https://store.italostudy.com",
+      "Store",
+      ""
+     ],
+     [
+      "https://store.italostudy.com",
+      "Store",
+      ""
+     ],
+     [
+      "https://store.italostudy.com",
+      "Marketplace",
+      ""
+     ]
+    ]
+   },
+   {
+    "url": "https://italostudy.com/study-medicine-italy-from-bangladesh",
+    "code": "200",
+    "size": 60811,
+    "robots": [
+     "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    ],
+    "links": [
+     [
+      "https://store.italostudy.com",
+      "Store",
+      "noopener"
+     ],
+     [
+      "https://store.italostudy.com",
+      "Store",
+      ""
+     ],
+     [
+      "https://store.italostudy.com",
+      "Marketplace",
+      "noopener"
+     ]
+    ]
+   },
+   {
+    "url": "https://italostudy.com/study-medicine-italy-from-pakistan",
+    "code": "200",
+    "size": 55544,
+    "robots": [
+     "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    ],
+    "links": [
+     [
+      "https://store.italostudy.com",
+      "Store",
+      "noopener"
+     ],
+     [
+      "https://store.italostudy.com",
+      "Store",
+      ""
+     ],
+     [
+      "https://store.italostudy.com",
+      "Marketplace",
+      "noopener"
+     ]
+    ]
+   },
+   {
+    "url": "https://italostudy.com/tolc-med-vs-imat",
+    "code": "200",
+    "size": 44216,
+    "robots": [
+     "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    ],
+    "links": [
+     [
+      "https://store.italostudy.com",
+      "Store",
+      "noopener"
+     ],
+     [
+      "https://store.italostudy.com",
+      "Store",
+      ""
+     ],
+     [
+      "https://store.italostudy.com",
+      "Marketplace",
+      "noopener"
+     ]
+    ]
+   },
+   {
+    "url": "https://italostudy.com/universitaly-pre-enrollment-guide",
+    "code": "200",
+    "size": 45634,
+    "robots": [
+     "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    ],
+    "links": [
+     [
+      "https://store.italostudy.com",
+      "Store",
+      "noopener"
+     ],
+     [
+      "https://store.italostudy.com",
+      "Store",
+      ""
+     ],
+     [
+      "https://store.italostudy.com",
+      "Marketplace",
+      "noopener"
+     ]
+    ]
+   },
+   {
+    "url": "https://italostudy.com/updates",
+    "code": "200",
+    "size": 81705,
+    "robots": [
+     "noindex, follow"
+    ],
+    "links": [
+     [
+      "https://store.italostudy.com",
+      "Store",
+      ""
+     ],
+     [
+      "https://store.italostudy.com",
+      "Store",
+      ""
+     ],
+     [
+      "https://store.italostudy.com",
+      "Marketplace",
+      ""
+     ]
+    ]
+   }
+  ]
+ },
+ "findings": [
+  {
+   "title": "External backlink profile not assessed",
+   "priority": "High",
+   "source": "not-assessed"
+  },
+  {
+   "title": "No product deep links from parent in raw HTML; all 91 target the store homepage",
+   "priority": "High",
+   "source": "parsed"
+  },
+  {
+   "title": "56 parent URLs are app shells; their links are not in raw HTML",
+   "priority": "Medium",
+   "source": "parsed"
+  }
+ ]
+}

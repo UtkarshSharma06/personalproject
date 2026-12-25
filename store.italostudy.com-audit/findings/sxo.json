@@ -1,0 +1,141 @@
+{
+ "supplementary": {
+  "sxo": {
+   "date": "2026-12-25",
+   "score_name": "SXO Gap Score",
+   "score": 50,
+   "scored_page": "https://store.italostudy.com/imat-2027-complete-book-bundle",
+   "dimensions": {
+    "page_type": [
+     13,
+     15
+    ],
+    "content_depth": [
+     7,
+     15
+    ],
+    "ux_signals": [
+     5,
+     15
+    ],
+    "schema": [
+     10,
+     15
+    ],
+    "media": [
+     6,
+     15
+    ],
+    "authority": [
+     3,
+     15
+    ],
+    "freshness": [
+     6,
+     10
+    ]
+   },
+   "findings": [
+    {
+     "severity": "critical",
+     "id": "homepage-no-ssr",
+     "detail": "/ served as empty app shell; static dist/index.html takes precedence over rewrite (inferred)"
+    },
+    {
+     "severity": "critical",
+     "id": "blog-object-object",
+     "detail": "Blog SSR body renders [object Object]; api/store-ssr.js line 453"
+    },
+    {
+     "severity": "critical",
+     "id": "fabricated-social-proof",
+     "detail": "SocialProofToasts.tsx shows random 'Verified Order' notices"
+    },
+    {
+     "severity": "high",
+     "id": "return-policy-contradiction",
+     "detail": "Schema says free 14-day mail return; UI says digital non-refundable once accessed"
+    },
+    {
+     "severity": "high",
+     "id": "fake-default-rating",
+     "detail": "5.0 shown with zero reviews, ProductDetail.tsx"
+    },
+    {
+     "severity": "medium",
+     "id": "blog-canonical-double-slash"
+    },
+    {
+     "severity": "medium",
+     "id": "pricing-anchors-and-tier-confusion"
+    },
+    {
+     "severity": "medium",
+     "id": "product-ssr-missing-sample-reviews-cta"
+    }
+   ],
+   "serp_intent": [
+    {
+     "query": "IMAT 2027 preparation book",
+     "dominant": "Product",
+     "confidence": 0.6,
+     "mismatch": "ALIGNED"
+    },
+    {
+     "query": "best books for IMAT",
+     "dominant": "Blog/Comparison (mixed)",
+     "mismatch": "CRITICAL while body broken"
+    },
+    {
+     "query": "CEnT-S preparation book",
+     "dominant": "Product",
+     "mismatch": "ALIGNED"
+    },
+    {
+     "query": "CEnT-S free practice simulation",
+     "dominant": "Official tool",
+     "mismatch": "MEDIUM"
+    },
+    {
+     "query": "CEnT-S 2027 mock test",
+     "dominant": null,
+     "mismatch": "not determinable"
+    }
+   ],
+   "serp_features": {
+    "ai_overview": "not observable",
+    "featured_snippet": "not observable",
+    "paa": "not observable",
+    "video_image": "not observable",
+    "local_pack": "not observed",
+    "forums": "none returned",
+    "related_searches": "not observable"
+   },
+   "question_signals": {
+    "label": "Question-mining fallback (live Google PAA box hidden in WebSearch); themes inferred, not quoted",
+    "items": [
+     "Best book per IMAT section",
+     "School textbooks vs prep books",
+     "Are old logic books still useful",
+     "Is the edition current",
+     "Do TOLC-I books fit CEnT-S",
+     "Are CISIA simulations free"
+    ]
+   },
+   "personas": {
+    "parent": 38,
+    "cent_s_candidate": 48,
+    "free_simulator_user": 49,
+    "comparison_researcher": 50,
+    "imat_india_budget": 59
+   },
+   "limitations": [
+    "No rendered-browser pass",
+    "WebSearch is not live Google SERP",
+    "No GSC or volume data",
+    "Four cached pages only",
+    "Refund page unreadable"
+   ]
+  }
+ }
+}

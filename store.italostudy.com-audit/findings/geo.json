@@ -1,0 +1,271 @@
+{
+ "category": "AI Search Readiness",
+ "score": 47,
+ "score_type": "heuristic checklist",
+ "dimensions": {
+  "citability": 52,
+  "structural_readability": 55,
+  "multi_modal": 35,
+  "authority_brand": 32,
+  "technical_accessibility": 58
+ },
+ "findings": [
+  {
+   "id": "GEO-01",
+   "severity": "Critical",
+   "title": "Homepage serves empty SPA shell; SSR rewrite not applied",
+   "surface": "Codebase/CMS"
+  },
+  {
+   "id": "GEO-02",
+   "severity": "Critical",
+   "title": "CEnT-S theory bundle canonical points to noindex page",
+   "surface": "Codebase/CMS"
+  },
+  {
+   "id": "GEO-03",
+   "severity": "Critical",
+   "title": "Parent site says CEnT-S replaced IMAT while store sells IMAT 2027 books (verify with MUR)",
+   "surface": "Codebase/CMS"
+  },
+  {
+   "id": "GEO-04",
+   "severity": "High",
+   "title": "Three conflicting CEnT-S section breakdowns; 55 vs 65 question mocks",
+   "surface": "Codebase/CMS"
+  },
+  {
+   "id": "GEO-05",
+   "severity": "High",
+   "title": "Static public/llms.txt shadows dynamic /api/llms; no products or prices",
+   "surface": "Codebase/CMS"
+  },
+  {
+   "id": "GEO-06",
+   "severity": "High",
+   "title": "Refund terms conflict: schema 14-day free return, llms.js 7-day, policy says digital non-refundable",
+   "surface": "Codebase/CMS"
+  },
+  {
+   "id": "GEO-07",
+   "severity": "High",
+   "title": "Store blog article body renders [object Object]; double-slash canonical",
+   "surface": "Codebase/CMS"
+  },
+  {
+   "id": "GEO-08",
+   "severity": "Medium",
+   "title": "Product descriptions flattened to one paragraph; weak openers; internal artwork note published",
+   "surface": "Codebase/CMS"
+  },
+  {
+   "id": "GEO-09",
+   "severity": "Medium",
+   "title": "No named authors, dates, reviews or official-source citations",
+   "surface": "Codebase/CMS"
+  },
+  {
+   "id": "GEO-10",
+   "severity": "Medium",
+   "title": "Entity graph lacks shared @id; sameAs incomplete versus parent",
+   "surface": "Codebase/CMS"
+  },
+  {
+   "id": "GEO-11",
+   "severity": "Low",
+   "title": "Named robots.txt groups bypass Disallow rules",
+   "surface": "Codebase/CMS"
+  },
+  {
+   "id": "GEO-12",
+   "severity": "Low",
+   "title": "No RSL or ai-catalog.json (optional)",
+   "surface": "Codebase/CMS"
+  }
+ ],
+ "ai_crawlers": {
+  "OAI-SearchBot": "allowed",
+  "Claude-SearchBot": "allowed via *",
+  "PerplexityBot": "allowed",
+  "Googlebot": "allowed",
+  "Bingbot": "allowed",
+  "GPTBot": "allowed",
+  "ClaudeBot": "allowed",
+  "Google-Extended": "allowed",
+  "CCBot": "allowed",
+  "Applebot-Extended": "allowed via *",
+  "cohere-ai": "allowed via *"
+ },
+ "llms_txt": "present, static stub without products",
+ "rsl": "missing",
+ "assistant_visibility": {
+  "label": "Search & Entity Grounding Check (WebSearch Proxy)",
+  "tested_date": "2026-12-25",
+  "recheck_date": "2027-01-24",
+  "disclaimer": "Non-deterministic, varies by model, session and location; directional only.",
+  "queries": [
+   {
+    "query": "ItaloStudy store CEnT-S IMAT books",
+    "query_type": "Brand",
+    "appeared": false,
+    "domain_cited": false,
+    "sources_cited": [
+     "indigo.ca",
+     "booktopia.com.au",
+     "store.medschool.it",
+     "medschool.it",
+     "meditaliano.vercel.app",
+     "open-exam-prep.com",
+     "testbusters.it",
+     "eucrack.gumroad.com",
+     "easons.com",
+     "shakespeareandcompany.com",
+     "yachtktest.pages.dev"
+    ],
+    "factual_errors": "None observed"
+   },
+   {
+    "query": "ItaloStudy review",
+    "query_type": "Brand",
+    "appeared": true,
+    "domain_cited": false,
+    "sources_cited": [
+     "trustpilot.com/review/italostudy.com",
+     "dk.trustpilot.com",
+     "en.wikipedia.org",
+     "apps.shopify.com"
+    ],
+    "factual_errors": "None observed"
+   },
+   {
+    "query": "best books for IMAT 2027 preparation",
+    "query_type": "Category",
+    "appeared": false,
+    "domain_cited": false,
+    "sources_cited": [
+     "medschool.it",
+     "entermedschool.com",
+     "barnesandnoble.com",
+     "leapscholar.com"
+    ],
+    "factual_errors": "None observed"
+   },
+   {
+    "query": "CEnT-S 2027 preparation book PDF",
+    "query_type": "Category",
+    "appeared": false,
+    "domain_cited": false,
+    "sources_cited": [
+     "indigo.ca",
+     "booktopia.com.au",
+     "barnesandnoble.com",
+     "pavaedu.com"
+    ],
+    "factual_errors": "None observed"
+   },
+   {
+    "query": "CEnT-S mock tests with solutions to practice before the exam",
+    "query_type": "Use-Case",
+    "appeared": false,
+    "domain_cited": false,
+    "sources_cited": [
+     "careers360.com",
+     "adda247.com",
+     "testbook.com",
+     "vedantu.com",
+     "edurev.in"
+    ],
+    "factual_errors": "None observed"
+   },
+   {
+    "query": "how to study IMAT biology and chemistry without coaching, which theory book",
+    "query_type": "Use-Case",
+    "appeared": false,
+    "domain_cited": false,
+    "sources_cited": [
+     "medschool.it",
+     "ehabona-academy.odoo.com",
+     "entermedschool.com",
+     "testbuddy.it",
+     "payhip.com"
+    ],
+    "factual_errors": "None observed"
+   }
+  ]
+ },
+ "offsite_entity": {
+  "matrix": [
+   {
+    "platform": "Parent site",
+    "url": "https://italostudy.com/",
+    "links_to_site": "yes",
+    "name_match": "yes",
+    "facts_status": "contradictions",
+    "notes": "subOrganization links store"
+   },
+   {
+    "platform": "App",
+    "url": "https://app.italostudy.com/",
+    "links_to_site": "unverified",
+    "name_match": "casing differs",
+    "facts_status": "unverified",
+    "notes": "not in sameAs"
+   },
+   {
+    "platform": "Instagram",
+    "url": "https://www.instagram.com/italostudycom",
+    "links_to_site": "unverified",
+    "name_match": "handle variant",
+    "facts_status": "unverified",
+    "notes": "blocked by network"
+   },
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/@italostudy",
+    "links_to_site": "unverified",
+    "name_match": "yes",
+    "facts_status": "unverified",
+    "notes": "blocked by network"
+   },
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/company/italostudy",
+    "links_to_site": "unverified",
+    "name_match": "yes",
+    "facts_status": "unverified",
+    "notes": "blocked by network"
+   },
+   {
+    "platform": "Facebook",
+    "url": "https://www.facebook.com/italostudy",
+    "links_to_site": "unverified",
+    "name_match": "yes",
+    "facts_status": "unverified",
+    "notes": "parent sameAs only"
+   },
+   {
+    "platform": "X",
+    "url": "https://x.com/italostudy",
+    "links_to_site": "unverified",
+    "name_match": "yes",
+    "facts_status": "unverified",
+    "notes": "parent sameAs only"
+   },
+   {
+    "platform": "Trustpilot",
+    "url": "https://www.trustpilot.com/review/italostudy.com",
+    "links_to_site": "unverified",
+    "name_match": "yes",
+    "facts_status": "search snippet only",
+    "notes": "not in sameAs"
+   }
+  ],
+  "fact_contradictions": [
+   "IMAT status: parent says replaced by CEnT-S; store sells IMAT 2027; secondary sources say IMAT still used",
+   "CEnT-S section counts differ across store, parent llms.txt and parent router",
+   "Refund: 14-day free return (schema) vs 7-day (llms.js) vs digital non-refundable (policy)",
+   "55-question mock packs vs 65-question current format"
+  ]
+ },
+ "platform_readiness": "qualitative only; no paid measurement"
+}

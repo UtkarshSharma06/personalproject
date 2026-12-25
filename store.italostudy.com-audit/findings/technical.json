@@ -1,0 +1,186 @@
+{
+ "url": "https://store.italostudy.com/",
+ "date": "2026-12-25",
+ "technical_score": 55,
+ "score_basis": "judgment",
+ "category_scores": {
+  "crawlability": 70,
+  "indexability": 40,
+  "security": 55,
+  "url_structure": 75,
+  "mobile": 80,
+  "core_web_vitals": 45,
+  "structured_data": 70,
+  "javascript_rendering": 35,
+  "indexnow": 0
+ },
+ "issues": [
+  {
+   "id": "C1",
+   "severity": "Critical",
+   "category": "Technical SEO",
+   "title": "Homepage serves empty #root; static index.html shadows SSR rewrite",
+   "recommendation": "Rename build shell to app.html and repoint rewrites, SSR template and service worker fallback",
+   "basis": "verified symptom, inferred cause"
+  },
+  {
+   "id": "C2",
+   "severity": "Critical",
+   "category": "On-Page SEO",
+   "title": "Blog article body renders as [object Object]",
+   "recommendation": "Unwrap content.body in api/store-ssr.js; render FAQs",
+   "basis": "verified"
+  },
+  {
+   "id": "H1",
+   "severity": "High",
+   "category": "Technical SEO",
+   "title": "Named-bot robots groups override private-route disallows",
+   "recommendation": "Remove named groups or share one rule set",
+   "basis": "verified"
+  },
+  {
+   "id": "H2",
+   "severity": "High",
+   "category": "Technical SEO",
+   "title": "/auth and /checkout are index,follow with homepage canonical",
+   "recommendation": "Send X-Robots-Tag noindex",
+   "basis": "verified"
+  },
+  {
+   "id": "H3",
+   "severity": "High",
+   "category": "Technical SEO",
+   "title": "Supabase errors yield 404+noindex or empty 200 pages",
+   "recommendation": "Return 503 no-store on fetch errors",
+   "basis": "code reading"
+  },
+  {
+   "id": "H4",
+   "severity": "High",
+   "category": "Technical SEO",
+   "title": "SSR HTML replaced by createRoot instead of hydrated",
+   "recommendation": "hydrateRoot with matching SSR, or embed initial data",
+   "basis": "code reading"
+  },
+  {
+   "id": "M1",
+   "severity": "Medium",
+   "category": "Technical SEO",
+   "title": "Hashed assets served max-age=0",
+   "recommendation": "Cache-Control immutable on /assets/",
+   "basis": "verified"
+  },
+  {
+   "id": "M2",
+   "severity": "Medium",
+   "category": "On-Page SEO",
+   "title": "Blog canonical contains double slash",
+   "recommendation": "Fix canonical_url and normalise",
+   "basis": "verified"
+  },
+  {
+   "id": "M3",
+   "severity": "Medium",
+   "category": "Technical SEO",
+   "title": "About 331 KB Brotli JS+CSS before client render",
+   "recommendation": "Route-level code splitting",
+   "basis": "verified"
+  },
+  {
+   "id": "M4",
+   "severity": "Medium",
+   "category": "Technical SEO",
+   "title": "SSR product image lacks dimensions and transforms",
+   "recommendation": "Add width/height, f_auto,q_auto, fetchpriority",
+   "basis": "verified"
+  },
+  {
+   "id": "M5",
+   "severity": "Medium",
+   "category": "Technical SEO",
+   "title": "Oversized banner/hero image settings",
+   "recommendation": "q_auto:good and fetchpriority high",
+   "basis": "code reading"
+  },
+  {
+   "id": "M6",
+   "severity": "Medium",
+   "category": "Technical SEO",
+   "title": "Return-by-mail schema on digital products",
+   "recommendation": "Branch return/shipping schema by product type",
+   "basis": "verified"
+  },
+  {
+   "id": "M7",
+   "severity": "Medium",
+   "category": "Technical SEO",
+   "title": "Social-bot middleware likely intercepts og:image and other static files",
+   "recommendation": "Add matcher excluding file extensions",
+   "basis": "code reading, untested"
+  },
+  {
+   "id": "L1",
+   "severity": "Low",
+   "category": "Technical SEO",
+   "title": "Security headers missing; HSTS without includeSubDomains",
+   "recommendation": "Add headers in vercel.json",
+   "basis": "verified"
+  },
+  {
+   "id": "L2",
+   "severity": "Low",
+   "category": "Technical SEO",
+   "title": "/store/<slug> and /<slug>/x return 200",
+   "recommendation": "301 or 404",
+   "basis": "verified"
+  },
+  {
+   "id": "L3",
+   "severity": "Low",
+   "category": "Technical SEO",
+   "title": "Mixed-case product slugs",
+   "recommendation": "Lowercase with 301s if renaming",
+   "basis": "verified"
+  },
+  {
+   "id": "L4",
+   "severity": "Low",
+   "category": "On-Page SEO",
+   "title": "Long titles on / and /products; long homepage description",
+   "recommendation": "Shorten",
+   "basis": "verified"
+  },
+  {
+   "id": "L5",
+   "severity": "Low",
+   "category": "Technical SEO",
+   "title": "Legacy public/*.html pages live on store host",
+   "recommendation": "301 to italostudy.com if unused",
+   "basis": "verified"
+  },
+  {
+   "id": "L6",
+   "severity": "Low",
+   "category": "Technical SEO",
+   "title": "Sitemap static lastmod always today",
+   "recommendation": "Use real dates",
+   "basis": "code reading"
+  },
+  {
+   "id": "I1",
+   "severity": "Info",
+   "category": "Technical SEO",
+   "title": "IndexNow not implemented",
+   "recommendation": "Add key file and publish ping",
+   "basis": "verified"
+  }
+ ],
+ "not_measured": [
+  "Core Web Vitals (PageSpeed 429)",
+  "rendered mobile layout/touch targets",
+  "TLS certificate",
+  "site crawl (crawl-summary blocked, 0 pages)",
+  "Cloudinary image weight"
+ ]
+}

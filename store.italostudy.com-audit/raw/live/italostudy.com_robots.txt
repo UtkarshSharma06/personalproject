@@ -1,0 +1,64 @@
+User-agent: *
+Allow: /
+
+# App routes — not indexable public content
+Disallow: /dashboard
+Disallow: /admin
+Disallow: /api/
+Disallow: /mobile/
+Disallow: /auth
+Disallow: /auth/
+Disallow: /settings
+Disallow: /billing
+Disallow: /onboarding
+Disallow: /community
+Disallow: /reset-password
+Disallow: /subjects
+Disallow: /practice
+Disallow: /mock-exams
+Disallow: /learning
+Disallow: /answers
+Disallow: /answers/
+
+# Block noisy query parameters while allowing clean pagination, discovery, and tracking
+Disallow: /*?*search=*
+Disallow: /*?*q=*
+Disallow: /*?*sort=*
+Disallow: /*?*filter=*
+Disallow: /*?*session=*
+Disallow: /*?*token=*
+Disallow: /*?country=*
+
+User-agent: Googlebot
+Allow: /
+Disallow: /dashboard
+Disallow: /admin
+Disallow: /api/
+Disallow: /mobile/
+Disallow: /auth
+Disallow: /auth/
+Disallow: /settings
+Disallow: /billing
+Disallow: /onboarding
+Disallow: /community
+Disallow: /reset-password
+Disallow: /subjects
+Disallow: /practice
+Disallow: /mock-exams
+Disallow: /learning
+Disallow: /answers
+Disallow: /answers/
+Disallow: /*?*search=*
+Disallow: /*?*q=*
+Disallow: /*?*sort=*
+Disallow: /*?*filter=*
+Disallow: /*?*session=*
+Disallow: /*?*token=*
+Disallow: /*?country=*
+
+# Sitemap Index
+Sitemap: https://italostudy.com/sitemap.xml
+
+# AI Crawler Discovery
+# llms.txt provides structured site information for AI assistants
+# See https://italostudy.com/llms.txt

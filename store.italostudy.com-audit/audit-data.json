@@ -1,0 +1,177 @@
+{
+  "domain": "store.italostudy.com",
+  "audit_date": "2026-12-25",
+  "audit_type": "full",
+  "site_type": "ecommerce",
+  "overall_score": 42,
+  "category_scores": {
+    "technical": {"score": 55, "weight": 0.244, "weighted": 13.4},
+    "content": {"score": 44, "weight": 0.256, "weighted": 11.3},
+    "on_page": {"score": 50, "weight": 0.222, "weighted": 11.1},
+    "schema": {"score": 55, "weight": 0.111, "weighted": 6.1},
+    "performance": {"score": null, "weight": 0, "weighted": 0, "note": "CWV not measured - PageSpeed API 429"},
+    "ai_search": {"score": 47, "weight": 0.111, "weighted": 5.2},
+    "images": {"score": 50, "weight": 0.056, "weighted": 2.8}
+  },
+  "eeat_scores": {
+    "overall": 36,
+    "experience": 25,
+    "expertise": 35,
+    "authoritativeness": 40,
+    "trust": 42
+  },
+  "ecommerce_scores": {
+    "overall": 50,
+    "product_schema": 62,
+    "merchant_feed": 68,
+    "images": 55,
+    "content": 50,
+    "internal_linking": 30
+  },
+  "geo_scores": {
+    "overall": 47,
+    "citability": 52,
+    "structure": 55,
+    "multimodal": 35,
+    "authority": 32,
+    "technical": 58
+  },
+  "sxo_gap_score": 50,
+  "pages_audited": 23,
+  "products_count": 19,
+  "findings": {
+    "critical": [
+      {
+        "id": "C1",
+        "title": "Homepage has no SSR content",
+        "description": "dist/index.html shadows the / to /api/store-ssr rewrite in vercel.json, serving an empty div to search engines",
+        "source": ["technical", "geo", "sxo", "agentic"],
+        "fix": "Rename dist/index.html to dist/app.html, update getTemplateHtml() and SPA catch-all rewrite",
+        "effort": "2-4 hours",
+        "verify": "curl -s store.italostudy.com | grep ssr-store-content"
+      },
+      {
+        "id": "C2",
+        "title": "Blog post body renders [object Object]",
+        "description": "api/store-ssr.js line 453 interpolates post.content object without unwrapping .body",
+        "source": ["technical", "content", "cluster"],
+        "fix": "Unwrap post.content.body in SSR like client does in StoreBlogPost.tsx",
+        "effort": "15 minutes",
+        "verify": "curl returns readable article text"
+      },
+      {
+        "id": "C3",
+        "title": "Static public/llms.txt shadows dynamic handler",
+        "description": "733-byte static file served instead of Supabase-powered product catalog at /api/llms",
+        "source": ["geo", "agentic"],
+        "fix": "Delete public/llms.txt",
+        "effort": "5 minutes",
+        "verify": "curl store.italostudy.com/llms.txt returns product listings"
+      },
+      {
+        "id": "C4",
+        "title": "CEnT-S theory bundle canonical points to noindex page",
+        "description": "canonical_url set to italostudy.com/products/... which serves noindex, nofollow",
+        "source": ["sitemap", "ecommerce", "content"],
+        "fix": "Clear canonical_url in store_products table for this product",
+        "effort": "5 minutes",
+        "verify": "curl -sI shows self-referencing canonical"
+      },
+      {
+        "id": "C5",
+        "title": "Return policy schema false for digital goods",
+        "description": "Declares 14-day free return by mail on non-refundable digital products",
+        "source": ["schema", "ecommerce", "geo"],
+        "fix": "Use MerchantReturnNotPermitted for digital products in buildReturnPolicy()",
+        "effort": "30 minutes",
+        "verify": "Rich Results Test shows correct return policy"
+      },
+      {
+        "id": "C6",
+        "title": "Fake Verified Order social proof toasts",
+        "description": "SocialProofToasts.tsx uses hardcoded names/cities with random products to simulate purchases",
+        "source": ["sxo"],
+        "fix": "Remove component or wire to real order data",
+        "effort": "2-4 hours",
+        "verify": "No hardcoded fake notifications"
+      },
+      {
+        "id": "C7",
+        "title": "CEnT-S question format inconsistency",
+        "description": "Some mock packs use 55 questions while others describe 65; both claim latest syllabus alignment",
+        "source": ["content", "geo"],
+        "fix": "Verify with CISIA and align all product descriptions",
+        "effort": "2-3 hours",
+        "verify": "Consistent question counts across all products"
+      },
+      {
+        "id": "C8",
+        "title": "robots.txt named bot groups override Disallow rules",
+        "description": "Googlebot, Bingbot, AI bots see only Allow: / in their groups, ignoring checkout/auth disallows",
+        "source": ["technical", "sitemap", "agentic"],
+        "fix": "Add Disallow rules to each named group or remove named groups",
+        "effort": "15 minutes",
+        "verify": "robots.txt tester shows private pages blocked"
+      }
+    ],
+    "high": [
+      {"id": "H1", "title": "All 91 cross-domain links go to store homepage only"},
+      {"id": "H2", "title": "No product-to-product internal links in SSR"},
+      {"id": "H3", "title": "Only 1 blog post exists (broken)"},
+      {"id": "H4", "title": "No named authors on YMYL content"},
+      {"id": "H5", "title": "18 of 23 pages flagged as thin content"},
+      {"id": "H6", "title": "Strikethrough prices need substantiation"},
+      {"id": "H7", "title": "SSR product pages have no buy/cart links"},
+      {"id": "H8", "title": "Blog canonical has double slash"},
+      {"id": "H9", "title": "createRoot used instead of hydrateRoot"},
+      {"id": "H10", "title": "/auth /checkout /orders serve index follow"},
+      {"id": "H11", "title": "Student count inconsistencies across pages"},
+      {"id": "H12", "title": "Products with 0 reviews show 5.0/5 stars"}
+    ],
+    "medium": [
+      {"id": "M1", "title": "No real category pages"},
+      {"id": "M2", "title": "What's Included blocks have copy-paste errors"},
+      {"id": "M3", "title": "Merchant feed descriptions thin (67-160 chars)"},
+      {"id": "M4", "title": "No hreflang for international audiences"},
+      {"id": "M5", "title": "4 Google Fonts families loaded"},
+      {"id": "M6", "title": "Hashed assets served with max-age=0"},
+      {"id": "M7", "title": "Internal note live as product description"},
+      {"id": "M8", "title": "Client rendering replaces SSR schema values"},
+      {"id": "M9", "title": "Blog posts inject Product markup for sidebar ads"},
+      {"id": "M10", "title": "AggregateRating computed from max 10 reviews"}
+    ],
+    "low": [
+      {"id": "L1", "title": "priceValidUntil auto-generated"},
+      {"id": "L2", "title": "Product slug used as mpn"},
+      {"id": "L3", "title": "Sitemap lastmod dates all show today"},
+      {"id": "L4", "title": "Google ignores priority and changefreq"},
+      {"id": "L5", "title": "Image alt text is just product titles"},
+      {"id": "L6", "title": "Password reset template publicly accessible"}
+    ],
+    "info": [
+      {"id": "I1", "title": "FAQPage schema present - Google retired FAQ rich results May 2026"},
+      {"id": "I2", "title": "No WebMCP, ai-catalog.json, or .well-known discovery files"}
+    ]
+  },
+  "subagent_reports": [
+    "findings/technical.md",
+    "findings/content.md",
+    "findings/schema.md",
+    "findings/sitemap.md",
+    "findings/ecommerce.md",
+    "findings/geo.md",
+    "findings/cluster.md",
+    "findings/backlinks.md",
+    "findings/agentic.md",
+    "findings/sxo.md"
+  ],
+  "limitations": [
+    "Core Web Vitals not measured (PageSpeed API 429)",
+    "Common Crawl hosts blocked by network policy",
+    "Competitor sites not reachable from sandbox",
+    "Cloudinary images not verifiable from sandbox",
+    "No Google API credentials (GSC, GA4, CrUX)",
+    "Browser rendering limited by proxy restrictions",
+    "Search volume data qualitative only (no paid tools)"
+  ]
+}

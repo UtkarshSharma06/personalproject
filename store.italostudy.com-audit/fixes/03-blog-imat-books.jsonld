@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Best Books for IMAT 2027: ItaloStudy's 5-Book Theory Set",
+      "description": "The best books for IMAT 2027: five ItaloStudy theory books for reading, logic, biology, chemistry and physics. 543 pages, 1,016 questions. Free sample.",
+      "image": [
+        "https://res.cloudinary.com/dy1w1to9c/image/upload/v1797530689/store/blog/eosx8yy6vqsl84wljggp.webp"
+      ],
+      "datePublished": "2026-12-17T18:06:27.252+00:00",
+      "dateModified": "2026-12-17T18:15:59.546075+00:00",
+      "author": {
+        "@type": "Organization",
+        "name": "ItaloStudy Store",
+        "url": "https://store.italostudy.com"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "ItaloStudy",
+        "url": "https://italostudy.com/"
+      },
+      "mainEntityOfPage": "https://store.italostudy.com/blog/best-books-for-imat-2027"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "ItaloStudy Store",
+          "item": "https://store.italostudy.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://store.italostudy.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Best Books for IMAT 2027: ItaloStudy's 5-Book Theory Set",
+          "item": "https://store.italostudy.com/blog/best-books-for-imat-2027"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "category": "E-commerce SEO",
+  "site": "https://store.italostudy.com",
+  "date": "2026-12-25",
+  "data_sources": [
+    "On-page analysis (static, live raw HTML)",
+    "Live merchant feed",
+    "Repository code"
+  ],
+  "not_verified": [
+    "JS-rendered DOM (render_page.py refused the agent proxy)",
+    "Image dimensions/weight (Cloudinary blocked)",
+    "Marketplace pricing (no DataForSEO credentials)",
+    "Merchant Center and Search Console status",
+    "Rich Results Test",
+    "Google's current Shopping eligibility rules for digital-only books and mock tests"
+  ],
+  "scores": {
+    "schema": 62,
+    "merchant_feed": 68,
+    "images": 55,
+    "content": 50,
+    "internal_linking": 30,
+    "overall": 50
+  },
+  "counts": {
+    "products": 19,
+    "sitemap_urls": 23,
+    "feed_items": 19
+  },
+  "findings": [
+    {
+      "id": "EC-01",
+      "severity": "Critical",
+      "title": "Return policy in Product schema contradicts the published refund policy",
+      "evidence": "SSR (buildReturnPolicy in api/store-ssr.js) and client (src/components/SEOHead.tsx) declare a 14-day return window, FreeReturn, ReturnByMail for every product, all of them digital PDFs or mock packs. The refund policy source (personalproject/src/pages/Refund.tsx) says digital products are non-refundable once downloaded, physical goods only if damaged or incorrect, return shipping paid by the customer. llms.txt states a third version (7 days).",
+      "recommendation": "Digital: returnPolicyCategory https://schema.org/MerchantReturnNotPermitted, drop returnMethod/returnFees/merchantReturnDays. Physical: model the real conditions. Change SSR, SEOHead, api/llms.js and Merchant Center return settings together.",
+      "expected_impact": "Removes a misrepresentation risk (Merchant Center suspension) and a false promise to buyers."
+    },
+    {
+      "id": "EC-02",
+      "severity": "Critical",
+      "title": "Homepage is served as an empty shell; homepage SSR never runs",
+      "evidence": "GET / returns 6,728 bytes with <div id=\"root\"></div>, no ItemList/FAQ/breadcrumb and no product links, with a static etag and large age header. /products is server-rendered. Likely cause: Vercel serves dist/index.html from the filesystem before the '/' rewrite.",
+      "recommendation": "Emit the SPA template under another name (e.g. dist/app.html) and update getTemplateHtml and the fallback rewrites so '/' reaches /api/store-ssr. Verify with curl.",
+      "expected_impact": "Restores homepage content and links to all products for crawlers that do not render JS."
+    },
+    {
+      "id": "EC-03",
+      "severity": "Critical",
+      "title": "Blog post body renders as [object Object]",
+      "evidence": "/blog/best-books-for-imat-2027 SSR body is <div>[object Object]</div>. store-ssr.js interpolates post.content, which is an object; the client unwraps content.body (StoreBlogPost.tsx unwrapBody).",
+      "recommendation": "Port unwrapBody into store-ssr.js and apply the same sanitisation before output.",
+      "expected_impact": "The only blog post, the main IMAT comparison content and its internal links, becomes visible in raw HTML."
+    },
+    {
+      "id": "EC-04",
+      "severity": "Critical",
+      "title": "CEnT-S theory bundle canonicalises to a noindex page on another host",
+      "evidence": "/cent-s-2027-complete-theory-book-bundle declares canonical https://italostudy.com/products/cent-s-2027-complete-theory-book-bundle. That URL returns 200 with the generic main-site title and robots 'noindex, nofollow' in raw HTML (not render-verified). The sitemap and merchant feed list the store URL.",
+      "recommendation": "Clear store_products.canonical_url for this row (or set it to the store URL).",
+      "expected_impact": "Lets the flagship CEnT-S bundle be indexed and aligns canonical, sitemap and feed."
+    },
+    {
+      "id": "EC-05",
+      "severity": "High",
+      "title": "Strikethrough list prices need substantiation",
+      "evidence": "IMAT single books 39 -> 12 EUR (-69%); CEnT-S textbooks 35 -> 9 EUR (-74%). The IMAT bundle's 60 EUR list equals 5 x 12, the current single price, while each single advertises 39. Theory bundle lists 49 while its six books sell for 54.",
+      "recommendation": "Show a list price only if it was actually charged (EU rules use the lowest price of the previous 30 days). Otherwise remove discount_price. For bundles, state the saving against the sum of current single prices.",
+      "expected_impact": "Avoids Merchant Center price disapprovals and consumer-law exposure. Price history was not available to this audit."
+    },
+    {
+      "id": "EC-06",
+      "severity": "High",
+      "title": "No server-rendered product-to-product links",
+      "evidence": "All 19 product pages have zero links to other products. ProductDetail.tsx loads related items, add-ons and bundles only client-side; the related query also excludes bundles.",
+      "recommendation": "In store-ssr.js render: 'Included in this bundle' links, 'Get it in the bundle' link with saving, and 3-4 same-exam siblings using bundle_items, metadata.upsell_product_ids and category_id.",
+      "expected_impact": "Better discovery and link equity for bundles; higher order value."
+    },
+    {
+      "id": "EC-07",
+      "severity": "High",
+      "title": "No indexable category pages",
+      "evidence": "/products links to six ?cat=<UUID> URLs; all canonicalise to /products (SSR ignores cat). Categories 'General' and 'TIL' have no product among the 19 in the feed.",
+      "recommendation": "Create /imat-books, /cent-s-books, /cent-s-mock-tests with unique title, intro, comparison table and ItemList; add them to sitemap, breadcrumbs and vercel.json; hide empty categories.",
+      "expected_impact": "Targets the main commercial head terms, which no store page currently owns."
+    },
+    {
+      "id": "EC-08",
+      "severity": "High",
+      "title": "Internal production note published as a product description",
+      "evidence": "CEnT-S International 5-mock series: meta description, schema description and feed description read '275 Practice Questions (55 per mock, as shown on the series covers)'.",
+      "recommendation": "Replace with a buyer-facing 140-160 character summary and a fuller page description.",
+      "expected_impact": "Better snippet and feed quality."
+    },
+    {
+      "id": "EC-09",
+      "severity": "High",
+      "title": "Merchant feed descriptions are very thin",
+      "evidence": "All 19 feed descriptions are 67-160 characters because merchant-feed.js prefers seo_description.",
+      "recommendation": "Use the full stripped description first (limit 5,000), seo_description as fallback.",
+      "expected_impact": "More query matching in free listings."
+    },
+    {
+      "id": "EC-10",
+      "severity": "Medium",
+      "title": "Thin mock-pack pages and weak trust content",
+      "evidence": "Server-rendered text on mock-pack pages is about 190-400 words including FAQ and footer. No sample/preview link, author or reviewer credentials, access terms or payment trust line. No reviews or aggregateRating on any product. Most product FAQs are the same two generic questions.",
+      "recommendation": "Add per-pack contents, format, difficulty, sample PDF link, how access works, payment methods and the real refund terms. Collect genuine post-purchase reviews (never seed them).",
+      "expected_impact": "Conversion and eligibility for review stars once real reviews exist."
+    },
+    {
+      "id": "EC-11",
+      "severity": "Medium",
+      "title": "No bundle-versus-single comparison and overlapping mock packs",
+      "evidence": "No comparison table anywhere. Mock Ladder (5 tests, 5.99) and Pulse Mini (5 tests, 4.99) are not differentiated.",
+      "recommendation": "Add the comparison tables from ecommerce.md to category and bundle pages.",
+      "expected_impact": "Helps choice and targets 'best / which' queries."
+    },
+    {
+      "id": "EC-12",
+      "severity": "Medium",
+      "title": "Title, name and copy hygiene",
+      "evidence": "Titles of 101 and 106 characters (Reasoning, Mathematics textbooks), 68 on Mock Ladder; leading spaces in product names (Pulse 15, Pulse 10, Chemistry textbook) reach schema and feed; IMAT bundle 'What's Included' repeats the '211 Step-by-Step Worked Examples' item; theory bundle FAQ 2 starts with '2.'; some seo_description values contain line breaks.",
+      "recommendation": "Trim and clean the database fields; keep titles near 60 characters.",
+      "expected_impact": "Cleaner SERP and feed."
+    },
+    {
+      "id": "EC-13",
+      "severity": "Medium",
+      "title": "Sale price markup differs from Google's documented pattern",
+      "evidence": "offers.priceSpecification carries a SalePrice entry plus a ListPrice entry.",
+      "recommendation": "Keep the active price in offers.price and add a single UnitPriceSpecification with priceType https://schema.org/StrikethroughPrice, only for substantiated prices (EC-05).",
+      "expected_impact": "More reliable strikethrough display."
+    },
+    {
+      "id": "EC-14",
+      "severity": "Medium",
+      "title": "Product images only partly in raw HTML, with generic alt",
+      "evidence": "One <img> per product page (feed lists 5-8), alt equals product name, no width/height, original Cloudinary URL without f_auto/q_auto. File size and pixel dimensions unverified (res.cloudinary.com blocked by the audit proxy).",
+      "recommendation": "Add gallery images with descriptive alt, width/height and f_auto,q_auto transforms; confirm each is at least 800px.",
+      "expected_impact": "Image search and LCP."
+    },
+    {
+      "id": "EC-15",
+      "severity": "Low",
+      "title": "Mixed-case textbook slugs",
+      "evidence": "Six /ItaloStudy-CEnT-S-... slugs; the lowercase form returns 404; only one includes '2027'.",
+      "recommendation": "Move to lowercase (cent-s-2027-biology-theory-book) with 301s from old URLs; meanwhile 301 case variants.",
+      "expected_impact": "Fewer broken shared links."
+    },
+    {
+      "id": "EC-16",
+      "severity": "Low",
+      "title": "Identifiers: no ISBN/GTIN",
+      "evidence": "19/19 feed items use identifier_exists=no; metadata.gtin/isbn empty. SKU is a database UUID, mpn is the slug. Color, size, gender and age_group do not apply to books or digital mock packs.",
+      "recommendation": "Keep identifier_exists=no unless real ISBNs are assigned; if so add gtin in feed and schema (Book+Product co-typing). Never invent identifiers.",
+      "expected_impact": "Better catalogue matching if ISBNs exist."
+    }
+  ]
+}
