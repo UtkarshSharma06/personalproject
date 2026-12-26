@@ -178,7 +178,7 @@ export default function PWNavbar({ subNavigation }: { subNavigation?: React.Reac
                         aria-label={isMobileMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
                         aria-expanded={isMobileMenuOpen}
                         onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-                        className="lg:hidden text-slate-900 hover:text-slate-900 transition-colors"
+                        className="xl:hidden text-slate-900 hover:text-slate-900 transition-colors"
                     >
                         {isMobileMenuOpen ? <X size={28} /> : <Menu size={28} />}
                     </button>
@@ -195,7 +195,7 @@ export default function PWNavbar({ subNavigation }: { subNavigation?: React.Reac
                     </Link>
 
                     {/* All Exams Dropdown (Desktop) */}
-                    <div className="hidden lg:block relative" ref={dropdownRef}>
+                    <div className="hidden xl:block relative" ref={dropdownRef}>
                         <button
                             onClick={() => setIsExamsDropdownOpen(!isExamsDropdownOpen)}
                             className={`flex items-center gap-2 border border-indigo-200/70 px-5 py-2.5 rounded-lg text-[#5a4bda] font-bold shadow-sm hover:shadow hover:bg-indigo-50/50 transition-all bg-white ${isTr || isIt ? "text-[14px] xl:text-[15px] px-4" : "text-[15px]"}`}
@@ -281,12 +281,12 @@ export default function PWNavbar({ subNavigation }: { subNavigation?: React.Reac
                     </div>
 
                     {/* Desktop Nav Links */}
-                    <nav className={cn("hidden lg:flex items-center", isTr || isIt ? "gap-1 xl:gap-3" : "gap-3 xl:gap-5")}>
+                    <nav className={cn("hidden xl:flex items-center", isTr || isIt ? "gap-3 2xl:gap-4" : "gap-3.5 2xl:gap-5")}>
                         {/* Mocks Dropdown */}
                         <div className="relative" ref={mocksDropdownRef}>
                             <button
                                 onClick={() => setIsMocksDropdownOpen(!isMocksDropdownOpen)}
-                                className={`flex items-center gap-1 ${isTr || isIt ? "text-[15px] xl:text-[16px]" : "text-[15px] xl:text-[16px]"} font-semibold text-slate-900 hover:text-[#5a4bda] transition-colors whitespace-nowrap`}
+                                className="flex items-center gap-1 text-[14px] 2xl:text-[15px] font-semibold text-slate-900 hover:text-[#5a4bda] transition-colors whitespace-nowrap"
                             >
                                 Mocks
                                 <ChevronDown className={cn("w-4 h-4 transition-transform", isMocksDropdownOpen && "rotate-180")} />
@@ -312,26 +312,26 @@ export default function PWNavbar({ subNavigation }: { subNavigation?: React.Reac
                             )}
                         </div>
 
-                        <Link to="/resources" className={`${isTr || isIt ? "text-[15px] xl:text-[16px]" : "text-[15px] xl:text-[16px]"} font-semibold text-slate-900 hover:text-[#5a4bda] transition-colors flex items-center gap-1.5 whitespace-nowrap`}>
+                        <Link to="/resources" className="text-[14px] 2xl:text-[15px] font-semibold text-slate-900 hover:text-[#5a4bda] transition-colors flex items-center gap-1.5 whitespace-nowrap">
                             {t('nav.resources', 'Resources')}
                             <span className="px-1.5 py-0.5 bg-emerald-100 text-emerald-700 rounded text-[9px] font-black uppercase tracking-wider">Free</span>
                         </Link>
-                        <Link to="/pricing" className={`${isTr || isIt ? "text-[15px] xl:text-[16px]" : "text-[15px] xl:text-[16px]"} font-semibold text-slate-900 hover:text-[#5a4bda] transition-colors flex items-center gap-1.5 whitespace-nowrap`}>
+                        <Link to="/pricing" className="text-[14px] 2xl:text-[15px] font-semibold text-slate-900 hover:text-[#5a4bda] transition-colors flex items-center gap-1.5 whitespace-nowrap">
                             {t('nav.pricing', 'Pricing')}
                         </Link>
-                        <Link to="/courses" className={`${isTr || isIt ? "text-[15px] xl:text-[16px]" : "text-[15px] xl:text-[16px]"} font-semibold text-slate-900 hover:text-[#5a4bda] transition-colors whitespace-nowrap`}>
+                        <Link to="/courses" className="text-[14px] 2xl:text-[15px] font-semibold text-slate-900 hover:text-[#5a4bda] transition-colors whitespace-nowrap">
                             Courses
                         </Link>
-                        <Link to="/blog" className={`${isTr || isIt ? "text-[15px] xl:text-[16px]" : "text-[15px] xl:text-[16px]"} font-semibold text-slate-900 hover:text-[#5a4bda] transition-colors whitespace-nowrap`}>
+                        <Link to="/blog" className="text-[14px] 2xl:text-[15px] font-semibold text-slate-900 hover:text-[#5a4bda] transition-colors whitespace-nowrap">
                             {t('nav.blog', 'Blog')}
                         </Link>
-                        <Link to="/about" className={`${isTr || isIt ? "text-[15px] xl:text-[16px]" : "text-[15px] xl:text-[16px]"} font-semibold text-slate-900 hover:text-[#5a4bda] transition-colors whitespace-nowrap`}>
+                        <Link to="/about" className="text-[14px] 2xl:text-[15px] font-semibold text-slate-900 hover:text-[#5a4bda] transition-colors whitespace-nowrap">
                             About
                         </Link>
-                        <a href="https://store.italostudy.com" className={`${isTr || isIt ? "text-[15px] xl:text-[16px]" : "text-[15px] xl:text-[16px]"} font-semibold text-slate-900 hover:text-[#5a4bda] transition-colors whitespace-nowrap`}>
+                        <a href="https://store.italostudy.com" className="text-[14px] 2xl:text-[15px] font-semibold text-slate-900 hover:text-[#5a4bda] transition-colors whitespace-nowrap">
                             {t('nav.store', 'Store')}
                         </a>
-                        <Link to="/contact" className={`${isTr || isIt ? "text-[15px] xl:text-[16px]" : "text-[15px] xl:text-[16px]"} font-semibold text-slate-900 hover:text-[#5a4bda] transition-colors whitespace-nowrap`}>
+                        <Link to="/contact" className="text-[14px] 2xl:text-[15px] font-semibold text-slate-900 hover:text-[#5a4bda] transition-colors whitespace-nowrap">
                             {t('nav.contact', 'Contact')}
                         </Link>
                     </nav>
@@ -343,7 +343,7 @@ export default function PWNavbar({ subNavigation }: { subNavigation?: React.Reac
                     <Link
                         to="/doubtster-ai-video-explanations"
                         title="Doubtster — AI Video Explanations"
-                        className="group relative inline-flex items-center justify-center gap-1.5 h-8.5 sm:h-9 px-2 sm:pl-2 sm:pr-3 rounded-full bg-slate-900/[0.03] hover:bg-slate-900/[0.06] active:bg-slate-900/[0.09] border border-slate-900/10 hover:border-slate-900/20 transition-all duration-200 cursor-pointer overflow-hidden shrink-0 select-none whitespace-nowrap"
+                        className="group relative inline-flex items-center justify-center gap-1.5 h-8.5 sm:h-9 px-2 sm:pl-2 sm:pr-3 xl:px-2 2xl:pr-3 rounded-full bg-slate-900/[0.03] hover:bg-slate-900/[0.06] active:bg-slate-900/[0.09] border border-slate-900/10 hover:border-slate-900/20 transition-all duration-200 cursor-pointer overflow-hidden shrink-0 select-none whitespace-nowrap"
                     >
                         {/* Apple-style specular sheen glide on hover */}
                         <span
@@ -374,12 +374,12 @@ export default function PWNavbar({ subNavigation }: { subNavigation?: React.Reac
                         </div>
 
                         {/* Brand Typography (Hidden on mobile screens < sm to prevent overlapping) */}
-                        <span className="hidden sm:inline text-[13px] font-semibold text-[#1d1d1f] tracking-tight group-hover:text-black transition-colors">
+                        <span className="hidden sm:inline xl:hidden 2xl:inline text-[13px] font-semibold text-[#1d1d1f] tracking-tight group-hover:text-black transition-colors">
                             Doubtster
                         </span>
 
                         {/* Apple hairline micro-arrow */}
-                        <ChevronRight className="hidden sm:block w-3.5 h-3.5 text-slate-400 group-hover:text-slate-800 group-hover:translate-x-0.5 transition-all duration-200 shrink-0" />
+                        <ChevronRight className="hidden sm:block xl:hidden 2xl:block w-3.5 h-3.5 text-slate-400 group-hover:text-slate-800 group-hover:translate-x-0.5 transition-all duration-200 shrink-0" />
                     </Link>
 
                     {/* Language Switcher */}
@@ -441,7 +441,7 @@ export default function PWNavbar({ subNavigation }: { subNavigation?: React.Reac
                         animate={{ x: 0 }}
                         exit={{ x: '-100%' }}
                         transition={{ type: "tween", duration: 0.3 }}
-                        className="lg:hidden fixed inset-0 z-[100] bg-white flex flex-col"
+                        className="xl:hidden fixed inset-0 z-[100] bg-white flex flex-col"
                     >
                         {/* Mobile Menu Header */}
                         <div className="h-[72px] px-4 flex items-center justify-between border-b border-[#eaeaea] shrink-0">
