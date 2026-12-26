@@ -7,6 +7,7 @@
     "dev": "vite",
     "build": "vite build",
     "build:seo": "node scripts/prerender.mjs",
+    "build:chrome": "node scripts/site-chrome/build.mjs",
     "build:dev": "vite build --mode development",
     "lint": "eslint .",
     "preview": "vite preview",

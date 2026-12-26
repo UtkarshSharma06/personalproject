@@ -20,7 +20,6 @@
     <meta name="twitter:description" content="Download all IMAT past papers with detailed solutions and answer keys.">
 
     <link rel="alternate" hreflang="en" href="https://italostudy.com/imat-past-papers">
-    <link rel="alternate" hreflang="it" href="https://italostudy.com/it/imat-past-papers">
     <link rel="alternate" hreflang="x-default" href="https://italostudy.com/imat-past-papers">
 
     <script type="application/ld+json">
@@ -55,113 +54,16 @@
         "@type": "BreadcrumbList",
         "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://italostudy.com"},
-            {"@type": "ListItem", "position": 2, "name": "IMAT", "item": "https://italostudy.com/imat-exam-ultimate-guide-2027"},
+            {"@type": "ListItem", "position": 2, "name": "IMAT", "item": "https://italostudy.com/imat"},
             {"@type": "ListItem", "position": 3, "name": "IMAT Past Papers"}
         ]
     }
     </script>
     <style>
-        /* ===== HEADER (matches italostudy.com) ===== */
-        .header{position:fixed;top:0;left:0;right:0;z-index:50;transition:all .5s;background:rgba(255,255,255,.85);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-bottom:1px solid rgba(0,0,0,.04)}
-        .header-inner{max-width:1280px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:72px;padding:0 24px}
-        .header.scrolled{height:64px;box-shadow:0 1px 10px rgba(0,0,0,.06);background:rgba(255,255,255,.92)}
-        .logo-link{flex-shrink:0}
-        .logo-link img{height:38px;width:auto}
-        .nav-pill{display:flex;align-items:center;gap:0;background:rgba(255,255,255,.75);backdrop-filter:blur(30px);-webkit-backdrop-filter:blur(30px);border:1px solid rgba(0,0,0,.06);border-radius:999px;padding:10px 32px;box-shadow:0 20px 80px -15px rgba(0,0,0,.1)}
-        .nav-link{font-size:15px;font-weight:600;color:#1a1a2e;text-decoration:none;padding:6px 12px;transition:color .2s;display:inline-flex;align-items:center;gap:4px;white-space:nowrap}
-        .nav-link:hover{color:#5a4bda}
-        .nav-link svg{opacity:.5;flex-shrink:0}
-        .nav-exams{border:1.5px solid #5a4bda;border-radius:999px;padding:6px 16px;color:#5a4bda;font-weight:700}
-        .nav-exams:hover{background:rgba(90,75,218,.06)}
-        .nav-badge{display:inline-flex;align-items:center;justify-content:center;background:#22c55e;color:#fff;font-size:9px;font-weight:800;padding:2px 6px;border-radius:4px;letter-spacing:.04em;text-transform:uppercase;line-height:1}
-        .nav-dropdown{position:relative}
-        .dropdown-menu{display:none;position:absolute;top:100%;left:50%;transform:translateX(-50%);margin-top:14px;width:220px;padding:8px;border-radius:16px;background:rgba(255,255,255,.97);border:1px solid #e5e7eb;box-shadow:0 20px 60px rgba(0,0,0,.12);z-index:60}
-        .dropdown-menu::before{content:'';position:absolute;top:-10px;left:0;right:0;height:10px}
-        .nav-dropdown:hover .dropdown-menu{display:block}
-        .dropdown-item{display:flex;align-items:center;justify-content:space-between;padding:10px 16px;border-radius:12px;font-size:12px;font-weight:700;color:#666;text-decoration:none;transition:all .15s}
-        .dropdown-item:hover{color:#5a4bda;background:#f8f7ff}
-        .dropdown-item svg{opacity:0;transition:all .15s}
-        .dropdown-item:hover svg{opacity:1;transform:translateX(2px)}
-        .header-right{display:flex;align-items:center;gap:12px}
-        .lang-btn{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border:none;background:transparent;cursor:pointer;font-size:14px;color:#555}
-        .lang-btn img{width:24px;height:16px;border-radius:2px;object-fit:cover}
-        .lang-btn svg{opacity:.5}
-        .login-btn{display:inline-block;color:#fff;background:#0D1127;padding:12px 28px;border-radius:50px;border:2px solid #5978F3;font-size:13px;font-weight:800;letter-spacing:.02em;text-decoration:none;transition:background .3s;cursor:pointer;white-space:nowrap}
-        .login-btn:hover{background:#0F1C53}
-        .mobile-menu-btn{display:none;padding:12px;border-radius:16px;border:1px solid #e5e7eb;background:#f9fafb;color:#1a1a2e;cursor:pointer}
-        .mobile-nav{display:none;flex-direction:column;gap:8px;padding:24px;background:rgba(255,255,255,.97);border:1px solid #e5e7eb;border-radius:24px;position:absolute;top:80px;left:16px;right:16px;box-shadow:0 20px 60px rgba(0,0,0,.15);z-index:55}
-        .mobile-nav.open{display:flex}
-        .mobile-link{font-size:17px;font-weight:800;color:#1a1a2e;text-decoration:none;padding:8px 0;letter-spacing:-.3px}
-        .mobile-link:hover{color:#5a4bda}
-        .mobile-login-btn{display:block;text-align:center;background:#0D1127;color:#fff;padding:16px;border-radius:16px;font-weight:800;font-size:14px;border:2px solid #5978F3;text-decoration:none;margin-top:12px}
-
-        @media(max-width:1100px){
-            .nav-pill,.lang-btn,.login-btn{display:none}
-            .mobile-menu-btn{display:block}
-        }
-        @media(min-width:1101px){
-            .mobile-menu-btn{display:none}
-            .mobile-nav{display:none!important}
-        }
-
-        /* ===== FOOTER (matches italostudy.com) ===== */
-        .site-footer{background:#fcfcfc;border-top:1px solid #eaeaea;padding:56px 0 0;position:relative;z-index:10}
-        .footer-container{max-width:1280px;margin:0 auto;padding:0 24px}
-        .footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr 1fr;gap:40px;margin-bottom:48px}
-        .footer-brand{display:flex;flex-direction:column;gap:16px}
-        .footer-brand img{height:32px;width:auto}
-        .footer-desc{font-size:13px;color:#555;line-height:1.7;max-width:280px}
-        .footer-socials{display:flex;gap:8px}
-        .footer-social-icon{width:40px;height:40px;border-radius:6px;background:#fff;border:1px solid #eaeaea;display:flex;align-items:center;justify-content:center;color:#555;text-decoration:none;transition:all .2s;box-shadow:0 1px 3px rgba(0,0,0,.04)}
-        .footer-social-icon:hover{color:#5a4bda;border-color:rgba(90,75,218,.3);transform:translateY(-2px)}
-        .footer-col h4{font-size:14px;font-weight:700;color:#222;margin-bottom:16px;letter-spacing:-.01em}
-        .footer-col ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:10px}
-        .footer-col a{font-size:13px;color:#555;text-decoration:none;transition:color .2s}
-        .footer-col a:hover{color:#5a4bda}
-        .footer-bottom{background:#fafafa;border-top:1px solid #eaeaea;padding:24px 0;margin-top:8px}
-        .footer-bottom-inner{max-width:1280px;margin:0 auto;padding:0 24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px}
-        .footer-bottom-left p{font-size:12px;color:#888;letter-spacing:.02em}
-        .footer-legal{display:flex;gap:20px;margin-top:6px}
-        .footer-legal a{font-size:12px;color:#888;text-decoration:none;transition:color .2s}
-        .footer-legal a:hover{color:#5a4bda}
-        .footer-payments{display:flex;flex-wrap:wrap;align-items:center;gap:14px}
-        .footer-payments img{height:20px;width:auto;opacity:.85}
-
-        @media(max-width:1024px){
-            .footer-grid{grid-template-columns:1fr 1fr}
-            .footer-brand{grid-column:1/-1}
-        }
-        @media(max-width:640px){
-            .footer-grid{grid-template-columns:1fr}
-            .footer-bottom-inner{flex-direction:column;text-align:center}
-            .footer-legal{justify-content:center}
-            .footer-payments{justify-content:center}
-        }
-
-        
-
         *{margin:0;padding:0;box-sizing:border-box}
         body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;color:#1a1a2e;line-height:1.7;padding-top:72px;background:#fff}
         .container{max-width:800px;margin:0 auto;padding:0 20px}
         .wide{max-width:1100px}
-
-        /* Header */
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-
-        /* Breadcrumb */
-        .breadcrumb{padding:12px 0;font-size:13px;color:#888}
-        .breadcrumb a{color:#5a4bda;text-decoration:none}
-        .breadcrumb span{margin:0 6px}
-
         /* Hero */
         .hero{padding:48px 0 40px;border-bottom:1px solid #f0f0f0}
         .hero-badge{display:inline-flex;align-items:center;gap:6px;background:#f0edff;color:#5a4bda;font-size:12px;font-weight:700;padding:6px 14px;border-radius:20px;margin-bottom:16px;text-transform:uppercase;letter-spacing:.5px}
@@ -171,7 +73,6 @@
         .hero-stat{text-align:center}
         .hero-stat .num{font-size:28px;font-weight:900;color:#5a4bda}
         .hero-stat .label{font-size:11px;font-weight:700;color:#888;text-transform:uppercase;letter-spacing:.5px}
-
         /* Content */
         .content{padding:48px 0}
         .content h2{font-size:24px;font-weight:800;color:#0f0f23;margin:40px 0 16px;letter-spacing:-.3px}
@@ -180,7 +81,6 @@
         .content p{font-size:16px;color:#444;margin-bottom:16px}
         .content ul,.content ol{margin:0 0 20px 24px;color:#444}
         .content li{margin-bottom:8px;font-size:15px}
-
         /* Paper Table */
         .paper-table{width:100%;border-collapse:collapse;margin:24px 0 32px;font-size:14px}
         .paper-table th{background:#f8f7ff;color:#5a4bda;font-weight:700;text-align:left;padding:12px 16px;border-bottom:2px solid #e8e5ff;font-size:12px;text-transform:uppercase;letter-spacing:.5px}
@@ -189,7 +89,6 @@
         .paper-table .year{font-weight:800;color:#0f0f23}
         .paper-table .badge{display:inline-block;background:#e8f5e9;color:#2e7d32;font-size:11px;font-weight:700;padding:3px 10px;border-radius:6px}
         .paper-table .badge-new{background:#fff3e0;color:#e65100}
-
         /* CTA Box */
         .cta-box{background:linear-gradient(135deg,#5a4bda,#7c3aed);border-radius:20px;padding:40px;color:#fff;text-align:center;margin:40px 0}
         .cta-box h2{color:#fff;margin:0 0 12px;font-size:26px}
@@ -197,23 +96,19 @@
         .cta-box .btn-white{background:#fff;color:#5a4bda;padding:14px 36px;border-radius:14px;font-weight:800;font-size:15px;text-decoration:none;display:inline-flex;align-items:center;gap:8px;transition:all .2s;border:none;cursor:pointer;box-shadow:0 4px 15px rgba(0,0,0,.15)}
         .cta-box .btn-white:hover{transform:translateY(-2px)}
         .cta-box .sub{font-size:13px;color:rgba(255,255,255,.6);margin-top:12px}
-
         /* Social Proof */
         .social-proof{display:flex;align-items:center;gap:12px;margin-top:16px;justify-content:center}
         .avatars{display:flex}
         .avatars .av{width:32px;height:32px;border-radius:50%;border:2px solid #5a4bda;margin-left:-8px;background:#ddd;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;color:#5a4bda}
         .avatars .av:first-child{margin-left:0}
         .social-proof span{font-size:13px;color:rgba(255,255,255,.7)}
-
         /* Info Card */
         .info-card{background:#f8f7ff;border:1px solid #e8e5ff;border-radius:16px;padding:24px;margin:24px 0}
         .info-card h3{color:#5a4bda;margin:0 0 8px;font-size:16px}
         .info-card p{font-size:14px;margin:0;color:#555}
-
         /* Tip Box */
         .tip-box{background:#fffbeb;border:1px solid #fde68a;border-radius:12px;padding:20px;margin:24px 0;font-size:14px;color:#92400e}
         .tip-box strong{color:#78350f}
-
         /* FAQ */
         .faq{padding:48px 0;background:#f9f9fb}
         .faq h2{text-align:center;font-size:28px;font-weight:800;margin-bottom:32px;color:#0f0f23}
@@ -224,7 +119,6 @@
         .faq-a{font-size:14px;color:#555;margin-top:12px;display:none;line-height:1.7}
         .faq-item.open .faq-a{display:block}
         .faq-item.open .faq-q::after{content:'−'}
-
         /* Related */
         .related{padding:48px 0}
         .related h2{font-size:22px;font-weight:800;margin-bottom:24px;text-align:center}
@@ -233,15 +127,8 @@
         .related-card:hover{border-color:#c4bfff;transform:translateY(-2px)}
         .related-card h3{font-size:15px;font-weight:700;margin:0 0 6px}
         .related-card p{font-size:13px;color:#888;margin:0}
-
-        /* Footer */
-        
-        
-        
-
         /* Mobile */
         @media(max-width:768px){
-            
             .hero-stats{gap:20px}
             .hero-stat .num{font-size:22px}
             .cta-box{padding:28px 20px}
@@ -249,78 +136,203 @@
             .paper-table th,.paper-table td{padding:10px 8px}
         }
     </style>
+<!-- site:assets -->
+<link rel="stylesheet" href="/site-chrome.css?v=045d427f71">
+<script src="/site-chrome.js?v=fa99e77dfd" defer></script>
+<!-- /site:assets -->
 </head>
-<body>
+<body class="sc-page">
 
-<header class="header">
-    <div class="header-inner">
-        <a href="https://italostudy.com" class="logo-link">
-            <img src="https://italostudy.com/logo.webp" alt="ItaloStudy" width="180" height="48">
-        </a>
-        <nav class="nav-pill">
-            <div class="nav-dropdown">
-                <a href="https://italostudy.com/exams" class="nav-link nav-exams">Exams <svg width="10" height="10" viewBox="0 0 10 10" fill="none" style="flex-shrink:0"><path d="M2.5 3.5L5 6.5L7.5 3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-                <div class="dropdown-menu">
-                    <a href="https://italostudy.com/imat-exam-ultimate-guide-2027" class="dropdown-item">IMAT 2027 <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M4.5 3L7.5 6L4.5 9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></a>
-                    <a href="https://italostudy.com/cent-s-exam-ultimate-guide" class="dropdown-item">CEnT-S 2027 <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M4.5 3L7.5 6L4.5 9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></a>
-                </div>
-            </div>
-            <div class="nav-dropdown">
-                <a href="https://app.italostudy.com/mock-exams" class="nav-link">Mocks <svg width="10" height="10" viewBox="0 0 10 10" fill="none" style="flex-shrink:0"><path d="M2.5 3.5L5 6.5L7.5 3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-                <div class="dropdown-menu">
-                    <a href="https://app.italostudy.com/mock-exams" class="dropdown-item">IMAT Mocks <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M4.5 3L7.5 6L4.5 9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></a>
-                    <a href="https://app.italostudy.com/mock-exams" class="dropdown-item">CEnT-S Mocks <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M4.5 3L7.5 6L4.5 9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></a>
-                </div>
-            </div>
-            <a href="https://italostudy.com/resources" class="nav-link">Resources <span class="nav-badge">FREE</span></a>
-            <a href="https://italostudy.com/pricing" class="nav-link">Pricing</a>
-            <a href="https://italostudy.com/courses" class="nav-link">Courses</a>
-            <a href="https://italostudy.com/blog" class="nav-link">Blog</a>
-            <a href="https://italostudy.com/about" class="nav-link">About</a>
-            <a href="https://store.italostudy.com" class="nav-link" target="_blank" rel="noopener">Store</a>
-            <a href="https://italostudy.com/contact" class="nav-link">Contact</a>
-        </nav>
-        <div class="header-right">
-            <button class="lang-btn" aria-label="Language">
-                <img src="https://flagcdn.com/w40/gb.png" alt="EN" width="24" height="16"> <svg width="10" height="10" viewBox="0 0 10 10" fill="none" style="flex-shrink:0"><path d="M2.5 3.5L5 6.5L7.5 3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </button>
-            <a href="https://app.italostudy.com/auth" class="login-btn">Login / Register</a>
-            <button class="mobile-menu-btn" onclick="document.querySelector('.mobile-nav').classList.toggle('open')" aria-label="Menu">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg>
-            </button>
-        </div>
-    </div>
-    <div class="mobile-nav">
-        <a href="https://italostudy.com/imat-exam-ultimate-guide-2027" class="mobile-link">IMAT 2027</a>
-        <a href="https://italostudy.com/cent-s-exam-ultimate-guide" class="mobile-link">CEnT-S 2027</a>
-        <a href="https://app.italostudy.com/mock-exams" class="mobile-link">Mocks</a>
-        <a href="https://italostudy.com/resources" class="mobile-link">Resources</a>
-        <a href="https://italostudy.com/pricing" class="mobile-link">Pricing</a>
-        <a href="https://italostudy.com/courses" class="mobile-link">Courses</a>
-        <a href="https://italostudy.com/blog" class="mobile-link">Blog</a>
-        <a href="https://italostudy.com/about" class="mobile-link">About</a>
-        <a href="https://store.italostudy.com" class="mobile-link" target="_blank">Store</a>
-        <a href="https://italostudy.com/contact" class="mobile-link">Contact</a>
-        <a href="https://app.italostudy.com/auth" class="mobile-login-btn">Login / Register</a>
-    </div>
+<!-- site:header -->
+<div class="sc" data-sc-header>
+<header class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 shadow-[0_4px_20px_rgba(0,0,0,0.03)]">
+<div class="absolute inset-0 bg-white/95 backdrop-blur-md border-b border-slate-200/50 -z-10 pointer-events-none"></div>
+<div class="sc-wrap px-4 lg:px-8 h-[80px] flex items-center justify-between">
+<div class="flex items-center gap-4 lg:gap-8">
+<button type="button" class="xl:hidden text-slate-900" aria-label="Open navigation menu" aria-expanded="false" data-sc-menu-open><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu" aria-hidden="true"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button>
+<a href="/" class="flex items-center shrink-0 notranslate" translate="no"><img src="/logo.webp" alt="ItaloStudy Logo" width="136" height="32" class="h-8 md:h-10 w-auto object-contain"></a>
+<div class="hidden xl:block relative" data-sc-dropdown>
+<button type="button" class="flex items-center gap-2 border border-indigo-200/70 px-5 py-2.5 rounded-lg text-[#5a4bda] font-bold shadow-sm hover:shadow hover:bg-indigo-50/50 transition-all bg-white text-[15px]" aria-expanded="false" data-sc-toggle><span>Exams</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down sc-caret w-4 h-4 transition-transform" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button>
+<div class="absolute top-full left-0 mt-3 w-[700px] bg-white border border-slate-200 shadow-2xl rounded-xl overflow-hidden z-50 flex h-[400px]" data-sc-panel hidden>
+<div class="w-1/3 bg-slate-50 border-r border-slate-200 py-3 flex flex-col">
+<a href="/imat" class="sc-exam flex items-center justify-between px-4 py-3 text-left transition-colors border-l-4 border-transparent hover:bg-slate-100 is-active" data-sc-exam="imat"><span class="flex items-center gap-3"><span class="sc-exam-icon w-8 h-8 rounded-lg flex items-center justify-center shrink-0 transition-colors bg-slate-200 text-slate-500"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-stethoscope w-5 h-5" aria-hidden="true"><path d="M11 2v2"></path><path d="M5 2v2"></path><path d="M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1"></path><path d="M8 15a6 6 0 0 0 12 0v-3"></path><circle cx="20" cy="10" r="2"></circle></svg></span><span class="sc-exam-name font-bold text-[14px] text-slate-600">IMAT (Medicine)</span></span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right sc-exam-arrow w-4 h-4 transition-colors text-transparent" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></a>
+<a href="/cent-s" class="sc-exam flex items-center justify-between px-4 py-3 text-left transition-colors border-l-4 border-transparent hover:bg-slate-100" data-sc-exam="cents"><span class="flex items-center gap-3"><span class="sc-exam-icon w-8 h-8 rounded-lg flex items-center justify-center shrink-0 transition-colors bg-slate-200 text-slate-500"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-text w-5 h-5" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg></span><span class="sc-exam-name font-bold text-[14px] text-slate-600">CEnT-S</span></span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right sc-exam-arrow w-4 h-4 transition-colors text-transparent" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></a>
+<a href="/tolc-exam-ultimate-guide-2027" class="sc-exam flex items-center justify-between px-4 py-3 text-left transition-colors border-l-4 border-transparent hover:bg-slate-100" data-sc-exam="tolc"><span class="flex items-center gap-3"><span class="sc-exam-icon w-8 h-8 rounded-lg flex items-center justify-center shrink-0 transition-colors bg-slate-200 text-slate-500"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-graduation-cap w-5 h-5" aria-hidden="true"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"></path><path d="M22 10v6"></path><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"></path></svg></span><span class="sc-exam-name font-bold text-[14px] text-slate-600">TOLC (CISIA)</span></span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right sc-exam-arrow w-4 h-4 transition-colors text-transparent" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></a>
+</div>
+<div class="w-2/3 bg-white p-6 overflow-y-auto" data-sc-hub="imat">
+<div class="flex items-center justify-between mb-4 pb-2 border-b border-slate-100"><span class="font-black text-slate-900 flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-stethoscope w-5 h-5" aria-hidden="true"><path d="M11 2v2"></path><path d="M5 2v2"></path><path d="M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1"></path><path d="M8 15a6 6 0 0 0 12 0v-3"></path><circle cx="20" cy="10" r="2"></circle></svg>IMAT (Medicine) Hub</span><a href="/imat" class="text-xs font-bold text-indigo-600 hover:text-indigo-800 transition-colors">View Main Guide &rarr;</a></div>
+<div class="grid grid-cols-2 gap-3">
+<a href="/imat" class="flex items-center gap-2.5 px-3 py-2.5 bg-white border border-slate-200 rounded-lg shadow-sm hover:border-indigo-400 hover:shadow-md transition-all group"><span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-indigo-500 transition-colors shrink-0"></span><span class="text-[13px] font-semibold text-slate-900 group-hover:text-indigo-700 leading-tight">Ultimate Guide 2027</span></a>
+<a href="/imat-past-papers" class="flex items-center gap-2.5 px-3 py-2.5 bg-white border border-slate-200 rounded-lg shadow-sm hover:border-indigo-400 hover:shadow-md transition-all group"><span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-indigo-500 transition-colors shrink-0"></span><span class="text-[13px] font-semibold text-slate-900 group-hover:text-indigo-700 leading-tight">Past Papers (2016-2026)</span></a>
+<a href="/imat-mock" class="flex items-center gap-2.5 px-3 py-2.5 bg-white border border-slate-200 rounded-lg shadow-sm hover:border-indigo-400 hover:shadow-md transition-all group"><span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-indigo-500 transition-colors shrink-0"></span><span class="text-[13px] font-semibold text-slate-900 group-hover:text-indigo-700 leading-tight">Free Practice Test</span></a>
+<a href="/imat-score-calculator" class="flex items-center gap-2.5 px-3 py-2.5 bg-white border border-slate-200 rounded-lg shadow-sm hover:border-indigo-400 hover:shadow-md transition-all group"><span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-indigo-500 transition-colors shrink-0"></span><span class="text-[13px] font-semibold text-slate-900 group-hover:text-indigo-700 leading-tight">Score Calculator</span></a>
+<a href="/imat-cutoff-estimator" class="flex items-center gap-2.5 px-3 py-2.5 bg-white border border-slate-200 rounded-lg shadow-sm hover:border-indigo-400 hover:shadow-md transition-all group"><span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-indigo-500 transition-colors shrink-0"></span><span class="text-[13px] font-semibold text-slate-900 group-hover:text-indigo-700 leading-tight">Cutoff Estimator</span></a>
+<a href="/imat-question-bank" class="flex items-center gap-2.5 px-3 py-2.5 bg-white border border-slate-200 rounded-lg shadow-sm hover:border-indigo-400 hover:shadow-md transition-all group"><span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-indigo-500 transition-colors shrink-0"></span><span class="text-[13px] font-semibold text-slate-900 group-hover:text-indigo-700 leading-tight">Question Bank (2000+)</span></a>
+<a href="/imat-preparation-books" class="flex items-center gap-2.5 px-3 py-2.5 bg-white border border-slate-200 rounded-lg shadow-sm hover:border-indigo-400 hover:shadow-md transition-all group"><span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-indigo-500 transition-colors shrink-0"></span><span class="text-[13px] font-semibold text-slate-900 group-hover:text-indigo-700 leading-tight">Preparation Books</span></a>
+<a href="/imat-scoring-system" class="flex items-center gap-2.5 px-3 py-2.5 bg-white border border-slate-200 rounded-lg shadow-sm hover:border-indigo-400 hover:shadow-md transition-all group"><span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-indigo-500 transition-colors shrink-0"></span><span class="text-[13px] font-semibold text-slate-900 group-hover:text-indigo-700 leading-tight">Scoring System (+1.5/-0.4)</span></a>
+<a href="/imat-vs-neet" class="flex items-center gap-2.5 px-3 py-2.5 bg-white border border-slate-200 rounded-lg shadow-sm hover:border-indigo-400 hover:shadow-md transition-all group"><span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-indigo-500 transition-colors shrink-0"></span><span class="text-[13px] font-semibold text-slate-900 group-hover:text-indigo-700 leading-tight">IMAT vs NEET Guide</span></a>
+<a href="/tolc-med-vs-imat" class="flex items-center gap-2.5 px-3 py-2.5 bg-white border border-slate-200 rounded-lg shadow-sm hover:border-indigo-400 hover:shadow-md transition-all group"><span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-indigo-500 transition-colors shrink-0"></span><span class="text-[13px] font-semibold text-slate-900 group-hover:text-indigo-700 leading-tight">TOLC-MED vs IMAT</span></a>
+<a href="/imat-from-india" class="flex items-center gap-2.5 px-3 py-2.5 bg-white border border-slate-200 rounded-lg shadow-sm hover:border-indigo-400 hover:shadow-md transition-all group"><span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-indigo-500 transition-colors shrink-0"></span><span class="text-[13px] font-semibold text-slate-900 group-hover:text-indigo-700 leading-tight">IMAT from India</span></a>
+<a href="/study-medicine-italy-from-pakistan" class="flex items-center gap-2.5 px-3 py-2.5 bg-white border border-slate-200 rounded-lg shadow-sm hover:border-indigo-400 hover:shadow-md transition-all group"><span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-indigo-500 transition-colors shrink-0"></span><span class="text-[13px] font-semibold text-slate-900 group-hover:text-indigo-700 leading-tight">Medicine from Pakistan</span></a>
+<a href="/study-medicine-italy-from-bangladesh" class="flex items-center gap-2.5 px-3 py-2.5 bg-white border border-slate-200 rounded-lg shadow-sm hover:border-indigo-400 hover:shadow-md transition-all group"><span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-indigo-500 transition-colors shrink-0"></span><span class="text-[13px] font-semibold text-slate-900 group-hover:text-indigo-700 leading-tight">Medicine from Bangladesh</span></a>
+<a href="/imat-syllabus-2027" class="flex items-center gap-2.5 px-3 py-2.5 bg-white border border-slate-200 rounded-lg shadow-sm hover:border-indigo-400 hover:shadow-md transition-all group"><span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-indigo-500 transition-colors shrink-0"></span><span class="text-[13px] font-semibold text-slate-900 group-hover:text-indigo-700 leading-tight">Detailed Syllabus 2027</span></a>
+<a href="/imat-exam-pattern-2027" class="flex items-center gap-2.5 px-3 py-2.5 bg-white border border-slate-200 rounded-lg shadow-sm hover:border-indigo-400 hover:shadow-md transition-all group"><span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-indigo-500 transition-colors shrink-0"></span><span class="text-[13px] font-semibold text-slate-900 group-hover:text-indigo-700 leading-tight">Exam Pattern &amp; Scoring</span></a>
+<a href="/imat-cutoff-trends-2027" class="flex items-center gap-2.5 px-3 py-2.5 bg-white border border-slate-200 rounded-lg shadow-sm hover:border-indigo-400 hover:shadow-md transition-all group"><span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-indigo-500 transition-colors shrink-0"></span><span class="text-[13px] font-semibold text-slate-900 group-hover:text-indigo-700 leading-tight">Historical Cutoff Trends</span></a>
+<a href="/imat-preparation-strategy-2027" class="flex items-center gap-2.5 px-3 py-2.5 bg-white border border-slate-200 rounded-lg shadow-sm hover:border-indigo-400 hover:shadow-md transition-all group"><span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-indigo-500 transition-colors shrink-0"></span><span class="text-[13px] font-semibold text-slate-900 group-hover:text-indigo-700 leading-tight">90-Day Prep Strategy</span></a>
+<a href="/imat-mock" class="flex items-center gap-2.5 px-3 py-2.5 bg-white border border-slate-200 rounded-lg shadow-sm hover:border-indigo-400 hover:shadow-md transition-all group"><span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-indigo-500 transition-colors shrink-0"></span><span class="text-[13px] font-semibold text-slate-900 group-hover:text-indigo-700 leading-tight">Free Mock Test 2027</span></a>
+<a href="/imat-eligibility-criteria-2027" class="flex items-center gap-2.5 px-3 py-2.5 bg-white border border-slate-200 rounded-lg shadow-sm hover:border-indigo-400 hover:shadow-md transition-all group"><span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-indigo-500 transition-colors shrink-0"></span><span class="text-[13px] font-semibold text-slate-900 group-hover:text-indigo-700 leading-tight">Eligibility &amp; Requirements</span></a>
+<a href="/imat-registration-2027" class="flex items-center gap-2.5 px-3 py-2.5 bg-white border border-slate-200 rounded-lg shadow-sm hover:border-indigo-400 hover:shadow-md transition-all group"><span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-indigo-500 transition-colors shrink-0"></span><span class="text-[13px] font-semibold text-slate-900 group-hover:text-indigo-700 leading-tight">Registration Walkthrough</span></a>
+<a href="/imat-exam-dates-2027" class="flex items-center gap-2.5 px-3 py-2.5 bg-white border border-slate-200 rounded-lg shadow-sm hover:border-indigo-400 hover:shadow-md transition-all group"><span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-indigo-500 transition-colors shrink-0"></span><span class="text-[13px] font-semibold text-slate-900 group-hover:text-indigo-700 leading-tight">Important Exam Dates</span></a>
+<a href="/imat-mock" class="flex items-center gap-2.5 px-3 py-2.5 bg-white border border-slate-200 rounded-lg shadow-sm hover:border-indigo-400 hover:shadow-md transition-all group"><span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-indigo-500 transition-colors shrink-0"></span><span class="text-[13px] font-semibold text-slate-900 group-hover:text-indigo-700 leading-tight">Full Exam Simulations</span></a>
+</div></div>
+<div class="w-2/3 bg-white p-6 overflow-y-auto" data-sc-hub="cents" hidden>
+<div class="flex items-center justify-between mb-4 pb-2 border-b border-slate-100"><span class="font-black text-slate-900 flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-text w-5 h-5" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg>CEnT-S Hub</span><a href="/cent-s" class="text-xs font-bold text-indigo-600 hover:text-indigo-800 transition-colors">View Main Guide &rarr;</a></div>
+<div class="grid grid-cols-2 gap-3">
+<a href="/cent-s" class="flex items-center gap-2.5 px-3 py-2.5 bg-white border border-slate-200 rounded-lg shadow-sm hover:border-indigo-400 hover:shadow-md transition-all group"><span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-indigo-500 transition-colors shrink-0"></span><span class="text-[13px] font-semibold text-slate-900 group-hover:text-indigo-700 leading-tight">Ultimate Guide 2027</span></a>
+<a href="/cent-s-exam-fees" class="flex items-center gap-2.5 px-3 py-2.5 bg-white border border-slate-200 rounded-lg shadow-sm hover:border-indigo-400 hover:shadow-md transition-all group"><span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-indigo-500 transition-colors shrink-0"></span><span class="text-[13px] font-semibold text-slate-900 group-hover:text-indigo-700 leading-tight">Exam Fees (€35 Guide)</span></a>
+<a href="/cent-s-mock" class="flex items-center gap-2.5 px-3 py-2.5 bg-white border border-slate-200 rounded-lg shadow-sm hover:border-indigo-400 hover:shadow-md transition-all group"><span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-indigo-500 transition-colors shrink-0"></span><span class="text-[13px] font-semibold text-slate-900 group-hover:text-indigo-700 leading-tight">Free Practice Test</span></a>
+<a href="/cent-s-for-turkish-students" class="flex items-center gap-2.5 px-3 py-2.5 bg-white border border-slate-200 rounded-lg shadow-sm hover:border-indigo-400 hover:shadow-md transition-all group"><span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-indigo-500 transition-colors shrink-0"></span><span class="text-[13px] font-semibold text-slate-900 group-hover:text-indigo-700 leading-tight">For Turkish Students</span></a>
+<a href="/cent-s-syllabus-2027" class="flex items-center gap-2.5 px-3 py-2.5 bg-white border border-slate-200 rounded-lg shadow-sm hover:border-indigo-400 hover:shadow-md transition-all group"><span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-indigo-500 transition-colors shrink-0"></span><span class="text-[13px] font-semibold text-slate-900 group-hover:text-indigo-700 leading-tight">Detailed Syllabus 2027</span></a>
+<a href="/cent-s-exam-pattern-2027" class="flex items-center gap-2.5 px-3 py-2.5 bg-white border border-slate-200 rounded-lg shadow-sm hover:border-indigo-400 hover:shadow-md transition-all group"><span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-indigo-500 transition-colors shrink-0"></span><span class="text-[13px] font-semibold text-slate-900 group-hover:text-indigo-700 leading-tight">Exam Pattern &amp; Scoring</span></a>
+<a href="/cent-s-cutoff-2027" class="flex items-center gap-2.5 px-3 py-2.5 bg-white border border-slate-200 rounded-lg shadow-sm hover:border-indigo-400 hover:shadow-md transition-all group"><span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-indigo-500 transition-colors shrink-0"></span><span class="text-[13px] font-semibold text-slate-900 group-hover:text-indigo-700 leading-tight">Historical Cutoff Trends</span></a>
+<a href="/cent-s-mock" class="flex items-center gap-2.5 px-3 py-2.5 bg-white border border-slate-200 rounded-lg shadow-sm hover:border-indigo-400 hover:shadow-md transition-all group"><span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-indigo-500 transition-colors shrink-0"></span><span class="text-[13px] font-semibold text-slate-900 group-hover:text-indigo-700 leading-tight">Free Full-Length Mock</span></a>
+<a href="/cent-s-previous-year-papers-pdf" class="flex items-center gap-2.5 px-3 py-2.5 bg-white border border-slate-200 rounded-lg shadow-sm hover:border-indigo-400 hover:shadow-md transition-all group"><span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-indigo-500 transition-colors shrink-0"></span><span class="text-[13px] font-semibold text-slate-900 group-hover:text-indigo-700 leading-tight">Past Papers (2020-2025)</span></a>
+<a href="/cent-s-preparation-strategy-2027" class="flex items-center gap-2.5 px-3 py-2.5 bg-white border border-slate-200 rounded-lg shadow-sm hover:border-indigo-400 hover:shadow-md transition-all group"><span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-indigo-500 transition-colors shrink-0"></span><span class="text-[13px] font-semibold text-slate-900 group-hover:text-indigo-700 leading-tight">6-Month Study Plan</span></a>
+<a href="/best-books-for-cent-s-2027" class="flex items-center gap-2.5 px-3 py-2.5 bg-white border border-slate-200 rounded-lg shadow-sm hover:border-indigo-400 hover:shadow-md transition-all group"><span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-indigo-500 transition-colors shrink-0"></span><span class="text-[13px] font-semibold text-slate-900 group-hover:text-indigo-700 leading-tight">Recommended Book List</span></a>
+<a href="/cent-s-eligibility-criteria" class="flex items-center gap-2.5 px-3 py-2.5 bg-white border border-slate-200 rounded-lg shadow-sm hover:border-indigo-400 hover:shadow-md transition-all group"><span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-indigo-500 transition-colors shrink-0"></span><span class="text-[13px] font-semibold text-slate-900 group-hover:text-indigo-700 leading-tight">Eligibility Requirements</span></a>
+<a href="/cent-s-registration-process-2027" class="flex items-center gap-2.5 px-3 py-2.5 bg-white border border-slate-200 rounded-lg shadow-sm hover:border-indigo-400 hover:shadow-md transition-all group"><span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-indigo-500 transition-colors shrink-0"></span><span class="text-[13px] font-semibold text-slate-900 group-hover:text-indigo-700 leading-tight">Registration Walkthrough</span></a>
+<a href="/cent-s-important-dates-2027" class="flex items-center gap-2.5 px-3 py-2.5 bg-white border border-slate-200 rounded-lg shadow-sm hover:border-indigo-400 hover:shadow-md transition-all group"><span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-indigo-500 transition-colors shrink-0"></span><span class="text-[13px] font-semibold text-slate-900 group-hover:text-indigo-700 leading-tight">Important Exam Dates</span></a>
+<a href="/cent-s-mock" class="flex items-center gap-2.5 px-3 py-2.5 bg-white border border-slate-200 rounded-lg shadow-sm hover:border-indigo-400 hover:shadow-md transition-all group"><span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-indigo-500 transition-colors shrink-0"></span><span class="text-[13px] font-semibold text-slate-900 group-hover:text-indigo-700 leading-tight">Full Exam Simulations</span></a>
+</div></div>
+<div class="w-2/3 bg-white p-6 overflow-y-auto" data-sc-hub="tolc" hidden>
+<div class="flex items-center justify-between mb-4 pb-2 border-b border-slate-100"><span class="font-black text-slate-900 flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-graduation-cap w-5 h-5" aria-hidden="true"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"></path><path d="M22 10v6"></path><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"></path></svg>TOLC (CISIA) Hub</span><a href="/tolc-exam-ultimate-guide-2027" class="text-xs font-bold text-indigo-600 hover:text-indigo-800 transition-colors">View Main Guide &rarr;</a></div>
+<div class="grid grid-cols-2 gap-3">
+<a href="/tolc-exam-ultimate-guide-2027" class="flex items-center gap-2.5 px-3 py-2.5 bg-white border border-slate-200 rounded-lg shadow-sm hover:border-indigo-400 hover:shadow-md transition-all group"><span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-indigo-500 transition-colors shrink-0"></span><span class="text-[13px] font-semibold text-slate-900 group-hover:text-indigo-700 leading-tight">TOLC Ultimate Guide 2027</span></a>
+<a href="/tolc-med-vs-imat" class="flex items-center gap-2.5 px-3 py-2.5 bg-white border border-slate-200 rounded-lg shadow-sm hover:border-indigo-400 hover:shadow-md transition-all group"><span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-indigo-500 transition-colors shrink-0"></span><span class="text-[13px] font-semibold text-slate-900 group-hover:text-indigo-700 leading-tight">TOLC-MED vs IMAT</span></a>
+<a href="/tolc-syllabus-2027" class="flex items-center gap-2.5 px-3 py-2.5 bg-white border border-slate-200 rounded-lg shadow-sm hover:border-indigo-400 hover:shadow-md transition-all group"><span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-indigo-500 transition-colors shrink-0"></span><span class="text-[13px] font-semibold text-slate-900 group-hover:text-indigo-700 leading-tight">Detailed Syllabus 2027</span></a>
+<a href="/tolc-exam-pattern-2027" class="flex items-center gap-2.5 px-3 py-2.5 bg-white border border-slate-200 rounded-lg shadow-sm hover:border-indigo-400 hover:shadow-md transition-all group"><span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-indigo-500 transition-colors shrink-0"></span><span class="text-[13px] font-semibold text-slate-900 group-hover:text-indigo-700 leading-tight">Exam Pattern &amp; Scoring</span></a>
+<a href="/tolc-cutoff-trends-2027" class="flex items-center gap-2.5 px-3 py-2.5 bg-white border border-slate-200 rounded-lg shadow-sm hover:border-indigo-400 hover:shadow-md transition-all group"><span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-indigo-500 transition-colors shrink-0"></span><span class="text-[13px] font-semibold text-slate-900 group-hover:text-indigo-700 leading-tight">Historical Cutoff Trends</span></a>
+<a href="/tolc-preparation-strategy-2027" class="flex items-center gap-2.5 px-3 py-2.5 bg-white border border-slate-200 rounded-lg shadow-sm hover:border-indigo-400 hover:shadow-md transition-all group"><span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-indigo-500 transition-colors shrink-0"></span><span class="text-[13px] font-semibold text-slate-900 group-hover:text-indigo-700 leading-tight">90-Day Prep Strategy</span></a>
+<a href="/tolc-mock-test-free-2027" class="flex items-center gap-2.5 px-3 py-2.5 bg-white border border-slate-200 rounded-lg shadow-sm hover:border-indigo-400 hover:shadow-md transition-all group"><span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-indigo-500 transition-colors shrink-0"></span><span class="text-[13px] font-semibold text-slate-900 group-hover:text-indigo-700 leading-tight">Free Mock Test 2027</span></a>
+<a href="/tolc-best-books-2027" class="flex items-center gap-2.5 px-3 py-2.5 bg-white border border-slate-200 rounded-lg shadow-sm hover:border-indigo-400 hover:shadow-md transition-all group"><span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-indigo-500 transition-colors shrink-0"></span><span class="text-[13px] font-semibold text-slate-900 group-hover:text-indigo-700 leading-tight">Best Books recommended</span></a>
+<a href="/tolc-eligibility-criteria-2027" class="flex items-center gap-2.5 px-3 py-2.5 bg-white border border-slate-200 rounded-lg shadow-sm hover:border-indigo-400 hover:shadow-md transition-all group"><span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-indigo-500 transition-colors shrink-0"></span><span class="text-[13px] font-semibold text-slate-900 group-hover:text-indigo-700 leading-tight">Eligibility &amp; Requirements</span></a>
+<a href="/tolc-registration-2027" class="flex items-center gap-2.5 px-3 py-2.5 bg-white border border-slate-200 rounded-lg shadow-sm hover:border-indigo-400 hover:shadow-md transition-all group"><span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-indigo-500 transition-colors shrink-0"></span><span class="text-[13px] font-semibold text-slate-900 group-hover:text-indigo-700 leading-tight">Registration Walkthrough</span></a>
+<a href="/tolc-exam-dates-2027" class="flex items-center gap-2.5 px-3 py-2.5 bg-white border border-slate-200 rounded-lg shadow-sm hover:border-indigo-400 hover:shadow-md transition-all group"><span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-indigo-500 transition-colors shrink-0"></span><span class="text-[13px] font-semibold text-slate-900 group-hover:text-indigo-700 leading-tight">Important Exam Dates</span></a>
+<a href="/imat-vs-cents-2027" class="flex items-center gap-2.5 px-3 py-2.5 bg-white border border-slate-200 rounded-lg shadow-sm hover:border-indigo-400 hover:shadow-md transition-all group"><span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-indigo-500 transition-colors shrink-0"></span><span class="text-[13px] font-semibold text-slate-900 group-hover:text-indigo-700 leading-tight">TOLC vs IMAT</span></a>
+<a href="/til-i-exam-guide-2027" class="flex items-center gap-2.5 px-3 py-2.5 bg-white border border-slate-200 rounded-lg shadow-sm hover:border-indigo-400 hover:shadow-md transition-all group"><span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-indigo-500 transition-colors shrink-0"></span><span class="text-[13px] font-semibold text-slate-900 group-hover:text-indigo-700 leading-tight">TIL-I PoliTo Guide 2027</span></a>
+</div></div>
+</div></div>
+<nav class="hidden xl:flex items-center gap-3.5 2xl:gap-5" aria-label="Main">
+<div class="relative" data-sc-dropdown>
+<button type="button" class="flex items-center gap-1 text-[14px] 2xl:text-[15px] font-semibold text-slate-900 hover:text-[#5a4bda] transition-colors whitespace-nowrap" aria-expanded="false" data-sc-toggle>Mocks<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down sc-caret w-4 h-4 transition-transform" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button>
+<div class="absolute top-full left-0 mt-3 w-48 bg-white border border-slate-200 shadow-xl rounded-xl overflow-hidden z-50 flex flex-col py-2" data-sc-panel hidden><a href="/imat-mock" class="px-4 py-2 hover:bg-slate-50 text-[14px] font-medium text-slate-900 hover:text-indigo-600 transition-colors">IMAT Mocks</a><a href="/cent-s-mock" class="px-4 py-2 hover:bg-slate-50 text-[14px] font-medium text-slate-900 hover:text-indigo-600 transition-colors">CEnT-S Mocks</a></div>
+</div>
+<a href="/resources" class="text-[14px] 2xl:text-[15px] font-semibold text-slate-900 hover:text-[#5a4bda] transition-colors whitespace-nowrap flex items-center gap-1.5">Resources<span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-700 rounded text-[9px] font-black uppercase tracking-wider">Free</span></a>
+<a href="/pricing" class="text-[14px] 2xl:text-[15px] font-semibold text-slate-900 hover:text-[#5a4bda] transition-colors whitespace-nowrap">Pricing</a>
+<a href="/courses" class="text-[14px] 2xl:text-[15px] font-semibold text-slate-900 hover:text-[#5a4bda] transition-colors whitespace-nowrap">Courses</a>
+<a href="/blog" class="text-[14px] 2xl:text-[15px] font-semibold text-slate-900 hover:text-[#5a4bda] transition-colors whitespace-nowrap">Blog</a>
+<a href="/about" class="text-[14px] 2xl:text-[15px] font-semibold text-slate-900 hover:text-[#5a4bda] transition-colors whitespace-nowrap">About</a>
+<a href="https://store.italostudy.com" class="text-[14px] 2xl:text-[15px] font-semibold text-slate-900 hover:text-[#5a4bda] transition-colors whitespace-nowrap">Store</a>
+<a href="/contact" class="text-[14px] 2xl:text-[15px] font-semibold text-slate-900 hover:text-[#5a4bda] transition-colors whitespace-nowrap">Contact</a>
+</nav>
+</div>
+<div class="flex items-center gap-1.5 sm:gap-2.5 xl:gap-4 shrink-0">
+<a href="/doubtster-ai-video-explanations" title="Doubtster video explanations" class="group relative inline-flex items-center justify-center gap-1.5 h-9 px-2 sm:pl-2 sm:pr-3 xl:px-2 2xl:pr-3 rounded-full bg-slate-900/[0.03] hover:bg-slate-900/[0.06] border border-slate-900/10 hover:border-slate-900/20 transition-all duration-200 shrink-0 whitespace-nowrap"><img src="/doubtster-icon.svg" alt="Doubtster" width="20" height="20" class="w-5 h-5 rounded-[5px] object-contain"><span class="hidden sm:inline xl:hidden 2xl:inline text-[13px] font-semibold text-[#1d1d1f] tracking-tight">Doubtster</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right hidden sm:block xl:hidden 2xl:block w-3.5 h-3.5 text-slate-400 group-hover:text-slate-800 group-hover:translate-x-0.5 transition-all duration-200 shrink-0" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></a>
+<div class="relative" data-sc-dropdown>
+<button type="button" class="flex items-center gap-1 sm:gap-2 text-slate-600 hover:text-[#5a4bda] transition-colors py-1.5 px-1 sm:px-2" aria-label="Change language" aria-expanded="false" data-sc-toggle><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 30" class="w-5 sm:w-6 lg:w-7 h-auto rounded-[2px] shadow-sm" aria-hidden="true"><path d="M0,0 v30 h60 v-30 z" fill="#012169"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#C8102E" stroke-width="2.5"/><path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/><path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"/></svg><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down sc-caret w-3.5 h-3.5 sm:w-4 sm:h-4 lg:w-5 lg:h-5 transition-transform opacity-70" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button>
+<div class="absolute top-full right-0 mt-2 w-40 lg:w-44 bg-white border border-slate-200 shadow-xl rounded-xl overflow-hidden z-50 py-2 notranslate" translate="no" data-sc-panel hidden>
+<span class="w-full flex items-center gap-3 px-4 py-2.5 text-[15px] font-bold text-indigo-600 bg-indigo-50/30" aria-current="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 30" class="w-6 lg:w-7 h-auto rounded-[2px] shadow-sm shrink-0" aria-hidden="true"><path d="M0,0 v30 h60 v-30 z" fill="#012169"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#C8102E" stroke-width="2.5"/><path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/><path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"/></svg>English</span>
+<a href="/it" data-sc-lang="IT" class="w-full flex items-center gap-3 px-4 py-2.5 text-[15px] hover:bg-slate-50 transition-colors font-medium text-slate-900"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 30" class="w-6 lg:w-7 h-auto rounded-[2px] shadow-sm shrink-0" aria-hidden="true"><path d="M0,0 h20 v30 h-20 z" fill="#009246"/><path d="M20,0 h20 v30 h-20 z" fill="#fff"/><path d="M40,0 h20 v30 h-20 z" fill="#ce2b37"/></svg>Italiano</a>
+<a href="/tr" data-sc-lang="TR" class="w-full flex items-center gap-3 px-4 py-2.5 text-[15px] hover:bg-slate-50 transition-colors font-medium text-slate-900"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" class="w-6 lg:w-7 h-auto rounded-[2px] shadow-sm shrink-0" aria-hidden="true"><rect width="1200" height="600" fill="#E30A17"/><circle cx="425" cy="300" r="150" fill="#fff"/><circle cx="463" cy="300" r="120" fill="#E30A17"/><polygon points="583,300 697,337 626,240 626,360 697,263" fill="#fff"/></svg>Türkçe</a>
+</div></div>
+<a href="https://app.italostudy.com/auth" data-sc-login class="bg-gradient-to-r from-[#5a4bda] to-indigo-600 hover:from-[#4a3eb3] hover:to-indigo-700 text-white font-bold rounded-lg px-2.5 sm:px-4 xl:px-5 h-9 md:h-[42px] flex items-center justify-center shadow-[0_4px_14px_0_rgba(90,75,218,0.39)] hover:shadow-[0_6px_20px_rgba(90,75,218,0.23)] hover:-translate-y-0.5 transition-all duration-200 text-[12px] sm:text-[13px] lg:text-[14px] whitespace-nowrap"><span class="sm:hidden" data-sc-login-short>Login</span><span class="hidden sm:inline" data-sc-login-label>Login / Register</span></a>
+</div>
+</div>
+<div class="bg-white/95 backdrop-blur-md border-t border-slate-100 h-12"><div class="sc-wrap px-4 lg:px-8 h-full flex items-center">
+<nav class="sc-tabs flex items-center gap-6 md:gap-10 px-1 py-2 overflow-x-auto whitespace-nowrap" aria-label="On this page">
+<a href="#overview" class="sc-tab relative py-1 text-[11px] font-black uppercase tracking-[0.16em] transition-colors duration-300 text-slate-500 hover:text-slate-900 is-active" data-sc-tab="overview">Overview</a>
+<a href="#papers" class="sc-tab relative py-1 text-[11px] font-black uppercase tracking-[0.16em] transition-colors duration-300 text-slate-500 hover:text-slate-900" data-sc-tab="papers">All Papers</a>
+<a href="#subjects" class="sc-tab relative py-1 text-[11px] font-black uppercase tracking-[0.16em] transition-colors duration-300 text-slate-500 hover:text-slate-900" data-sc-tab="subjects">By Subject</a>
+<a href="#how-to-use" class="sc-tab relative py-1 text-[11px] font-black uppercase tracking-[0.16em] transition-colors duration-300 text-slate-500 hover:text-slate-900" data-sc-tab="how-to-use">How to Use</a>
+<a href="#trends" class="sc-tab relative py-1 text-[11px] font-black uppercase tracking-[0.16em] transition-colors duration-300 text-slate-500 hover:text-slate-900" data-sc-tab="trends">Score Trends</a>
+<a href="#mistakes" class="sc-tab relative py-1 text-[11px] font-black uppercase tracking-[0.16em] transition-colors duration-300 text-slate-500 hover:text-slate-900" data-sc-tab="mistakes">Mistakes</a>
+<a href="#faqs" class="sc-tab relative py-1 text-[11px] font-black uppercase tracking-[0.16em] transition-colors duration-300 text-slate-500 hover:text-slate-900" data-sc-tab="faqs">FAQs</a>
+</nav></div></div>
+<div class="absolute bottom-0 left-0 right-0 h-[3px] bg-[#fca311] origin-left z-50" style="transform:scaleX(0)" data-sc-progress></div>
 </header>
+<div class="xl:hidden fixed inset-0 z-[100] bg-white flex flex-col" role="dialog" aria-modal="true" aria-label="Menu" data-sc-menu hidden>
+<div class="h-[72px] px-4 flex items-center justify-between border-b border-[#eaeaea] shrink-0"><a href="/" class="shrink-0 notranslate" translate="no"><img src="/logo.webp" alt="ItaloStudy Logo" width="136" height="32" class="h-8 w-auto object-contain"></a><button type="button" class="text-[#333333]" aria-label="Close navigation menu" data-sc-menu-close><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button></div>
+<div class="flex-1 overflow-y-auto flex flex-col">
+<details class="border-b border-[#eaeaea]"><summary class="flex items-center justify-between p-4 hover:bg-slate-50 transition-colors cursor-pointer"><span class="flex items-center gap-3"><span class="w-10 h-10 rounded-lg bg-indigo-50 text-indigo-600 flex items-center justify-center shrink-0"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-stethoscope w-5 h-5" aria-hidden="true"><path d="M11 2v2"></path><path d="M5 2v2"></path><path d="M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1"></path><path d="M8 15a6 6 0 0 0 12 0v-3"></path><circle cx="20" cy="10" r="2"></circle></svg></span><span class="font-bold text-[#333333] text-[16px]">IMAT (Medicine)</span></span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down sc-caret w-5 h-5 text-[#777777] transition-transform" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="p-4 border-t border-[#eaeaea] bg-slate-50 flex flex-col gap-1" data-sc-mobile-hub="imat"><a href="/imat" class="flex items-center justify-center px-4 py-3 bg-indigo-600 text-white rounded-lg font-bold mb-3">View Main IMAT (Medicine) Guide &rarr;</a></div></details>
+<details class="border-b border-[#eaeaea]"><summary class="flex items-center justify-between p-4 hover:bg-slate-50 transition-colors cursor-pointer"><span class="flex items-center gap-3"><span class="w-10 h-10 rounded-lg bg-indigo-50 text-indigo-600 flex items-center justify-center shrink-0"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-text w-5 h-5" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg></span><span class="font-bold text-[#333333] text-[16px]">CEnT-S</span></span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down sc-caret w-5 h-5 text-[#777777] transition-transform" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="p-4 border-t border-[#eaeaea] bg-slate-50 flex flex-col gap-1" data-sc-mobile-hub="cents"><a href="/cent-s" class="flex items-center justify-center px-4 py-3 bg-indigo-600 text-white rounded-lg font-bold mb-3">View Main CEnT-S Guide &rarr;</a></div></details>
+<details class="border-b border-[#eaeaea]"><summary class="flex items-center justify-between p-4 hover:bg-slate-50 transition-colors cursor-pointer"><span class="flex items-center gap-3"><span class="w-10 h-10 rounded-lg bg-indigo-50 text-indigo-600 flex items-center justify-center shrink-0"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-graduation-cap w-5 h-5" aria-hidden="true"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"></path><path d="M22 10v6"></path><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"></path></svg></span><span class="font-bold text-[#333333] text-[16px]">TOLC (CISIA)</span></span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down sc-caret w-5 h-5 text-[#777777] transition-transform" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="p-4 border-t border-[#eaeaea] bg-slate-50 flex flex-col gap-1" data-sc-mobile-hub="tolc"><a href="/tolc-exam-ultimate-guide-2027" class="flex items-center justify-center px-4 py-3 bg-indigo-600 text-white rounded-lg font-bold mb-3">View Main TOLC (CISIA) Guide &rarr;</a></div></details>
+<a href="/imat-mock" class="flex items-center justify-between p-4 border-b border-[#eaeaea] hover:bg-slate-50 transition-colors"><span class="flex items-center gap-2 font-bold text-[#333333] text-[16px]">IMAT Mocks</span></a>
+<a href="/cent-s-mock" class="flex items-center justify-between p-4 border-b border-[#eaeaea] hover:bg-slate-50 transition-colors"><span class="flex items-center gap-2 font-bold text-[#333333] text-[16px]">CEnT-S Mocks</span></a>
+<a href="/resources" class="flex items-center justify-between p-4 border-b border-[#eaeaea] hover:bg-slate-50 transition-colors"><span class="flex items-center gap-2 font-bold text-[#333333] text-[16px]">Resources<span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-700 rounded text-[10px] font-black uppercase tracking-wider">Free</span></span></a>
+<a href="/pricing" class="flex items-center justify-between p-4 border-b border-[#eaeaea] hover:bg-slate-50 transition-colors"><span class="flex items-center gap-2 font-bold text-[#333333] text-[16px]">Pricing</span></a>
+<a href="/courses" class="flex items-center justify-between p-4 border-b border-[#eaeaea] hover:bg-slate-50 transition-colors"><span class="flex items-center gap-2 font-bold text-[#333333] text-[16px]">Courses</span></a>
+<a href="/blog" class="flex items-center justify-between p-4 border-b border-[#eaeaea] hover:bg-slate-50 transition-colors"><span class="flex items-center gap-2 font-bold text-[#333333] text-[16px]">Blog</span></a>
+<a href="/about" class="flex items-center justify-between p-4 border-b border-[#eaeaea] hover:bg-slate-50 transition-colors"><span class="flex items-center gap-2 font-bold text-[#333333] text-[16px]">About Us</span></a>
+<a href="https://store.italostudy.com" class="flex items-center justify-between p-4 border-b border-[#eaeaea] hover:bg-slate-50 transition-colors"><span class="flex items-center gap-2 font-bold text-[#333333] text-[16px]">Store</span></a>
+<a href="/contact" class="flex items-center justify-between p-4 border-b border-[#eaeaea] hover:bg-slate-50 transition-colors"><span class="flex items-center gap-2 font-bold text-[#333333] text-[16px]">Contact</span></a>
+<a href="/doubtster-ai-video-explanations" class="flex items-center justify-between p-4 border-b border-[#eaeaea] hover:bg-slate-50 transition-colors"><span class="flex items-center gap-2 font-bold text-[#333333] text-[16px]">Doubtster</span></a>
+<div class="px-4 mt-6 mb-6"><div class="text-xs font-bold text-slate-500 uppercase tracking-wider mb-3">Language</div><div class="grid grid-cols-3 gap-2 text-center text-sm font-bold"><span class="py-2 rounded-lg border bg-indigo-50 border-indigo-200 text-indigo-700">EN</span><a href="/it" data-sc-lang="IT" class="py-2 rounded-lg border bg-white border-slate-200 text-slate-600">IT</a><a href="/tr" data-sc-lang="TR" class="py-2 rounded-lg border bg-white border-slate-200 text-slate-600">TR</a></div></div>
+</div>
+<div class="p-4 bg-white border-t border-[#eaeaea] shrink-0 flex justify-center"><a href="https://app.italostudy.com/auth" data-sc-login class="px-10 bg-[#5a4bda] text-white font-bold rounded-[6px] h-11 flex items-center justify-center text-[15px]"><span data-sc-login-label>Login / Register</span></a></div>
+</div>
+</div>
+<!-- /site:header -->
+<div class="sc-shell">
+<!-- site:sidebar -->
+<aside class="sc sc-side" aria-label="Related guides"><div class="flex flex-col gap-6" data-sc-side>
+<div class="p-6 border border-slate-200/80 bg-white shadow-sm rounded-3xl"><div class="text-sm font-black mb-4 flex items-center gap-2 uppercase tracking-wider text-slate-900"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-grid3x3 text-indigo-600" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"></rect><path d="M3 9h18"></path><path d="M3 15h18"></path><path d="M9 3v18"></path><path d="M15 3v18"></path></svg>IMAT Knowledge Hub</div><div class="grid grid-cols-2 gap-x-2 gap-y-0.5">
+<a href="/imat" class="px-2 py-1.5 rounded-lg hover:bg-indigo-50 font-semibold text-slate-600 hover:text-indigo-600 transition-colors text-[12px] leading-snug">Ultimate Guide 2027</a>
+<a href="/imat-mock" class="px-2 py-1.5 rounded-lg hover:bg-indigo-50 font-semibold text-slate-600 hover:text-indigo-600 transition-colors text-[12px] leading-snug">Free Practice Test</a>
+<a href="/imat-score-calculator" class="px-2 py-1.5 rounded-lg hover:bg-indigo-50 font-semibold text-slate-600 hover:text-indigo-600 transition-colors text-[12px] leading-snug">Score Calculator</a>
+<a href="/imat-cutoff-estimator" class="px-2 py-1.5 rounded-lg hover:bg-indigo-50 font-semibold text-slate-600 hover:text-indigo-600 transition-colors text-[12px] leading-snug">Cutoff Estimator</a>
+<a href="/imat-question-bank" class="px-2 py-1.5 rounded-lg hover:bg-indigo-50 font-semibold text-slate-600 hover:text-indigo-600 transition-colors text-[12px] leading-snug">Question Bank (2000+)</a>
+<a href="/imat-preparation-books" class="px-2 py-1.5 rounded-lg hover:bg-indigo-50 font-semibold text-slate-600 hover:text-indigo-600 transition-colors text-[12px] leading-snug">Preparation Books</a>
+<a href="/imat-scoring-system" class="px-2 py-1.5 rounded-lg hover:bg-indigo-50 font-semibold text-slate-600 hover:text-indigo-600 transition-colors text-[12px] leading-snug">Scoring System (+1.5/-0.4)</a>
+<a href="/imat-vs-neet" class="px-2 py-1.5 rounded-lg hover:bg-indigo-50 font-semibold text-slate-600 hover:text-indigo-600 transition-colors text-[12px] leading-snug">IMAT vs NEET Guide</a>
+<a href="/tolc-med-vs-imat" class="px-2 py-1.5 rounded-lg hover:bg-indigo-50 font-semibold text-slate-600 hover:text-indigo-600 transition-colors text-[12px] leading-snug">TOLC-MED vs IMAT</a>
+<a href="/imat-from-india" class="px-2 py-1.5 rounded-lg hover:bg-indigo-50 font-semibold text-slate-600 hover:text-indigo-600 transition-colors text-[12px] leading-snug">IMAT from India</a>
+<a href="/study-medicine-italy-from-pakistan" class="px-2 py-1.5 rounded-lg hover:bg-indigo-50 font-semibold text-slate-600 hover:text-indigo-600 transition-colors text-[12px] leading-snug">Medicine from Pakistan</a>
+<a href="/study-medicine-italy-from-bangladesh" class="px-2 py-1.5 rounded-lg hover:bg-indigo-50 font-semibold text-slate-600 hover:text-indigo-600 transition-colors text-[12px] leading-snug">Medicine from Bangladesh</a>
+<a href="/imat-syllabus-2027" class="px-2 py-1.5 rounded-lg hover:bg-indigo-50 font-semibold text-slate-600 hover:text-indigo-600 transition-colors text-[12px] leading-snug">Detailed Syllabus 2027</a>
+<a href="/imat-exam-pattern-2027" class="px-2 py-1.5 rounded-lg hover:bg-indigo-50 font-semibold text-slate-600 hover:text-indigo-600 transition-colors text-[12px] leading-snug">Exam Pattern &amp; Scoring</a>
+<a href="/imat-cutoff-trends-2027" class="px-2 py-1.5 rounded-lg hover:bg-indigo-50 font-semibold text-slate-600 hover:text-indigo-600 transition-colors text-[12px] leading-snug">Historical Cutoff Trends</a>
+<a href="/imat-preparation-strategy-2027" class="px-2 py-1.5 rounded-lg hover:bg-indigo-50 font-semibold text-slate-600 hover:text-indigo-600 transition-colors text-[12px] leading-snug">90-Day Prep Strategy</a>
+<a href="/imat-eligibility-criteria-2027" class="px-2 py-1.5 rounded-lg hover:bg-indigo-50 font-semibold text-slate-600 hover:text-indigo-600 transition-colors text-[12px] leading-snug">Eligibility &amp; Requirements</a>
+<a href="/imat-registration-2027" class="px-2 py-1.5 rounded-lg hover:bg-indigo-50 font-semibold text-slate-600 hover:text-indigo-600 transition-colors text-[12px] leading-snug">Registration Walkthrough</a>
+<a href="/imat-exam-dates-2027" class="px-2 py-1.5 rounded-lg hover:bg-indigo-50 font-semibold text-slate-600 hover:text-indigo-600 transition-colors text-[12px] leading-snug">Important Exam Dates</a>
+</div></div>
+<div class="p-6 border border-slate-200/80 bg-white shadow-sm rounded-3xl"><div class="text-sm font-black mb-4 flex items-center gap-2 uppercase tracking-wider text-slate-900"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-globe text-indigo-600" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path><path d="M2 12h20"></path></svg>Admissions &amp; Guides</div>
+<a href="/universitaly-pre-enrollment-guide" class="group flex items-center justify-between py-1.5 px-2 rounded-xl hover:bg-indigo-50/50 text-slate-600 hover:text-indigo-600 text-[13px] font-medium transition-colors">Universitaly Pre-Enrollment Guide<svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right text-slate-400 group-hover:text-indigo-600 shrink-0 ml-1" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></a>
+<a href="/study-in-italy/tuition-fees-2027" class="group flex items-center justify-between py-1.5 px-2 rounded-xl hover:bg-indigo-50/50 text-slate-600 hover:text-indigo-600 text-[13px] font-medium transition-colors">Tuition Fees &amp; DSU Scholarships<svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right text-slate-400 group-hover:text-indigo-600 shrink-0 ml-1" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></a>
+<a href="/imat-vs-neet" class="group flex items-center justify-between py-1.5 px-2 rounded-xl hover:bg-indigo-50/50 text-slate-600 hover:text-indigo-600 text-[13px] font-medium transition-colors">IMAT vs NEET Comparison Guide<svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right text-slate-400 group-hover:text-indigo-600 shrink-0 ml-1" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></a>
+<a href="/study-in-italy/universities-2027" class="group flex items-center justify-between py-1.5 px-2 rounded-xl hover:bg-indigo-50/50 text-slate-600 hover:text-indigo-600 text-[13px] font-medium transition-colors">Top Italian Medical Universities<svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right text-slate-400 group-hover:text-indigo-600 shrink-0 ml-1" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></a>
+<a href="/cent-s" class="group flex items-center justify-between py-1.5 px-2 rounded-xl hover:bg-indigo-50/50 text-slate-600 hover:text-indigo-600 text-[13px] font-medium transition-colors">CEnT-S English STEM Entrance<svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right text-slate-400 group-hover:text-indigo-600 shrink-0 ml-1" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></a>
+</div>
+<div class="p-6 border-2 border-indigo-600 bg-indigo-50/50 rounded-3xl"><div class="text-base font-black text-indigo-900 mb-2">Ready to see your real score?</div><p class="text-[13px] text-indigo-700 font-medium leading-relaxed mb-4">Take a free full-length mock and find your weak spots before test day.</p><a href="/imat-mock" class="flex items-center justify-between w-full bg-indigo-600 text-white p-3 rounded-xl font-black text-[11px] uppercase tracking-widest hover:bg-slate-900 transition-colors">Take Free Mock Test<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></a><a href="/imat-preparation-books" class="inline-block mt-4 text-[13px] font-bold text-indigo-600 hover:text-slate-900 transition-colors">View recommended books</a></div>
+</div></aside>
+<!-- /site:sidebar -->
+<main class="sc-main">
 
 <div class="container">
-    <div class="breadcrumb">
-        <a href="https://italostudy.com">Home</a><span>›</span>
-        <a href="https://italostudy.com/imat-exam-ultimate-guide-2027">IMAT</a><span>›</span>
-        IMAT Past Papers
-    </div>
+    <!-- site:breadcrumbs -->
+<div class="sc"><nav aria-label="Breadcrumb" class="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs md:text-sm font-medium mb-6">
+<a href="/" class="flex items-center text-slate-500 hover:text-indigo-600 transition-colors whitespace-nowrap"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-house mr-1" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"></path><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></svg>Home</a>
+<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right text-slate-300 shrink-0" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg><a href="/imat" class="text-slate-500 hover:text-indigo-600 transition-colors whitespace-nowrap">IMAT</a>
+<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right text-slate-300 shrink-0" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg><span class="text-slate-900 font-bold" aria-current="page">IMAT Past Papers</span>
+</nav></div>
+<!-- /site:breadcrumbs -->
 </div>
 
-<section class="hero">
+<section class="hero" id="overview">
     <div class="container">
         <div class="hero-badge">📄 Updated for 2027 Preparation</div>
         <h1>IMAT Past Papers 2016–2026: Free Download with Detailed Solutions</h1>
-        <div class="eeat-byline" style="display:flex;align-items:center;gap:12px;margin:16px 0 24px;padding:14px 18px;background:#f8fafc;border-radius:12px;border-left:4px solid #6366f1;font-size:14px;color:#475569;flex-wrap:wrap;">
-          <img src="/logo.webp" alt="ItaloStudy" width="28" height="28" style="border-radius:6px;flex-shrink:0;" loading="lazy">
-          <span>By <strong style="color:#1e293b;">ItaloStudy Editorial Team</strong> &mdash; Italy admissions &amp; entrance exam specialists &nbsp;|&nbsp; <span style="color:#64748b;">Last updated: November 2026</span> &nbsp;|&nbsp; <a href="/about" style="color:#6366f1;text-decoration:none;font-weight:600;">About us</a></span>
-        </div>
+        <div class="sc-byline"><img src="/logo.webp" alt="ItaloStudy" width="102" height="24"><p>By <strong>ItaloStudy Editorial Team</strong> &mdash; Italy admissions &amp; entrance exam specialists &middot; Last updated: November 2026 &middot; <a href="/about">About us</a></p></div>
         <p>Access every official IMAT past paper with answer keys, worked solutions, and subject-wise analysis. Used by 5,000+ students preparing for IMAT 2027.</p>
         <div class="hero-stats">
             <div class="hero-stat"><div class="num">11</div><div class="label">Past Papers</div></div>
@@ -333,7 +345,7 @@
 <section class="content">
     <div class="container">
 
-        <h2>Complete IMAT Past Papers Collection</h2>
+        <h2 id="papers">Complete IMAT Past Papers Collection</h2>
         <p>The International Medical Admissions Test (IMAT) has been administered since 2011 by Cambridge Assessment (now part of the University of Cambridge). Below is the complete collection of IMAT past papers with availability and key details.</p>
 
         <table class="paper-table">
@@ -368,7 +380,7 @@
             <div class="sub">Free account — no credit card required</div>
         </div>
 
-        <h2>IMAT Past Paper Analysis by Subject</h2>
+        <h2 id="subjects">IMAT Past Paper Analysis by Subject</h2>
         <p>Understanding the subject-wise breakdown of IMAT past papers helps you prioritize your preparation effectively.</p>
 
         <h3>Section 1: General Knowledge & Logical Reasoning (22 Questions)</h3>
@@ -407,7 +419,7 @@
             <p>Students who complete all past papers from 2019-2026 score an average of <strong>15-20 points higher</strong> than those who only study theory. The pattern recognition you build from repeated practice is irreplaceable.</p>
         </div>
 
-        <h2>How to Use IMAT Past Papers Effectively</h2>
+        <h2 id="how-to-use">How to Use IMAT Past Papers Effectively</h2>
         <p>Simply reading through past papers won't help. Here's the proven 4-step method used by top scorers:</p>
 
         <h3>Step 1: Diagnostic Test (Week 1)</h3>
@@ -426,7 +438,7 @@
             <strong>⏰ Pro Tip:</strong> Take each past paper at the same time your actual IMAT exam will be held (typically morning). This trains your brain to peak at the right time. Studies show this can improve performance by 5-8%.
         </div>
 
-        <h2>IMAT Past Paper Score Trends (2016-2026)</h2>
+        <h2 id="trends">IMAT Past Paper Score Trends (2016-2026)</h2>
         <p>Understanding score trends helps you set realistic targets:</p>
         <ul>
             <li><strong>Average cutoff for top universities (Sapienza, Bologna):</strong> 40-50 points out of 90</li>
@@ -436,7 +448,7 @@
         </ul>
         <p>The exam has gotten progressively harder since 2022 when the IMAT transitioned to CISIA management. Students preparing for IMAT 2027 should focus on 2022-2027 papers for the most accurate difficulty representation.</p>
 
-        <h2>Common Mistakes Students Make with Past Papers</h2>
+        <h2 id="mistakes">Common Mistakes Students Make with Past Papers</h2>
         <ol>
             <li><strong>Starting too late:</strong> Begin past paper practice at least 3 months before the exam, not 2 weeks before</li>
             <li><strong>Not timing themselves:</strong> Practicing without a timer gives false confidence. Always use the 100-minute limit.</li>
@@ -455,7 +467,7 @@
     </div>
 </section>
 
-<section class="faq">
+<section class="faq" id="faqs">
     <div class="container">
         <h2>Frequently Asked Questions</h2>
         <div class="faq-item">
@@ -485,7 +497,7 @@
     <div class="container wide">
         <h2>Continue Your IMAT Preparation</h2>
         <div class="related-grid">
-            <a href="https://italostudy.com/imat-exam-ultimate-guide-2027" class="related-card">
+            <a href="/imat" class="related-card">
                 <h3>IMAT 2027 Complete Guide</h3>
                 <p>Everything you need to know — dates, syllabus, registration, and strategy.</p>
             </a>
@@ -505,7 +517,7 @@
                 <h3>Best IMAT Preparation Books</h3>
                 <p>Top-rated books and resources recommended by IMAT toppers.</p>
             </a>
-            <a href="https://italostudy.com/imat-mock-test-free-2027" class="related-card">
+            <a href="/imat-mock" class="related-card">
                 <h3>Free IMAT Mock Tests</h3>
                 <p>Take unlimited mock tests with instant scoring and AI explanations.</p>
             </a>
@@ -513,89 +525,28 @@
     </div>
 </section>
 
-<footer class="site-footer">
-    <div class="footer-container">
-        <div class="footer-grid">
-            <div class="footer-brand">
-                <a href="https://italostudy.com"><img src="https://italostudy.com/logo.webp" alt="ItaloStudy" width="160" height="40" loading="lazy"></a>
-                <p class="footer-desc">Empowering students for Italian entrance exams with expert-led preparation and strategic guidance for success.</p>
-                <div class="footer-socials">
-                    <a href="https://www.instagram.com/italostudycom" target="_blank" rel="noopener noreferrer" class="footer-social-icon" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg></a>
-                    <a href="https://chat.whatsapp.com/JZxQCS4A4ZO8k7bOEMYtTz" target="_blank" rel="noopener noreferrer" class="footer-social-icon" aria-label="WhatsApp"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg></a>
-                    <a href="https://www.linkedin.com/company/italostudy" target="_blank" rel="noopener noreferrer" class="footer-social-icon" aria-label="LinkedIn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg></a>
-                </div>
-            </div>
-            <div class="footer-col">
-                <h4>Company</h4>
-                <ul>
-                    <li><a href="https://italostudy.com/about">About Us</a></li>
-                    <li><a href="https://italostudy.com/blog">Blog & News</a></li>
-                    <li><a href="https://store.italostudy.com" target="_blank" rel="noopener">Marketplace</a></li>
-                    <li><a href="https://italostudy.com/pricing">Pricing Plans</a></li>
-                    <li><a href="https://italostudy.com/contact">Contact Us</a></li>
-                    <li><a href="https://italostudy.com/status">Status</a></li>
-                </ul>
-            </div>
-            <div class="footer-col">
-                <h4>CENT-S 2027</h4>
-                <ul>
-                    <li><a href="https://italostudy.com/cent-s-exam-ultimate-guide">Ultimate Guide 2027</a></li>
-                    <li><a href="https://italostudy.com/cent-s-syllabus-2027">Detailed Syllabus 2027</a></li>
-                    <li><a href="https://italostudy.com/cent-s-exam-pattern-2027">Exam Pattern & Scoring</a></li>
-                    <li><a href="https://italostudy.com/cent-s-cutoff-2027">Historical Cutoff Trends</a></li>
-                    <li><a href="https://italostudy.com/cent-s-mock-test-free-2027">Free Full-Length Mock</a></li>
-                    <li><a href="https://italostudy.com/cent-s-previous-year-papers-pdf">Past Papers (2020-2025)</a></li>
-                </ul>
-            </div>
-            <div class="footer-col">
-                <h4>IMAT 2027</h4>
-                <ul>
-                    <li><a href="https://italostudy.com/imat-exam-ultimate-guide-2027">Ultimate Guide 2027</a></li>
-                    <li><a href="https://italostudy.com/imat-syllabus-2027">Detailed Syllabus 2027</a></li>
-                    <li><a href="https://italostudy.com/imat-exam-pattern-2027">Exam Pattern & Scoring</a></li>
-                    <li><a href="https://italostudy.com/imat-cutoff-trends-2027">Historical Cutoff Trends</a></li>
-                    <li><a href="https://italostudy.com/imat-preparation-strategy-2027">90-Day Prep Strategy</a></li>
-                    <li><a href="https://italostudy.com/imat-mock-test-free-2027">Free Mock Test 2027</a></li>
-                </ul>
-            </div>
-            <div class="footer-col">
-                <h4>Study in Italy</h4>
-                <ul>
-                    <li><a href="https://italostudy.com/study-in-italy-complete-guide">Study in Italy Guide 2027</a></li>
-                    <li><a href="https://italostudy.com/study-in-italy-top-universities">Top Universities List</a></li>
-                    <li><a href="https://italostudy.com/study-in-italy-without-ielts">Study Without IELTS</a></li>
-                    <li><a href="https://italostudy.com/study-in-italy-tuition-fees">Tuition Fees 2027</a></li>
-                    <li><a href="https://italostudy.com/study-in-italy-how-to-apply">How to Apply (Steps)</a></li>
-                    <li><a href="https://italostudy.com/imat-preparation-strategy-2027">IMAT Exam Prep 2027</a></li>
-                </ul>
-            </div>
-        </div>
-    </div>
-    <div class="footer-bottom">
-        <div class="footer-bottom-inner">
-            <div class="footer-bottom-left">
-                <p>&copy; 2026 ITALOSTUDY EDUCATION TECHNOLOGIES. ALL RIGHTS RESERVED.</p>
-                <div class="footer-legal">
-                    <a href="https://italostudy.com/privacy">Privacy</a>
-                    <a href="https://italostudy.com/terms">Terms</a>
-                    <a href="https://italostudy.com/refund">Refunds</a>
-                </div>
-            </div>
-            <div class="footer-payments">
-                <img src="https://italostudy.com/payments/visa.webp" alt="Visa" height="20" loading="lazy">
-                <img src="https://italostudy.com/payments/mastercard.webp" alt="Mastercard" height="20" loading="lazy">
-                <img src="https://italostudy.com/payments/amex.webp" alt="Amex" height="20" loading="lazy">
-                <img src="https://italostudy.com/payments/paypal.webp" alt="PayPal" height="20" loading="lazy">
-                <img src="https://italostudy.com/payments/applepay.webp" alt="Apple Pay" height="20" loading="lazy">
-                <img src="https://italostudy.com/payments/googlepay.webp" alt="Google Pay" height="20" loading="lazy">
-                <img src="https://italostudy.com/payments/ideal.webp" alt="iDEAL" height="20" loading="lazy">
-                <img src="https://italostudy.com/payments/pix.webp" alt="Pix" height="20" loading="lazy">
-                <img src="https://italostudy.com/payments/upi.webp" alt="UPI" height="20" loading="lazy">
-                <img src="https://italostudy.com/payments/cashapp.webp" alt="Cash App" height="20" loading="lazy">
-            </div>
-        </div>
-    </div>
-</footer>
+</main>
+</div>
+<!-- site:footer -->
+<div class="sc" data-sc-footer>
+<footer class="py-12 bg-[#fcfcfc] border-t border-[#eaeaea] relative z-10 overflow-hidden text-left"><div class="sc-wrap px-6">
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-10 mb-12">
+<div class="col-span-2 md:col-span-3 lg:col-span-1 flex flex-col items-start gap-5">
+<a href="/" class="notranslate block shrink-0" translate="no"><img src="/logo.webp" alt="ItaloStudy Logo" width="140" height="33" loading="lazy" class="h-8 w-auto object-contain"></a>
+<p class="text-[13px] text-[#555555] max-w-xs leading-relaxed">Empowering students for Italian entrance exams with expert-led preparation and strategic guidance for success.</p>
+<div class="flex gap-3"><a href="https://www.instagram.com/italostudycom" target="_blank" rel="noopener noreferrer" aria-label="Follow ItaloStudy on Instagram" class="w-10 h-10 rounded-[4px] bg-white flex items-center justify-center text-[#555555] hover:text-[#5a4bda] transition-all border border-[#eaeaea] shadow-sm hover:border-[#5a4bda]/30"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-instagram w-5 h-5" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></svg></a><a href="https://chat.whatsapp.com/JZxQCS4A4ZO8k7bOEMYtTz" target="_blank" rel="noopener noreferrer" aria-label="Join the ItaloStudy WhatsApp Community" class="w-10 h-10 rounded-[4px] bg-white flex items-center justify-center text-[#555555] hover:text-[#5a4bda] transition-all border border-[#eaeaea] shadow-sm hover:border-[#5a4bda]/30"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-message-circle w-5 h-5" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path></svg></a><a href="https://www.linkedin.com/company/italostudy" target="_blank" rel="noopener noreferrer" aria-label="Follow ItaloStudy on LinkedIn" class="w-10 h-10 rounded-[4px] bg-white flex items-center justify-center text-[#555555] hover:text-[#5a4bda] transition-all border border-[#eaeaea] shadow-sm hover:border-[#5a4bda]/30"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin w-5 h-5" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect width="4" height="12" x="2" y="9"></rect><circle cx="4" cy="4" r="2"></circle></svg></a></div>
+</div>
+<div class="flex flex-col gap-4"><div class="text-[14px] font-bold text-[#333333] mb-2">Company</div><ul class="flex flex-col gap-2.5"><li><a href="/about" class="text-[13px] text-[#555555] hover:text-[#5a4bda] transition-colors">About Us</a></li><li><a href="/blog" class="text-[13px] text-[#555555] hover:text-[#5a4bda] transition-colors">Blog &amp; News</a></li><li><a href="https://store.italostudy.com" target="_blank" rel="noopener noreferrer" class="text-[13px] text-[#555555] hover:text-[#5a4bda] transition-colors">ItaloStudy Store</a></li><li><a href="/pricing" class="text-[13px] text-[#555555] hover:text-[#5a4bda] transition-colors">Pricing Plans</a></li><li><a href="/contact" class="text-[13px] text-[#555555] hover:text-[#5a4bda] transition-colors">Contact Us</a></li><li><a href="/status" class="text-[13px] text-[#555555] hover:text-[#5a4bda] transition-colors">Status</a></li></ul></div>
+<div class="flex flex-col gap-4"><div class="text-[14px] font-bold text-[#333333] mb-2">CENT-S 2027</div><ul class="flex flex-col gap-2.5"><li><a href="/cent-s" class="text-[13px] text-[#555555] hover:text-[#5a4bda] transition-colors">Ultimate Guide 2027</a></li><li><a href="/cent-s-exam-fees" class="text-[13px] text-[#555555] hover:text-[#5a4bda] transition-colors">Exam Fees (€35 Guide)</a></li><li><a href="/cent-s-mock" class="text-[13px] text-[#555555] hover:text-[#5a4bda] transition-colors">Free Practice Test</a></li><li><a href="/cent-s-for-turkish-students" class="text-[13px] text-[#555555] hover:text-[#5a4bda] transition-colors">For Turkish Students</a></li><li><a href="/cent-s-syllabus-2027" class="text-[13px] text-[#555555] hover:text-[#5a4bda] transition-colors">Detailed Syllabus 2027</a></li><li><a href="/cent-s-exam-pattern-2027" class="text-[13px] text-[#555555] hover:text-[#5a4bda] transition-colors">Exam Pattern &amp; Scoring</a></li></ul></div>
+<div class="flex flex-col gap-4"><div class="text-[14px] font-bold text-[#333333] mb-2">IMAT 2027</div><ul class="flex flex-col gap-2.5"><li><a href="/imat" class="text-[13px] text-[#555555] hover:text-[#5a4bda] transition-colors">Ultimate Guide 2027</a></li><li><a href="/imat-past-papers" class="text-[13px] text-[#555555] hover:text-[#5a4bda] transition-colors">Past Papers (2016-2026)</a></li><li><a href="/imat-mock" class="text-[13px] text-[#555555] hover:text-[#5a4bda] transition-colors">Free Practice Test</a></li><li><a href="/imat-score-calculator" class="text-[13px] text-[#555555] hover:text-[#5a4bda] transition-colors">Score Calculator</a></li><li><a href="/imat-cutoff-estimator" class="text-[13px] text-[#555555] hover:text-[#5a4bda] transition-colors">Cutoff Estimator</a></li><li><a href="/imat-question-bank" class="text-[13px] text-[#555555] hover:text-[#5a4bda] transition-colors">Question Bank (2000+)</a></li></ul></div>
+<div class="flex flex-col gap-4"><div class="text-[14px] font-bold text-[#333333] mb-2">Study in Italy</div><ul class="flex flex-col gap-2.5"><li><a href="/study-in-italy-guide-2027" class="text-[13px] text-[#555555] hover:text-[#5a4bda] transition-colors">Study in Italy Guide 2027</a></li><li><a href="/universitaly-pre-enrollment-guide" class="text-[13px] text-[#555555] hover:text-[#5a4bda] transition-colors">Universitaly Pre-Enrollment Guide</a></li><li><a href="/study-medicine-italy-from-pakistan" class="text-[13px] text-[#555555] hover:text-[#5a4bda] transition-colors">Study from Pakistan</a></li><li><a href="/study-medicine-italy-from-bangladesh" class="text-[13px] text-[#555555] hover:text-[#5a4bda] transition-colors">Study from Bangladesh</a></li><li><a href="/imat-from-india" class="text-[13px] text-[#555555] hover:text-[#5a4bda] transition-colors">Study from India</a></li><li><a href="/study-in-italy/universities-2027" class="text-[13px] text-[#555555] hover:text-[#5a4bda] transition-colors">Top Universities List</a></li></ul></div>
+</div>
+<div class="pt-8 border-t border-[#eaeaea] flex flex-col lg:flex-row justify-between items-center gap-8">
+<div class="flex flex-col items-center lg:items-start gap-1"><p class="text-[13px] text-[#767676] font-medium">© <span data-sc-year>2026</span> ITALOSTUDY PRIVATE LIMITED. ALL RIGHTS RESERVED.</p><p class="text-[11px] text-[#767676]">ItaloStudy is owned and operated by ITALOSTUDY PRIVATE LIMITED.</p><div class="flex flex-wrap justify-center lg:justify-start gap-6 mt-2"><a href="/privacy" class="text-[13px] text-[#767676] hover:text-[#5a4bda] transition-colors">Privacy</a><a href="/terms" class="text-[13px] text-[#767676] hover:text-[#5a4bda] transition-colors">Terms</a><a href="/refund" class="text-[13px] text-[#767676] hover:text-[#5a4bda] transition-colors">Refunds</a></div></div>
+<div class="flex flex-wrap justify-center items-center gap-4 md:gap-6"><img src="/payments/visa.webp" alt="Visa" loading="lazy" class="h-4 md:h-5 w-auto object-contain opacity-90"><img src="/payments/mastercard.webp" alt="Mastercard" loading="lazy" class="h-4 md:h-5 w-auto object-contain opacity-90"><img src="/payments/amex.webp" alt="Amex" loading="lazy" class="h-4 md:h-5 w-auto object-contain opacity-90"><img src="/payments/paypal.webp" alt="PayPal" loading="lazy" class="h-4 md:h-5 w-auto object-contain opacity-90"><img src="/payments/applepay.webp" alt="Apple Pay" loading="lazy" class="h-4 md:h-5 w-auto object-contain opacity-90"><img src="/payments/googlepay.webp" alt="Google Pay" loading="lazy" class="h-4 md:h-5 w-auto object-contain opacity-90"><img src="/payments/ideal.webp" alt="iDEAL" loading="lazy" class="h-4 md:h-5 w-auto object-contain opacity-90"><img src="/payments/pix.webp" alt="Pix" loading="lazy" class="h-4 md:h-5 w-auto object-contain opacity-90"><img src="/payments/upi.webp" alt="UPI" loading="lazy" class="h-4 md:h-5 w-auto object-contain opacity-90"><img src="/payments/cashapp.webp" alt="Cash App" loading="lazy" class="h-4 md:h-5 w-auto object-contain opacity-90"></div>
+</div></div></footer>
+</div>
+<!-- /site:footer -->
 
 <script>
 document.querySelectorAll('.faq-item').forEach(item=>{
@@ -603,7 +554,7 @@ document.querySelectorAll('.faq-item').forEach(item=>{
         item.classList.toggle('open');
     });
 });
-window.addEventListener('scroll',()=>{const h=document.querySelector('.header');if(h)h.classList.toggle('scrolled',window.scrollY>20)});
+
 </script>
 </body>
 </html>
