@@ -5815,7 +5815,7 @@ export default async function handler(req, res) {
         'study-in-italy/how-to-apply', 'study-in-italy/tuition-fees-2027',
         'study-in-italy/universities-2027',
       ];
-      if (speakablePages.includes(slug)) {
+      if (speakablePages.includes(rawPath)) {
         const speakableLd = {
           '@context': 'https://schema.org',
           '@type': 'WebPage',
