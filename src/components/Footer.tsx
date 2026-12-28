@@ -4,6 +4,7 @@ import { Instagram, MessageCircle, Linkedin } from 'lucide-react';
 import { imatLinks, centsLinks, studyItalyLinks } from '@/lib/nav-links';
 import { useTranslation } from 'react-i18next';
 import { useLocation } from 'react-router-dom';
+import StoreBadges from '@/components/apple/StoreBadges';
 
 export default function Footer() {
     const { t } = useTranslation();
@@ -89,6 +90,7 @@ export default function Footer() {
                                 <Linkedin className="w-5 h-5" />
                             </motion.a>
                         </div>
+                        <StoreBadges size="sm" />
                     </div>
 
                     {/* Navigation Columns */}

@@ -69,7 +69,8 @@ export default async function middleware(request: Request) {
     'study-in-italy/tuition-fees-2027': { title: 'Tuition Fees & Scholarships in Italy 2027', description: 'A complete breakdown of university fees and DSU scholarships in Italy.' },
     'study-in-italy/how-to-apply': { title: 'How to Apply to Italian Universities', description: 'Step-by-step application guide, pre-enrollment, and visa process for Italy.' },
     
-    '': { title: 'ItaloStudy | Free CEnT-S, IMAT, TOLC & Italian University Prep Platform', description: 'Free preparation for CEnT-S, IMAT, TOLC, TIL-I, SAT & IELTS. Unlimited simulated mock tests, past papers with solutions, cutoff score analyzers & direct admission support for Italian universities.' },
+    '': { title: 'ItaloStudy | Free CEnT-S & IMAT Mock Tests, Papers & Books 2027', description: 'Prepare for the CEnT-S and IMAT 2027 with a free mock test, sample papers, past papers, practice questions, books and video courses. See exam dates and the syllabus.' },
+    'app': { title: 'ItaloStudy App: CEnT-S & IMAT Prep for Android and iPhone', description: 'Practice questions, timed mock tests, video lessons and a study plan for the CEnT-S and IMAT 2027 in one app. Coming soon on Google Play and the App Store.' },
     'it': { title: 'ItaloStudy | Preparazione Gratuita per CEnT-S, IMAT, SAT e IELTS', description: 'Inizia il tuo percorso accademico in Italia con ItaloStudy. Preparazione gratuita con simulazioni illimitate, test ufficiali e supporto all\'ammissione universitaria.' },
     'tr': { title: 'ItaloStudy | CEnT-S, IMAT, SAT ve IELTS İçin Ücretsiz Hazırlık', description: 'ItaloStudy ile İtalya\'daki üniversite giriş sınavlarına ücretsiz hazırlanın ve deneme sınavlarını çözün. CEnT-S, IMAT ve TOLC hazırlık rehberi.' }
   };

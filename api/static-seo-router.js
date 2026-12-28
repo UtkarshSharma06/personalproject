@@ -4,12 +4,13 @@ import path from 'path';
 // Per-page SEO metadata and initial SSR content (H1, intro, and visible Related Pages)
 const PAGE_SEO = {
   // ─── Homepage & Localization ──────────────────────────────────────
+  // Keep in step with src/data/home.ts and src/components/home/HomeSections.tsx
   '': {
-    title: 'ItaloStudy | Free CEnT-S, IMAT, TOLC & Italian University Prep Platform',
-    description: 'Free preparation for CEnT-S, IMAT, TOLC, TIL-I, SAT & IELTS. Unlimited simulated mock tests, past papers with solutions, cutoff score analyzers & direct admission support for Italian universities.',
+    title: 'ItaloStudy | Free CEnT-S & IMAT Mock Tests, Papers & Books 2027',
+    description: 'Prepare for the CEnT-S and IMAT 2027 with a free mock test, sample papers, past papers, practice questions, books and video courses. See exam dates and the syllabus.',
     canonical: 'https://italostudy.com/',
-    h1: 'ItaloStudy — Europe\'s Trusted Platform for Italian University Admissions & Exam Prep',
-    intro: 'ItaloStudy is the official, comprehensive study platform trusted by over 5,000+ international and Italian students preparing for Italian university entrance exams, including CEnT-S, IMAT, TOLC, and TIL-I. Practice with 100+ full-length simulated mocks, over 50,000+ solved questions, past papers, syllabus breakdowns, and cutoff calculators.',
+    h1: 'CEnT-S and IMAT mock tests. Know the exam before you sit it.',
+    intro: 'ItaloStudy has practice tests, sample papers, past papers and books for the 2027 exams. Start with a free CEnT-S or IMAT mock test, then practice the subjects where you lost marks.',
     relatedLinks: [
       { href: '/cent-s', label: 'CEnT-S Exam Ultimate Guide' },
       { href: '/cent-s-mock', label: 'Free CEnT-S Mock Test Simulator' },
@@ -31,16 +32,99 @@ const PAGE_SEO = {
       { href: 'https://store.italostudy.com/guide/imat-preparation-guide-2027', label: 'IMAT 2027 Preparation Guide & Study Materials' },
       { href: 'https://store.italostudy.com/guide/cent-s-vs-imat-comparison-2027', label: 'CEnT-S vs IMAT: What Changed & What to Buy' },
       { href: '/resources', label: 'Free Study Materials & Exam Resources' },
+      { href: '/app', label: 'ItaloStudy App for Android and iPhone (coming soon)' },
+      { href: '/imat-score-calculator', label: 'IMAT Score Calculator' },
+      { href: '/cent-s-previous-year-papers-pdf', label: 'CEnT-S Sample Paper and Exam Questions' },
+      { href: '/cent-s-exam-preparation-book-pdf-free-download', label: 'Free CEnT-S Exam Preparation PDFs' },
+      { href: '/universitaly-pre-enrollment-guide', label: 'Universitaly Pre-Enrollment Guide' },
       { href: '/pricing', label: 'ItaloStudy Platform Pricing & Free Tier' },
       { href: '/blog', label: 'ItaloStudy Admissions & Preparation Blog' },
     ],
     keyPoints: [
-      'Comprehensive exam coverage: CEnT-S, IMAT, TOLC (TOLC-E, TOLC-I, TOLC-F, TOLC-MED), TIL-I, SAT, and IELTS',
-      'Realistic computer-based testing (CBT) simulator with authentic CISIA and MUR timing and negative marking',
-      '100+ simulated mock tests and question bank with 50,000+ verified questions and step-by-step solutions',
-      'Historical cutoff score database covering Bologna, Milan, Sapienza, Pavia, Padua, and Tor Vergata',
-      'Used by thousands of international students preparing for Italian university entrance exams',
-      'Step-by-step guidance for Universitaly pre-enrollment, CIMEA comparability, and Italian student visas',
+      'CEnT-S mock test, sample paper and exam questions in the 2027 format',
+      'IMAT mock test, question bank and past papers from 2016 to 2026',
+      'IMAT score calculator and cutoff estimator',
+      'CEnT-S and IMAT 2027 exam dates, syllabus and registration guides',
+      'CEnT-S and IMAT preparation books and mock test bundles',
+      'A free account with one full mock test and five practice questions every day',
+    ],
+    table: {
+      caption: 'CEnT-S 2027 and IMAT 2027: dates, syllabus and format',
+      headers: ['', 'CEnT-S 2027', 'IMAT 2027'],
+      rows: [
+        ['For degrees in', 'Engineering, science and architecture', 'Medicine, surgery and dentistry'],
+        ['Exam dates', 'February to August 2027, plus September', 'Mid-September 2027, expected'],
+        ['Registration', 'From January 2027 on the CISIA website', 'July 2027, expected, on Universitaly'],
+        ['Exam pattern', '65 questions in 140 minutes', '60 questions in 100 minutes'],
+        ['Marking', '+1 right, -0.25 wrong, 0 blank', '+1.5 right, -0.4 wrong, 0 blank'],
+        ['Syllabus', 'Reading, maths, reasoning, biology, chemistry, physics', 'Logic, general knowledge, biology, chemistry, physics, maths'],
+      ],
+    },
+    sections: [
+      {
+        heading: 'Proctored mock tests',
+        paragraphs: [
+          'Full CEnT-S and IMAT simulations with the real timing, the real marking and your camera on. The camera check watches for a phone, a second person or an empty chair. At the end you see your marks by subject and where you lost them.',
+        ],
+      },
+      {
+        heading: 'CEnT-S and IMAT practice questions',
+        paragraphs: [
+          'Practice every form the exam uses: diagrams, reading passages, and tables and data. Each question has a detailed explanation, step by step, and shows why the option you picked was wrong.',
+        ],
+      },
+      {
+        heading: 'Sample papers, past papers and exam guides',
+        paragraphs: [
+          'CISIA has not released any past CEnT-S papers, so practice with sample questions in the 2027 format instead. IMAT past papers from 2016 to 2026 are available as PDFs with answers.',
+          'The TOLC 2027 guide helps you find the TOLC your degree asks for: TOLC-I for engineering, TOLC-E for economics, TOLC-F for pharmacy, TOLC-SU for humanities and TOLC-B for biology.',
+        ],
+      },
+      {
+        heading: 'Preparation books and mock test bundles',
+        paragraphs: [
+          'CEnT-S mock test bundles have 5 to 20 full-length mock tests in PDF, with answer keys and solutions. There are five IMAT 2027 theory books and six CEnT-S 2027 theory books.',
+        ],
+      },
+      {
+        heading: 'CEnT-S and IMAT video courses',
+        paragraphs: [
+          'Video courses in English. The CEnT-S Reasoning on Texts and Data course is open now. The IMAT, biology, chemistry, mathematics and physics courses are coming soon.',
+        ],
+      },
+    ],
+    faqs: [
+      { question: 'Is there a free CEnT-S mock test?', answer: 'Yes. A free account gives you one full mock test and five practice questions every day.' },
+      { question: 'Where can I find CEnT-S past papers?', answer: 'CISIA has not released any. The closest thing is a mock test in the same format, with the same sections, timing and marking.' },
+      { question: 'When is the IMAT 2027 exam date?', answer: 'It has not been announced. The exam is expected in mid-September 2027, on one day for everyone.' },
+      { question: 'How many questions are in the CEnT-S 2027 exam?', answer: '65 questions in 140 minutes: 10 in reading, 15 in maths, 15 in reasoning, 10 in biology, 10 in chemistry and 5 in physics.' },
+      { question: 'How is the IMAT score calculated?', answer: 'A right answer adds 1.5 marks, a wrong answer takes away 0.4 and a blank counts 0. With 60 questions, the highest score is 90.' },
+      { question: 'Which books are best for CEnT-S preparation?', answer: 'Start with the CISIA syllabus, then use one theory book for each part of the exam. ItaloStudy has six, one each for reading, reasoning, maths, biology, chemistry and physics.' },
+      { question: 'How do I register for the IMAT 2027?', answer: 'You register on the Universitaly website and then pay the exam fee. Registration is expected to open in July 2027. The ministry sets the exact dates in a decree each year.' },
+      { question: 'When does Universitaly pre-enrollment open for 2027?', answer: 'It is expected between March and July 2027, and each university sets its own dates. Non-EU students living outside Italy need it to apply for a study visa.' },
+      { question: 'Can I study in Italy without IELTS?', answer: 'Often, yes. Many universities accept proof that you studied in English, or another English certificate. Check the entry rules of your degree before you apply.' },
+      { question: 'Can I study in Italy for free or with a scholarship?', answer: 'Some students do. Fees at public universities depend on family income, and students from lower-income families can apply for a regional DSU scholarship.' },
+    ],
+  },
+  'app': {
+    title: 'ItaloStudy App: CEnT-S & IMAT Prep for Android and iPhone',
+    description: 'Practice questions, timed mock tests, video lessons and a study plan for the CEnT-S and IMAT 2027 in one app. Coming soon on Google Play and the App Store.',
+    canonical: 'https://italostudy.com/app',
+    h1: 'ItaloStudy App: practice, mocks and lessons for the CEnT-S and IMAT',
+    intro: 'The ItaloStudy app is coming soon on Google Play and the App Store. Until then, use the same account in your browser.',
+    keyPoints: [
+      'Practice by subject and topic, with an explanation for every question',
+      'Full CEnT-S mock tests with real timing and real sections',
+      'Video courses in maths, physics, chemistry, biology and reasoning',
+      'A study plan that ends on exam day and splits each day between your subjects',
+      'Books you buy in the app open in the app',
+      'Free: 5 practice questions a day and 1 full mock',
+    ],
+    relatedLinks: [
+      { href: '/cent-s-mock', label: 'CEnT-S mock test' },
+      { href: '/imat-mock', label: 'IMAT mock test' },
+      { href: '/courses', label: 'CEnT-S and IMAT video courses' },
+      { href: '/pricing', label: 'ItaloStudy plans' },
     ],
   },
   'it': {

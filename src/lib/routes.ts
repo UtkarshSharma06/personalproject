@@ -21,6 +21,7 @@ export const PUBLIC_ROUTES = [
     '/imat',
     '/cent-s',
     '/download-app',
+    '/app',
     '/privacy',
     '/terms',
     '/refund',
