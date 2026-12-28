@@ -3,6 +3,7 @@
 // trail: breadcrumb links between Home and the current page
 // tabs:  [label, id of the section it jumps to]
 // guide: full-width page (guide.css) with no sidebar; the link lists shown at its end
+// lang:  'tr' for the pages in public/tr/ (labels in tr.mjs); alt: the English page
 const IMAT = ['IMAT', '/imat'];
 const CENTS = ['CEnT-S', '/cent-s'];
 const ITALY = ['Study in Italy', '/study-in-italy-guide-2027'];
@@ -11,6 +12,11 @@ export const pages = {
   'cent-s': { guide: ['cents', 'study-italy'] },
   imat: { guide: ['imat', 'study-italy'] },
   'imat-syllabus-2027': { guide: ['imat', 'study-italy'] },
+  'tr/imat': { guide: ['imat', 'italy'], lang: 'tr', alt: '/imat' },
+  'tr/italyada-tip-okumak': { guide: ['imat', 'italy'], lang: 'tr', alt: '/study-in-italy-guide-2027' },
+  'tr/cents-sinavi-sorulari': { guide: ['cents', 'italy'], lang: 'tr', alt: '/cent-s-previous-year-papers-pdf' },
+  'tr/cents-deneme-sinavi': { guide: ['cents', 'italy'], lang: 'tr', alt: '/cent-s-free-practice-test' },
+  'tr/cents-sinav-tarihleri': { guide: ['cents', 'italy'], lang: 'tr', alt: '/cent-s-important-dates-2027' },
   'cent-s-exam-fees': {
     hub: 'cents', trail: [CENTS], current: 'CEnT-S Exam Fees',
     tabs: [['Overview', 'overview'], ['Total Cost', 'total-cost'], ['Payment', 'payment'], ['Waivers', 'waivers'], ['Refunds', 'refunds'], ['Budget', 'budget'], ['FAQs', 'faqs']],

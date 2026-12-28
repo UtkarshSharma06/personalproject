@@ -44,6 +44,12 @@ export interface SEOHeadProps {
 
 /* ─── Component ─── */
 
+/** English pages with a real Turkish version (plain HTML files in public/tr) */
+const turkishPages: Record<string, string> = {
+    '/cent-s-previous-year-papers-pdf': '/tr/cents-sinavi-sorulari',
+    '/cent-s-important-dates-2027': '/tr/cents-sinav-tarihleri',
+};
+
 const SEOHead = ({
     title,
     description,
@@ -195,8 +201,10 @@ const SEOHead = ({
 
             {/* hreflang — multilingual SEO */}
             <link rel="alternate" hrefLang="en" href={`https://italostudy.com${cleanBasePath === '/' ? '' : cleanBasePath}`} />
-            <link rel="alternate" hrefLang="it" href={`https://italostudy.com/it${cleanBasePath === '/' ? '' : cleanBasePath}`} />
-            <link rel="alternate" hrefLang="tr" href={`https://italostudy.com/tr${cleanBasePath === '/' ? '' : cleanBasePath}`} />
+            {!turkishPages[cleanBasePath] && (
+                <link rel="alternate" hrefLang="it" href={`https://italostudy.com/it${cleanBasePath === '/' ? '' : cleanBasePath}`} />
+            )}
+            <link rel="alternate" hrefLang="tr" href={`https://italostudy.com${turkishPages[cleanBasePath] || `/tr${cleanBasePath === '/' ? '' : cleanBasePath}`}`} />
             <link rel="alternate" hrefLang="x-default" href={`https://italostudy.com${cleanBasePath === '/' ? '' : cleanBasePath}`} />
 
             {/* FAQ Schema */}

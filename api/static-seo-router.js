@@ -176,8 +176,14 @@ const PAGE_SEO = {
     h1: 'ItaloStudy — İtalya Üniversite Giriş Sınavları Hazırlık Platformu',
     intro: 'ItaloStudy, İtalya\'da tıp, mühendislik ve fen bilimleri okumak isteyen öğrenciler için CEnT-S, IMAT ve TOLC sınavlarına eksiksiz hazırlık sunar.',
     relatedLinks: [
-      { href: '/imat', label: 'IMAT Sınavı Kapsamlı Rehberi' },
-      { href: '/cent-s', label: 'CEnT-S Sınavı Kapsamlı Rehberi' },
+      { href: '/tr/imat', label: 'IMAT sınavı 2027: konular, puan hesaplama, taban puanları' },
+      { href: '/tr/italyada-tip-okumak', label: 'İtalya\'da tıp okumak: şartlar, ücretler, YÖK denkliği' },
+      { href: '/blog/cent-s-2027-sinavi-rehberi', label: 'CEnT-S 2027 sınavı rehberi' },
+      { href: '/tr/cents-sinavi-sorulari', label: 'CEnT-S sınavı soruları PDF, çözümlü' },
+      { href: '/tr/cents-deneme-sinavi', label: 'CEnT-S deneme sınavı, süreli ve ücretsiz' },
+      { href: '/tr/cents-sinav-tarihleri', label: 'CEnT-S sınav tarihleri 2027' },
+      { href: '/imat', label: 'IMAT Sınavı Kapsamlı Rehberi (İngilizce)' },
+      { href: '/cent-s', label: 'CEnT-S Sınavı Kapsamlı Rehberi (İngilizce)' },
       { href: '/study-in-italy-guide-2027', label: 'İtalya\'da Üniversite Eğitimi Rehberi' },
     ],
     keyPoints: [
@@ -5979,9 +5985,16 @@ export default function () { return null; }
         jsonLdScripts += `\n  <script data-ssr-schema="speakable" type="application/ld+json">${JSON.stringify(speakableLd)}</script>`;
       }
 
-      // Only the homepage exists in other languages
-      const hreflang = ['', 'it', 'tr'].includes(rawPath)
+      // Only the homepage and these two pages (React) exist in other languages; the static pages carry their own tags
+      const turkish = {
+        'cent-s-previous-year-papers-pdf': 'tr/cents-sinavi-sorulari',
+        'cent-s-important-dates-2027': 'tr/cents-sinav-tarihleri',
+      }[rawPath];
+      const languages = ['', 'it', 'tr'].includes(rawPath)
         ? [['en', ''], ['it', 'it'], ['tr', 'tr'], ['x-default', '']]
+        : turkish ? [['en', rawPath], ['tr', turkish], ['x-default', rawPath]] : null;
+      const hreflang = languages
+        ? languages
           .map(([lang, slug]) => `\n  <link rel="alternate" hreflang="${lang}" href="https://italostudy.com/${slug}" />`).join('')
         : '';
 

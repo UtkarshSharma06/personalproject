@@ -131,6 +131,12 @@ const PublicRouter = () => (
     <Route path="/it" element={<IndexItaly />} />
     <Route path="/tr" element={<IndexTurkey />} />
 
+    {/* Turkish guides: plain HTML files in public/tr */}
+    <Route path="/tr/imat" element={<StaticRedirect />} />
+    <Route path="/tr/italyada-tip-okumak" element={<StaticRedirect />} />
+    <Route path="/tr/cents-sinavi-sorulari" element={<StaticRedirect />} />
+    <Route path="/tr/cents-deneme-sinavi" element={<StaticRedirect />} />
+    <Route path="/tr/cents-sinav-tarihleri" element={<StaticRedirect />} />
     <Route path="/tr/*" element={<IndexTurkey />} />
 
     <Route path="/it/*" element={<IndexItaly />} />

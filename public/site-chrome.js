@@ -72,9 +72,10 @@
 
   // Signed-in visitors get a dashboard button
   if (document.cookie.indexOf('italostudy_logged_in=true') !== -1) {
+    var tr = document.documentElement.lang === 'tr';
     $$('[data-sc-login]').forEach(function (a) { a.href = 'https://app.italostudy.com/'; });
-    $$('[data-sc-login-label]').forEach(function (s) { s.textContent = 'Dashboard'; });
-    $$('[data-sc-login-short]').forEach(function (s) { s.textContent = 'App'; });
+    $$('[data-sc-login-label]').forEach(function (s) { s.textContent = tr ? 'Panelim' : 'Dashboard'; });
+    $$('[data-sc-login-short]').forEach(function (s) { s.textContent = tr ? 'Panel' : 'App'; });
   }
 
   $$('[data-sc-year]').forEach(function (s) { s.textContent = new Date().getFullYear(); });

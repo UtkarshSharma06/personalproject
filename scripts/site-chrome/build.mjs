@@ -12,6 +12,7 @@ import tailwind from 'tailwindcss';
 import loadConfig from 'tailwindcss/loadConfig.js';
 import { pages } from './pages.mjs';
 import * as t from './template.mjs';
+import * as tr from './tr.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(here, '../..');
@@ -36,6 +37,14 @@ const out = new Map();
 for (const [slug, page] of Object.entries(pages)) {
   const file = `public/${slug}.html`;
   let html = read(file);
+  if (page.lang === 'tr') {
+    const opts = { links: tr.links, url, lang: 'tr', alt: page.alt, examPaths: tr.examPaths };
+    html = fill(html, 'header', tr.translate(t.header(opts)), file);
+    html = fill(html, 'links', t.linkColumns({ heading: 'Sıradaki sayfalar', columns: page.guide.map((k) => tr.columns[k]), url, slug }), file);
+    html = fill(html, 'footer', tr.translate(t.footer({ links: tr.links, url, year })), file);
+    out.set(file, html);
+    continue;
+  }
   if (page.guide) {
     html = fill(html, 'header', t.header({ links, url }), file);
     html = fill(html, 'links', t.guideLinks({ sets: page.guide, links, url, slug }), file);
@@ -80,8 +89,9 @@ fs.writeFileSync(path.join(root, 'public/guide.css'), guide);
 const hash = (s) => createHash('sha256').update(s).digest('hex').slice(0, 10);
 const assets = `<link rel="stylesheet" href="/site-chrome.css?v=${hash(min)}">\n<script src="/site-chrome.js?v=${hash(read('public/site-chrome.js'))}" defer></script>`;
 const guideAssets = `<link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>\n${assets.replace('\n', `\n<link rel="stylesheet" href="/guide.css?v=${hash(guide)}">\n`)}`;
+const turkishAssets = guideAssets.replace('\n', '\n<link rel="preload" href="/fonts/inter-turkish.woff2" as="font" type="font/woff2" crossorigin>\n');
 for (const [file, html] of out) {
-  const isGuide = pages[path.basename(file, '.html')].guide;
-  fs.writeFileSync(path.join(root, file), fill(html, 'assets', isGuide ? guideAssets : assets, file));
+  const isGuide = pages[file.slice(7, -5)].guide;
+  fs.writeFileSync(path.join(root, file), fill(html, 'assets', isGuide ? (file.startsWith('public/tr/') ? turkishAssets : guideAssets) : assets, file));
 }
 console.log(`Updated ${out.size} pages, site-chrome.css ${(min.length / 1024).toFixed(1)} KB`);

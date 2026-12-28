@@ -44,6 +44,15 @@ import PWCourses from '@/components/home/PWCourses';
 import faqData from '@/data/italy-faqs-2027.json';
 import seoData from '@/data/seo/seo-tr.json';
 
+const turkishGuides = [
+    ['/tr/cents-sinavi-sorulari', 'CEnT-S sınavı soruları', '32 örnek soru, Türkçe çözümler ve PDF'],
+    ['/tr/cents-deneme-sinavi', 'CEnT-S deneme sınavı', 'Süreli mini deneme, üyelik gerekmiyor'],
+    ['/tr/cents-sinav-tarihleri', 'CEnT-S sınav tarihleri 2027', 'Dönemler, 55 euro ödeme ve kayıt'],
+    ['/blog/cent-s-2027-sinavi-rehberi', 'CEnT-S 2027 rehberi', 'Sınavı ilk kez duyuyorsan buradan başla'],
+    ['/tr/imat', 'IMAT sınavı', 'Konular, puan hesaplama ve taban puanları'],
+    ['/tr/italyada-tip-okumak', 'İtalya’da tıp okumak', 'Şartlar, ücretler, YÖK denkliği ve vize'],
+];
+
 const AcademicBackground = memo(() => {
     return (
         <div className="fixed inset-0 overflow-hidden pointer-events-none select-none bg-white -z-10 transform-gpu">
@@ -177,6 +186,23 @@ export default function IndexTurkey() {
                 <Suspense fallback={null}>
                     <StudyItalyClusterSection />
                 </Suspense>
+
+                {/* Turkish guides */}
+                <section className="py-16 md:py-20 bg-white px-6">
+                    <div className="max-w-6xl mx-auto">
+                        <h2 className="text-[28px] md:text-[36px] font-bold text-[#333333] mb-8">Türkçe sınav rehberleri</h2>
+                        <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-10">
+                            {turkishGuides.map(([href, title, text]) => (
+                                <li key={href} className="border-t border-[#eaeaea] py-5">
+                                    <a href={href} className="group block">
+                                        <span className="block text-[18px] font-semibold text-[#333333] group-hover:text-[#5a4bda]">{title}</span>
+                                        <span className="block mt-1 text-[15px] text-[#666666]">{text}</span>
+                                    </a>
+                                </li>
+                            ))}
+                        </ul>
+                    </div>
+                </section>
 
                 {/* 8. Global League */}
                 <Suspense fallback={<div className="h-96" />}>

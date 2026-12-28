@@ -8,7 +8,9 @@ const staticPages = new Set([
     '/imat-from-india', '/study-medicine-italy-from-pakistan', '/cent-s-for-turkish-students',
     '/study-medicine-italy-from-bangladesh', '/imat-score-calculator', '/imat-cutoff-estimator',
     '/imat-free-practice-test', '/cent-s-free-practice-test', '/resources', '/cent-s-mock', '/imat-mock',
-    '/cent-s-exam-preparation-book-pdf-free-download', '/doubtster-ai-video-explanations'
+    '/cent-s-exam-preparation-book-pdf-free-download', '/doubtster-ai-video-explanations',
+    '/tr/imat', '/tr/italyada-tip-okumak', '/tr/cents-sinavi-sorulari',
+    '/tr/cents-deneme-sinavi', '/tr/cents-sinav-tarihleri'
 ]);
 
 export function A({ to, className, children }: { to: string; className?: string; children: ReactNode }) {

@@ -18,12 +18,14 @@ const flags = {
 
 const LOGIN = 'https://app.italostudy.com/auth';
 
-export function header({ links, url, tabs }) {
+// lang 'tr' is used by the pages in public/tr/; alt is the page's English version
+export function header({ links, url, tabs, lang = 'en', alt = '/', examPaths = {} }) {
   const exams = [
     { id: 'imat', name: 'IMAT (Medicine)', icon: 'Stethoscope', links: links.imat, path: '/imat' },
     { id: 'cents', name: 'CEnT-S', icon: 'FileText', links: links.cents, path: '/cent-s' },
     { id: 'tolc', name: 'TOLC (CISIA)', icon: 'GraduationCap', links: links.tolc, path: '/tolc-exam-ultimate-guide-2027' },
   ];
+  for (const e of exams) e.path = examPaths[e.id] || e.path;
   const nav = 'text-[14px] 2xl:text-[15px] font-semibold text-slate-900 hover:text-[#5a4bda] transition-colors whitespace-nowrap';
   const drop = 'px-4 py-2 hover:bg-slate-50 text-[14px] font-medium text-slate-900 hover:text-indigo-600 transition-colors';
   const row = 'flex items-center justify-between p-4 border-b border-[#eaeaea] hover:bg-slate-50 transition-colors';
@@ -66,11 +68,11 @@ ${e.links.map((l) => `<a href="${url(l.path)}" class="flex items-center gap-2.5 
 <div class="flex items-center gap-1.5 sm:gap-2.5 xl:gap-4 shrink-0">
 <a href="/doubtster-ai-video-explanations" title="Doubtster video explanations" class="group relative inline-flex items-center justify-center gap-1.5 h-9 px-2 sm:pl-2 sm:pr-3 xl:px-2 2xl:pr-3 rounded-full bg-slate-900/[0.03] hover:bg-slate-900/[0.06] border border-slate-900/10 hover:border-slate-900/20 transition-all duration-200 shrink-0 whitespace-nowrap"><img src="/doubtster-icon.svg" alt="Doubtster" width="20" height="20" class="w-5 h-5 rounded-[5px] object-contain"><span class="hidden sm:inline xl:hidden 2xl:inline text-[13px] font-semibold text-[#1d1d1f] tracking-tight">Doubtster</span>${icon('ChevronRight', 'hidden sm:block xl:hidden 2xl:block w-3.5 h-3.5 text-slate-400 group-hover:text-slate-800 group-hover:translate-x-0.5 transition-all duration-200 shrink-0')}</a>
 <div class="relative" data-sc-dropdown>
-<button type="button" class="flex items-center gap-1 sm:gap-2 text-slate-600 hover:text-[#5a4bda] transition-colors py-1.5 px-1 sm:px-2" aria-label="Change language" aria-expanded="false" data-sc-toggle>${flags.uk('w-5 sm:w-6 lg:w-7 h-auto rounded-[2px] shadow-sm')}${icon('ChevronDown', 'sc-caret w-3.5 h-3.5 sm:w-4 sm:h-4 lg:w-5 lg:h-5 transition-transform opacity-70')}</button>
+<button type="button" class="flex items-center gap-1 sm:gap-2 text-slate-600 hover:text-[#5a4bda] transition-colors py-1.5 px-1 sm:px-2" aria-label="Change language" aria-expanded="false" data-sc-toggle>${flags[lang === 'en' ? 'uk' : lang]('w-5 sm:w-6 lg:w-7 h-auto rounded-[2px] shadow-sm')}${icon('ChevronDown', 'sc-caret w-3.5 h-3.5 sm:w-4 sm:h-4 lg:w-5 lg:h-5 transition-transform opacity-70')}</button>
 <div class="absolute top-full right-0 mt-2 w-40 lg:w-44 bg-white border border-slate-200 shadow-xl rounded-xl overflow-hidden z-50 py-2 notranslate" translate="no" data-sc-panel hidden>
-<span class="w-full flex items-center gap-3 px-4 py-2.5 text-[15px] font-bold text-indigo-600 bg-indigo-50/30" aria-current="true">${flags.uk(flag)}English</span>
-<a href="/it" data-sc-lang="IT" class="w-full flex items-center gap-3 px-4 py-2.5 text-[15px] hover:bg-slate-50 transition-colors font-medium text-slate-900">${flags.it(flag)}Italiano</a>
-<a href="/tr" data-sc-lang="TR" class="w-full flex items-center gap-3 px-4 py-2.5 text-[15px] hover:bg-slate-50 transition-colors font-medium text-slate-900">${flags.tr(flag)}Türkçe</a>
+${[['en', 'uk', 'English', alt], ['it', 'it', 'Italiano', '/it'], ['tr', 'tr', 'Türkçe', '/tr']].map(([l, f, name, href]) => (l === lang
+  ? `<span class="w-full flex items-center gap-3 px-4 py-2.5 text-[15px] font-bold text-indigo-600 bg-indigo-50/30" aria-current="true">${flags[f](flag)}${name}</span>`
+  : `<a href="${href}" data-sc-lang="${l.toUpperCase()}" class="w-full flex items-center gap-3 px-4 py-2.5 text-[15px] hover:bg-slate-50 transition-colors font-medium text-slate-900">${flags[f](flag)}${name}</a>`)).join('\n')}
 </div></div>
 <a href="${LOGIN}" data-sc-login class="bg-gradient-to-r from-[#5a4bda] to-indigo-600 hover:from-[#4a3eb3] hover:to-indigo-700 text-white font-bold rounded-lg px-2.5 sm:px-4 xl:px-5 h-9 md:h-[42px] flex items-center justify-center shadow-[0_4px_14px_0_rgba(90,75,218,0.39)] hover:shadow-[0_6px_20px_rgba(90,75,218,0.23)] hover:-translate-y-0.5 transition-all duration-200 text-[12px] sm:text-[13px] lg:text-[14px] whitespace-nowrap"><span class="sm:hidden" data-sc-login-short>Login</span><span class="hidden sm:inline" data-sc-login-label>Login / Register</span></a>
 </div>
@@ -86,7 +88,7 @@ ${tabs.map(([label, id], i) => `<a href="#${id}" class="sc-tab relative py-1 tex
 <div class="flex-1 overflow-y-auto flex flex-col">
 ${exams.map((e) => `<details class="border-b border-[#eaeaea]"><summary class="flex items-center justify-between p-4 hover:bg-slate-50 transition-colors cursor-pointer"><span class="flex items-center gap-3"><span class="w-10 h-10 rounded-lg bg-indigo-50 text-indigo-600 flex items-center justify-center shrink-0">${icon(e.icon, 'w-5 h-5')}</span><span class="font-bold text-[#333333] text-[16px]">${e.name}</span></span>${icon('ChevronDown', 'sc-caret w-5 h-5 text-[#777777] transition-transform')}</summary><div class="p-4 border-t border-[#eaeaea] bg-slate-50 flex flex-col gap-1" data-sc-mobile-hub="${e.id}"><a href="${url(e.path)}" class="flex items-center justify-center px-4 py-3 bg-indigo-600 text-white rounded-lg font-bold mb-3">View Main ${e.name} Guide &rarr;</a></div></details>`).join('\n')}
 ${[['IMAT Mocks', '/imat-mock'], ['CEnT-S Mocks', '/cent-s-mock'], ['Resources', '/resources', 1], ['Pricing', '/pricing'], ['Courses', '/courses'], ['Blog', '/blog'], ['About Us', '/about'], ['Store', 'https://store.italostudy.com'], ['Contact', '/contact'], ['Doubtster', '/doubtster-ai-video-explanations']].map(([n, p, f]) => `<a href="${p}" class="${row}"><span class="flex items-center gap-2 font-bold text-[#333333] text-[16px]">${n}${f ? free(10) : ''}</span></a>`).join('\n')}
-<div class="px-4 mt-6 mb-6"><div class="text-xs font-bold text-slate-500 uppercase tracking-wider mb-3">Language</div><div class="grid grid-cols-3 gap-2 text-center text-sm font-bold"><span class="py-2 rounded-lg border bg-indigo-50 border-indigo-200 text-indigo-700">EN</span><a href="/it" data-sc-lang="IT" class="py-2 rounded-lg border bg-white border-slate-200 text-slate-600">IT</a><a href="/tr" data-sc-lang="TR" class="py-2 rounded-lg border bg-white border-slate-200 text-slate-600">TR</a></div></div>
+<div class="px-4 mt-6 mb-6"><div class="text-xs font-bold text-slate-500 uppercase tracking-wider mb-3">Language</div><div class="grid grid-cols-3 gap-2 text-center text-sm font-bold">${[['en', alt], ['it', '/it'], ['tr', '/tr']].map(([l, href]) => (l === lang ? `<span class="py-2 rounded-lg border bg-indigo-50 border-indigo-200 text-indigo-700">${l.toUpperCase()}</span>` : `<a href="${href}" data-sc-lang="${l.toUpperCase()}" class="py-2 rounded-lg border bg-white border-slate-200 text-slate-600">${l.toUpperCase()}</a>`)).join('')}</div></div>
 </div>
 <div class="p-4 bg-white border-t border-[#eaeaea] shrink-0 flex justify-center"><a href="${LOGIN}" data-sc-login class="px-10 bg-[#5a4bda] text-white font-bold rounded-[6px] h-11 flex items-center justify-center text-[15px]"><span data-sc-login-label>Login / Register</span></a></div>
 </div>
@@ -146,6 +148,15 @@ ${sets.map(col).join('\n')}
 
 const badge = (small, name, svg) => `<a href="/app" class="inline-flex items-center gap-2 h-[46px] px-3 rounded-[10px] bg-black text-white font-medium whitespace-nowrap text-[16px] leading-none">${svg}<span><span class="block mb-[3px] text-[10px] leading-none">${small}</span>${name}</span></a>`;
 const storeBadges = `<div class="flex lg:flex-col gap-2">${badge('Coming soon on', 'Google Play', '<svg viewBox="0 0 28 31" width="20" height="22" aria-hidden="true"><path d="M1 1.2v28.6c0 .3.1.5.3.7L15.8 15.5 1.3.5c-.2.2-.3.4-.3.7z" fill="#00d0ff"/><path d="M20.7 10.5 4 .8C3 .2 2 .1 1.3.5l14.5 15z" fill="#00f076"/><path d="M20.7 20.5 15.8 15.5 1.3 30.5c.7.4 1.7.3 2.7-.3z" fill="#ff3a44"/><path d="m20.7 10.5-4.9 5 4.9 5 5.6-3.2c1.6-.9 1.6-2.6 0-3.6z" fill="#ffd500"/></svg>')}${badge('Coming soon on the', 'App Store', '<svg viewBox="0 0 24 24" width="23" height="23" fill="#fff" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>')}</div>`;
+
+// The same section for pages that bring their own lists: [[title, [[label, path], ...]], ...]
+export function linkColumns({ heading, columns, url, slug }) {
+  return `<section class="ap-guides ap-grey"><div class="ap-w"><h2 class="ap-h2s">${esc(heading)}</h2><div>
+${columns.map(([title, list]) => `<nav aria-label="${esc(title)}"><h3>${esc(title)}</h3><ul>
+${list.filter(([, p]) => url(p) !== '/' + slug).map(([label, p]) => `<li><a href="${url(p)}">${esc(label)}</a></li>`).join('\n')}
+</ul></nav>`).join('\n')}
+</div></div></section>`;
+}
 
 export function footer({ links, url, year }) {
   const cols = [
