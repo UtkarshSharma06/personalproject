@@ -5745,6 +5745,27 @@ export default async function handler(req, res) {
     const reqUrl = new URL(req.url, 'https://italostudy.com');
     // Strip leading slash and any query params
     const rawPath = reqUrl.pathname.replace(/^\//, '').replace(/\/$/, '');
+
+    // Only files that no longer exist reach this point. An old copy of a page (Cloudflare
+    // keeps them for hours) is asking for a file from an earlier deployment: load the page
+    // again under an address that is not in any cache.
+    if (rawPath.startsWith('assets/')) {
+      res.setHeader('Cache-Control', 'no-store, no-cache, must-revalidate, max-age=0');
+      if (!rawPath.endsWith('.js')) return res.status(404).send('Not found');
+      res.setHeader('Content-Type', 'text/javascript; charset=utf-8');
+      return res.status(200).send(`(function () {
+  var key = 'italostudy_stale_reload', n = 0;
+  try { n = +sessionStorage.getItem(key) || 0; sessionStorage.setItem(key, n + 1); } catch (e) { n = /[?&]fresh=/.test(location.search) ? 9 : 0; }
+  if (n > 5 || window.__staleReload) return;
+  window.__staleReload = true;
+  var url = new URL(location.href);
+  url.searchParams.set('fresh', Date.now());
+  location.replace(url);
+})();
+export default function () { return null; }
+`);
+    }
+
     let pageMeta = PAGE_SEO[rawPath];
 
     // --- DYNAMIC COURSE SEO INTERCEPTION ---

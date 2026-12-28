@@ -4,6 +4,8 @@
 <head>
 
   <meta charset="UTF-8" />
+  <!-- Tidy the address after a reload from an old cached copy (api/static-seo-router.js) -->
+  <script>/[?&]fresh=\d/.test(location.search) && history.replaceState(history.state, '', location.pathname + location.search.replace(/([?&])fresh=\d+&?/, '$1').replace(/[?&]$/, '') + location.hash)</script>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
