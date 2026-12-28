@@ -71,7 +71,7 @@ export const homeText = {
         tolc: {
             title: 'TOLC 2027. Guide, syllabus and exam dates.',
             text: 'Find the TOLC your degree asks for, then plan the exam.',
-            links: [['TOLC guide', '/tolc-exam-ultimate-guide-2027'], ['TOLC syllabus', '/tolc-syllabus-2027'], ['TOLC mock test', '/tolc-mock-test-free-2027']],
+            links: [['TOLC guide', '/tolc-exam-ultimate-guide-2027'], ['TOLC syllabus', '/tolc-syllabus-2027'], ['TOLC mock tests', '/tolc-mock-test-free-2027']],
             tests: [['TOLC‑I', 'Engineering'], ['TOLC‑E', 'Economics'], ['TOLC‑F', 'Pharmacy'], ['TOLC‑SU', 'Humanities'], ['TOLC‑B', 'Biology']]
         }
     },
@@ -113,12 +113,12 @@ export const homeText = {
         head: ['CEnT‑S 2027', 'IMAT 2027'],
         /** Row name, then for each exam the text and an optional small line */
         rows: [
-            ['For degrees in', ['Engineering, science and architecture'], ['Medicine, surgery and dentistry']],
-            ['Exam dates', ['February to August 2027', 'Several sessions, plus September'], ['Mid‑September 2027, expected', 'One day for everyone']],
-            ['Registration', ['From January 2027', 'On the CISIA website'], ['July 2027, expected', 'On Universitaly']],
+            ['For degrees in', ['Engineering, economics, pharmacy, science'], ['Medicine, dentistry, veterinary medicine']],
+            ['Exam dates', ['January to September 2027', 'Five windows, one try in each'], ['September 2027, expected', 'Once a year. Date not announced yet']],
+            ['Registration', ['Open on the CISIA website', '€55 for each test'], ['On Universitaly', '26 August to 9 September in 2026, €130']],
             ['Exam pattern', ['65 questions in 140 minutes'], ['60 questions in 100 minutes']],
             ['Marking', ['+1 right, −0.25 wrong, 0 blank'], ['+1.5 right, −0.4 wrong, 0 blank']],
-            ['Syllabus', ['Reading, maths, reasoning, biology, chemistry, physics'], ['Logic, general knowledge, biology, chemistry, physics, maths']]
+            ['Syllabus', ['Reading, maths, reasoning, biology, chemistry, physics'], ['Biology, chemistry, physics, maths, logic, reading and general knowledge']]
         ] as [string, string[], string[]][],
         more: 'Read more',
         links: [
@@ -139,7 +139,7 @@ export const homeText = {
         story: {
             quote: '“The ItaloStudy method transformed my preparation. I went from being uncertain to a top-tier candidate.”',
             university: 'University of Padua',
-            score: ['40/55', 'CEnT‑S score'],
+            score: ['40/55', 'CEnT‑S score, on the earlier 55‑question exam'],
             video: ['George’s ItaloStudy review', 'Play George’s video review', 'George Sadrish Veliyath, ItaloStudy student']
         },
         reviews: [

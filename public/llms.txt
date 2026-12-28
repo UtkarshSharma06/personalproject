@@ -8,22 +8,25 @@
 
 ## CEnT-S 2027 facts
 
-The CEnT-S (CISIA English Test – Science) is the entrance test for English-taught engineering, science and architecture degrees at Italian public universities. It is not the medicine entrance exam: that is the IMAT.
+The CEnT-S (CISIA English Test – Science) is the entrance test for degrees taught in English at Italian public universities: engineering, economics, pharmacy and science. It is not the medicine entrance exam: that is the IMAT.
 
 - 65 questions in 140 minutes: reading 10, maths 15, reasoning 15, biology 10, chemistry 10, physics 5
 - Marking: +1 for a right answer, -0.25 for a wrong answer, 0 for a blank
-- Exam dates: February to August 2027, plus September
-- Registration: from January 2027 on the CISIA website
+- Exam dates: five windows for the 2027/28 intake, from 26 November 2026 to September 2027. One try in each window
+- Fee: €55 for each test, not refundable
+- Where: at a university (CEnT@UNI) or at home (CEnT@HOME)
+- Registration: open on the CISIA website
 - CISIA has not released any past papers
 
 ## IMAT 2027 facts
 
-The IMAT (International Medical Admissions Test) is the entrance exam for English-taught medicine, surgery and dentistry degrees at Italian public universities.
+The IMAT (International Medical Admissions Test) is the entrance exam for medicine, dentistry and veterinary medicine taught in English at Italian public universities.
 
-- 60 questions in 100 minutes: logic, general knowledge, biology, chemistry, physics, maths
+- 60 questions in 100 minutes: biology 23, chemistry 15, physics and maths 13, logic 5, reading and general knowledge 4
 - Marking: +1.5 for a right answer, -0.4 for a wrong answer, 0 for a blank. The highest score is 90
-- Exam date: expected in mid-September 2027, on one day for everyone. Not announced yet
-- Registration: expected in July 2027 on Universitaly
+- Exam date: not announced yet. September 2027 is likely. The 2026 exam was on 29 September
+- Registration: on Universitaly. In 2026 it was open from 26 August to 9 September and cost €130
+- 2026 cut-offs, first ranking, EU places: from 65.1 (Cagliari) to 74.9 (Milan) out of 90
 
 ## CEnT-S
 
@@ -37,7 +40,7 @@ The IMAT (International Medical Admissions Test) is the entrance exam for Englis
 - [CEnT-S registration 2027](https://italostudy.com/cent-s-registration-process-2027): steps on the CISIA website
 - [CEnT-S eligibility](https://italostudy.com/cent-s-eligibility-criteria): who can take the exam
 - [CEnT-S passing score](https://italostudy.com/cent-s-passing-score-explained): how universities use the score
-- [CEnT-S cutoff trends](https://italostudy.com/cent-s-cutoff-2027): scores by university
+- [CEnT-S cutoff scores](https://italostudy.com/cent-s-cutoff-2027): scores by university
 - [Best books for CEnT-S 2027](https://italostudy.com/best-books-for-cent-s-2027): theory books and mock test bundles
 - [CEnT-S study plan](https://italostudy.com/cent-s-preparation-strategy-2027): how to prepare
 - [CEnT-S for Turkish students](https://italostudy.com/cent-s-for-turkish-students): country guide
@@ -62,7 +65,8 @@ The IMAT (International Medical Admissions Test) is the entrance exam for Englis
 
 - [TOLC guide 2027](https://italostudy.com/tolc-exam-ultimate-guide-2027): which TOLC your degree asks for
 - [TOLC syllabus 2027](https://italostudy.com/tolc-syllabus-2027): topics by TOLC type
-- [TOLC mock test](https://italostudy.com/tolc-mock-test-free-2027): free practice
+- [TOLC mock tests](https://italostudy.com/tolc-mock-test-free-2027): where to practise for free
+- [Politecnico di Torino admission 2027](https://italostudy.com/til-i-exam-guide-2027): the TIL-I has ended, TOLC-I and CEnT-S replace it
 - [Study in Italy guide 2027](https://italostudy.com/study-in-italy-guide-2027): admission, costs and visa
 - [Universitaly pre-enrollment](https://italostudy.com/universitaly-pre-enrollment-guide): steps, documents and dates
 - [Tuition fees and scholarships](https://italostudy.com/study-in-italy/tuition-fees-2027): fees by income and DSU scholarships

@@ -11,7 +11,7 @@ export interface SEOLink {
 }
 
 export const IMAT_CLUSTER: SEOLink[] = [
-  { title: "IMAT Past Papers (2016-2026)", href: "/imat-past-papers", description: "Download official PDFs with worked solutions." },
+  { title: "IMAT Past Papers (2011-2026)", href: "/imat-past-papers", description: "Download the official PDF of every year." },
   { title: "Free IMAT Practice Test", href: "/imat-free-practice-test", description: "15-question simulation with instant scoring." },
   { title: "IMAT Score Calculator", href: "/imat-score-calculator", description: "Calculate your raw score instantly." },
   { title: "IMAT Cutoff Estimator", href: "/imat-cutoff-estimator", description: "Predict your admissions chances across Italian universities." },

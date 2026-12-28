@@ -24,7 +24,7 @@ function escapeHtml(str) {
 
 function renderResourceCard(res) {
   const category = categoryMap[res.exam_type] || res.exam_type || 'RESOURCE';
-  const description = escapeHtml(res.description || 'Access official documents, study guides, and preparation materials for this exam.');
+  const description = escapeHtml(res.description || 'Study guides and preparation material for this exam.');
   const title = escapeHtml(res.title || 'Resource');
   const date = new Date(res.created_at).toLocaleDateString('en-US', { month: 'short', day: '2-digit', year: 'numeric' });
 

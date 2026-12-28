@@ -19,7 +19,7 @@ interface SEOProps extends Partial<SEOHeadProps> {
 
 export default function SEO({
     title = "ItaloStudy | Free CEnT-S & IMAT Exam Prep",
-    description = "Prepare for CEnT-S, IMAT, SAT and IELTS entrance exams with free mock tests and AI-powered study tools. 5,000+ students. Italy's top exam prep platform.",
+    description = "Prepare for the CEnT-S and IMAT 2027 with a free mock test, practice questions, past papers, books and video courses.",
     keywords = CORE_KEYWORDS,
     image,
     url,

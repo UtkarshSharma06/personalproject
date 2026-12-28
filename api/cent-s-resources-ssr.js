@@ -16,7 +16,7 @@ function escapeHtml(str) {
 }
 
 function renderResourceCard(res) {
-  const description = escapeHtml(res.description || 'Access official CEnT-S documents, study guides, and preparation materials.');
+  const description = escapeHtml(res.description || 'CEnT-S study guides and preparation material.');
   const title = escapeHtml(res.title || 'CEnT-S Resource');
   const date = new Date(res.created_at).toLocaleDateString('en-US', { month: 'short', day: '2-digit', year: 'numeric' });
 
@@ -50,7 +50,7 @@ function buildItemListSchema(resources) {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
     "name": "CEnT-S Free PDF Books & Preparation Materials | ItaloStudy",
-    "description": "Download free CEnT-S exam preparation book PDF, past papers, and study materials.",
+    "description": "Download free CEnT-S exam preparation book PDFs, sample questions and study material.",
     "url": "https://italostudy.com/cent-s-exam-preparation-book-pdf-free-download",
     "mainEntity": {
       "@type": "ItemList",

@@ -65,7 +65,7 @@ function buildMockListSchema(sessions, examName) {
       "@type": "ListItem",
       "position": i + 1,
       "name": s.title,
-      "description": `Official ${examName} mock test scheduled for ${new Date(s.start_time).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })}.`,
+      "description": `ItaloStudy ${examName} mock test scheduled for ${new Date(s.start_time).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })}.`,
       "url": `https://italostudy.com/waiting-room/${s.id}`
     }))
   };

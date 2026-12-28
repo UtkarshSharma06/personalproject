@@ -195,7 +195,7 @@ function CourseCard({ course, index }: { course: any; index: number }) {
 }
 
 export default function CoursesMarketplace() {
-    const [activeExam, setActiveExam] = useState<'all' | 'IMAT' | 'CEnT-S' | 'TOLC-MED' | 'TOLC-I' | string>('all');
+    const [activeExam, setActiveExam] = useState<'all' | 'IMAT' | 'CEnT-S' | string>('all');
     const [sortPricing, setSortPricing] = useState<string>('');
     const [languageFilter, setLanguageFilter] = useState<string>('');
     const [courses, setCourses] = useState<any[]>([]);
@@ -206,9 +206,9 @@ export default function CoursesMarketplace() {
     const bannerSlides = [
         {
             tag: "New Batches Launched",
-            title: "Your Gateway to Italian Medical Schools",
+            title: "Prepare for IMAT and CEnT-S",
             titleHighlight: "Top Educators",
-            desc: "Structured courses for IMAT, TOLC-MED, TOLC-I, and CEnT-S. Taught by top educators in Italy.",
+            desc: "Video courses for the IMAT and CEnT-S, taught in English. Reasoning on Texts and Data is open now.",
             bgFrom: "from-[#5A4BDA]",
             bgTo: "to-[#4b3c9c]",
             accent: "text-[#f0c14b]",
@@ -290,13 +290,13 @@ export default function CoursesMarketplace() {
         <div className="min-h-screen bg-[#f4f3ff] font-sans text-slate-900 selection:bg-indigo-100 relative overflow-x-hidden">
             <SEO
                 title="Online Courses for IMAT & CEnT-S | ItaloStudy"
-                description="Expert-led online courses for IMAT Biology, Chemistry, Physics and CEnT-S. One-time payment, lifetime access. Italy's highest-rated Italian medical entrance exam prep."
-                keywords="IMAT biology course, IMAT chemistry course, CEnT-S biology online course, Italian medical entrance exam preparation, IMAT online classes, best IMAT course 2027, best IMAT course 2027, CEnT-S preparation course"
+                description="Online video courses for the CEnT-S and IMAT 2027. CEnT-S Reasoning on Texts and Data is open. Biology, chemistry, maths, physics and IMAT are coming soon."
+                keywords="IMAT biology course, IMAT chemistry course, CEnT-S biology online course, IMAT preparation course, IMAT online classes, best IMAT course 2027, CEnT-S preparation course"
                 schema={{
                     "@context": "https://schema.org",
                     "@type": "ItemList",
                     "name": "ItaloStudy Online Courses",
-                    "description": "Expert-led online courses for IMAT and CEnT-S Italian medical entrance exams",
+                    "description": "Online video courses for the IMAT and CEnT-S entrance exams",
                     "numberOfItems": courses.length,
                     "itemListElement": courses.map((c, i) => ({
                         "@type": "ListItem",

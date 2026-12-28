@@ -50,64 +50,19 @@ const Courses = lazy(() => import("./pages/Courses"));
 const CourseExplore = lazy(() => import("./pages/CourseExplore"));
 const Institutional = lazy(() => import("./pages/Institutional"));
 const Syllabus = lazy(() => import("./pages/Syllabus"));
-const SyllabusDetail = lazy(() => import("./pages/SyllabusDetail"));
 const Blog = lazy(() => import("./pages/Blog"));
 const BlogPost = lazy(() => import("./pages/BlogPost"));
 const ResourceDetail = lazy(() => import("./pages/ResourceDetail"));
 
 // Authority Clusters
-const CentsDetailedSyllabus = lazy(() => import('@/pages/exams/cents-authority/CentsDetailedSyllabus'));
-const CentsPatternGuide = lazy(() => import('@/pages/exams/cents-authority/CentsPatternGuide'));
-const CentsCutoffTrends = lazy(() => import('@/pages/exams/cents-authority/CentsCutoffTrends'));
-const CentsFreeMockTest = lazy(() => import('@/pages/exams/cents-authority/CentsFreeMockTest'));
+const CentsGuide = lazy(() => import('@/pages/guides/CentsGuide'));
+const ImatGuide = lazy(() => import('@/pages/guides/ImatGuide'));
+const TolcGuide = lazy(() => import('@/pages/guides/TolcGuide'));
+const StudyItalyGuide = lazy(() => import('@/pages/guides/StudyItalyGuide'));
 const CentsPreviousPapers = lazy(() => import('@/pages/exams/cents-authority/CentsPreviousPapers'));
-const CentsPrepStrategy = lazy(() => import('@/pages/exams/cents-authority/CentsPrepStrategy'));
 const CentsBooks = lazy(() => import('@/pages/exams/cents-authority/CentsBooks'));
-const CentsEligibility = lazy(() => import('@/pages/exams/cents-authority/CentsEligibility'));
-const CentsRegistration = lazy(() => import('@/pages/exams/cents-authority/CentsRegistration'));
-const CentsDates = lazy(() => import('@/pages/exams/cents-authority/CentsDates'));
-const CentsDifficultyAnalysis = lazy(() => import('@/pages/exams/cents-authority/CentsDifficultyAnalysis'));
-const CentsPassingScore = lazy(() => import('./pages/exams/cents-authority/CentsPassingScore'));
-const CentsMockLanding = lazy(() => import('@/pages/exams/cents-authority/CentsMockLanding'));
 
-const ImatExamDates = lazy(() => import('@/pages/exams/imat-authority/ImatExamDates'));
-const ImatRegistration = lazy(() => import('@/pages/exams/imat-authority/ImatRegistration'));
-const ImatPrepStrategy = lazy(() => import('@/pages/exams/imat-authority/ImatPrepStrategy'));
-const ImatVsCents = lazy(() => import('@/pages/exams/imat-authority/ImatVsCents'));
-const ImatBooks = lazy(() => import('@/pages/exams/imat-authority/ImatBooks'));
-const ImatCutoffTrends = lazy(() => import('@/pages/exams/imat-authority/ImatCutoffTrends'));
-const ImatDifficultyAnalysis = lazy(() => import('@/pages/exams/imat-authority/ImatDifficultyAnalysis'));
-const ImatEligibility = lazy(() => import('@/pages/exams/imat-authority/ImatEligibility'));
-const ImatMockTest = lazy(() => import('@/pages/exams/imat-authority/ImatMockTest'));
-const ImatPassingScore = lazy(() => import('@/pages/exams/imat-authority/ImatPassingScore'));
-const ImatPatternGuide = lazy(() => import('@/pages/exams/imat-authority/ImatPatternGuide'));
-const ImatPreviousPapers = lazy(() => import('@/pages/exams/imat-authority/ImatPreviousPapers'));
-const ImatVsNeet = lazy(() => import('@/pages/exams/imat-authority/ImatVsNeet'));
-const ImatScoreCalculator = lazy(() => import('@/pages/exams/imat-authority/ImatScoreCalculator'));
-const ImatBiologySyllabus = lazy(() => import('@/pages/exams/imat-authority/ImatBiologySyllabus'));
-const ImatLogicalReasoning = lazy(() => import('@/pages/exams/imat-authority/ImatLogicalReasoning'));
-const ImatForIndianStudents = lazy(() => import('@/pages/exams/imat-authority/ImatForIndianStudents'));
 
-const TolcUltimateGuide = lazy(() => import('@/pages/exams/tolc-authority/TolcUltimateGuide'));
-const TolcDetailedSyllabus = lazy(() => import('@/pages/exams/tolc-authority/TolcDetailedSyllabus'));
-const TolcBooks = lazy(() => import('@/pages/exams/tolc-authority/TolcBooks'));
-const TolcDates = lazy(() => import('@/pages/exams/tolc-authority/TolcDates'));
-const TolcPatternGuide = lazy(() => import('@/pages/exams/tolc-authority/TolcPatternGuide'));
-const TolcEligibility = lazy(() => import('@/pages/exams/tolc-authority/TolcEligibility'));
-const TolcRegistration = lazy(() => import('@/pages/exams/tolc-authority/TolcRegistration'));
-const TolcMockTest = lazy(() => import('@/pages/exams/tolc-authority/TolcMockTest'));
-const TolcPreviousPapers = lazy(() => import('@/pages/exams/tolc-authority/TolcPreviousPapers'));
-const TolcPassingScore = lazy(() => import('@/pages/exams/tolc-authority/TolcPassingScore'));
-const TolcCutoffTrends = lazy(() => import('@/pages/exams/tolc-authority/TolcCutoffTrends'));
-const TolcDifficultyAnalysis = lazy(() => import('@/pages/exams/tolc-authority/TolcDifficultyAnalysis'));
-const TolcPrepStrategy = lazy(() => import('@/pages/exams/tolc-authority/TolcPrepStrategy'));
-const TolcVsImat = lazy(() => import('@/pages/exams/tolc-authority/TolcVsImat'));
-const TiliUltimateGuide = lazy(() => import('@/pages/exams/tili-authority/TiliUltimateGuide'));
-const StudyItalyGuide = lazy(() => import('@/pages/study-in-italy/StudyItalyGuide'));
-const StudyItalyUniversities = lazy(() => import('@/pages/study-in-italy/StudyItalyUniversities'));
-const StudyItalyWithoutIelts = lazy(() => import('@/pages/study-in-italy/StudyItalyWithoutIelts'));
-const StudyItalyTuition = lazy(() => import('@/pages/study-in-italy/StudyItalyTuition'));
-const StudyItalyApply = lazy(() => import('@/pages/study-in-italy/StudyItalyApply'));
 
 const queryClient = new QueryClient({
   defaultOptions: {
@@ -152,7 +107,7 @@ const PublicRouter = () => (
     <Route path="/terms" element={<Terms />} />
     <Route path="/refund" element={<Refund />} />
     <Route path="/syllabus" element={<Navigate to="/exams" replace />} />
-    <Route path="/syllabus/:examId" element={<SyllabusDetail />} />
+    <Route path="/syllabus/:examId" element={<Navigate to="/exams" replace />} />
     <Route path="/exams" element={<Syllabus />} />
     <Route path="/blog" element={<Blog />} />
     <Route path="/blog/:slug" element={<BlogPost />} />
@@ -160,69 +115,69 @@ const PublicRouter = () => (
     {/* Authority Clusters */}
     <Route path="/cent-s" element={<StaticRedirect />} />
     <Route path="/cent-s-exam-ultimate-guide" element={<Navigate to="/cent-s" replace />} />
-    <Route path="/cent-s-syllabus" element={<CentsDetailedSyllabus />} />
-    <Route path="/cent-s-syllabus-2027" element={<CentsDetailedSyllabus />} />
-    <Route path="/cent-s-exam-pattern-2027" element={<CentsPatternGuide />} />
-    <Route path="/cent-s-cutoff-2027" element={<CentsCutoffTrends />} />
-    <Route path="/cent-s-mock-test-free-2027" element={<CentsFreeMockTest />} />
+    <Route path="/cent-s-syllabus" element={<Navigate to="/cent-s-syllabus-2027" replace />} />
+    <Route path="/cent-s-syllabus-2027" element={<CentsGuide />} />
+    <Route path="/cent-s-exam-pattern-2027" element={<CentsGuide />} />
+    <Route path="/cent-s-cutoff-2027" element={<CentsGuide />} />
+    <Route path="/cent-s-mock-test-free-2027" element={<Navigate to="/cent-s-mock" replace />} />
     <Route path="/cent-s-previous-year-papers-pdf" element={<CentsPreviousPapers />} />
-    <Route path="/cent-s-preparation-strategy-2027" element={<CentsPrepStrategy />} />
-    <Route path="/best-books-for-cent-s-2026" element={<CentsBooks />} />
+    <Route path="/cent-s-preparation-strategy-2027" element={<CentsGuide />} />
+    <Route path="/best-books-for-cent-s-2026" element={<Navigate to="/best-books-for-cent-s-2027" replace />} />
     <Route path="/best-books-for-cent-s-2027" element={<CentsBooks />} />
-    <Route path="/cent-s-eligibility-criteria" element={<CentsEligibility />} />
-    <Route path="/cent-s-registration-process-2027" element={<CentsRegistration />} />
-    <Route path="/cent-s-exam-fee" element={<CentsRegistration />} />
-    <Route path="/cents-exam-fee" element={<CentsRegistration />} />
-    <Route path="/cent-s-important-dates-2027" element={<CentsDates />} />
-    <Route path="/cent-s-difficulty-level-analysis" element={<CentsDifficultyAnalysis />} />
-    <Route path="/cent-s-passing-score-explained" element={<CentsPassingScore />} />
-    <Route path="/cent-s-mock-landing" element={<CentsMockLanding />} />
+    <Route path="/cent-s-eligibility-criteria" element={<CentsGuide />} />
+    <Route path="/cent-s-registration-process-2027" element={<CentsGuide />} />
+    <Route path="/cent-s-exam-fee" element={<Navigate to="/cent-s-exam-fees" replace />} />
+    <Route path="/cents-exam-fee" element={<Navigate to="/cent-s-exam-fees" replace />} />
+    <Route path="/cent-s-important-dates-2027" element={<CentsGuide />} />
+    <Route path="/cent-s-difficulty-level-analysis" element={<CentsGuide />} />
+    <Route path="/cent-s-passing-score-explained" element={<CentsGuide />} />
+    <Route path="/cent-s-mock-landing" element={<Navigate to="/cent-s-mock" replace />} />
 
     <Route path="/imat" element={<StaticRedirect />} />
     <Route path="/imat-exam-ultimate-guide-2027" element={<Navigate to="/imat" replace />} />
     <Route path="/imat-syllabus-2027" element={<StaticRedirect />} />
-    <Route path="/imat-dates" element={<ImatExamDates />} />
-    <Route path="/imat-dates-2027" element={<ImatExamDates />} />
-    <Route path="/imat-exam-dates-2027" element={<ImatExamDates />} />
-    <Route path="/imat-registration-2027" element={<ImatRegistration />} />
-    <Route path="/imat-exam-pattern-2027" element={<ImatPatternGuide />} />
-    <Route path="/imat-cutoff-trends-2027" element={<ImatCutoffTrends />} />
-    <Route path="/imat-mock-test-free-2027" element={<ImatMockTest />} />
-        <Route path="/imat-previous-year-papers-pdf" element={<ImatPreviousPapers />} />
-    <Route path="/imat-preparation-strategy-2027" element={<ImatPrepStrategy />} />
-    <Route path="/imat-best-books-2027" element={<ImatBooks />} />
-    <Route path="/imat-eligibility-criteria-2027" element={<ImatEligibility />} />
-    <Route path="/imat-passing-score-explained-2027" element={<ImatPassingScore />} />
-    <Route path="/imat-difficulty-analysis-2027" element={<ImatDifficultyAnalysis />} />
-    <Route path="/imat-vs-cents-2027" element={<ImatVsCents />} />
-        <Route path="/imat-vs-neet-2027" element={<ImatVsNeet />} />
-        <Route path="/imat-biology-syllabus-2027" element={<ImatBiologySyllabus />} />
-    <Route path="/imat-logical-reasoning-guide-2027" element={<ImatLogicalReasoning />} />
-    <Route path="/imat-exam-for-indian-students" element={<ImatForIndianStudents />} />
+    <Route path="/imat-dates" element={<Navigate to="/imat-exam-dates-2027" replace />} />
+    <Route path="/imat-dates-2027" element={<Navigate to="/imat-exam-dates-2027" replace />} />
+    <Route path="/imat-exam-dates-2027" element={<ImatGuide />} />
+    <Route path="/imat-registration-2027" element={<ImatGuide />} />
+    <Route path="/imat-exam-pattern-2027" element={<ImatGuide />} />
+    <Route path="/imat-cutoff-trends-2027" element={<ImatGuide />} />
+    <Route path="/imat-mock-test-free-2027" element={<Navigate to="/imat-mock" replace />} />
+        <Route path="/imat-previous-year-papers-pdf" element={<Navigate to="/imat-past-papers" replace />} />
+    <Route path="/imat-preparation-strategy-2027" element={<ImatGuide />} />
+    <Route path="/imat-best-books-2027" element={<Navigate to="/imat-preparation-books" replace />} />
+    <Route path="/imat-eligibility-criteria-2027" element={<ImatGuide />} />
+    <Route path="/imat-passing-score-explained-2027" element={<ImatGuide />} />
+    <Route path="/imat-difficulty-analysis-2027" element={<ImatGuide />} />
+    <Route path="/imat-vs-cents-2027" element={<ImatGuide />} />
+        <Route path="/imat-vs-neet-2027" element={<Navigate to="/imat-vs-neet" replace />} />
+        <Route path="/imat-biology-syllabus-2027" element={<ImatGuide />} />
+    <Route path="/imat-logical-reasoning-guide-2027" element={<ImatGuide />} />
+    <Route path="/imat-exam-for-indian-students" element={<Navigate to="/imat-from-india" replace />} />
 
-    <Route path="/tolc" element={<TolcUltimateGuide />} />
-    <Route path="/tolc-exam-ultimate-guide-2027" element={<TolcUltimateGuide />} />
-    <Route path="/tolc-syllabus-2027" element={<TolcDetailedSyllabus />} />
-    <Route path="/tolc-best-books-2027" element={<TolcBooks />} />
-    <Route path="/tolc-exam-dates-2027" element={<TolcDates />} />
-    <Route path="/tolc-exam-pattern-2027" element={<TolcPatternGuide />} />
-    <Route path="/tolc-eligibility-criteria-2027" element={<TolcEligibility />} />
-    <Route path="/tolc-registration-2027" element={<TolcRegistration />} />
-    <Route path="/tolc-mock-test-free-2027" element={<TolcMockTest />} />
-    <Route path="/tolc-previous-year-papers-pdf" element={<TolcPreviousPapers />} />
-    <Route path="/tolc-passing-score-explained-2027" element={<TolcPassingScore />} />
-    <Route path="/tolc-cutoff-trends-2027" element={<TolcCutoffTrends />} />
-    <Route path="/tolc-difficulty-analysis-2027" element={<TolcDifficultyAnalysis />} />
-    <Route path="/tolc-preparation-strategy-2027" element={<TolcPrepStrategy />} />
-    <Route path="/tolc-vs-imat-2027" element={<TolcVsImat />} />
-    <Route path="/til-i-exam-guide-2027" element={<TiliUltimateGuide />} />
+    <Route path="/tolc" element={<Navigate to="/tolc-exam-ultimate-guide-2027" replace />} />
+    <Route path="/tolc-exam-ultimate-guide-2027" element={<TolcGuide />} />
+    <Route path="/tolc-syllabus-2027" element={<TolcGuide />} />
+    <Route path="/tolc-best-books-2027" element={<TolcGuide />} />
+    <Route path="/tolc-exam-dates-2027" element={<TolcGuide />} />
+    <Route path="/tolc-exam-pattern-2027" element={<TolcGuide />} />
+    <Route path="/tolc-eligibility-criteria-2027" element={<TolcGuide />} />
+    <Route path="/tolc-registration-2027" element={<TolcGuide />} />
+    <Route path="/tolc-mock-test-free-2027" element={<TolcGuide />} />
+    <Route path="/tolc-previous-year-papers-pdf" element={<TolcGuide />} />
+    <Route path="/tolc-passing-score-explained-2027" element={<TolcGuide />} />
+    <Route path="/tolc-cutoff-trends-2027" element={<TolcGuide />} />
+    <Route path="/tolc-difficulty-analysis-2027" element={<TolcGuide />} />
+    <Route path="/tolc-preparation-strategy-2027" element={<TolcGuide />} />
+    <Route path="/tolc-vs-imat-2027" element={<Navigate to="/imat-vs-cents-2027" replace />} />
+    <Route path="/til-i-exam-guide-2027" element={<TolcGuide />} />
 
     <Route path="/study-in-italy-guide-2027" element={<StudyItalyGuide />} />
-    <Route path="/study-in-italy/universities-2027" element={<StudyItalyUniversities />} />
-    <Route path="/study-in-italy/without-ielts" element={<StudyItalyWithoutIelts />} />
-    <Route path="/study-in-italy/tuition-fees-2027" element={<StudyItalyTuition />} />
-    <Route path="/study-in-italy/how-to-apply" element={<StudyItalyApply />} />
-    <Route path="/universitaly-pre-enrollment-2027" element={<StudyItalyApply />} />
+    <Route path="/study-in-italy/universities-2027" element={<StudyItalyGuide />} />
+    <Route path="/study-in-italy/without-ielts" element={<StudyItalyGuide />} />
+    <Route path="/study-in-italy/tuition-fees-2027" element={<StudyItalyGuide />} />
+    <Route path="/study-in-italy/how-to-apply" element={<StudyItalyGuide />} />
+    <Route path="/universitaly-pre-enrollment-2027" element={<Navigate to="/study-in-italy/how-to-apply" replace />} />
         <Route path="/resources/:slug" element={<ResourceDetail />} />
 
         {/* 16 Static HTML Authority Routes - Served directly by Vercel */}

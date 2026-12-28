@@ -208,7 +208,7 @@ export default function CourseExplore() {
         <div className="min-h-screen bg-[#f3f4f6] font-sans text-slate-900 pb-20">
             <SEO
                 title={`${course.title} - Online Prep Course | ItaloStudy`}
-                description={course.description || `Enroll in ${course.title} to prepare for your Italian medical entrance exam. Get lifetime access to expert-led lessons and practice.`}
+                description={course.description || `Enroll in ${course.title} to prepare for your Italian university entrance exam, with video lessons and practice.`}
             />
             {DemoVideoModal}
             <PWNavbar />

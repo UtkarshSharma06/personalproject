@@ -564,7 +564,7 @@ export default function PricingHubEmbed({
           <div className="hub-native-top-l">
             {selectedExam && <span className="hub-native-focus">Selected: {selectedExam}</span>}
             <div className="hub-mhd-exams">
-              One plan covers <b>every</b> exam: IMAT, CEnT-S, TIL-I, Bocconi, IELTS, SAT and TOLC.
+              One plan covers <b>every</b> exam: IMAT, CEnT-S, Bocconi, IELTS, SAT and TOLC.
             </div>
           </div>
         </div>
@@ -1103,7 +1103,7 @@ export default function PricingHubEmbed({
             </div>
 
             <div className="hub-oneplan">
-              One plan covers <b>every</b> exam: IMAT, CEnT-S, TIL-I, Bocconi, IELTS, SAT and TOLC.
+              One plan covers <b>every</b> exam: IMAT, CEnT-S, Bocconi, IELTS, SAT and TOLC.
             </div>
           </div>
 

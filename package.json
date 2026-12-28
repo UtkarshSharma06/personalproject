@@ -9,6 +9,7 @@
     "build:seo": "node scripts/prerender.mjs",
     "build:promo": "node scripts/promo/build.mjs",
     "build:chrome": "node scripts/site-chrome/build.mjs",
+    "build:guides": "node scripts/guides/build.mjs && npm run build:chrome && npm run build:promo",
     "build:dev": "vite build --mode development",
     "lint": "eslint .",
     "preview": "vite preview",

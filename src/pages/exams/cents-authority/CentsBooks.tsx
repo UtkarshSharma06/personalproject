@@ -56,7 +56,7 @@ const faqs = [
     {
         question: 'What are the best books for CEnT-S 2027 preparation in English?',
         answer:
-            'The best books specifically written in English for the 2027 CISIA CEnT-S exam are the 6-volume ItaloStudy CEnT-S 2027 Theory Book Library (covering Reading & Comprehension, Reasoning on Texts & Data, Mathematics, Biology, Chemistry, and Physics across 707 pages and 465+ solved questions) paired with the CEnT-S Ultimate 20-Mock Test Bundle.'
+            'The best books specifically written in English for the 2027 CISIA CEnT-S exam are the 6-volume ItaloStudy CEnT-S 2027 Theory Book Library (covering Reading & Comprehension, Reasoning on Texts & Data, Mathematics, Biology, Chemistry, and Physics across 707 pages and 465+ solved questions) with the CEnT-S Mock Ladder for full tests in the current format. We publish these books ourselves, so also look at CISIA’s own free practice tests.'
     },
     {
         question: 'Do I need Italian entrance books or translations to prepare for CEnT-S 2027?',
@@ -66,17 +66,17 @@ const faqs = [
     {
         question: 'What is included in the Complete CEnT-S 2027 Theory Book Bundle?',
         answer:
-            'The Complete CEnT-S 2027 Library bundles all 6 official section textbooks: Reading and Comprehension (96 pages, 11 chapters), Reasoning on Texts and Data (76 pages, 10 chapters), Mathematics (115 pages, 16 chapters), Biology (169 pages, 21 chapters), Chemistry (137 pages, 21 chapters), and Physics (114 pages, 16 chapters)—totalling 707 pages and 465+ fully explained practice questions.'
+            'The Complete CEnT-S 2027 Library has one textbook for each of the 6 sections: Reading and Comprehension (96 pages, 11 chapters), Reasoning on Texts and Data (76 pages, 10 chapters), Mathematics (115 pages, 16 chapters), Biology (169 pages, 21 chapters), Chemistry (137 pages, 21 chapters), and Physics (114 pages, 16 chapters)—totalling 707 pages and 465+ fully explained practice questions.'
     },
     {
         question: 'How many mock tests are in the ItaloStudy CEnT-S Pulse and International bundles?',
         answer:
-            'ItaloStudy offers four mock packs depending on your timeline: CEnT-S Pulse Mini (5 mocks, 275 questions), CEnT-S International Mock Series (5 mocks, 275 questions), CEnT-S Pulse Practice (10 mocks, 550 questions), CEnT-S Pulse Complete (15 mocks, 760+ questions), and the CEnT-S Ultimate Mega Mock Bundle combining all 20 exam-length mocks (1,000+ questions).'
+            'For timing, choose the CEnT-S Mock Ladder: 5 mocks with 65 questions in 140 minutes, like the exam. The older packs have 55 questions per test and are good for extra questions: CEnT-S Pulse Mini (5 mocks, 275 questions), CEnT-S International Mock Series (5 mocks, 275 questions), CEnT-S Pulse Practice (10 mocks, 550 questions), CEnT-S Pulse Complete (15 mocks, 760+ questions), and the CEnT-S Ultimate Mega Mock Bundle with all 20 (1,000+ questions).'
     },
     {
         question: 'Do the CEnT-S mock test books include step-by-step solutions?',
         answer:
-            'Yes. Every ItaloStudy Pulse and International mock book includes both a full answer key and QR step-by-step solutions so you can diagnose mistakes, review calculations without a calculator, and improve your negative-marking (-0.25) decision strategy.'
+            'Yes. Every mock pack has a full answer key and explained solutions, so you can diagnose mistakes, review calculations without a calculator, and improve your negative-marking (-0.25) decision strategy.'
     },
     {
         question: 'Which ItaloStudy book should I choose if I struggle with no-calculator Math, Physics, or Chemistry?',
@@ -91,7 +91,7 @@ const faqs = [
     {
         question: 'Are these CEnT-S 2027 books valid for Politecnico di Milano, Sapienza, Padova, and University of Milan?',
         answer:
-            'Yes. Because all Italian public universities accepting CEnT-S use the unified CISIA English Test – Sciences syllabus, the 6 ItaloStudy 2027 Theory Books and 20-Mock Series align directly with admissions requirements across Padova, Sapienza, Milan, Bologna, Turin, and partner universities.'
+            'Yes. The CEnT-S is the same test for every university that uses it, so the same books work everywhere. What changes is how each university counts the sections. Politecnico di Torino, for example, leaves biology out.'
     }
 ];
 
@@ -155,7 +155,7 @@ export default function CentsBooks() {
 
     const breadcrumbSchema = getBreadcrumbSchema([
         { name: 'Home', item: '/' },
-        { name: 'CEnT-S 2027', item: '/cent-s-exam-ultimate-guide' },
+        { name: 'CEnT-S 2027', item: '/cent-s' },
         { name: 'Best Books for CEnT-S 2027', item: currentPath }
     ]);
 
@@ -189,7 +189,7 @@ export default function CentsBooks() {
             >
                 <SEOHead
                     title="Best CEnT-S Preparation Books 2027: 6 Theory Books & 20 Mock Tests | ItaloStudy"
-                    description="Official ItaloStudy CEnT-S 2027 preparation books in English. Get all 6 CISIA syllabus textbooks (707 pages, 465+ solved questions) plus Pulse & International mock bundles (up to 20 mocks, 1,000+ questions & QR solutions)."
+                    description="CEnT-S 2027 books in English: six theory books (707 pages, 465+ solved questions) and mock tests, including five in the current format of 65 questions in 140 minutes."
                     keywords="best books for cent-s 2027, cent-s exam preparation books 2027 pdf, cisia english test sciences preparation books, italostudy cent-s complete theory book bundle, cent-s 2027 biology theory book, cent-s 2027 chemistry book theory and practice, cent-s mathematics textbook 2027 no calculator, cent-s 2027 physics theory book, cent-s reasoning on texts and data textbook 2027, cent-s reading and comprehension book 2027, cent-s pulse mock series 15 mock tests, cent-s international mock tests 2027, cent-s ultimate bundle 20 mock tests, cent-s study material english international students italy"
                     canonicalUrl={canonicalUrl}
                     schemas={[breadcrumbSchema, itemListSchema]}
@@ -222,7 +222,7 @@ export default function CentsBooks() {
                                     >
                                         {getField(
                                             'hero_headline',
-                                            'Best Books for CEnT-S 2027: Official ItaloStudy Theory Library & Mock Series'
+                                            'Best Books for CEnT-S 2027: Six Theory Books and Mock Tests'
                                         )}
                                     </EditableText>
 
@@ -234,7 +234,7 @@ export default function CentsBooks() {
                                     >
                                         {getField(
                                             'hero_subheadline',
-                                            'Stop piecing together translated Italian manuals or generic SAT books. Every ItaloStudy 2027 textbook and mock test series is written specifically in English for the CISIA CEnT-S syllabus—covering all 95 official chapters, 465+ textbook questions, and 20 timed full-length mock tests with QR step-by-step solutions.'
+                                            'Stop piecing together translated Italian manuals or generic SAT books. These six books are written in English and follow the CISIA CEnT-S syllabus: 707 pages, 95 chapters and 465+ solved questions. For full tests in the current format, add the Mock Ladder.'
                                         )}
                                     </EditableText>
 
@@ -475,10 +475,10 @@ export default function CentsBooks() {
                                         </div>
                                         <div>
                                             <h2 className="text-3xl font-black text-slate-900">
-                                                CEnT-S 2027 Timed Mock Test Series (Pulse &amp; International)
+                                                CEnT-S Mock Test Packs
                                             </h2>
                                             <p className="text-sm text-slate-500 font-medium mt-1">
-                                                Exam-length 55-question mocks with answer keys and QR step-by-step explanations.
+                                                The Mock Ladder has the current format: 65 questions in 140 minutes. The other packs have 55 questions per test, the format from before the change. Use those for extra questions, not for timing.
                                             </p>
                                         </div>
                                     </div>
@@ -631,7 +631,7 @@ export default function CentsBooks() {
                                                 Combine Your Books with the Free Interactive Simulator
                                             </h2>
                                             <p className="text-slate-300 font-medium leading-relaxed mb-7 text-sm sm:text-base">
-                                                Master concepts offline with our 6 Theory Textbooks and 20 Mock Books, then benchmark your timing on ItaloStudy&apos;s free browser-based CEnT-S exam simulator.
+                                                Study from the books, then check your timing on ItaloStudy&apos;s free browser-based CEnT-S exam simulator.
                                             </p>
                                             <div className="flex flex-wrap gap-3">
                                                 <a
@@ -644,7 +644,7 @@ export default function CentsBooks() {
                                                         <FileText size={16} className="ml-2" />
                                                     </Button>
                                                 </a>
-                                                <Link to="/cent-s-mock-test-free-2027">
+                                                <Link to="/cent-s-mock">
                                                     <Button
                                                         variant="outline"
                                                         className="border-white/25 text-white hover:bg-white/10 h-12 px-6 rounded-xl font-black"

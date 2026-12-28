@@ -1,44 +1,40 @@
 export const imatLinks = [
-    { key: 'ultimate', label: 'Ultimate Guide 2027', path: '/imat-exam-ultimate-guide-2027' },
+    { key: 'ultimate', label: 'Ultimate Guide 2027', path: '/imat' },
     { key: 'papers_static', label: 'Past Papers (2011-2026)', path: '/imat-past-papers' },
-    { key: 'practice_test', label: 'Free Practice Test', path: '/imat-free-practice-test' },
     { key: 'score_calc', label: 'Score Calculator', path: '/imat-score-calculator' },
     { key: 'cutoff_est', label: 'Cutoff Estimator', path: '/imat-cutoff-estimator' },
-    { key: 'qbank', label: 'Question Bank (2000+)', path: '/imat-question-bank' },
+    { key: 'qbank', label: 'Question Bank', path: '/imat-question-bank' },
     { key: 'books', label: 'Preparation Books', path: '/imat-preparation-books' },
     { key: 'scoring', label: 'Scoring System (+1.5/-0.4)', path: '/imat-scoring-system' },
     { key: 'vs_neet', label: 'IMAT vs NEET Guide', path: '/imat-vs-neet' },
-    { key: 'tolc_vs_imat', label: 'TOLC-MED vs IMAT', path: '/tolc-med-vs-imat' },
+    { key: 'tolc_vs_imat', label: 'What Replaced TOLC-MED', path: '/tolc-med-vs-imat' },
     { key: 'india_guide', label: 'IMAT from India', path: '/imat-from-india' },
     { key: 'pakistan_guide', label: 'Medicine from Pakistan', path: '/study-medicine-italy-from-pakistan' },
     { key: 'bangladesh_guide', label: 'Medicine from Bangladesh', path: '/study-medicine-italy-from-bangladesh' },
     { key: 'syllabus', label: 'Detailed Syllabus 2027', path: '/imat-syllabus-2027' },
     { key: 'pattern', label: 'Exam Pattern & Scoring', path: '/imat-exam-pattern-2027' },
-    { key: 'cutoff', label: 'Historical Cutoff Trends', path: '/imat-cutoff-trends-2027' },
-    { key: 'prep', label: '90-Day Prep Strategy', path: '/imat-preparation-strategy-2027' },
-    { key: 'mock', label: 'Free Mock Test 2027', path: '/imat-mock-test-free-2027' },
+    { key: 'cutoff', label: 'Cutoff Scores 2026', path: '/imat-cutoff-trends-2027' },
+    { key: 'prep', label: 'Study Plan', path: '/imat-preparation-strategy-2027' },
     { key: 'eligibility', label: 'Eligibility & Requirements', path: '/imat-eligibility-criteria-2027' },
     { key: 'registration', label: 'Registration Walkthrough', path: '/imat-registration-2027' },
     { key: 'dates', label: 'Important Exam Dates', path: '/imat-exam-dates-2027' },
-    { key: 'dedicated_mock', label: 'Full Exam Simulations', path: '/imat-mock' }
+    { key: 'dedicated_mock', label: 'Free Mock Test 2027', path: '/imat-mock' }
 ];
 
 export const centsLinks = [
-    { key: 'ultimate', label: 'Ultimate Guide 2027', path: '/cent-s-exam-ultimate-guide' },
+    { key: 'ultimate', label: 'Ultimate Guide 2027', path: '/cent-s' },
     { key: 'fees', label: 'Exam Fees (€55)', path: '/cent-s-exam-fees' },
-    { key: 'practice_test', label: 'Free Practice Test', path: '/cent-s-free-practice-test' },
     { key: 'turkish', label: 'For Turkish Students', path: '/cent-s-for-turkish-students' },
     { key: 'syllabus', label: 'Detailed Syllabus 2027', path: '/cent-s-syllabus-2027' },
     { key: 'pattern', label: 'Exam Pattern & Scoring', path: '/cent-s-exam-pattern-2027' },
-    { key: 'cutoff', label: 'Historical Cutoff Trends', path: '/cent-s-cutoff-2027' },
-    { key: 'mock', label: 'Free Full-Length Mock', path: '/cent-s-mock-test-free-2027' },
-    { key: 'papers', label: 'Past Papers (2020-2025)', path: '/cent-s-previous-year-papers-pdf' },
-    { key: 'strategy', label: '6-Month Study Plan', path: '/cent-s-preparation-strategy-2027' },
+    { key: 'cutoff', label: 'Cutoff Scores', path: '/cent-s-cutoff-2027' },
+    { key: 'papers', label: 'Sample Papers PDF', path: '/cent-s-previous-year-papers-pdf' },
+    { key: 'strategy', label: 'Study Plan', path: '/cent-s-preparation-strategy-2027' },
     { key: 'books', label: 'Recommended Book List', path: '/best-books-for-cent-s-2027' },
     { key: 'eligibility', label: 'Eligibility Requirements', path: '/cent-s-eligibility-criteria' },
     { key: 'register', label: 'Registration Walkthrough', path: '/cent-s-registration-process-2027' },
     { key: 'dates', label: 'Important Exam Dates', path: '/cent-s-important-dates-2027' },
-    { key: 'dedicated_mock', label: 'Full Exam Simulations', path: '/cent-s-mock' }
+    { key: 'dedicated_mock', label: 'Free Mock Test 2027', path: '/cent-s-mock' }
 ];
 
 export const studyItalyLinks = [
@@ -47,26 +43,26 @@ export const studyItalyLinks = [
     { key: 'pakistan', label: 'Study from Pakistan', path: '/study-medicine-italy-from-pakistan' },
     { key: 'bangladesh', label: 'Study from Bangladesh', path: '/study-medicine-italy-from-bangladesh' },
     { key: 'india', label: 'Study from India', path: '/imat-from-india' },
-    { key: 'universities', label: 'Top Universities List', path: '/study-in-italy/universities-2027' },
+    { key: 'universities', label: 'Top Universities', path: '/study-in-italy/universities-2027' },
     { key: 'ielts', label: 'Study Without IELTS', path: '/study-in-italy/without-ielts' },
     { key: 'tuition', label: 'Tuition Fees 2027', path: '/study-in-italy/tuition-fees-2027' },
     { key: 'apply', label: 'How to Apply (Steps)', path: '/study-in-italy/how-to-apply' },
-    { key: 'imat', label: 'IMAT Exam Prep 2027', path: '/imat-exam-ultimate-guide-2027' },
-    { key: 'cents', label: 'CENT-S Exam Guide 2027', path: '/cent-s-exam-ultimate-guide' }
+    { key: 'imat', label: 'IMAT Exam Prep 2027', path: '/imat' },
+    { key: 'cents', label: 'CEnT-S Exam Guide 2027', path: '/cent-s' }
 ];
 
 export const tolcLinks = [
     { key: 'ultimate', label: 'TOLC Ultimate Guide 2027', path: '/tolc-exam-ultimate-guide-2027' },
-    { key: 'tolc_med_imat', label: 'TOLC-MED vs IMAT', path: '/tolc-med-vs-imat' },
+    { key: 'tolc_med_imat', label: 'What Replaced TOLC-MED', path: '/tolc-med-vs-imat' },
     { key: 'syllabus', label: 'Detailed Syllabus 2027', path: '/tolc-syllabus-2027' },
     { key: 'pattern', label: 'Exam Pattern & Scoring', path: '/tolc-exam-pattern-2027' },
-    { key: 'cutoff', label: 'Historical Cutoff Trends', path: '/tolc-cutoff-trends-2027' },
-    { key: 'prep', label: '90-Day Prep Strategy', path: '/tolc-preparation-strategy-2027' },
-    { key: 'mock', label: 'Free Mock Test 2027', path: '/tolc-mock-test-free-2027' },
-    { key: 'books', label: 'Best Books recommended', path: '/tolc-best-books-2027' },
+    { key: 'cutoff', label: 'Cutoff Scores', path: '/tolc-cutoff-trends-2027' },
+    { key: 'prep', label: '8-Week Study Plan', path: '/tolc-preparation-strategy-2027' },
+    { key: 'mock', label: 'Free Mock Tests', path: '/tolc-mock-test-free-2027' },
+    { key: 'books', label: 'Best Books', path: '/tolc-best-books-2027' },
     { key: 'eligibility', label: 'Eligibility & Requirements', path: '/tolc-eligibility-criteria-2027' },
     { key: 'registration', label: 'Registration Walkthrough', path: '/tolc-registration-2027' },
     { key: 'dates', label: 'Important Exam Dates', path: '/tolc-exam-dates-2027' },
-    { key: 'vs', label: 'TOLC vs IMAT', path: '/tolc-vs-imat-2027' },
-    { key: 'tili', label: 'TIL-I PoliTo Guide 2027', path: '/til-i-exam-guide-2027' }
+    { key: 'vs', label: 'IMAT vs CEnT-S', path: '/imat-vs-cents-2027' },
+    { key: 'tili', label: 'Politecnico di Torino 2027', path: '/til-i-exam-guide-2027' }
 ];

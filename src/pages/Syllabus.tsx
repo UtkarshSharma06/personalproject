@@ -29,8 +29,8 @@ const Syllabus = () => {
     return (
         <div className="min-h-screen bg-white text-slate-900 font-sans selection:bg-indigo-100 selection:text-indigo-900">
             <SEO
-                title="Official 2027 Exam Guides | ItaloStudy"
-                description="Your gateway to top universities in Italy. Official information and preparation resources for IMAT and CEnT-S."
+                title="Italian Entrance Exams 2027: IMAT, CEnT-S and TOLC | ItaloStudy"
+                description="Which entrance exam does your degree in Italy ask for? IMAT for medicine, CEnT-S for other degrees in English, TOLC for degrees in Italian. Format and guides."
             />
 
             <PWNavbar />
@@ -41,7 +41,7 @@ const Syllabus = () => {
                     <div className="grid grid-cols-1 lg:grid-cols-[1.2fr_0.8fr] items-center gap-8">
                         <div className="relative z-10">
                             <div className="inline-flex items-center gap-2 px-2.5 py-1 bg-indigo-600 text-white text-[9px] font-black rounded uppercase tracking-widest mb-6">
-                                Official 2027 Exam Guides
+                                2027 Exam Guides
                             </div>
                             <h1 className="text-3xl md:text-5xl lg:text-[52px] font-black tracking-tight text-slate-900 mb-4 leading-[1.1]">
                                 Your Gateway to <br className="hidden md:block" />
@@ -49,13 +49,12 @@ const Syllabus = () => {
                                 in <span className="text-indigo-600">Italy</span>
                             </h1>
                             <p className="text-sm md:text-base text-slate-500 font-bold mb-8 max-w-lg leading-relaxed">
-                                Official information and preparation resources for IMAT and CEnT-S. 
-                                Understand the exams. Practice smarter. Get selected.
+                                The IMAT is for medicine in English. The CEnT-S is for other degrees in English. See the format of each, then try a mock test.
                             </p>
 
                             <div className="flex flex-wrap gap-3">
                                 {[
-                                    { icon: <Target className="text-indigo-600" size={16} />, title: "Exam Focused", desc: "100% relevant content" },
+                                    { icon: <Target className="text-indigo-600" size={16} />, title: "Exam Focused", desc: "Built on the 2027 format" },
                                     { icon: <LineChart className="text-indigo-600" size={16} />, title: "Real Practice", desc: "Exam-level questions" },
                                     { icon: <Search className="text-indigo-600" size={16} />, title: "Track Progress", desc: "Analyze. Improve. Succeed." }
                                 ].map((item, i) => (
@@ -87,7 +86,7 @@ const Syllabus = () => {
                     
                     <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-16">
                         {/* IMAT Card */}
-                        <Link to="/imat-exam-ultimate-guide-2027" className="block group">
+                        <Link to="/imat" className="block group">
                             <div className="flex flex-col bg-white border border-slate-100 rounded-[2rem] overflow-hidden shadow-2xl shadow-indigo-500/5 group-hover:border-indigo-200 group-hover:shadow-indigo-500/10 transition-all duration-300 h-full">
                                 <div className="h-2 bg-indigo-600" />
                                 <div className="p-6 md:p-8 flex flex-col flex-1">
@@ -104,7 +103,7 @@ const Syllabus = () => {
                                         <div className="px-2 py-0.5 bg-indigo-50 rounded-full text-[8px] font-black text-indigo-600 uppercase tracking-widest">English</div>
                                     </div>
                                     
-                                    <p className="text-xs text-slate-500 font-bold mb-6 leading-relaxed">For admission to Medicine and Dentistry taught in English in Italy.</p>
+                                    <p className="text-xs text-slate-500 font-bold mb-6 leading-relaxed">For medicine, dentistry and veterinary medicine taught in English at public universities.</p>
                                     
                                     <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-6 pb-6 border-b border-slate-50">
                                         {[
@@ -124,7 +123,7 @@ const Syllabus = () => {
                                     <div className="flex items-center gap-3 mb-8">
                                         <span className="text-[8px] font-black text-slate-900 uppercase tracking-widest">Sections:</span>
                                         <div className="flex flex-wrap gap-1.5">
-                                            {["Biology", "Chemistry", "Maths", "Logic"].map((s, idx) => (
+                                            {["Biology", "Chemistry", "Physics and maths", "Logic"].map((s, idx) => (
                                                 <span key={idx} className="px-2 py-0.5 bg-slate-50 text-[8px] font-bold text-slate-600 rounded-md">{s}</span>
                                             ))}
                                         </div>
@@ -140,7 +139,7 @@ const Syllabus = () => {
                         </Link>
 
                         {/* CEnT-S Card */}
-                        <Link to="/cent-s-exam-ultimate-guide" className="block group">
+                        <Link to="/cent-s" className="block group">
                             <div className="flex flex-col bg-white border border-slate-100 rounded-[2rem] overflow-hidden shadow-2xl shadow-emerald-500/5 group-hover:border-emerald-200 group-hover:shadow-emerald-500/10 transition-all duration-300 h-full">
                                 <div className="h-2 bg-emerald-600" />
                                 <div className="p-6 md:p-8 flex flex-col flex-1">
@@ -154,17 +153,17 @@ const Syllabus = () => {
                                                 <div className="text-[8px] font-black text-emerald-600 uppercase tracking-[0.15em]">Entrance Test for Science</div>
                                             </div>
                                         </div>
-                                        <div className="px-2 py-0.5 bg-emerald-50 rounded-full text-[8px] font-black text-emerald-600 uppercase tracking-widest">Italian</div>
+                                        <div className="px-2 py-0.5 bg-emerald-50 rounded-full text-[8px] font-black text-emerald-600 uppercase tracking-widest">English</div>
                                     </div>
                                     
-                                    <p className="text-xs text-slate-500 font-bold mb-6 leading-relaxed">For admission to Engineering, Computer Science, and STEM programs in Italy.</p>
+                                    <p className="text-xs text-slate-500 font-bold mb-6 leading-relaxed">For engineering, economics, pharmacy and science degrees taught in English.</p>
                                     
                                     <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-6 pb-6 border-b border-slate-50">
                                         {[
-                                            { icon: <CheckCircle2 size={14} />, label: "FORMAT", val: "55 Qs" },
-                                            { icon: <Clock size={14} />, label: "TIME", val: "100 Min" },
-                                            { icon: <Calendar size={14} />, label: "ATTEMPTS", val: "Multiple" },
-                                            { icon: <Globe size={14} />, label: "LANG", val: "Italian" }
+                                            { icon: <CheckCircle2 size={14} />, label: "FORMAT", val: "65 Qs" },
+                                            { icon: <Clock size={14} />, label: "TIME", val: "140 Min" },
+                                            { icon: <Calendar size={14} />, label: "ATTEMPTS", val: "Up to 5" },
+                                            { icon: <Globe size={14} />, label: "LANG", val: "English" }
                                         ].map((item, idx) => (
                                             <div key={idx} className="flex flex-col items-center text-center">
                                                 <div className="text-emerald-600 mb-2">{item.icon}</div>
@@ -177,7 +176,7 @@ const Syllabus = () => {
                                     <div className="flex items-center gap-3 mb-8">
                                         <span className="text-[8px] font-black text-slate-900 uppercase tracking-widest">Sections:</span>
                                         <div className="flex flex-wrap gap-1.5">
-                                            {["Mathematics", "Logic", "Science"].map((s, idx) => (
+                                            {["Reading", "Maths", "Reasoning", "Biology", "Chemistry", "Physics"].map((s, idx) => (
                                                 <span key={idx} className="px-2 py-0.5 bg-slate-50 text-[8px] font-bold text-slate-600 rounded-md">{s}</span>
                                             ))}
                                         </div>
@@ -207,29 +206,29 @@ const Syllabus = () => {
                                     {[
                                         { 
                                             step: "01",
-                                            title: "Initial Diagnostic", 
-                                            desc: "Start with a baseline mock test to identify your high-yield topics and critical weaknesses.",
+                                            title: "First mock test", 
+                                            desc: "Start with a full mock test. It shows which subjects cost you the most points.",
                                             icon: <Target className="text-indigo-600" size={20} />,
                                             color: "bg-indigo-50"
                                         },
                                         { 
                                             step: "02",
-                                            title: "Micro-Topic Mastery", 
-                                            desc: "Access 3,500+ questions categorized by syllabus sub-topics for surgical precision in prep.",
+                                            title: "Weak topics first", 
+                                            desc: "Practice by subject and topic, starting where you lost marks. Every question has a worked solution.",
                                             icon: <Zap className="text-amber-500" size={20} />,
                                             color: "bg-amber-50"
                                         },
                                         { 
                                             step: "03",
-                                            title: "Official Simulations", 
-                                            desc: "Practice with timed, full-length simulations that replicate the exact digital interface of the exam.",
+                                            title: "Timed simulations", 
+                                            desc: "Sit full mock tests with the real sections, timing and negative marking.",
                                             icon: <Clock className="text-emerald-600" size={20} />,
                                             color: "bg-emerald-50"
                                         },
                                         { 
                                             step: "04",
-                                            title: "Global Rank Tracking", 
-                                            desc: "See where you stand globally with percentile rankings and data-driven score predictions.",
+                                            title: "Compare your score", 
+                                            desc: "Put your IMAT score next to the 2026 cut-offs, and your CEnT-S score next to the minimum in your call.",
                                             icon: <LineChart className="text-blue-600" size={20} />,
                                             color: "bg-blue-50"
                                         }
@@ -289,7 +288,7 @@ const Syllabus = () => {
                             <div className="flex items-center justify-between mb-6">
                                 <h3 className="text-xl font-black text-slate-900 tracking-tight">Why ItaloStudy?</h3>
                                 <div className="px-2.5 py-1 bg-indigo-600 text-white text-[8px] font-black rounded-full uppercase tracking-widest flex items-center gap-1.5 shadow-lg shadow-indigo-100">
-                                    <ShieldCheck size={10} /> 2027 Official
+                                    <ShieldCheck size={10} /> Checked December 2026
                                 </div>
                             </div>
                             
@@ -301,23 +300,23 @@ const Syllabus = () => {
                                     {[
                                         { 
                                             icon: <ShieldCheck className="text-indigo-600" size={18} />, 
-                                            title: "Syllabus Authenticity", 
-                                            desc: "Directly aligned with the 2027 Ministry regulations for IMAT and CEnT-S, ensuring zero irrelevant content." 
+                                            title: "The current syllabus", 
+                                            desc: "IMAT topics come from the ministry decree of August 2026. CEnT-S topics come from the CISIA syllabus." 
                                         },
                                         { 
                                             icon: <BookOpen className="text-indigo-600" size={18} />, 
-                                            title: "Hyper-Realistic Questions", 
-                                            desc: "Every question is hand-curated by top scorers to match the exact difficulty and wording of the real Italian entrance exams." 
+                                            title: "Questions in every form", 
+                                            desc: "Diagrams, tables, passages and calculations, the way the two exams ask them." 
                                         },
                                         { 
                                             icon: <LineChart className="text-indigo-600" size={18} />, 
-                                            title: "AI-Powered Diagnostics", 
-                                            desc: "Identify your weak points instantly with deep-dive analytics that compare your performance against global candidates." 
+                                            title: "Marks by subject", 
+                                            desc: "After each test you see your marks in every section and the questions you got wrong." 
                                         },
                                         { 
                                             icon: <InfinityIcon className="text-indigo-600" size={18} />, 
-                                            title: "Global Accessibility", 
-                                            desc: "We believe in equal opportunity. Our premium-tier exam resources are provided 100% free to students worldwide." 
+                                            title: "Free to start", 
+                                            desc: "A free account has one full mock test and five questions a day. The guides are free too." 
                                         }
                                     ].map((item, idx) => (
                                         <div key={idx} className="flex gap-5 items-start">

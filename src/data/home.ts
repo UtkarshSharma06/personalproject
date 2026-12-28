@@ -59,12 +59,12 @@ export const guides: { title: string; links: Links }[] = [
             ['CEnT‑S registration', '/cent-s-registration-process-2027'],
             ['CEnT‑S exam fees', '/cent-s-exam-fees'],
             ['CEnT‑S eligibility', '/cent-s-eligibility-criteria'],
-            ['CEnT‑S cutoff trends', '/cent-s-cutoff-2027'],
+            ['CEnT‑S cutoff scores', '/cent-s-cutoff-2027'],
             ['CEnT‑S mock test, free', '/cent-s-mock'],
             ['CEnT‑S exam questions PDF', '/cent-s-exam-preparation-book-pdf-free-download'],
             ['CEnT‑S sample paper', '/cent-s-previous-year-papers-pdf'],
             ['CEnT‑S best books', '/best-books-for-cent-s-2027'],
-            ['6‑month study plan', '/cent-s-preparation-strategy-2027'],
+            ['CEnT‑S study plan', '/cent-s-preparation-strategy-2027'],
             ['For Turkish students', '/cent-s-for-turkish-students']
         ]
     },
@@ -86,16 +86,16 @@ export const guides: { title: string; links: Links }[] = [
             ['IMAT mock test, free', '/imat-mock'],
             ['IMAT vs CEnT‑S', '/imat-vs-cents-2027'],
             ['IMAT preparation books', '/imat-preparation-books'],
-            ['90‑day study plan', '/imat-preparation-strategy-2027'],
+            ['IMAT study plan', '/imat-preparation-strategy-2027'],
             ['IMAT vs NEET', '/imat-vs-neet'],
-            ['TOLC‑MED vs IMAT', '/tolc-med-vs-imat'],
+            ['What replaced TOLC‑MED', '/tolc-med-vs-imat'],
             ['IMAT from India', '/imat-from-india'],
             ['Medicine from Pakistan', '/study-medicine-italy-from-pakistan'],
             ['Medicine from Bangladesh', '/study-medicine-italy-from-bangladesh']
         ]
     },
     {
-        title: 'TOLC and TIL‑I 2027',
+        title: 'TOLC 2027',
         links: [
             ['TOLC guide 2027', '/tolc-exam-ultimate-guide-2027'],
             ['TOLC syllabus 2027', '/tolc-syllabus-2027'],
@@ -103,14 +103,14 @@ export const guides: { title: string; links: Links }[] = [
             ['TOLC exam dates 2027', '/tolc-exam-dates-2027'],
             ['TOLC registration', '/tolc-registration-2027'],
             ['TOLC eligibility', '/tolc-eligibility-criteria-2027'],
-            ['TOLC mock test, free', '/tolc-mock-test-free-2027'],
-            ['TOLC sample paper', '/tolc-previous-year-papers-pdf'],
+            ['TOLC mock tests', '/tolc-mock-test-free-2027'],
+            ['TOLC practice papers', '/tolc-previous-year-papers-pdf'],
             ['TOLC best books', '/tolc-best-books-2027'],
             ['TOLC study plan', '/tolc-preparation-strategy-2027'],
-            ['TOLC cutoff trends', '/tolc-cutoff-trends-2027'],
+            ['TOLC cutoff scores', '/tolc-cutoff-trends-2027'],
             ['TOLC passing score', '/tolc-passing-score-explained-2027'],
             ['TOLC difficulty', '/tolc-difficulty-analysis-2027'],
-            ['TIL‑I guide 2027', '/til-i-exam-guide-2027']
+            ['Politecnico di Torino 2027', '/til-i-exam-guide-2027']
         ]
     },
     {
@@ -131,16 +131,16 @@ export const guides: { title: string; links: Links }[] = [
 export const homeFaqs: { question: string; answer: string; link: [string, string] }[] = [
     { question: 'Is there a free CEnT-S mock test?', answer: 'Yes. A free account gives you one full mock test and five practice questions every day.', link: ['CEnT‑S mock test', '/cent-s-mock'] },
     { question: 'Where can I find CEnT-S past papers?', answer: 'CISIA has not released any. The closest thing is a mock test in the same format, with the same sections, timing and marking.', link: ['CEnT‑S sample paper', '/cent-s-previous-year-papers-pdf'] },
-    { question: 'What is the CEnT-S exam?', answer: 'The CEnT-S (CISIA English Test – Science) is the entrance test for English-taught engineering, science and architecture degrees at Italian public universities. It has 65 questions in 140 minutes, and you register on the CISIA website.', link: ['CEnT‑S guide', '/cent-s'] },
-    { question: 'What is the IMAT exam?', answer: 'The IMAT (International Medical Admissions Test) is the entrance exam for English-taught medicine, surgery and dentistry degrees at Italian public universities. It has 60 questions in 100 minutes and takes place once a year, in September.', link: ['IMAT guide', '/imat'] },
-    { question: 'When is the IMAT 2027 exam date?', answer: 'It has not been announced. The exam is expected in mid-September 2027, on one day for everyone.', link: ['IMAT exam dates', '/imat-exam-dates-2027'] },
+    { question: 'What is the CEnT-S exam?', answer: 'The CEnT-S (CISIA English Test – Science) is the entrance test for degrees taught in English at Italian public universities: engineering, economics, pharmacy and science. It has 65 questions in 140 minutes, and you register on the CISIA website for €55.', link: ['CEnT‑S guide', '/cent-s'] },
+    { question: 'What is the IMAT exam?', answer: 'The IMAT (International Medical Admissions Test) is the entrance exam for medicine, dentistry and veterinary medicine taught in English at Italian public universities. It has 60 questions in 100 minutes and takes place once a year, in September.', link: ['IMAT guide', '/imat'] },
+    { question: 'When is the IMAT 2027 exam date?', answer: 'It has not been announced. September 2027 is likely. The 2026 exam was on 29 September, and its date came out in a decree on 6 August.', link: ['IMAT exam dates', '/imat-exam-dates-2027'] },
     { question: 'How many questions are in the CEnT-S 2027 exam?', answer: '65 questions in 140 minutes: 10 in reading, 15 in maths, 15 in reasoning, 10 in biology, 10 in chemistry and 5 in physics.', link: ['CEnT‑S exam pattern', '/cent-s-exam-pattern-2027'] },
     { question: 'How is the IMAT score calculated?', answer: 'A right answer adds 1.5 marks, a wrong answer takes away 0.4 and a blank counts 0. With 60 questions, the highest score is 90.', link: ['IMAT score calculator', '/imat-score-calculator'] },
     { question: 'Which books are best for CEnT-S preparation?', answer: 'Start with the CISIA syllabus, then use one theory book for each part of the exam. ItaloStudy has six, one each for reading, reasoning, maths, biology, chemistry and physics.', link: ['CEnT‑S books', '/best-books-for-cent-s-2027'] },
-    { question: 'How do I register for the IMAT 2027?', answer: 'You register on the Universitaly website and then pay the exam fee. Registration is expected to open in July 2027. The ministry sets the exact dates in a decree each year.', link: ['IMAT registration', '/imat-registration-2027'] },
-    { question: 'When does Universitaly pre-enrollment open for 2027?', answer: 'It is expected between March and July 2027, and each university sets its own dates. Non-EU students living outside Italy need it to apply for a study visa.', link: ['Universitaly pre‑enrollment guide', '/universitaly-pre-enrollment-guide'] },
-    { question: 'Can I study in Italy without IELTS?', answer: 'Often, yes. Many universities accept proof that you studied in English, or another English certificate. Check the entry rules of your degree before you apply.', link: ['Study in Italy without IELTS', '/study-in-italy/without-ielts'] },
-    { question: 'Can I study in Italy for free or with a scholarship?', answer: 'Some students do. Fees at public universities depend on family income, and students from lower-income families can apply for a regional DSU scholarship.', link: ['Fees and scholarships', '/study-in-italy/tuition-fees-2027'] },
+    { question: 'How do I register for the IMAT 2027?', answer: 'You register on the Universitaly website and then pay the exam fee. In 2026 registration was open from 26 August to 9 September and the fee was €130. The dates for 2027 will be in the new decree, expected in August.', link: ['IMAT registration', '/imat-registration-2027'] },
+    { question: 'When does Universitaly pre-enrollment open for 2027?', answer: 'It usually opens in spring, and each university sets its own deadline. Non-EU students living outside Italy need it for a study visa. Visa applications for 2027/28 close on 31 October 2027.', link: ['Universitaly pre‑enrollment guide', '/universitaly-pre-enrollment-guide'] },
+    { question: 'Can I study in Italy without IELTS?', answer: 'Often, yes. Many universities accept another English certificate, and some accept a school diploma earned in English. The admission call of your degree has the rule.', link: ['Study in Italy without IELTS', '/study-in-italy/without-ielts'] },
+    { question: 'Can I study in Italy for free or with a scholarship?', answer: 'Some students do. Public universities charge no tuition if your family’s ISEE income is under €22,000. Students from lower-income families can also apply for a regional DSU scholarship.', link: ['Fees and scholarships', '/study-in-italy/tuition-fees-2027'] },
     { question: 'Is there an ItaloStudy discount code?', answer: 'Yes. The code NEW30 takes 30% off every plan and course. Enter it in the coupon box at checkout.', link: ['Plans and prices', '/pricing'] },
     { question: 'What is ItaloStudy?', answer: 'ItaloStudy is an online exam preparation platform for students applying to Italian universities. It has mock tests, practice questions, past papers, books and video courses for the CEnT-S, IMAT and TOLC.', link: ['About ItaloStudy', '/about'] }
 ];

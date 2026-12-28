@@ -31,7 +31,7 @@ const tolc = [
   ['TOLC sınav tarihleri', '/tolc-exam-dates-2027'],
   ['TOLC deneme sınavı', '/tolc-mock-test-free-2027'],
   ['TOLC ve IMAT farkı', '/tolc-vs-imat-2027'],
-  ['TIL-I (Politecnico di Torino)', '/til-i-exam-guide-2027'],
+  ['Politecnico di Torino 2027', '/til-i-exam-guide-2027'],
 ];
 const italy = [
   ['Türkiye’den İtalya’da okumak', '/blog/turkiye-den-italya-da-okumak-2026-turk-ogrenciler-tam-rehber'],

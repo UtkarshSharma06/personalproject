@@ -1,3 +1,4 @@
+import { homeEntry } from './home-seo.js';
 import { HUB } from './nav-tr.js';
 
 // Turkish text of /tr. Same fields as src/data/home-text.ts.
@@ -200,7 +201,7 @@ export const homeTr = {
                     ['CEnT‑S tam deneme', '/cent-s-mock'],
                     ['CEnT‑S kitapları', '/best-books-for-cent-s-2027'],
                     ['CEnT‑S kitap PDF’leri', '/cent-s-exam-preparation-book-pdf-free-download'],
-                    ['6 aylık çalışma planı', '/cent-s-preparation-strategy-2027'],
+                    ['CEnT‑S çalışma planı', '/cent-s-preparation-strategy-2027'],
                     ['Türk öğrenciler için CEnT‑S', '/cent-s-for-turkish-students']
                 ]
             },
@@ -216,7 +217,7 @@ export const homeTr = {
                     ['IMAT puan hesaplayıcı', '/imat-score-calculator'],
                     ['IMAT taban puan tahmini', '/imat-cutoff-estimator'],
                     ['IMAT kitapları', '/imat-preparation-books'],
-                    ['90 günlük çalışma planı', '/imat-preparation-strategy-2027']
+                    ['IMAT çalışma planı', '/imat-preparation-strategy-2027']
                 ]
             },
             {
@@ -230,7 +231,7 @@ export const homeTr = {
                     ['Başvuru adımları', '/study-in-italy/how-to-apply'],
                     ['TOLC rehberi 2027', '/tolc-exam-ultimate-guide-2027'],
                     ['TOLC sınav tarihleri', '/tolc-exam-dates-2027'],
-                    ['TIL‑I (Politecnico di Torino)', '/til-i-exam-guide-2027']
+                    ['Politecnico di Torino 2027', '/til-i-exam-guide-2027']
                 ]
             }
         ]
@@ -257,36 +258,9 @@ export const homeTr = {
     }
 };
 
-const plain = (text) => text.replace(/‑/g, '-');
-const both = (title) => plain(title.join(' '));
-
 /** The /tr entry of PAGE_SEO in api/static-seo-router.js: the same text as plain HTML. */
-export const homeTrSeo = {
-    title: homeTr.seo.title,
-    description: homeTr.seo.description,
+export const homeTrSeo = homeEntry(homeTr, {
     canonical: 'https://italostudy.com/tr',
-    h1: both(homeTr.intro.title),
-    intro: homeTr.intro.text,
     labels: { faqs: homeTr.faq.title, related: 'Rehberler', byline: 'ItaloStudy ekibi tarafından hazırlandı · Son güncelleme: Aralık 2026' },
-    table: {
-        caption: both(homeTr.table.title),
-        headers: ['', ...homeTr.table.head.map(plain)],
-        rows: homeTr.table.rows.map(([name, ...cells]) => [name, ...cells.map((cell) => plain(cell.join('. ')))])
-    },
-    sections: [
-        { heading: both(homeTr.exam.title), paragraphs: [homeTr.exam.text, ...homeTr.exam.facts.map(([name, text]) => `${name}: ${text}`)] },
-        { heading: both(homeTr.practice.title), paragraphs: homeTr.practice.forms.map(([name, text]) => `${name}: ${text}`) },
-        { heading: both(homeTr.explain.title), paragraphs: homeTr.explain.text },
-        ...[homeTr.papers.cents, homeTr.papers.imat, homeTr.papers.score, homeTr.papers.tolc].map(({ title, text }) => ({ heading: title, paragraphs: [text] })),
-        { heading: homeTr.shop.title, paragraphs: [homeTr.shop.mocks.text] },
-        { heading: both(homeTr.courses.title), paragraphs: [Object.values(homeTr.courses.names).join(', ') + '.'] },
-        { heading: homeTr.app.title, paragraphs: [homeTr.app.text] },
-        { heading: homeTr.students.title, paragraphs: [homeTr.students.universities.join(', ') + '.', homeTr.students.story.quote + ' George Sadrish Veliyath'] }
-    ].map(({ heading, paragraphs }) => ({ heading: plain(heading), paragraphs: paragraphs.map(plain) })),
-    faqs: homeTr.faq.items.map(({ question, answer }) => ({ question, answer })),
-    relatedLinks: homeTr.guides.groups
-        .flatMap((group) => group.links)
-        .filter(([, href]) => !href.includes('#'))
-        .map(([label, href]) => ({ href, label: plain(label) }))
-        .concat([{ href: '/pdf/cents-sinavi-ornek-sorular-2027.pdf', label: 'CEnT-S örnek soruları PDF' }, { href: '/pricing', label: 'Planlar ve fiyatlar' }, { href: '/', label: 'ItaloStudy in English' }])
-};
+    links: [{ href: '/pdf/cents-sinavi-ornek-sorular-2027.pdf', label: 'CEnT-S örnek soruları PDF' }, { href: '/pricing', label: 'Planlar ve fiyatlar' }, { href: '/', label: 'ItaloStudy in English' }]
+});

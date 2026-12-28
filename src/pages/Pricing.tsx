@@ -10,7 +10,7 @@ import Footer from '@/components/Footer';
 import SEO from '@/components/SEO';
 import './pricing.css';
 
-const EXAMS = ['CEnT-S', 'IMAT', 'TOLC', 'TIL-I', 'Bocconi', 'IELTS', 'SAT'] as const;
+const EXAMS = ['CEnT-S', 'IMAT', 'TOLC', 'Bocconi', 'IELTS', 'SAT'] as const;
 const CATALOG_CACHE_KEY = 'is_pricing_catalog_cache_v1';
 
 function readCatalogCache(): { courses: any[]; storeProducts: any[] } | null {
@@ -330,13 +330,13 @@ export default function Pricing() {
     <div className="ip-root">
       <SEO
         title="Pricing & Membership Plans | ItaloStudy"
-        description="ItaloStudy plans for CEnT-S, IMAT, TOLC and TIL-I. Start free with Explorer, upgrade to Global, or unlock all courses & Store books with the 1-Year Global Plus Pass."
-        keywords="ItaloStudy pricing, Global Plus pass, membership, free IMAT prep, premium study tools, CEnT-S pro, Italy study abroad cost, IMAT course fee, TOLC preparation price, TIL-I course cost"
+        description="ItaloStudy plans for CEnT-S, IMAT and TOLC. Start free with Explorer, upgrade to Global, or unlock all courses & Store books with the 1-Year Global Plus Pass."
+        keywords="ItaloStudy pricing, Global Plus pass, membership, free IMAT prep, premium study tools, CEnT-S pro, Italy study abroad cost, IMAT course fee, TOLC preparation price"
         schema={{
           '@context': 'https://schema.org',
           '@type': 'Product',
           name: 'ItaloStudy Premium Membership',
-          description: 'Study platform access for IMAT, CEnT-S, TOLC, and TIL-I preparation.',
+          description: 'Study platform access for IMAT, CEnT-S and TOLC preparation.',
           category: 'Educational Software',
           offers: {
             '@type': 'AggregateOffer',
@@ -992,7 +992,7 @@ export default function Pricing() {
                   <i />
                 </summary>
                 <p>
-                  No. One Global plan gives you access to every exam on ItaloStudy: IMAT, CEnT-S, TIL-I, Bocconi, IELTS,
+                  No. One Global plan gives you access to every exam on ItaloStudy: IMAT, CEnT-S, Bocconi, IELTS,
                   SAT and TOLC. No extra charges, no add-ons.
                 </p>
               </details>
@@ -1011,7 +1011,7 @@ export default function Pricing() {
                   Which exams do you cover?
                   <i />
                 </summary>
-                <p>CEnT-S, IMAT, TOLC, TIL-I, Bocconi, IELTS and SAT. One Global plan covers all of them.</p>
+                <p>CEnT-S, IMAT, TOLC, Bocconi, IELTS and SAT. One Global plan covers all of them.</p>
               </details>
             </div>
           </div>

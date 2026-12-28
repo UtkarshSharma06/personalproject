@@ -10,7 +10,7 @@ export const getEducationalOrganizationSchema = () => ({
   "legalName": "ITALOSTUDY PRIVATE LIMITED",
   "url": "https://italostudy.com",
   "logo": "https://italostudy.com/logo.webp",
-  "description": "Italy's most advanced study simulator for CEnT-S, IMAT, SAT and IELTS entrance exam preparation.",
+  "description": "Online exam preparation for the CEnT-S, IMAT and TOLC, with mock tests, practice questions, past papers, books and video courses.",
   "sameAs": [
     "https://www.instagram.com/italostudycom",
     "https://chat.whatsapp.com/JZxQCS4A4ZO8k7bOEMYtTz",
@@ -19,7 +19,7 @@ export const getEducationalOrganizationSchema = () => ({
     "https://www.youtube.com/@italostudy",
     "https://x.com/italostudy"
   ],
-  "knowsAbout": ["CEnT-S", "IMAT", "TOLC", "TIL-I", "SAT", "IELTS"],
+  "knowsAbout": ["CEnT-S", "IMAT", "TOLC", "SAT", "IELTS"],
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
     "name": "Exam Preparation Courses",
@@ -28,13 +28,13 @@ export const getEducationalOrganizationSchema = () => ({
         "@type": "Course",
         "name": "CEnT-S Exam Preparation",
         "url": "https://italostudy.com/cent-s-mock",
-        "description": "Free full-length CEnT-S mock exams with AI-powered study tools and syllabus-aligned practice."
+        "description": "Full CEnT-S mock tests with 65 questions in 140 minutes, and practice questions by subject. One mock test is free."
       },
       {
         "@type": "Course",
         "name": "IMAT Exam Preparation",
         "url": "https://italostudy.com/imat",
-        "description": "Complete IMAT preparation with 100+ mock exams, proctored simulations and past papers."
+        "description": "IMAT mock tests with 60 questions in 100 minutes, practice questions and every past paper since 2011."
       }
     ]
   },

@@ -30,7 +30,7 @@ export const MEGA_BUNDLES: StoreCatalogItem[] = [
         description:
             'One dedicated English textbook for every section of the 2027 CISIA CEnT-S exam: Reading & Comprehension (96p), Reasoning on Texts & Data (76p), Mathematics (115p), Biology (169p), Chemistry (137p), and Physics (114p). Every answer explained step-by-step.',
         highlights: [
-            'Covers 100% of the official 2027 CEnT-S CISIA syllabus',
+            'Follows the CISIA syllabus, section by section',
             '707 pages of plain-English theory & worked examples',
             '465+ practice questions with detailed explanations',
             'Designed for no-calculator speed & accuracy',
@@ -49,10 +49,10 @@ export const MEGA_BUNDLES: StoreCatalogItem[] = [
         chaptersOrScope: '55 Questions / Mock',
         questionCount: '1,000+ Live Mock Questions',
         description:
-            'Our flagship 20-test simulation library combining all 15 CEnT-S Pulse mocks (Warm-Up Test + 14 progressive exams) with 5 full-length CEnT-S International mocks, answer keys, and QR step-by-step solutions.',
+            'Our flagship 20-test simulation library combining all 15 CEnT-S Pulse mocks (Warm-Up Test + 14 progressive exams) with 5 CEnT-S International mocks, answer keys, and QR step-by-step solutions.',
         highlights: [
-            '20 exam-length mocks (15 Pulse + 5 International)',
-            '1,000+ live mock questions in real CISIA test pacing',
+            '20 mocks (15 Pulse + 5 International)',
+            '1,000+ live mock questions for practice by subject',
             'QR step-by-step solutions & answer keys included',
             'Includes Mock 15 upcoming release at no extra cost',
         ],
@@ -190,11 +190,31 @@ export const THEORY_BOOKS: StoreCatalogItem[] = [
 
 export const MOCK_SERIES: StoreCatalogItem[] = [
     {
+        slug: 'cent-s-mock-ladder-5-full-length-mock-tests-2027',
+        url: 'https://store.italostudy.com/cent-s-mock-ladder-5-full-length-mock-tests-2027',
+        title: 'CEnT-S 2027 Mock Ladder: 5 Full-Length Tests',
+        shortTitle: 'Mock Ladder (Set of 5)',
+        badge: 'CURRENT 65-QUESTION FORMAT',
+        category: 'mock',
+        accentClass: 'from-[#047857] to-[#064E3B]',
+        pillClass: 'bg-emerald-100 text-emerald-800',
+        pagesOrMocks: '5 Full Mocks',
+        chaptersOrScope: '65 Questions, 140 Minutes',
+        questionCount: '325 Questions',
+        description:
+            'Five tests in the format CISIA uses now: 65 questions, 140 minutes and six timed sections. Each one is a step harder than the last.',
+        highlights: [
+            'Same sections and minutes as the 2027 exam',
+            'Answer key with an explanation for all 65 questions',
+            'Score page and error log for each test',
+        ],
+    },
+    {
         slug: 'cent-s-international-5-mock-test-series-2027',
         url: 'https://store.italostudy.com/cent-s-international-5-mock-test-series-2027',
         title: '5 Full-Length CEnT-S International Mock Tests (2027)',
         shortTitle: 'International Mocks (Set of 5)',
-        badge: '5 EXAM-LENGTH MOCKS',
+        badge: '5 MOCK TESTS',
         category: 'mock',
         accentClass: 'from-[#0D5C63] to-[#083D42]',
         pillClass: 'bg-teal-100 text-teal-800',
@@ -202,10 +222,10 @@ export const MOCK_SERIES: StoreCatalogItem[] = [
         chaptersOrScope: 'Mock Tests 1–5',
         questionCount: '275 Questions + QR',
         description:
-            '5 international-standard, full-length CEnT-S mock exams modeled after real CISIA difficulty curves—featuring 55 questions per paper, answer keys, and QR step-by-step solutions.',
+            'Five CEnT-S mock papers with 55 questions each, the format from before the change, with answer keys and QR step-by-step solutions.',
         highlights: [
-            '5 exam-length mocks (275 total questions)',
-            'Balanced across all official CEnT-S sections',
+            '5 mocks (275 questions)',
+            'Extra questions on every subject',
             'QR step-by-step solutions for rapid review',
         ],
     },
@@ -214,7 +234,7 @@ export const MOCK_SERIES: StoreCatalogItem[] = [
         url: 'https://store.italostudy.com/cent-s-pulse-complete-15-mock-test-series',
         title: 'CEnT-S Pulse Complete: 15 Mock Tests',
         shortTitle: 'Pulse Complete (Set of 15)',
-        badge: '15 EXAM-LENGTH MOCKS',
+        badge: '15 MOCK TESTS',
         category: 'mock',
         accentClass: 'from-[#5B21B6] to-[#2E1065]',
         pillClass: 'bg-purple-100 text-[#6D28D9]',
@@ -222,10 +242,10 @@ export const MOCK_SERIES: StoreCatalogItem[] = [
         chaptersOrScope: 'Warm-Up + 14 Papers',
         questionCount: '760+ Questions + QR',
         description:
-            'The complete progressive Pulse training track: starts with Warm-Up Test 01 and builds up through 15 realistic timed exams to lock in pacing and accuracy.',
+            'The complete progressive Pulse training track: starts with Warm-Up Test 01 and goes up through 15 papers of 55 questions.',
         highlights: [
-            '15 exam-length mocks (760+ questions live + Mock 15)',
-            'Progressive difficulty from Warm-Up to exam-day simulation',
+            '15 mocks of 55 questions (760+ live + Mock 15)',
+            'Gets harder from the warm-up to the last paper',
             'Answer keys & QR step-by-step explanations',
         ],
     },
@@ -234,7 +254,7 @@ export const MOCK_SERIES: StoreCatalogItem[] = [
         url: 'https://store.italostudy.com/cent-s-pulse-practice-10-mock-tests',
         title: 'CEnT-S Pulse Practice: 10 Mock Tests',
         shortTitle: 'Pulse Practice (Set of 10)',
-        badge: '10 EXAM-LENGTH MOCKS',
+        badge: '10 MOCK TESTS',
         category: 'mock',
         accentClass: 'from-[#6D28D9] to-[#3B0764]',
         pillClass: 'bg-purple-100 text-[#6D28D9]',
@@ -244,8 +264,8 @@ export const MOCK_SERIES: StoreCatalogItem[] = [
         description:
             'Ideal for a 6-to-10 week intensive prep schedule: 10 complete CEnT-S Pulse mock exams with 550 realistic MCQs, answer keys, and QR step-by-step solutions.',
         highlights: [
-            '10 exam-length mocks (550 questions total)',
-            '55 questions per mock with realistic section weightings',
+            '10 mocks (550 questions total)',
+            '55 questions per mock, the earlier format',
             'QR step-by-step solutions after every attempt',
         ],
     },
@@ -254,7 +274,7 @@ export const MOCK_SERIES: StoreCatalogItem[] = [
         url: 'https://store.italostudy.com/cent-s-pulse-mini-5-mock-tests',
         title: 'CEnT-S Pulse Mini: 5 Mock Tests',
         shortTitle: 'Pulse Mini (Set of 5)',
-        badge: '5 EXAM-LENGTH MOCKS',
+        badge: '5 MOCK TESTS',
         category: 'mock',
         accentClass: 'from-[#7C3AED] to-[#4C1D95]',
         pillClass: 'bg-violet-100 text-violet-800',
@@ -264,7 +284,7 @@ export const MOCK_SERIES: StoreCatalogItem[] = [
         description:
             'A focused starter set of 5 Pulse mock tests (including Warm-Up Test 01) for final-month readiness checks and negative-marking (-0.25) pacing practice.',
         highlights: [
-            '5 exam-length mocks (275 questions total)',
+            '5 mocks of 55 questions (275 in total)',
             'Instant benchmarking for last-month CEnT-S prep',
             'QR step-by-step solutions included',
         ],

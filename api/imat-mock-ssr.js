@@ -56,14 +56,14 @@ function buildMockListSchema(sessions) {
   return {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    "name": "IMAT Official Mock Tests 2027 | ItaloStudy",
+    "name": "IMAT Mock Tests 2027 | ItaloStudy",
     "url": "https://italostudy.com/imat-mock",
     "numberOfItems": sessions.length,
     "itemListElement": sessions.slice(0, 10).map((s, i) => ({
       "@type": "ListItem",
       "position": i + 1,
       "name": s.title,
-      "description": `Official IMAT mock test scheduled for ${new Date(s.start_time).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })}.`,
+      "description": `ItaloStudy IMAT mock test scheduled for ${new Date(s.start_time).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })}.`,
       "url": `https://italostudy.com/waiting-room/${s.id}`
     }))
   };

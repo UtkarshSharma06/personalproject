@@ -39,7 +39,7 @@ const LEADERS: Leader[] = [
         summary: 'Leads vision, global admissions mentorship, and curriculum standards across European and international exams.',
         bio: [
             "Utkarsh Sharma founded ItaloStudy to give international students a clear, honest path into Europe's universities and global degree programs—replacing scattered advice and translated material with rigorous preparation.",
-            'Under his leadership, ItaloStudy has grown across 85+ countries as an academic home for IMAT, CEnT-S, TOLC, TIL-I, Bocconi, IELTS, and SAT candidates.',
+            'Under his leadership, ItaloStudy has grown across 85+ countries as an academic home for IMAT, CEnT-S, TOLC, Bocconi, IELTS and SAT candidates.',
         ],
     },
     {

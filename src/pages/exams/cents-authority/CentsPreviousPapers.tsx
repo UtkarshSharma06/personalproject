@@ -58,7 +58,7 @@ const faqs = [
     },
     {
         question: 'How should I practice if CISIA has not released past year CEnT-S papers?',
-        answer: 'Practice with full-length simulations modeled strictly on the official CISIA CEnT-S syllabus and +1 / -0.25 marking scheme. You can take a free interactive mock on ItaloStudy (/cent-s-mock) or use our 20-Mock Test Bundle (15 Pulse Mocks + 5 International Mocks) with answer keys and QR step-by-step solutions.',
+        answer: 'Start with the free practice tests in CISIA’s own practice area. Then take our free mock test (/cent-s-mock), which has the real format: 65 questions, 140 minutes, six timed sections. For more full tests, the CEnT-S Mock Ladder has five in the same format.',
     },
     {
         question: 'What CEnT-S 2027 books replace scattered past paper PDFs?',
@@ -70,7 +70,7 @@ const faqs = [
     },
     {
         question: 'Are ItaloStudy CEnT-S mock tests and books included in Global Plus?',
-        answer: 'Yes. The 1-Year Global Plus Pass unlocks all 6 CEnT-S 2027 theory textbooks, all CEnT-S Pulse and International mock bundles, video courses, and unlimited online mock exams with a single one-time payment.',
+        answer: 'Yes. The 1-Year Global Plus Pass unlocks all 6 CEnT-S 2027 theory textbooks, all CEnT-S Pulse and International mock bundles, video courses, and the online mock exams, with one payment.',
     },
     {
         question: 'What is the marking scheme on CEnT-S mock tests?',
@@ -136,7 +136,7 @@ export default function CentsPreviousPapers() {
 
     const breadcrumbSchema = getBreadcrumbSchema([
         { name: 'Home', item: '/' },
-        { name: 'CEnT-S 2027', item: '/cent-s-exam-ultimate-guide' },
+        { name: 'CEnT-S 2027', item: '/cent-s' },
         { name: 'CEnT-S Sample Papers, Books & Mocks', item: '/cent-s-previous-year-papers-pdf' },
     ]);
 
@@ -156,9 +156,9 @@ export default function CentsPreviousPapers() {
 
     const referenceSheets = [
         {
-            title: 'Official CISIA CEnT-S Syllabus & Format Overview',
+            title: 'CEnT-S Syllabus & Format Overview',
             year: '2027 Reference',
-            type: 'Official Structure',
+            type: 'Test Structure',
             fieldKey: 'paper_1',
         },
         {
@@ -183,7 +183,7 @@ export default function CentsPreviousPapers() {
             >
                 <SEOHead
                     title="CEnT-S Past Papers Status (2027): Books & Mock Tests | ItaloStudy"
-                    description="CISIA has not published past year CEnT-S test papers. Prepare accurately with ItaloStudy's free digital CEnT-S mock test, 20-Mock Test Bundle, and all 6 CEnT-S 2027 syllabus books."
+                    description="CISIA hasn't published any CEnT-S past papers. Practise with free official tests, a free mock in the 2027 format (65 questions, 140 minutes), sample papers and books."
                     keywords="cent-s past papers, cent-s previous year question paper, cisia cent-s sample paper, cent-s mock test, cent-s books 2027, cisia cent-s preparation"
                     canonicalUrl="https://italostudy.com/cent-s-previous-year-papers-pdf"
                     schemas={[breadcrumbSchema, itemListSchema]}
@@ -228,11 +228,11 @@ export default function CentsPreviousPapers() {
                                                 Important: CISIA has NOT published past year CEnT-S test papers
                                             </h2>
                                             <p className="text-sm text-amber-900/90 leading-relaxed font-medium">
-                                                Unlike IMAT, CISIA does not publicly release previous year CEnT-S exam papers or official past-test PDFs because live sessions run from a closed question bank. Be cautious of sites claiming &ldquo;leaked official CEnT-S past year papers.&rdquo; To prepare accurately for the 2027 exam, train directly with our{' '}
+                                                The questions come from a private bank and are used again, so CISIA doesn’t release them. The IMAT is different: its papers are public. Be cautious of sites claiming &ldquo;leaked official CEnT-S past year papers.&rdquo; What you can use instead: the free practice tests on the CISIA website, our{' '}
                                                 <Link to="/cent-s-mock" className="underline font-bold">
                                                     free timed CEnT-S digital mock
                                                 </Link>
-                                                , our <strong>20-Mock Test Series</strong>, and all <strong>6 CISIA-aligned CEnT-S textbooks</strong> below.
+                                                , and the <strong>books and mock packs</strong> below.
                                             </p>
                                         </div>
                                     </div>
@@ -242,7 +242,7 @@ export default function CentsPreviousPapers() {
                                             { label: 'CISIA Past Papers', value: 'Not Released', icon: AlertCircle },
                                             { label: 'Online Simulation', value: 'Free Mock', icon: MonitorPlay },
                                             { label: 'Theory Library', value: '6 Books (707p)', icon: BookOpen },
-                                            { label: 'Mock Test Packs', value: '20 Full Mocks', icon: Layers },
+                                            { label: 'Current Format', value: '65 Q, 140 Min', icon: Layers },
                                         ].map((item, i) => (
                                             <div
                                                 key={i}
@@ -273,7 +273,7 @@ export default function CentsPreviousPapers() {
                                                 Practice on Our Free CEnT-S Digital Mock Test
                                             </h2>
                                             <p className="text-slate-300 font-medium leading-relaxed mb-7">
-                                                The real CISIA CEnT-S exam is strictly computer-based with timed section transitions and +1 / -0.25 scoring. Take a free online simulation to test your pacing before buying any paid pack.
+                                                The real CEnT-S is a computer test with six timed sections and +1 / -0.25 scoring. Take a free online simulation to test your pacing before buying any paid pack.
                                             </p>
                                             <div className="flex flex-wrap gap-3">
                                                 <Link to="/cent-s-mock">
@@ -529,7 +529,7 @@ export default function CentsPreviousPapers() {
                                         <div>
                                             <h2 className="text-2xl font-black text-slate-900">Syllabus &amp; Prep Reference Sheets</h2>
                                             <p className="text-sm text-slate-500 font-medium">
-                                                Official CISIA format guides and study checklists (note: official full-length CEnT-S past year papers are not released by CISIA).
+                                                Short guides to the format and the marking, made by ItaloStudy.
                                             </p>
                                         </div>
                                     </div>
