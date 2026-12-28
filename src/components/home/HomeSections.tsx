@@ -75,6 +75,23 @@ function useCourses() {
     return list;
 }
 
+/** The YouTube player loads only after a tap, so the page stays fast. */
+function StudentVideo() {
+    const [playing, setPlaying] = useState(false);
+    return (
+        <div className="ap-video">
+            {playing
+                ? <iframe src="https://www.youtube.com/embed/Q5-m1_gZoJI?autoplay=1&playsinline=1&rel=0" title="George’s ItaloStudy review" allow="autoplay; encrypted-media; picture-in-picture" allowFullScreen />
+                : (
+                    <button type="button" onClick={() => setPlaying(true)} aria-label="Play George’s video review">
+                        <Img src="student-review-george" alt="George Sadrish Veliyath, ItaloStudy student" w={464} h={832} />
+                        <span><svg width="26" height="30" viewBox="0 0 26 30" fill="currentColor" aria-hidden="true"><path d="M25 13.3a2 2 0 0 1 0 3.4L3 29.5a2 2 0 0 1-3-1.7V2.2A2 2 0 0 1 3 .5z" /></svg></span>
+                    </button>
+                )}
+        </div>
+    );
+}
+
 export default function HomeSections() {
     const price = useStorePrices();
     const courseList = useCourses();
@@ -294,6 +311,14 @@ export default function HomeSections() {
                     <p className="ap-rating"><b>4.5 on Trustpilot</b><Stars /><span className="ap-g">100+ reviews</span></p>
                 </div>
                 <div className="ap-unis">{universities.map(([file, name, h]) => <img key={file} src={`/${file}.webp`} alt={name} width={400} height={h} loading="lazy" decoding="async" />)}</div>
+                <div className="ap-story">
+                    <figure>
+                        <blockquote>“The ItaloStudy method transformed my preparation. I went from being uncertain to a top-tier candidate.”</blockquote>
+                        <figcaption><b>George Sadrish Veliyath</b>University of Padua</figcaption>
+                        <p><b>40/55</b>CEnT‑S score</p>
+                    </figure>
+                    <StudentVideo />
+                </div>
                 <div className="ap-quotes">{reviews.map(([text, name]) => <figure key={name}><blockquote>“{text}”</blockquote><figcaption>{name}</figcaption></figure>)}</div>
             </section>
 

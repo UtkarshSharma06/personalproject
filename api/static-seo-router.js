@@ -1,6 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import { blogPage, byMonth, cleanTitle } from '../src/data/blog-page.js';
+import { emptyShell, HOME_HEAD, HOME_ROOT } from '../src/data/page-shell.js';
 
 // Per-page SEO metadata and initial SSR content (H1, intro, and visible Related Pages)
 const PAGE_SEO = {
@@ -103,6 +104,12 @@ const PAGE_SEO = {
         heading: 'CEnT-S and IMAT video courses',
         paragraphs: [
           'Video courses in English. The CEnT-S Reasoning on Texts and Data course is open now. The IMAT, biology, chemistry, mathematics and physics courses are coming soon.',
+        ],
+      },
+      {
+        heading: 'What our students say',
+        paragraphs: [
+          'George Sadrish Veliyath scored 40 out of 55 in the CEnT-S and was admitted to the University of Padua. Watch the video review on this page. ItaloStudy is rated 4.5 on Trustpilot, with more than 100 reviews.',
         ],
       },
     ],
@@ -5834,7 +5841,7 @@ export default function () { return null; }
     if (rawPath === 'blog') pageMeta = { ...pageMeta, ...(await blogContent()) };
 
     const templatePath = path.join(process.cwd(), 'dist', 'index.html');
-    let html = fs.readFileSync(templatePath, 'utf8');
+    let html = emptyShell(fs.readFileSync(templatePath, 'utf8'));
 
     if (pageMeta) {
       // Inject precise SEO meta tags
@@ -5983,7 +5990,8 @@ export default function () { return null; }
         ? '\n  <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>'
         : '';
 
-      html = html.replace('</head>', `${fontPreload}${hreflang}${jsonLdScripts}\n</head>`);
+      const headHtml = `${fontPreload}${hreflang}${jsonLdScripts}\n`;
+      html = html.replace('</head>', () => `${isHome ? HOME_HEAD.join(headHtml) : headHtml}</head>`);
 
       // Inject visible SSR content block inside #root before React hydration
       const keyPointsHtml = pageMeta.keyPoints && pageMeta.keyPoints.length > 0
@@ -6033,7 +6041,7 @@ export default function () { return null; }
   </article>
 </div>`;
 
-      html = html.replace('<div id="root"></div>', ssrContent);
+      html = html.replace('<div id="root"></div>', () => (isHome ? HOME_ROOT.join(ssrContent) : ssrContent));
     } else {
       // Unknown page — set self-referencing canonical + noindex so Google doesn't
       // see 180+ pages all claiming the homepage as canonical (the main cause of
@@ -6057,7 +6065,7 @@ export default function () { return null; }
   } catch (err) {
     console.error('Static SEO SSR error:', err);
     try {
-      const fallback = fs.readFileSync(path.join(process.cwd(), 'dist', 'index.html'), 'utf8');
+      const fallback = emptyShell(fs.readFileSync(path.join(process.cwd(), 'dist', 'index.html'), 'utf8'));
       res.setHeader('Content-Type', 'text/html; charset=utf-8');
       return res.status(200).send(fallback);
     } catch {

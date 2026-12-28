@@ -1,6 +1,7 @@
 import { createClient } from '@supabase/supabase-js';
 import fs from 'fs';
 import path from 'path';
+import { emptyShell } from '../src/data/page-shell.js';
 
 /**
  * Returns a list of related authority page links based on blog slug keywords.
@@ -132,7 +133,7 @@ export default async function handler(req, res) {
     // The source index.html has <script src="/src/main.tsx"> which doesn't exist in production.
     // Vite build outputs dist/index.html with correct hashed asset paths e.g. /assets/main-AbC.js
     const templatePath = path.join(process.cwd(), 'dist', 'index.html');
-    let html = fs.readFileSync(templatePath, 'utf8');
+    let html = emptyShell(fs.readFileSync(templatePath, 'utf8'));
 
     // 5. Prepare Data
     const title = post.title || 'Untitled Post';
@@ -254,7 +255,7 @@ export default async function handler(req, res) {
     // Fallback: serve a minimal but SEO-friendly shell so Googlebot gets something
     // meaningful even if Supabase is unavailable. React will hydrate on the client.
     try {
-      let fallback = fs.readFileSync(path.join(process.cwd(), 'dist', 'index.html'), 'utf8');
+      let fallback = emptyShell(fs.readFileSync(path.join(process.cwd(), 'dist', 'index.html'), 'utf8'));
       const safeSlug = (slug || '').replace(/[^a-z0-9-]/gi, '-');
       const fallbackTitle = safeSlug
         .split('-')

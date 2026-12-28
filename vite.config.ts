@@ -2,6 +2,7 @@ import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react-swc";
 import path from "path";
 import fs from "fs";
+import { pathToFileURL } from "url";
 
 // https://vitejs.dev/config/
 export default defineConfig(({ mode }) => ({
@@ -106,6 +107,22 @@ export default defineConfig(({ mode }) => ({
             }
           }
         }
+      }
+    },
+    {
+      // Vercel serves dist/index.html at "/" before any rewrite, so the homepage text has to be
+      // in that file. The API routes take it out again (src/data/page-shell.js).
+      name: 'homepage-html',
+      apply: 'build',
+      async closeBundle() {
+        const file = path.resolve(__dirname, 'dist/index.html');
+        if (!fs.existsSync(file)) return;
+        const { default: handler } = await import(pathToFileURL(path.resolve(__dirname, 'api/static-seo-router.js')).href);
+        let html = '';
+        const res = { setHeader() {}, status() { return res; }, send(body: string) { html = body; } };
+        await handler({ url: '/', headers: {}, query: {} }, res);
+        if (!html.includes('<!--home-root-->')) throw new Error('The homepage text is missing from dist/index.html');
+        fs.writeFileSync(file, html);
       }
     },
   ].filter(Boolean),

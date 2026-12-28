@@ -1,6 +1,7 @@
 import { createClient } from '@supabase/supabase-js';
 import fs from 'fs';
 import path from 'path';
+import { emptyShell } from '../src/data/page-shell.js';
 
 export default async function handler(req, res) {
   const { slug } = req.query;
@@ -27,7 +28,7 @@ export default async function handler(req, res) {
     }
 
     const templatePath = path.join(process.cwd(), 'dist', 'index.html');
-    let html = fs.readFileSync(templatePath, 'utf8');
+    let html = emptyShell(fs.readFileSync(templatePath, 'utf8'));
 
     const title = resource.title || 'ItaloStudy Resource';
     const excerpt = resource.description || `Download ${title} at ItaloStudy.`;
@@ -70,7 +71,7 @@ export default async function handler(req, res) {
   } catch (err) {
     console.error('Resource SSR error:', err);
     try {
-      const fallback = fs.readFileSync(path.join(process.cwd(), 'dist', 'index.html'), 'utf8');
+      const fallback = emptyShell(fs.readFileSync(path.join(process.cwd(), 'dist', 'index.html'), 'utf8'));
       res.setHeader('Content-Type', 'text/html; charset=utf-8');
       return res.status(200).send(fallback);
     } catch {

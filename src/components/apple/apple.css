@@ -171,7 +171,19 @@
 .ap-stars i:last-child { background: linear-gradient(90deg, #00b67a 50%, #dcdce6 50%); }
 .ap-unis { display: flex; justify-content: space-between; align-items: center; gap: 24px; margin-top: 44px; }
 .ap-unis img { width: auto; height: clamp(38px, 4vw, 58px); filter: grayscale(1); opacity: .75; }
-.ap-quotes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 52px; }
+.ap-story { display: grid; grid-template-columns: 1fr 316px; gap: 40px; margin-top: 52px; padding: 40px 40px 40px 56px; border-radius: 26px; background: var(--soft); }
+.ap-story figure { display: flex; flex-direction: column; justify-content: center; }
+.ap-story blockquote { max-width: 17em; font-size: clamp(24px, 2.8vw, 40px); font-weight: 600; line-height: 1.16; letter-spacing: -.028em; }
+.ap-story figcaption { margin-top: 28px; color: var(--mute); }
+.ap-story figcaption b { display: block; font-weight: 600; color: var(--ink); }
+.ap-story p { display: flex; align-items: baseline; gap: 12px; margin-top: 44px; color: var(--mute); }
+.ap-story p b { font-size: 48px; font-weight: 600; line-height: 1; letter-spacing: -.04em; color: var(--brand); }
+.ap-video { position: relative; aspect-ratio: 9 / 16; overflow: hidden; border-radius: 22px; background: #000; }
+.ap-video iframe, .ap-video button, .ap-video img { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; object-fit: cover; }
+.ap-video span { position: absolute; left: 50%; top: 50%; display: grid; place-items: center; width: 76px; height: 76px; margin: -38px 0 0 -38px; padding-left: 5px; border-radius: 50%; background: #ffffffeb; color: var(--ink); transition: transform .2s; }
+.ap-video button:hover span { transform: scale(1.06); }
+.ap-video button:focus-visible { outline: 3px solid #a48bf5; outline-offset: -5px; border-radius: 22px; }
+.ap-quotes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 20px; }
 .ap-quotes figure { display: flex; flex-direction: column; justify-content: space-between; gap: 28px; min-height: 270px; padding: 34px; border-radius: 26px; background: var(--soft); }
 .ap-quotes blockquote { font-size: 22px; line-height: 1.36; letter-spacing: -.02em; }
 .ap-quotes figcaption { font-size: 16px; font-weight: 500; color: var(--mute); }
@@ -348,7 +360,9 @@
     .ap-table .ap-more { display: flex; margin: 0; }
     .ap-rating { flex-wrap: wrap; gap: 8px 12px; padding: 0; font-size: 18px; }
     .ap-unis { flex-wrap: wrap; justify-content: center; gap: 26px 32px; }
-    .ap-quotes { grid-template-columns: 1fr; gap: 14px; margin-top: 38px; }
+    .ap-story { grid-template-columns: 1fr; gap: 32px; margin-top: 38px; padding: 30px 24px 24px; }
+    .ap-story p { margin-top: 26px; }
+    .ap-quotes { grid-template-columns: 1fr; gap: 14px; margin-top: 14px; }
     .ap-quotes figure { min-height: 0; padding: 26px 24px; }
     .ap-quotes blockquote { font-size: 19px; }
     .ap-guides { margin-top: 80px; }
