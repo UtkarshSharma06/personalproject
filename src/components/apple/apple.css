@@ -398,4 +398,5 @@
 @media (prefers-reduced-motion: reduce) {
     .ap *, .ap-bar * { transition: none !important; }
 }
+@media (max-width: 350px) { .ap-bar-app { display: none; } }
 @media print { .ap-bar { display: none; } }
