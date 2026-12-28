@@ -5,11 +5,8 @@ export default function AutoTranslator() {
   const location = useLocation();
 
   useEffect(() => {
-    // Determine language from URL
-    const isTr = location.pathname.startsWith('/tr');
-    const isIt = location.pathname.startsWith('/it');
-    
-    const targetLang = isTr ? 'tr' : isIt ? 'it' : 'en';
+    // Determine language from URL. /tr is written in Turkish, so it must not be machine translated
+    const targetLang = location.pathname.startsWith('/it') ? 'it' : 'en';
 
     // Set the Google Translate cookie
     if (targetLang === 'en') {
@@ -20,7 +17,7 @@ export default function AutoTranslator() {
       });
       document.cookie = 'googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;';
       
-      // Do NOT inject the Google Translate script if we are just displaying English
+      // Do NOT inject the Google Translate script if we are displaying a page in its own language
       return;
     } else {
       // Set cookie for auto-translation (from English to target)

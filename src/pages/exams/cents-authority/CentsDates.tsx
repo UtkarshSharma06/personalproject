@@ -22,6 +22,7 @@ import { usePageContent } from '@/hooks/usePageContent';
 import EditableText from '@/components/cms/EditableText';
 import CmsPageWrapper from '@/components/cms/CmsPageWrapper';
 import KnowledgeHubSidebar from '@/components/exams/KnowledgeHubSidebar';
+import TurkishLinks from '@/components/seo/TurkishLinks';
 import PageNavigation from '@/components/exams/PageNavigation';
 import { centsLinks } from '@/lib/nav-links';
 import { getBreadcrumbSchema } from '@/utils/seo-schemas';
@@ -189,6 +190,7 @@ export default function CentsDates() {
                                             </table>
                                         </div>
                                     </div>
+                                    <TurkishLinks first="/tr/cents-sinav-tarihleri" className="mt-6" />
                                 </section>
 
                                 {/* Macro-Periods */}

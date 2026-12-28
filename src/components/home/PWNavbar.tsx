@@ -52,11 +52,18 @@ import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
 import { motion, useScroll, AnimatePresence } from 'framer-motion';
 import { imatLinks, centsLinks, tolcLinks } from '@/lib/nav-links';
+import { examPaths, inTurkish, links as turkishLinks, turkishPages, words } from '@/data/nav-tr';
 
 export default function PWNavbar({ subNavigation }: { subNavigation?: React.ReactNode }) {
-    const { t } = useTranslation();
+    const { t: translate } = useTranslation();
     const { user } = useAuth();
     const location = useLocation();
+    // The Turkish homepage has its own menu words and links
+    const isTurkishPage = /^\/tr(\/|$)/.test(location.pathname);
+    const w = (text: string): string => (isTurkishPage ? inTurkish(text) : text);
+    const t = (key: string, fallback: string, options?: any): string =>
+        isTurkishPage && (words as any)[fallback] ? w(fallback) : (translate(key, fallback, options) as unknown as string);
+    const homePath = isTurkishPage ? '/tr' : '/';
     const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
     const [mobileMenuView, setMobileMenuView] = useState<'main' | 'exams'>('main');
     const [isExamsDropdownOpen, setIsExamsDropdownOpen] = useState(false);
@@ -91,21 +98,21 @@ export default function PWNavbar({ subNavigation }: { subNavigation?: React.Reac
             id: 'imat',
             name: t('nav.exam_items.imat', 'IMAT (Medicine)'),
             icon: <Stethoscope className="w-5 h-5" />,
-            links: imatLinks,
-            path: '/imat-exam-ultimate-guide-2027'
+            links: isTurkishPage ? turkishLinks.imat : imatLinks,
+            path: isTurkishPage ? examPaths.imat : '/imat-exam-ultimate-guide-2027'
         },
         {
             id: 'cents',
             name: t('nav.exam_items.cents', 'CEnT-S'),
             icon: <FileText className="w-5 h-5" />,
-            links: centsLinks,
-            path: '/cent-s-exam-ultimate-guide'
+            links: isTurkishPage ? turkishLinks.cents : centsLinks,
+            path: isTurkishPage ? examPaths.cents : '/cent-s-exam-ultimate-guide'
         },
         {
             id: 'tolc',
             name: t('nav.exam_items.tolc', 'TOLC (CISIA)'),
             icon: <GraduationCap className="w-5 h-5" />,
-            links: tolcLinks,
+            links: isTurkishPage ? turkishLinks.tolc : tolcLinks,
             path: '/tolc-exam-ultimate-guide-2027'
         }
     ];
@@ -119,51 +126,36 @@ export default function PWNavbar({ subNavigation }: { subNavigation?: React.Reac
     const isIt = location.pathname.startsWith('/it') || isItCookie;
     const currentLang = isTr ? 'TR' : isIt ? 'IT' : 'EN';
 
-    const handleLanguageChange = (lang: 'EN' | 'IT' | 'TR') => {
-        setIsLangDropdownOpen(false);
-        setIsMobileMenuOpen(false);
-        if (lang === currentLang) return;
-        
-        // Set an explicit flag to prevent IP-based auto-redirects from overriding user choice
-        localStorage.setItem('italo_lang_preference', lang);
-        
-        let basePath = location.pathname;
-        if (basePath.startsWith('/tr')) basePath = basePath.replace(/^\/tr/, '') || '/';
-        if (basePath.startsWith('/it')) basePath = basePath.replace(/^\/it/, '') || '/';
+    // Each language opens this page in that language, or that language's homepage
+    const path = location.pathname.replace(/(.)\/$/, '$1');
+    const languageLinks = {
+        EN: isTurkishPage || path.startsWith('/it') ? '/' : path,
+        IT: '/it',
+        TR: (turkishPages as Record<string, string>)[path] || '/tr'
+    };
 
-        let newPath = basePath;
-
-        if (lang === 'TR') {
-            document.cookie = 'googtrans=/en/tr; path=/;';
-            // Also explicitly redirect to /tr if we are on the homepage for standard routing
-            if (basePath === '/') newPath = '/tr';
-        } else if (lang === 'IT') {
-            document.cookie = 'googtrans=/en/it; path=/;';
-            if (basePath === '/') newPath = '/it';
-        } else if (lang === 'EN') {
-            const domains = [window.location.hostname, '.' + window.location.hostname, 'localhost', '.localhost', 'italostudy.com', '.italostudy.com'];
+    const handleLanguageChange = (event: React.MouseEvent, lang: 'EN' | 'IT' | 'TR') => {
+        if (lang === currentLang) {
+            event.preventDefault();
+            setIsLangDropdownOpen(false);
+            setIsMobileMenuOpen(false);
+            return;
+        }
+        // Stops the country redirect from overriding the visitor's choice
+        try { localStorage.setItem('italo_lang_preference', lang); } catch { /* storage blocked */ }
+        if (lang !== 'EN') return;
+        const domains = [window.location.hostname, '.' + window.location.hostname, 'localhost', '.localhost', 'italostudy.com', '.italostudy.com'];
+        ['googtrans', 'i18next'].forEach(name => {
             domains.forEach(d => {
-                document.cookie = `googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/; domain=${d}`;
-                document.cookie = `i18next=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/; domain=${d}`;
+                document.cookie = `${name}=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/; domain=${d}`;
             });
-            document.cookie = 'googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;';
-            document.cookie = 'i18next=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;';
+            document.cookie = `${name}=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;`;
+        });
+        try {
             localStorage.removeItem('i18nextLng');
             localStorage.removeItem('i18nextLng-italostudy');
             sessionStorage.removeItem('user_country');
-        }
-
-        // If we are on /tr or /it and switch to EN, we should redirect back to /
-        if (lang === 'EN' && (location.pathname === '/tr' || location.pathname === '/it' || location.pathname.startsWith('/tr/') || location.pathname.startsWith('/it/'))) {
-            window.location.href = '/' + location.search;
-            return;
-        }
-
-        if (newPath !== location.pathname) {
-            window.location.href = newPath + location.search;
-        } else {
-            window.location.reload();
-        }
+        } catch { /* storage blocked */ }
     };
 
     return (
@@ -175,7 +167,7 @@ export default function PWNavbar({ subNavigation }: { subNavigation?: React.Reac
                 <div className="flex items-center gap-4 lg:gap-8">
                     <button
                         type="button"
-                        aria-label={isMobileMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
+                        aria-label={w(isMobileMenuOpen ? 'Close navigation menu' : 'Open navigation menu')}
                         aria-expanded={isMobileMenuOpen}
                         onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
                         className="xl:hidden text-slate-900 hover:text-slate-900 transition-colors"
@@ -183,7 +175,7 @@ export default function PWNavbar({ subNavigation }: { subNavigation?: React.Reac
                         {isMobileMenuOpen ? <X size={28} /> : <Menu size={28} />}
                     </button>
                     
-                    <Link to="/" className="flex items-center shrink-0 notranslate" translate="no">
+                    <Link to={homePath} className="flex items-center shrink-0 notranslate" translate="no">
                         <img
                             src="/logo.webp"
                             alt="ItaloStudy Logo"
@@ -250,7 +242,7 @@ export default function PWNavbar({ subNavigation }: { subNavigation?: React.Reac
                                     <div className="flex items-center justify-between mb-4 pb-2 border-b border-slate-100">
                                         <h3 className="font-black text-slate-900 flex items-center gap-2">
                                             {activeExam.icon}
-                                            {activeExam.name} Hub
+                                            {activeExam.name} {w('Hub')}
                                         </h3>
                                         <Link 
                                             to={activeExam.path} 
@@ -270,7 +262,7 @@ export default function PWNavbar({ subNavigation }: { subNavigation?: React.Reac
                                             >
                                                 <div className="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-indigo-500 transition-colors shrink-0" />
                                                 <span className="text-[13px] font-semibold text-slate-900 group-hover:text-indigo-700 leading-tight">
-                                                    {t(`nav.links.${link.label}`, link.label)}
+                                                    {isTurkishPage ? link.label : t(`nav.links.${link.label}`, link.label)}
                                                 </span>
                                             </Link>
                                         ))}
@@ -288,7 +280,7 @@ export default function PWNavbar({ subNavigation }: { subNavigation?: React.Reac
                                 onClick={() => setIsMocksDropdownOpen(!isMocksDropdownOpen)}
                                 className="flex items-center gap-1 text-[14px] 2xl:text-[15px] font-semibold text-slate-900 hover:text-[#5a4bda] transition-colors whitespace-nowrap"
                             >
-                                Mocks
+                                {w('Mocks')}
                                 <ChevronDown className={cn("w-4 h-4 transition-transform", isMocksDropdownOpen && "rotate-180")} />
                             </button>
                             
@@ -299,14 +291,14 @@ export default function PWNavbar({ subNavigation }: { subNavigation?: React.Reac
                                         onClick={() => setIsMocksDropdownOpen(false)}
                                         className="px-4 py-2 hover:bg-slate-50 text-[14px] font-medium text-slate-900 hover:text-indigo-600 transition-colors"
                                     >
-                                        IMAT Mocks
+                                        {w('IMAT Mocks')}
                                     </Link>
                                     <Link 
                                         to="/cent-s-mock" 
                                         onClick={() => setIsMocksDropdownOpen(false)}
                                         className="px-4 py-2 hover:bg-slate-50 text-[14px] font-medium text-slate-900 hover:text-indigo-600 transition-colors"
                                     >
-                                        CEnT-S Mocks
+                                        {w('CEnT-S Mocks')}
                                     </Link>
                                 </div>
                             )}
@@ -314,19 +306,19 @@ export default function PWNavbar({ subNavigation }: { subNavigation?: React.Reac
 
                         <Link to="/resources" className="text-[14px] 2xl:text-[15px] font-semibold text-slate-900 hover:text-[#5a4bda] transition-colors flex items-center gap-1.5 whitespace-nowrap">
                             {t('nav.resources', 'Resources')}
-                            <span className="px-1.5 py-0.5 bg-emerald-100 text-emerald-700 rounded text-[9px] font-black uppercase tracking-wider">Free</span>
+                            <span className="px-1.5 py-0.5 bg-emerald-100 text-emerald-700 rounded text-[9px] font-black uppercase tracking-wider">{w('Free')}</span>
                         </Link>
                         <Link to="/pricing" className="text-[14px] 2xl:text-[15px] font-semibold text-slate-900 hover:text-[#5a4bda] transition-colors flex items-center gap-1.5 whitespace-nowrap">
                             {t('nav.pricing', 'Pricing')}
                         </Link>
                         <Link to="/courses" className="text-[14px] 2xl:text-[15px] font-semibold text-slate-900 hover:text-[#5a4bda] transition-colors whitespace-nowrap">
-                            Courses
+                            {w('Courses')}
                         </Link>
                         <Link to="/blog" className="text-[14px] 2xl:text-[15px] font-semibold text-slate-900 hover:text-[#5a4bda] transition-colors whitespace-nowrap">
                             {t('nav.blog', 'Blog')}
                         </Link>
                         <Link to="/about" className="text-[14px] 2xl:text-[15px] font-semibold text-slate-900 hover:text-[#5a4bda] transition-colors whitespace-nowrap">
-                            About
+                            {w('About')}
                         </Link>
                         <a href="https://store.italostudy.com" className="text-[14px] 2xl:text-[15px] font-semibold text-slate-900 hover:text-[#5a4bda] transition-colors whitespace-nowrap">
                             {t('nav.store', 'Store')}
@@ -386,7 +378,7 @@ export default function PWNavbar({ subNavigation }: { subNavigation?: React.Reac
                     <div className="block relative" ref={langDropdownRef}>
                         <button
                             onClick={() => setIsLangDropdownOpen(!isLangDropdownOpen)}
-                            aria-label="Change language"
+                            aria-label={w('Change language')}
                             aria-expanded={isLangDropdownOpen}
                             className="flex items-center gap-1 sm:gap-2 text-slate-600 hover:text-[#5a4bda] transition-colors py-1.5 px-1 sm:px-2"
                         >
@@ -396,22 +388,21 @@ export default function PWNavbar({ subNavigation }: { subNavigation?: React.Reac
                             <ChevronDown className={cn("w-3.5 h-3.5 sm:w-4 sm:h-4 lg:w-5 lg:h-5 transition-transform opacity-70", isLangDropdownOpen && "rotate-180")} />
                         </button>
                         
-                        {isLangDropdownOpen && (
-                            <div className="absolute top-full right-0 mt-2 w-40 lg:w-44 bg-white border border-slate-200 shadow-xl rounded-xl overflow-hidden z-50 py-2 notranslate" translate="no">
-                                <button onClick={() => handleLanguageChange('EN')} className={cn("w-full flex items-center gap-3 px-4 py-2.5 text-[15px] hover:bg-slate-50 transition-colors", currentLang === 'EN' ? "font-bold text-indigo-600 bg-indigo-50/30" : "font-medium text-slate-900")}>
+                        {/* Always in the page, so search engines can follow the links */}
+                            <div hidden={!isLangDropdownOpen} className="absolute top-full right-0 mt-2 w-40 lg:w-44 bg-white border border-slate-200 shadow-xl rounded-xl overflow-hidden z-50 py-2 notranslate" translate="no">
+                                <a href={languageLinks.EN} onClick={(e) => handleLanguageChange(e, 'EN')} className={cn("w-full flex items-center gap-3 px-4 py-2.5 text-[15px] hover:bg-slate-50 transition-colors", currentLang === 'EN' ? "font-bold text-indigo-600 bg-indigo-50/30" : "font-medium text-slate-900")}>
                                     <FlagUK className="w-6 lg:w-7 h-auto rounded-[2px] shadow-sm shrink-0" />
                                     English
-                                </button>
-                                <button onClick={() => handleLanguageChange('IT')} className={cn("w-full flex items-center gap-3 px-4 py-2.5 text-[15px] hover:bg-slate-50 transition-colors", currentLang === 'IT' ? "font-bold text-indigo-600 bg-indigo-50/30" : "font-medium text-slate-900")}>
+                                </a>
+                                <a href={languageLinks.IT} onClick={(e) => handleLanguageChange(e, 'IT')} className={cn("w-full flex items-center gap-3 px-4 py-2.5 text-[15px] hover:bg-slate-50 transition-colors", currentLang === 'IT' ? "font-bold text-indigo-600 bg-indigo-50/30" : "font-medium text-slate-900")}>
                                     <FlagIT className="w-6 lg:w-7 h-auto rounded-[2px] shadow-sm shrink-0" />
                                     Italiano
-                                </button>
-                                <button onClick={() => handleLanguageChange('TR')} className={cn("w-full flex items-center gap-3 px-4 py-2.5 text-[15px] hover:bg-slate-50 transition-colors", currentLang === 'TR' ? "font-bold text-indigo-600 bg-indigo-50/30" : "font-medium text-slate-900")}>
+                                </a>
+                                <a href={languageLinks.TR} onClick={(e) => handleLanguageChange(e, 'TR')} className={cn("w-full flex items-center gap-3 px-4 py-2.5 text-[15px] hover:bg-slate-50 transition-colors", currentLang === 'TR' ? "font-bold text-indigo-600 bg-indigo-50/30" : "font-medium text-slate-900")}>
                                     <FlagTR className="w-6 lg:w-7 h-auto rounded-[2px] shadow-sm shrink-0" />
                                     Türkçe
-                                </button>
+                                </a>
                             </div>
-                        )}
                     </div>
 
                     {user ? (
@@ -448,7 +439,7 @@ export default function PWNavbar({ subNavigation }: { subNavigation?: React.Reac
                         {/* Mobile Menu Header */}
                         <div className="h-[72px] px-4 flex items-center justify-between border-b border-[#eaeaea] shrink-0">
                             {mobileMenuView === 'main' ? (
-                                <Link to="/" onClick={() => setIsMobileMenuOpen(false)} className="shrink-0 notranslate" translate="no">
+                                <Link to={homePath} onClick={() => setIsMobileMenuOpen(false)} className="shrink-0 notranslate" translate="no">
                                     <img src="/logo.webp" alt="ItaloStudy Logo" className="h-8 md:h-10 w-auto object-contain notranslate" translate="no" />
                                 </Link>
                             ) : (
@@ -498,20 +489,20 @@ export default function PWNavbar({ subNavigation }: { subNavigation?: React.Reac
                                             </div>
                                             <div className="flex flex-col text-left">
                                                 <span className="font-semibold text-[#1d1d1f] text-[15px]">Doubtster</span>
-                                                <span className="text-[12px] text-slate-500 font-normal">Video explanations for every exam doubt</span>
+                                                <span className="text-[12px] text-slate-500 font-normal">{w('Video explanations for every exam doubt')}</span>
                                             </div>
                                         </div>
                                         <ChevronRight className="w-4 h-4 text-slate-400 group-hover:text-slate-700 transition-colors shrink-0" />
                                     </Link>
                                     
                                     {[
-                                        { name: 'IMAT Mocks', path: "/imat-mock" },
-                                        { name: 'CEnT-S Mocks', path: "/cent-s-mock" },
-                                        { name: t('nav.resources', 'Resources'), path: "/resources", badge: 'Free' },
+                                        { name: w('IMAT Mocks'), path: "/imat-mock" },
+                                        { name: w('CEnT-S Mocks'), path: "/cent-s-mock" },
+                                        { name: t('nav.resources', 'Resources'), path: "/resources", badge: w('Free') },
                                         { name: t('nav.pricing', 'Pricing'), path: "/pricing" },
-                                        { name: 'Courses', path: "/courses" },
+                                        { name: w('Courses'), path: "/courses" },
                                         { name: t('nav.blog', 'Blog'), path: "/blog" },
-                                        { name: 'About Us', path: "/about" },
+                                        { name: w('About Us'), path: "/about" },
                                         { name: t('nav.store', 'Store'), path: "https://store.italostudy.com", isExternal: true },
                                         { name: t('nav.contact', 'Contact'), path: "/contact" }
                                     ].map((item) => (
@@ -560,7 +551,7 @@ export default function PWNavbar({ subNavigation }: { subNavigation?: React.Reac
                                                                 onClick={() => setIsMobileMenuOpen(false)}
                                                                 className="flex items-center justify-center gap-2 px-4 py-3 bg-indigo-600 text-white rounded-lg font-bold mb-3"
                                                             >
-                                                                {t('nav.view_main_exam_guide', 'View Main {{exam}} Guide \u2192', { exam: exam.name })}
+                                                                {isTurkishPage ? w('View Main Guide \u2192') : t('nav.view_main_exam_guide', 'View Main {{exam}} Guide \u2192', { exam: exam.name })}
                                                             </Link>
                                                             <div className="grid grid-cols-1 gap-1">
                                                                 {exam.links.map((link, i) => (
@@ -571,7 +562,7 @@ export default function PWNavbar({ subNavigation }: { subNavigation?: React.Reac
                                                                         className="flex items-center gap-3 px-4 py-3 text-[#555555] font-medium rounded-lg hover:bg-slate-100 transition-colors"
                                                                     >
                                                                         <div className="w-1.5 h-1.5 rounded-full bg-[#cbd5e1]" />
-                                                                        {t(`nav.links.${link.label}`, link.label)}
+                                                                        {isTurkishPage ? link.label : t(`nav.links.${link.label}`, link.label)}
                                                                     </Link>
                                                                 ))}
                                                             </div>
@@ -587,11 +578,11 @@ export default function PWNavbar({ subNavigation }: { subNavigation?: React.Reac
                         
                         {/* Mobile Language Switcher */}
                         <div className="px-4 mt-6 mb-24">
-                            <h4 className="text-xs font-bold text-slate-400 uppercase tracking-wider mb-3">Language</h4>
+                            <h4 className="text-xs font-bold text-slate-400 uppercase tracking-wider mb-3">{w('Language')}</h4>
                             <div className="grid grid-cols-3 gap-2">
-                                <button onClick={() => handleLanguageChange('EN')} className={cn("py-2 rounded-lg text-sm font-bold transition-colors border", currentLang === 'EN' ? "bg-indigo-50 border-indigo-200 text-indigo-700" : "bg-white border-slate-200 text-slate-600")}>EN</button>
-                                <button onClick={() => handleLanguageChange('IT')} className={cn("py-2 rounded-lg text-sm font-bold transition-colors border", currentLang === 'IT' ? "bg-indigo-50 border-indigo-200 text-indigo-700" : "bg-white border-slate-200 text-slate-600")}>IT</button>
-                                <button onClick={() => handleLanguageChange('TR')} className={cn("py-2 rounded-lg text-sm font-bold transition-colors border", currentLang === 'TR' ? "bg-indigo-50 border-indigo-200 text-indigo-700" : "bg-white border-slate-200 text-slate-600")}>TR</button>
+                                <a href={languageLinks.EN} onClick={(e) => handleLanguageChange(e, 'EN')} className={cn("py-2 rounded-lg text-center text-sm font-bold transition-colors border", currentLang === 'EN' ? "bg-indigo-50 border-indigo-200 text-indigo-700" : "bg-white border-slate-200 text-slate-600")}>EN</a>
+                                <a href={languageLinks.IT} onClick={(e) => handleLanguageChange(e, 'IT')} className={cn("py-2 rounded-lg text-center text-sm font-bold transition-colors border", currentLang === 'IT' ? "bg-indigo-50 border-indigo-200 text-indigo-700" : "bg-white border-slate-200 text-slate-600")}>IT</a>
+                                <a href={languageLinks.TR} onClick={(e) => handleLanguageChange(e, 'TR')} className={cn("py-2 rounded-lg text-center text-sm font-bold transition-colors border", currentLang === 'TR' ? "bg-indigo-50 border-indigo-200 text-indigo-700" : "bg-white border-slate-200 text-slate-600")}>TR</a>
                             </div>
                         </div>
 

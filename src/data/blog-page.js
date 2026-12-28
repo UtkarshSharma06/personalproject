@@ -15,7 +15,8 @@ export const blogPage = {
                     ['IMAT 2026 cut-off scores by university', '/blog/imat-2026-cut-off-scores-expected-final-by-university', 'Milan 74.9'],
                     ['How the 29 September paper went', '/blog/imat-2026-exam-analysis-how-it-went', 'Analysis'],
                     ['IMAT syllabus, every topic', '/imat-syllabus-2027', 'Syllabus'],
-                    ['IMAT 2027: the complete guide', '/imat', 'Guide']
+                    ['IMAT 2027: the complete guide', '/imat', 'Guide'],
+                    ['IMAT sınavı 2027', '/tr/imat', 'Türkçe']
                 ]
             },
             {
@@ -36,7 +37,8 @@ export const blogPage = {
                 ['Bocconi test 2027', '/blog/bocconi-test-2027'],
                 ['Politecnico di Torino', '/blog/politecnico-di-torino-admission-test-2027'],
                 ['Italian universities in English', '/study-in-italy/universities-2027'],
-                ['Study in Italy guide', '/study-in-italy-guide-2027']
+                ['Study in Italy guide', '/study-in-italy-guide-2027'],
+                ['Türkçe sınav rehberleri', '/tr']
             ]
         }
     },

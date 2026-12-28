@@ -22,7 +22,7 @@ const stores = [
 ];
 
 /** Google Play and App Store badges. Both say "Coming soon" until the app is published. */
-export default function StoreBadges({ size, linked = true }: { size?: 'sm'; linked?: boolean }) {
+export default function StoreBadges({ size, linked = true, turkish }: { size?: 'sm'; linked?: boolean; turkish?: boolean }) {
     return (
         <div className={size ? 'ap-badges ap-badges-sm' : 'ap-badges'}>
             {stores.map(({ name, small, Icon }) => {
@@ -30,7 +30,7 @@ export default function StoreBadges({ size, linked = true }: { size?: 'sm'; link
                     <>
                         <Icon />
                         <span>
-                            <small>{small}</small> {name}
+                            <small>{turkish ? 'Yakında' : small}</small> {name}
                         </span>
                     </>
                 );

@@ -18,8 +18,8 @@ const flags = {
 
 const LOGIN = 'https://app.italostudy.com/auth';
 
-// lang 'tr' is used by the pages in public/tr/; alt is the page's English version
-export function header({ links, url, tabs, lang = 'en', alt = '/', examPaths = {} }) {
+// lang 'tr' is used by the pages in public/tr/. alt is the page's English version, turkish its Turkish one
+export function header({ links, url, tabs, lang = 'en', alt = '/', turkish = '/tr', examPaths = {} }) {
   const exams = [
     { id: 'imat', name: 'IMAT (Medicine)', icon: 'Stethoscope', links: links.imat, path: '/imat' },
     { id: 'cents', name: 'CEnT-S', icon: 'FileText', links: links.cents, path: '/cent-s' },
@@ -38,7 +38,7 @@ export function header({ links, url, tabs, lang = 'en', alt = '/', examPaths = {
 <div class="sc-wrap px-4 lg:px-8 h-[80px] flex items-center justify-between">
 <div class="flex items-center gap-4 lg:gap-8">
 <button type="button" class="xl:hidden text-slate-900" aria-label="Open navigation menu" aria-expanded="false" data-sc-menu-open>${icon('Menu', '', 28)}</button>
-<a href="/" class="flex items-center shrink-0 notranslate" translate="no"><img src="/logo.webp" alt="ItaloStudy Logo" width="136" height="32" class="h-8 md:h-10 w-auto object-contain"></a>
+<a href="${lang === 'tr' ? '/tr' : '/'}" class="flex items-center shrink-0 notranslate" translate="no"><img src="/logo.webp" alt="ItaloStudy Logo" width="136" height="32" class="h-8 md:h-10 w-auto object-contain"></a>
 <div class="hidden xl:block relative" data-sc-dropdown>
 <button type="button" class="flex items-center gap-2 border border-indigo-200/70 px-5 py-2.5 rounded-lg text-[#5a4bda] font-bold shadow-sm hover:shadow hover:bg-indigo-50/50 transition-all bg-white text-[15px]" aria-expanded="false" data-sc-toggle><span>Exams</span>${icon('ChevronDown', 'sc-caret w-4 h-4 transition-transform')}</button>
 <div class="absolute top-full left-0 mt-3 w-[700px] bg-white border border-slate-200 shadow-2xl rounded-xl overflow-hidden z-50 flex h-[400px]" data-sc-panel hidden>
@@ -70,7 +70,7 @@ ${e.links.map((l) => `<a href="${url(l.path)}" class="flex items-center gap-2.5 
 <div class="relative" data-sc-dropdown>
 <button type="button" class="flex items-center gap-1 sm:gap-2 text-slate-600 hover:text-[#5a4bda] transition-colors py-1.5 px-1 sm:px-2" aria-label="Change language" aria-expanded="false" data-sc-toggle>${flags[lang === 'en' ? 'uk' : lang]('w-5 sm:w-6 lg:w-7 h-auto rounded-[2px] shadow-sm')}${icon('ChevronDown', 'sc-caret w-3.5 h-3.5 sm:w-4 sm:h-4 lg:w-5 lg:h-5 transition-transform opacity-70')}</button>
 <div class="absolute top-full right-0 mt-2 w-40 lg:w-44 bg-white border border-slate-200 shadow-xl rounded-xl overflow-hidden z-50 py-2 notranslate" translate="no" data-sc-panel hidden>
-${[['en', 'uk', 'English', alt], ['it', 'it', 'Italiano', '/it'], ['tr', 'tr', 'Türkçe', '/tr']].map(([l, f, name, href]) => (l === lang
+${[['en', 'uk', 'English', alt], ['it', 'it', 'Italiano', '/it'], ['tr', 'tr', 'Türkçe', turkish]].map(([l, f, name, href]) => (l === lang
   ? `<span class="w-full flex items-center gap-3 px-4 py-2.5 text-[15px] font-bold text-indigo-600 bg-indigo-50/30" aria-current="true">${flags[f](flag)}${name}</span>`
   : `<a href="${href}" data-sc-lang="${l.toUpperCase()}" class="w-full flex items-center gap-3 px-4 py-2.5 text-[15px] hover:bg-slate-50 transition-colors font-medium text-slate-900">${flags[f](flag)}${name}</a>`)).join('\n')}
 </div></div>
@@ -84,11 +84,11 @@ ${tabs.map(([label, id], i) => `<a href="#${id}" class="sc-tab relative py-1 tex
 <div class="absolute bottom-0 left-0 right-0 h-[3px] bg-[#fca311] origin-left z-50" style="transform:scaleX(0)" data-sc-progress></div>` : ''}
 </header>
 <div class="xl:hidden fixed inset-0 z-[100] bg-white flex flex-col" role="dialog" aria-modal="true" aria-label="Menu" data-sc-menu hidden>
-<div class="h-[72px] px-4 flex items-center justify-between border-b border-[#eaeaea] shrink-0"><a href="/" class="shrink-0 notranslate" translate="no"><img src="/logo.webp" alt="ItaloStudy Logo" width="136" height="32" class="h-8 w-auto object-contain"></a><button type="button" class="text-[#333333]" aria-label="Close navigation menu" data-sc-menu-close>${icon('X', '', 28)}</button></div>
+<div class="h-[72px] px-4 flex items-center justify-between border-b border-[#eaeaea] shrink-0"><a href="${lang === 'tr' ? '/tr' : '/'}" class="shrink-0 notranslate" translate="no"><img src="/logo.webp" alt="ItaloStudy Logo" width="136" height="32" class="h-8 w-auto object-contain"></a><button type="button" class="text-[#333333]" aria-label="Close navigation menu" data-sc-menu-close>${icon('X', '', 28)}</button></div>
 <div class="flex-1 overflow-y-auto flex flex-col">
 ${exams.map((e) => `<details class="border-b border-[#eaeaea]"><summary class="flex items-center justify-between p-4 hover:bg-slate-50 transition-colors cursor-pointer"><span class="flex items-center gap-3"><span class="w-10 h-10 rounded-lg bg-indigo-50 text-indigo-600 flex items-center justify-center shrink-0">${icon(e.icon, 'w-5 h-5')}</span><span class="font-bold text-[#333333] text-[16px]">${e.name}</span></span>${icon('ChevronDown', 'sc-caret w-5 h-5 text-[#777777] transition-transform')}</summary><div class="p-4 border-t border-[#eaeaea] bg-slate-50 flex flex-col gap-1" data-sc-mobile-hub="${e.id}"><a href="${url(e.path)}" class="flex items-center justify-center px-4 py-3 bg-indigo-600 text-white rounded-lg font-bold mb-3">View Main ${e.name} Guide &rarr;</a></div></details>`).join('\n')}
 ${[['IMAT Mocks', '/imat-mock'], ['CEnT-S Mocks', '/cent-s-mock'], ['Resources', '/resources', 1], ['Pricing', '/pricing'], ['Courses', '/courses'], ['Blog', '/blog'], ['About Us', '/about'], ['Store', 'https://store.italostudy.com'], ['Contact', '/contact'], ['Doubtster', '/doubtster-ai-video-explanations']].map(([n, p, f]) => `<a href="${p}" class="${row}"><span class="flex items-center gap-2 font-bold text-[#333333] text-[16px]">${n}${f ? free(10) : ''}</span></a>`).join('\n')}
-<div class="px-4 mt-6 mb-6"><div class="text-xs font-bold text-slate-500 uppercase tracking-wider mb-3">Language</div><div class="grid grid-cols-3 gap-2 text-center text-sm font-bold">${[['en', alt], ['it', '/it'], ['tr', '/tr']].map(([l, href]) => (l === lang ? `<span class="py-2 rounded-lg border bg-indigo-50 border-indigo-200 text-indigo-700">${l.toUpperCase()}</span>` : `<a href="${href}" data-sc-lang="${l.toUpperCase()}" class="py-2 rounded-lg border bg-white border-slate-200 text-slate-600">${l.toUpperCase()}</a>`)).join('')}</div></div>
+<div class="px-4 mt-6 mb-6"><div class="text-xs font-bold text-slate-500 uppercase tracking-wider mb-3">Language</div><div class="grid grid-cols-3 gap-2 text-center text-sm font-bold">${[['en', alt], ['it', '/it'], ['tr', turkish]].map(([l, href]) => (l === lang ? `<span class="py-2 rounded-lg border bg-indigo-50 border-indigo-200 text-indigo-700">${l.toUpperCase()}</span>` : `<a href="${href}" data-sc-lang="${l.toUpperCase()}" class="py-2 rounded-lg border bg-white border-slate-200 text-slate-600">${l.toUpperCase()}</a>`)).join('')}</div></div>
 </div>
 <div class="p-4 bg-white border-t border-[#eaeaea] shrink-0 flex justify-center"><a href="${LOGIN}" data-sc-login class="px-10 bg-[#5a4bda] text-white font-bold rounded-[6px] h-11 flex items-center justify-center text-[15px]"><span data-sc-login-label>Login / Register</span></a></div>
 </div>
@@ -158,7 +158,7 @@ ${list.filter(([, p]) => url(p) !== '/' + slug).map(([label, p]) => `<li><a href
 </div></div></section>`;
 }
 
-export function footer({ links, url, year }) {
+export function footer({ links, url, year, lang = 'en', alt = '/', turkish = '/tr' }) {
   const cols = [
     ['Company', [['About Us', '/about'], ['Blog & News', '/blog'], ['ItaloStudy Store', 'https://store.italostudy.com'], ['Pricing Plans', '/pricing'], ['Contact Us', '/contact'], ['Status', '/status']]],
     ['CENT-S 2027', links.cents.slice(0, 6).map((l) => [l.label, l.path])],
@@ -171,7 +171,7 @@ export function footer({ links, url, year }) {
 <footer class="py-12 bg-[#fcfcfc] border-t border-[#eaeaea] relative z-10 overflow-hidden text-left"><div class="sc-wrap px-6">
 <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-10 mb-12">
 <div class="col-span-2 md:col-span-3 lg:col-span-1 flex flex-col items-start gap-5">
-<a href="/" class="notranslate block shrink-0" translate="no"><img src="/logo.webp" alt="ItaloStudy Logo" width="140" height="33" loading="lazy" class="h-8 w-auto object-contain"></a>
+<a href="${lang === 'tr' ? '/tr' : '/'}" class="notranslate block shrink-0" translate="no"><img src="/logo.webp" alt="ItaloStudy Logo" width="140" height="33" loading="lazy" class="h-8 w-auto object-contain"></a>
 <p class="text-[13px] text-[#555555] max-w-xs leading-relaxed">Empowering students for Italian entrance exams with expert-led preparation and strategic guidance for success.</p>
 <div class="flex gap-3">${[['Instagram', 'https://www.instagram.com/italostudycom', 'Follow ItaloStudy on Instagram'], ['MessageCircle', 'https://chat.whatsapp.com/JZxQCS4A4ZO8k7bOEMYtTz', 'Join the ItaloStudy WhatsApp Community'], ['Linkedin', 'https://www.linkedin.com/company/italostudy', 'Follow ItaloStudy on LinkedIn']].map(([i, h, t]) => `<a href="${h}" target="_blank" rel="noopener noreferrer" aria-label="${t}" class="${social}">${icon(i, 'w-5 h-5')}</a>`).join('')}</div>
 ${storeBadges}
@@ -179,7 +179,7 @@ ${storeBadges}
 ${cols.map(([title, items]) => `<div class="flex flex-col gap-4"><div class="text-[14px] font-bold text-[#333333] mb-2">${title}</div><ul class="flex flex-col gap-2.5">${items.map(([label, p]) => `<li><a href="${url(p)}"${ext(p)} class="${a}">${esc(label)}</a></li>`).join('')}</ul></div>`).join('\n')}
 </div>
 <div class="pt-8 border-t border-[#eaeaea] flex flex-col lg:flex-row justify-between items-center gap-8">
-<div class="flex flex-col items-center lg:items-start gap-1"><p class="text-[13px] text-[#767676] font-medium">© <span data-sc-year>${year}</span> ITALOSTUDY PRIVATE LIMITED. ALL RIGHTS RESERVED.</p><p class="text-[11px] text-[#767676]">ItaloStudy is owned and operated by ITALOSTUDY PRIVATE LIMITED.</p><div class="flex flex-wrap justify-center lg:justify-start gap-6 mt-2">${[['Privacy', '/privacy'], ['Terms', '/terms'], ['Refunds', '/refund']].map(([l, p]) => `<a href="${p}" class="text-[13px] text-[#767676] hover:text-[#5a4bda] transition-colors">${l}</a>`).join('')}</div></div>
+<div class="flex flex-col items-center lg:items-start gap-1"><p class="text-[13px] text-[#767676] font-medium">© <span data-sc-year>${year}</span> ITALOSTUDY PRIVATE LIMITED. ALL RIGHTS RESERVED.</p><p class="text-[11px] text-[#767676]">ItaloStudy is owned and operated by ITALOSTUDY PRIVATE LIMITED.</p><div class="flex flex-wrap justify-center lg:justify-start gap-6 mt-2">${[['Privacy', '/privacy'], ['Terms', '/terms'], ['Refunds', '/refund'], lang === 'tr' ? ['English', alt] : ['Türkçe', turkish]].map(([l, p]) => `<a href="${p}" class="text-[13px] text-[#767676] hover:text-[#5a4bda] transition-colors">${l}</a>`).join('')}</div></div>
 <div class="flex flex-wrap justify-center items-center gap-4 md:gap-6">${[['visa', 'Visa'], ['mastercard', 'Mastercard'], ['amex', 'Amex'], ['paypal', 'PayPal'], ['applepay', 'Apple Pay'], ['googlepay', 'Google Pay'], ['ideal', 'iDEAL'], ['pix', 'Pix'], ['upi', 'UPI'], ['cashapp', 'Cash App']].map(([f, n]) => `<img src="/payments/${f}.webp" alt="${n}" loading="lazy" class="h-4 md:h-5 w-auto object-contain opacity-90">`).join('')}</div>
 </div></div></footer>
 </div>`;

@@ -1,6 +1,7 @@
 import { useState, useEffect, useRef } from 'react';
 import { createPortal } from 'react-dom';
 import { useParams, Link, useNavigate } from 'react-router-dom';
+import { turkishArticles, turkishGuides } from '@/data/nav-tr';
 import { supabase } from '@/integrations/supabase/client';
 import Layout from '@/components/Layout';
 import PWNavbar from '@/components/home/PWNavbar';
@@ -1116,6 +1117,20 @@ export default function BlogPostPage() {
                     </article>
                 </>
                 )}
+                            {turkishArticles.includes(slug || '') && (
+                                <nav lang="tr" aria-label="Türkçe rehberler" className="mx-4 my-12 p-6 md:p-10 bg-white border border-slate-200 rounded-3xl">
+                                    <h2 className="text-2xl font-bold text-slate-900 mb-4">Sıradaki sayfalar</h2>
+                                    <ul>
+                                        {turkishGuides.map(({ href, label }) => (
+                                            <li key={href} className="border-t border-slate-200">
+                                                <a href={href} className="flex items-center justify-between py-4 text-[17px] font-semibold text-slate-900 hover:text-indigo-600 transition-colors">
+                                                    {label}<ChevronRight className="w-5 h-5 text-slate-400 shrink-0" aria-hidden="true" />
+                                                </a>
+                                            </li>
+                                        ))}
+                                    </ul>
+                                </nav>
+                            )}
                             <StoreAdsMobile adProducts={adProducts} adCourses={adCourses} />
                         </div>
                         <StoreAdsDesktop adProducts={adProducts} adCourses={adCourses} />

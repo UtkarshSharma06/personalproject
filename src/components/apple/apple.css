@@ -5,6 +5,8 @@
     font-weight: 100 900;
     font-display: swap;
 }
+/* ğ, ş, İ and ₺ for the Turkish pages; only downloaded where they are used */
+@font-face { font-family: 'Inter Home'; src: url('/fonts/inter-turkish.woff2') format('woff2'); font-weight: 100 900; font-display: swap; unicode-range: U+11E-11F, U+130, U+15E-15F, U+20BA; }
 
 /* Arial at Inter's width, so nothing moves when the font arrives */
 @font-face { font-family: 'Inter Home Fallback'; src: local('Arial'), local('Roboto'), local('Liberation Sans'); font-weight: 100 500; size-adjust: 103%; ascent-override: 94%; descent-override: 23.4%; line-gap-override: 0%; }
@@ -42,6 +44,7 @@
 .ap-badges-sm .ap-badge svg { width: 20px; }
 .ap-badges-sm .ap-badge .ap-badge-apple { width: 23px; }
 .ap-badges-sm small { font-size: 10px; margin-bottom: 3px; }
+footer .ap-badges-sm .ap-badge { flex: none; }
 @media (min-width: 1024px) { footer .ap-badges-sm { flex-direction: column; align-items: stretch; } }
 
 /* app bar */
@@ -186,6 +189,7 @@
 .ap-quotes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 20px; }
 .ap-quotes figure { display: flex; flex-direction: column; justify-content: space-between; gap: 28px; min-height: 270px; padding: 34px; border-radius: 26px; background: var(--soft); }
 .ap-quotes blockquote { font-size: 22px; line-height: 1.36; letter-spacing: -.02em; }
+.ap-note { margin-top: 20px; font-size: 16px; color: var(--mute); }
 .ap-quotes figcaption { font-size: 16px; font-weight: 500; color: var(--mute); }
 
 /* guides and questions */

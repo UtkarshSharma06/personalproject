@@ -13,6 +13,7 @@ import loadConfig from 'tailwindcss/loadConfig.js';
 import { pages } from './pages.mjs';
 import * as t from './template.mjs';
 import * as tr from './tr.mjs';
+import { turkishPages } from '../../src/data/nav-tr.js';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(here, '../..');
@@ -37,28 +38,29 @@ const out = new Map();
 for (const [slug, page] of Object.entries(pages)) {
   const file = `public/${slug}.html`;
   let html = read(file);
+  const turkish = turkishPages[`/${slug}`];
   if (page.lang === 'tr') {
     const opts = { links: tr.links, url, lang: 'tr', alt: page.alt, examPaths: tr.examPaths };
     html = fill(html, 'header', tr.translate(t.header(opts)), file);
     html = fill(html, 'links', t.linkColumns({ heading: 'Sıradaki sayfalar', columns: page.guide.map((k) => tr.columns[k]), url, slug }), file);
-    html = fill(html, 'footer', tr.translate(t.footer({ links: tr.links, url, year })), file);
+    html = fill(html, 'footer', tr.translate(t.footer({ links: tr.links, url, year, lang: 'tr', alt: page.alt })), file);
     out.set(file, html);
     continue;
   }
   if (page.guide) {
-    html = fill(html, 'header', t.header({ links, url }), file);
+    html = fill(html, 'header', t.header({ links, url, turkish }), file);
     html = fill(html, 'links', t.guideLinks({ sets: page.guide, links, url, slug }), file);
-    html = fill(html, 'footer', t.footer({ links, url, year }), file);
+    html = fill(html, 'footer', t.footer({ links, url, year, turkish }), file);
     out.set(file, html);
     continue;
   }
   for (const [label, id] of page.tabs) {
     if (html.split(`id="${id}"`).length !== 2) throw new Error(`${file}: tab "${label}" needs exactly one id="${id}"`);
   }
-  html = fill(html, 'header', t.header({ links, url, tabs: page.tabs }), file);
+  html = fill(html, 'header', t.header({ links, url, turkish, tabs: page.tabs }), file);
   html = fill(html, 'sidebar', t.sidebar({ hub: page.hub, links, url, slug }), file);
   html = fill(html, 'breadcrumbs', t.breadcrumbs({ ...page, url }), file);
-  html = fill(html, 'footer', t.footer({ links, url, year }), file);
+  html = fill(html, 'footer', t.footer({ links, url, year, turkish }), file);
   out.set(file, html);
 }
 

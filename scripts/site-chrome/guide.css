@@ -1,8 +1,6 @@
 /* Guide pages without a sidebar: /imat, /cent-s, /imat-past-papers and
    /imat-score-calculator. The shared look comes from
    src/components/apple/apple.css; build.mjs joins the two into public/guide.css. */
-/* ğ, ş, İ and ₺ for the Turkish pages; only downloaded where they are used */
-@font-face { font-family: 'Inter Home'; src: url('/fonts/inter-turkish.woff2') format('woff2'); font-weight: 100 900; font-display: swap; unicode-range: U+11E-11F, U+130, U+15E-15F, U+20BA; }
 html { scroll-behavior: smooth; }
 body.guide { margin: 0; background: #fff; }
 :where(.ap) a { color: inherit; text-decoration: none; }

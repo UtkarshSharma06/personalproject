@@ -2,36 +2,41 @@ import { LocalizedLink as Link } from '@/components/LocalizedLink';
 import { motion } from 'framer-motion';
 import { Instagram, MessageCircle, Linkedin } from 'lucide-react';
 import { imatLinks, centsLinks, studyItalyLinks } from '@/lib/nav-links';
-import { useTranslation } from 'react-i18next';
 import { useLocation } from 'react-router-dom';
 import StoreBadges from '@/components/apple/StoreBadges';
+import { inTurkish, links as turkishLinks, turkishPages } from '@/data/nav-tr';
 
 export default function Footer() {
-    const { t } = useTranslation();
+    const { pathname } = useLocation();
+    const isTurkishPage = /^\/tr(\/|$)/.test(pathname);
+    const w = (text: string): string => (isTurkishPage ? inTurkish(text) : text);
+    const otherLanguage = isTurkishPage
+        ? { label: 'English', path: '/' }
+        : { label: 'Türkçe', path: (turkishPages as Record<string, string>)[pathname.replace(/(.)\/$/, '$1')] || '/tr' };
 
     const footerColumns = [
         {
-            title: 'Company',
+            title: w('Company'),
             links: [
-                { label: 'About Us', path: '/about' },
-                { label: 'Blog & News', path: '/blog' },
-                { label: 'ItaloStudy Store', path: 'https://store.italostudy.com' },
-                { label: 'Pricing Plans', path: '/pricing' },
-                { label: 'Contact Us', path: '/contact' },
-                { label: 'Status', path: '/status' }
+                { label: w('About Us'), path: '/about' },
+                { label: w('Blog & News'), path: '/blog' },
+                { label: w('ItaloStudy Store'), path: 'https://store.italostudy.com' },
+                { label: w('Pricing Plans'), path: '/pricing' },
+                { label: w('Contact Us'), path: '/contact' },
+                { label: w('Status'), path: '/status' }
             ]
         },
         {
-            title: 'CENT-S 2027',
-            links: centsLinks.slice(0, 6)
+            title: w('CENT-S 2027'),
+            links: (isTurkishPage ? turkishLinks.cents : centsLinks).slice(0, 6)
         },
         {
             title: 'IMAT 2027',
-            links: imatLinks.slice(0, 6)
+            links: (isTurkishPage ? turkishLinks.imat : imatLinks).slice(0, 6)
         },
         {
-            title: 'Study in Italy',
-            links: studyItalyLinks.slice(0, 6)
+            title: w('Study in Italy'),
+            links: (isTurkishPage ? turkishLinks.italy : studyItalyLinks).slice(0, 6)
         }
     ];
 
@@ -41,7 +46,7 @@ export default function Footer() {
                 <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-10 mb-12">
                     {/* Brand Column */}
                     <div className="col-span-2 md:col-span-3 lg:col-span-1 flex flex-col items-start gap-5 shrink-0">
-                        <Link to="/" className="notranslate block shrink-0" translate="no">
+                        <Link to={isTurkishPage ? '/tr' : '/'} className="notranslate block shrink-0" translate="no">
                             <img
                                 src="/logo.webp"
                                 alt="Italostudy Logo"
@@ -53,7 +58,7 @@ export default function Footer() {
                             />
                         </Link>
                         <p className="text-[13px] text-[#555555] max-w-xs leading-relaxed">
-                            Empowering students for Italian entrance exams with expert-led preparation and strategic guidance for success.
+                            {w('Empowering students for Italian entrance exams with expert-led preparation and strategic guidance for success.')}
                         </p>
                         <div className="flex gap-3">
                             <motion.a
@@ -62,7 +67,7 @@ export default function Footer() {
                                 href="https://www.instagram.com/italostudycom"
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                aria-label="Follow ItaloStudy on Instagram"
+                                aria-label={w('Follow ItaloStudy on Instagram')}
                                 className="w-10 h-10 rounded-[4px] bg-white flex items-center justify-center text-[#555555] hover:text-[#5a4bda] transition-all border border-[#eaeaea] shadow-sm hover:border-[#5a4bda]/30"
                             >
                                 <Instagram className="w-5 h-5" />
@@ -73,7 +78,7 @@ export default function Footer() {
                                 href="https://chat.whatsapp.com/JZxQCS4A4ZO8k7bOEMYtTz"
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                aria-label="Join the ItaloStudy WhatsApp Community"
+                                aria-label={w('Join the ItaloStudy WhatsApp Community')}
                                 className="w-10 h-10 rounded-[4px] bg-white flex items-center justify-center text-[#555555] hover:text-[#25D366] transition-all border border-[#eaeaea] shadow-sm hover:border-[#25D366]/30"
                             >
                                 <MessageCircle className="w-5 h-5" />
@@ -84,13 +89,13 @@ export default function Footer() {
                                 href="https://www.linkedin.com/company/italostudy"
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                aria-label="Follow ItaloStudy on LinkedIn"
+                                aria-label={w('Follow ItaloStudy on LinkedIn')}
                                 className="w-10 h-10 rounded-[4px] bg-white flex items-center justify-center text-[#555555] hover:text-[#0077b5] transition-all border border-[#eaeaea] shadow-sm hover:border-[#0077b5]/30"
                             >
                                 <Linkedin className="w-5 h-5" />
                             </motion.a>
                         </div>
-                        <StoreBadges size="sm" />
+                        <StoreBadges size="sm" turkish={isTurkishPage} />
                     </div>
 
                     {/* Navigation Columns */}
@@ -105,6 +110,7 @@ export default function Footer() {
                                         {link.path ? (
                                             (() => {
                                                 const staticPaths = [
+                                                    '/tr/imat', '/tr/italyada-tip-okumak', '/tr/cents-sinavi-sorulari', '/tr/cents-deneme-sinavi', '/tr/cents-sinav-tarihleri',
                                                     '/resources', '/cent-s-exam-preparation-book-pdf', '/status', '/roadmap', '/updates', 
                                                     '/method', '/imat', '/cent-s', '/exams', '/blog', 
                                                     '/cent-s-mock', '/imat-mock', '/it', '/tr'
@@ -148,15 +154,16 @@ export default function Footer() {
                 <div className="pt-8 border-t border-[#eaeaea] flex flex-col lg:flex-row justify-between items-center gap-8">
                     <div className="flex flex-col items-center lg:items-start gap-1">
                         <p className="text-[13px] text-[#6b6b6b] font-medium">
-                            © {new Date().getFullYear()} ITALOSTUDY PRIVATE LIMITED. ALL RIGHTS RESERVED.
+                            © {new Date().getFullYear()}{w(' ITALOSTUDY PRIVATE LIMITED. ALL RIGHTS RESERVED.')}
                         </p>
                         <p className="text-[11px] text-[#707070]">
-                            ItaloStudy is owned and operated by ITALOSTUDY PRIVATE LIMITED.
+                            {w('ItaloStudy is owned and operated by ITALOSTUDY PRIVATE LIMITED.')}
                         </p>
                         <div className="flex flex-wrap justify-center lg:justify-start gap-6 mt-2">
-                            <Link to="/privacy" className="text-[13px] text-[#6b6b6b] hover:text-[#5a4bda] transition-colors">Privacy</Link>
-                            <Link to="/terms" className="text-[13px] text-[#6b6b6b] hover:text-[#5a4bda] transition-colors">Terms</Link>
-                            <Link to="/refund" className="text-[13px] text-[#6b6b6b] hover:text-[#5a4bda] transition-colors">Refunds</Link>
+                            <Link to="/privacy" className="text-[13px] text-[#6b6b6b] hover:text-[#5a4bda] transition-colors">{w('Privacy')}</Link>
+                            <Link to="/terms" className="text-[13px] text-[#6b6b6b] hover:text-[#5a4bda] transition-colors">{w('Terms')}</Link>
+                            <Link to="/refund" className="text-[13px] text-[#6b6b6b] hover:text-[#5a4bda] transition-colors">{w('Refunds')}</Link>
+                            <a href={otherLanguage.path} className="text-[13px] text-[#6b6b6b] hover:text-[#5a4bda] transition-colors">{otherLanguage.label}</a>
                         </div>
                     </div>
 

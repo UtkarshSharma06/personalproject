@@ -2,6 +2,7 @@ import { createClient } from '@supabase/supabase-js';
 import fs from 'fs';
 import path from 'path';
 import { emptyShell } from '../src/data/page-shell.js';
+import { turkishArticles, turkishGuides } from '../src/data/nav-tr.js';
 
 /**
  * Returns a list of related authority page links based on blog slug keywords.
@@ -224,9 +225,10 @@ export default async function handler(req, res) {
       : '';
 
     // Build related internal links for this blog post
-    const relatedLinks = getRelatedLinks(slug);
+    const isTurkish = turkishArticles.includes(slug);
+    const relatedLinks = isTurkish ? turkishGuides : getRelatedLinks(slug);
     const relatedLinksHtml = relatedLinks.length > 0
-      ? '<section class="ssr-related-pages">\n      <h2>Related Pages</h2>\n      <ul>\n' +
+      ? '<section class="ssr-related-pages">\n      <h2>' + (isTurkish ? 'Sıradaki sayfalar' : 'Related Pages') + '</h2>\n      <ul>\n' +
         relatedLinks.map(l => '        <li><a href="https://italostudy.com' + l.href + '">' + l.label + '</a></li>').join('\n') +
         '\n      </ul>\n    </section>'
       : '';

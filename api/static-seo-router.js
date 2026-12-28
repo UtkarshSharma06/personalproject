@@ -1,6 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import { blogPage, byMonth, cleanTitle } from '../src/data/blog-page.js';
+import { homeTrSeo } from '../src/data/home-tr.js';
 import { emptyShell, HOME_HEAD, HOME_ROOT } from '../src/data/page-shell.js';
 
 // Per-page SEO metadata and initial SSR content (H1, intro, and visible Related Pages)
@@ -53,6 +54,7 @@ const PAGE_SEO = {
       { href: '/imat-vs-cents-2027', label: 'IMAT vs CEnT-S' },
       { href: '/study-in-italy/without-ielts', label: 'Study in Italy Without IELTS' },
       { href: '/about', label: 'About ItaloStudy' },
+      { href: '/tr', label: 'Türkçe: CEnT-S ve IMAT deneme sınavları' },
     ],
     keyPoints: [
       'CEnT-S mock test, sample paper and exam questions in the 2027 format',
@@ -169,29 +171,7 @@ const PAGE_SEO = {
       'Analisi punteggi minimi e soglie di ammissione per tutte le università italiane',
     ],
   },
-  'tr': {
-    title: 'ItaloStudy | CEnT-S, IMAT, SAT ve IELTS İçin Ücretsiz Hazırlık',
-    description: 'ItaloStudy ile İtalya\'daki üniversite giriş sınavlarına ücretsiz hazırlanın ve deneme sınavlarını çözün. CEnT-S, IMAT ve TOLC hazırlık rehberi.',
-    canonical: 'https://italostudy.com/tr',
-    h1: 'ItaloStudy — İtalya Üniversite Giriş Sınavları Hazırlık Platformu',
-    intro: 'ItaloStudy, İtalya\'da tıp, mühendislik ve fen bilimleri okumak isteyen öğrenciler için CEnT-S, IMAT ve TOLC sınavlarına eksiksiz hazırlık sunar.',
-    relatedLinks: [
-      { href: '/tr/imat', label: 'IMAT sınavı 2027: konular, puan hesaplama, taban puanları' },
-      { href: '/tr/italyada-tip-okumak', label: 'İtalya\'da tıp okumak: şartlar, ücretler, YÖK denkliği' },
-      { href: '/blog/cent-s-2027-sinavi-rehberi', label: 'CEnT-S 2027 sınavı rehberi' },
-      { href: '/tr/cents-sinavi-sorulari', label: 'CEnT-S sınavı soruları PDF, çözümlü' },
-      { href: '/tr/cents-deneme-sinavi', label: 'CEnT-S deneme sınavı, süreli ve ücretsiz' },
-      { href: '/tr/cents-sinav-tarihleri', label: 'CEnT-S sınav tarihleri 2027' },
-      { href: '/imat', label: 'IMAT Sınavı Kapsamlı Rehberi (İngilizce)' },
-      { href: '/cent-s', label: 'CEnT-S Sınavı Kapsamlı Rehberi (İngilizce)' },
-      { href: '/study-in-italy-guide-2027', label: 'İtalya\'da Üniversite Eğitimi Rehberi' },
-    ],
-    keyPoints: [
-      'CISIA ve MUR formatında gerçek zamanlı online deneme sınavları',
-      'İtalya üniversite taban puanları ve kontenjan analizleri',
-      'Universitaly ön kayıt ve burs başvuru rehberliği',
-    ],
-  },
+  'tr': homeTrSeo,
   // ─── CEnT-S Cluster ───────────────────────────────────────────────
   'cent-s': {
     title: 'CEnT-S Exam 2027: Syllabus, Exam Dates, Fees (€55) & Free Mocks | ItaloStudy',
@@ -972,6 +952,7 @@ const PAGE_SEO = {
       { href: '/cent-s', label: 'CEnT-S Exam Ultimate Guide 2027' },
       { href: '/cent-s-syllabus-2027', label: 'CEnT-S Syllabus 2027' },
       { href: '/pricing', label: 'Global Plus All-Access Pass' },
+      { href: '/tr/cents-sinavi-sorulari', label: 'CEnT-S sınavı soruları PDF (Türkçe)' },
     ],
     keyPoints: [
       'CISIA has NOT published previous year CEnT-S test papers publicly',
@@ -1485,6 +1466,7 @@ const PAGE_SEO = {
       { href: '/cent-s-preparation-strategy-2027', label: 'CEnT-S Preparation Strategy 2027' },
       { href: '/cent-s', label: 'CEnT-S Exam Ultimate Guide 2027' },
       { href: '/study-in-italy/how-to-apply', label: 'How to Apply to Italian Universities' },
+      { href: '/tr/cents-sinav-tarihleri', label: 'CEnT-S sınav tarihleri 2027 (Türkçe)' },
     ],
     keyPoints: [
       'Universitaly pre-enrollment: typically opens February–March 2027',
@@ -5891,7 +5873,12 @@ export default function () { return null; }
         ],
       };
       const isHome = rawPath === '';
-      let jsonLdScripts = isHome ? '' : `\n  <script data-ssr-schema="breadcrumb" type="application/ld+json">${JSON.stringify(breadcrumbsLd)}</script>`;
+      // /tr is the homepage in Turkish
+      const isTurkish = rawPath === 'tr';
+      const isAnyHome = isHome || isTurkish;
+      const labels = pageMeta.labels || {};
+      if (isTurkish) html = html.replace('<html lang="en"', '<html lang="tr"');
+      let jsonLdScripts = isAnyHome ? '' : `\n  <script data-ssr-schema="breadcrumb" type="application/ld+json">${JSON.stringify(breadcrumbsLd)}</script>`;
 
       if (pageMeta.faqs && pageMeta.faqs.length > 0) {
         const faqLd = {
@@ -5942,11 +5929,11 @@ export default function () { return null; }
       const homeLd = {
         '@context': 'https://schema.org',
         '@type': 'WebPage',
-        '@id': 'https://italostudy.com/#webpage',
-        'url': 'https://italostudy.com/',
+        '@id': `${pageMeta.canonical}#webpage`,
+        'url': pageMeta.canonical,
         'name': pageMeta.title,
         'description': pageMeta.description,
-        'inLanguage': 'en',
+        'inLanguage': isTurkish ? 'tr' : 'en',
         'dateModified': '2026-12-28',
         'isPartOf': { '@id': 'https://italostudy.com/#website' },
         'publisher': { '@id': 'https://italostudy.com/#organization' },
@@ -5955,7 +5942,7 @@ export default function () { return null; }
           { '@type': 'Thing', 'name': 'IMAT', 'description': 'International Medical Admissions Test, the entrance exam for English-taught medicine, surgery and dentistry degrees in Italy', 'url': 'https://italostudy.com/imat' },
         ],
       };
-      jsonLdScripts += `\n  <script data-ssr-schema="${isHome ? 'webpage' : 'article'}" type="application/ld+json">${JSON.stringify(isHome ? homeLd : articleLd)}</script>`;
+      jsonLdScripts += `\n  <script data-ssr-schema="${isAnyHome ? 'webpage' : 'article'}" type="application/ld+json">${JSON.stringify(isAnyHome ? homeLd : articleLd)}</script>`;
 
       // SpeakableSpecification for key exam pages (AI search citation)
       const speakablePages = [
@@ -5999,8 +5986,8 @@ export default function () { return null; }
         : '';
 
       // The font of the pages built with src/components/apple
-      const fontPreload = isHome || rawPath === 'app' || rawPath === 'blog'
-        ? '\n  <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>'
+      const fontPreload = isAnyHome || rawPath === 'app' || rawPath === 'blog'
+        ? '\n  <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>' + (isTurkish ? '\n  <link rel="preload" href="/fonts/inter-turkish.woff2" as="font" type="font/woff2" crossorigin>' : '')
         : '';
 
       const headHtml = `${fontPreload}${hreflang}${jsonLdScripts}\n`;
@@ -6028,22 +6015,22 @@ export default function () { return null; }
         : '';
 
       const faqsHtml = pageMeta.faqs && pageMeta.faqs.length > 0
-        ? `\n    <section class="ssr-faq-list">\n      <h2>Frequently Asked Questions</h2>\n      <dl>\n${pageMeta.faqs.map(f =>
+        ? `\n    <section class="ssr-faq-list">\n      <h2>${labels.faqs || 'Frequently Asked Questions'}</h2>\n      <dl>\n${pageMeta.faqs.map(f =>
             `        <dt>${escapeHtml(f.question)}</dt>\n        <dd>${escapeHtml(f.answer)}</dd>`
           ).join('\n')}\n      </dl>\n    </section>`
         : '';
 
       const relatedLinksHtml = pageMeta.relatedLinks && pageMeta.relatedLinks.length > 0
-        ? `\n    <section class="ssr-related-pages">\n      <h2>Related Pages</h2>\n      <ul>\n${pageMeta.relatedLinks.map(l => {
+        ? `\n    <section class="ssr-related-pages">\n      <h2>${labels.related || 'Related Pages'}</h2>\n      <ul>\n${pageMeta.relatedLinks.map(l => {
             const href = l.href.startsWith('http') ? l.href : `https://italostudy.com${l.href}`;
             return `        <li><a href="${escapeHtml(href)}">${escapeHtml(l.label)}</a></li>`;
           }).join('\n')}\n      </ul>\n    </section>`
         : '';
 
-      const authorHtml = `\n    <p class="ssr-byline">By <a href="https://italostudy.com/about">Utkarsh Sharma</a>, ItaloStudy Editorial Team · Last updated December 2026</p>`;
+      const authorHtml = labels.byline ? `\n    <p class="ssr-byline">${labels.byline}</p>` : `\n    <p class="ssr-byline">By <a href="https://italostudy.com/about">Utkarsh Sharma</a>, ItaloStudy Editorial Team · Last updated December 2026</p>`;
 
       // First slide of src/components/home/PWHeroSlider.tsx, so it shows before the app starts
-      const slideHtml = isHome
+      const slideHtml = isAnyHome
         ? `\n  <div class="ssr-slide"><picture><source media="(max-width: 767px)" srcset="/italostudy-doubtster-slider-mobile.webp" width="900" height="399"><img src="/italostudy-doubtster-slider-desktop.webp" width="1920" height="362" fetchpriority="high" decoding="sync" alt="ItaloStudy × Doubtster - Every Doubt Answered Right Where You Study"></picture></div>`
         : '';
 
