@@ -1,86 +1,86 @@
 # ItaloStudy
 
-> ItaloStudy is the leading AI-powered preparation platform for Italian medical entrance exams (CEnT-S, IMAT, TOLC-Med, TIL-I), serving 5,000+ international students from 50+ countries. The platform provides unlimited mock exams, past papers with solutions, AI-driven analytics, and expert video courses.
+> ItaloStudy is an online exam preparation platform for students applying to Italian universities. It has mock tests, practice questions, past papers, books and video courses for the CEnT-S, IMAT and TOLC entrance exams.
 
-## CEnT-S Exam Facts (2027)
+- Free account: one full mock test and five practice questions every day
+- Discount code: NEW30 takes 30% off every plan and course
+- Languages: English, Italian, Turkish
 
-The CEnT-S (CISIA English Test of Sciences) replaced the IMAT in November 2026 as the primary English-language entrance exam for Italian medical schools.
-- 65 multiple-choice questions in 140 minutes
-- Subjects: Biology (23 questions), Chemistry (15), Physics (13), Mathematics (7), Logical Reasoning (7)
-- Registration fee: €55 via the CISIA portal (cisia.it)
-- Scoring: +1 correct, -0.25 wrong, 0 blank (max score 65)
-- Multiple test sessions per year (unlike the single-sitting IMAT)
-- Administered by CISIA at authorized test centers in Italy and worldwide
-- Required for admission to English-taught Medicine, Dentistry, and Veterinary programs at Italian public universities
+## CEnT-S 2027 facts
 
-## IMAT Exam Facts
+The CEnT-S (CISIA English Test – Science) is the entrance test for English-taught engineering, science and architecture degrees at Italian public universities. It is not the medicine entrance exam: that is the IMAT.
 
-The IMAT (International Medical Admissions Test) was the standard entrance exam for English-taught medical programs in Italy from 2011 to 2026.
-- 60 multiple-choice questions in 100 minutes
-- Subjects: Biology, Chemistry, Physics/Mathematics, Logical Reasoning, General Knowledge
-- Scoring: +1.5 correct, -0.4 wrong, 0 blank
-- Last administered September 2026; replaced by CEnT-S for the 2027 intake
-- Historical cutoff scores ranged from 20 to 50+ depending on the university
+- 65 questions in 140 minutes: reading 10, maths 15, reasoning 15, biology 10, chemistry 10, physics 5
+- Marking: +1 for a right answer, -0.25 for a wrong answer, 0 for a blank
+- Exam dates: February to August 2027, plus September
+- Registration: from January 2027 on the CISIA website
+- CISIA has not released any past papers
 
-## TOLC Exam Facts
+## IMAT 2027 facts
 
-The TOLC (Test OnLine CISIA) is used by many Italian universities for Italian-taught programs.
-- Multiple variants: TOLC-MED (medicine), TOLC-I (engineering), TOLC-E (economics), TOLC-F (pharmacy)
-- 50 questions in 110 minutes (TOLC-MED)
-- Registration fee: €30 via CISIA portal
-- Can be taken multiple times; best score counts
-- Computer-based at CISIA-authorized test centers
+The IMAT (International Medical Admissions Test) is the entrance exam for English-taught medicine, surgery and dentistry degrees at Italian public universities.
 
-## Exam Hubs & Study Guides
+- 60 questions in 100 minutes: logic, general knowledge, biology, chemistry, physics, maths
+- Marking: +1.5 for a right answer, -0.4 for a wrong answer, 0 for a blank. The highest score is 90
+- Exam date: expected in mid-September 2027, on one day for everyone. Not announced yet
+- Registration: expected in July 2027 on Universitaly
 
-- [Home](https://italostudy.com/): Main platform overview, exam categories, and live mock test access
-- [CEnT-S Guide](https://italostudy.com/cent-s): Complete CEnT-S 2027 exam guide — syllabus, dates, fees, format
-- [CEnT-S Syllabus 2027](https://italostudy.com/cent-s-syllabus-2027): Official CISIA subject breakdown with detailed topic lists
-- [CEnT-S Exam Dates 2027](https://italostudy.com/cent-s-exam-dates-2027): Test session calendar, registration deadlines
-- [CEnT-S Registration 2027](https://italostudy.com/cent-s-registration-2027): Step-by-step CISIA portal registration guide
-- [CEnT-S Eligibility 2027](https://italostudy.com/cent-s-eligibility-2027): Who can take the CEnT-S exam
-- [CEnT-S Passing Score 2027](https://italostudy.com/cent-s-passing-score-2027): Score requirements by university
-- [CEnT-S Cutoff Trends 2027](https://italostudy.com/cent-s-cutoff-trends-2027): Historical cutoff score analysis
-- [Free CEnT-S Mock Test](https://italostudy.com/cent-s-mock): 65-question practice simulator with real scoring
-- [CEnT-S Past Papers](https://italostudy.com/cent-s-previous-year-papers-pdf): Status on past papers and recommended mock resources
-- [Best Books for CEnT-S 2027](https://italostudy.com/best-books-for-cent-s-2027): 6 Theory Books (707 pages) and 20-Mock Test Series
-- [CEnT-S Preparation Strategy](https://italostudy.com/cent-s-preparation-strategy-2027): Study plan and expert tips
+## CEnT-S
 
-- [IMAT Guide](https://italostudy.com/imat): Complete IMAT 2027 exam guide
-- [IMAT Syllabus 2027](https://italostudy.com/imat-syllabus-2027): Subject-wise topic list
-- [IMAT Exam Dates 2027](https://italostudy.com/imat-exam-dates-2027): Schedule and deadlines
-- [IMAT Registration 2027](https://italostudy.com/imat-registration-2027): How to register step-by-step
-- [Free IMAT Mock Test](https://italostudy.com/imat-mock): Full-length online practice exam
-- [IMAT Past Papers PDF (2011-2026)](https://italostudy.com/imat-past-papers): All official papers with worked solutions, free download
-- [IMAT Cutoff Scores](https://italostudy.com/imat-cutoff-trends-2027): University-wise historical data
-- [IMAT vs NEET](https://italostudy.com/imat-vs-neet): Comparison for Indian students considering Italy
-- [IMAT vs CEnT-S](https://italostudy.com/imat-vs-cents): Key differences between the two exams
+- [CEnT-S guide 2027](https://italostudy.com/cent-s): what the exam is, format, syllabus and registration
+- [CEnT-S mock test](https://italostudy.com/cent-s-mock): free online simulation with a score and solutions
+- [CEnT-S sample paper and past papers](https://italostudy.com/cent-s-previous-year-papers-pdf): what exists and what to practice with
+- [CEnT-S exam questions PDF](https://italostudy.com/cent-s-exam-preparation-book-pdf-free-download): free preparation PDFs
+- [CEnT-S syllabus 2027](https://italostudy.com/cent-s-syllabus-2027): topics by subject
+- [CEnT-S exam pattern 2027](https://italostudy.com/cent-s-exam-pattern-2027): sections, timing and marking
+- [CEnT-S exam dates 2027](https://italostudy.com/cent-s-important-dates-2027): sessions and deadlines
+- [CEnT-S registration 2027](https://italostudy.com/cent-s-registration-process-2027): steps on the CISIA website
+- [CEnT-S eligibility](https://italostudy.com/cent-s-eligibility-criteria): who can take the exam
+- [CEnT-S passing score](https://italostudy.com/cent-s-passing-score-explained): how universities use the score
+- [CEnT-S cutoff trends](https://italostudy.com/cent-s-cutoff-2027): scores by university
+- [Best books for CEnT-S 2027](https://italostudy.com/best-books-for-cent-s-2027): theory books and mock test bundles
+- [CEnT-S study plan](https://italostudy.com/cent-s-preparation-strategy-2027): how to prepare
+- [CEnT-S for Turkish students](https://italostudy.com/cent-s-for-turkish-students): country guide
 
-- [TOLC Guide](https://italostudy.com/tolc): Complete TOLC exam overview
-- [TOLC Syllabus 2027](https://italostudy.com/tolc-syllabus-2027): Subject breakdown
-- [Free TOLC Mock Test](https://italostudy.com/tolc-mock): Online practice simulator
-- [TOLC vs IMAT](https://italostudy.com/tolc-vs-imat): Which exam to choose
+## IMAT
 
-- [Study in Italy Guide](https://italostudy.com/study-in-italy-guide-2027): Complete guide for international students
-- [Universitaly Pre-Enrollment](https://italostudy.com/universitaly-pre-enrollment-guide): Step-by-step guide with documents and deadlines
-- [Study in Italy Without IELTS](https://italostudy.com/study-in-italy-without-ielts): Universities that don't require IELTS
-- [Tuition Fees in Italy](https://italostudy.com/tuition-fees-italy): Costs, DSU scholarships, and fee waivers
-- [Top Universities in Italy](https://italostudy.com/top-universities-italy): Best English-taught medical programs
-- [IMAT for Indian Students](https://italostudy.com/imat-from-india): Country-specific guide
-- [CEnT-S for Turkish Students](https://italostudy.com/cent-s-for-turkish-students): Country-specific guide
+- [IMAT guide 2027](https://italostudy.com/imat): what the exam is, format, syllabus and registration
+- [IMAT mock test](https://italostudy.com/imat-mock): free online simulation with a score and solutions
+- [IMAT past papers](https://italostudy.com/imat-past-papers): papers from 2016 to 2026 as PDFs, with answers
+- [IMAT question bank](https://italostudy.com/imat-question-bank): practice questions by subject
+- [IMAT score calculator](https://italostudy.com/imat-score-calculator): turn right and wrong answers into a score
+- [IMAT syllabus 2027](https://italostudy.com/imat-syllabus-2027): topics by subject
+- [IMAT exam dates 2027](https://italostudy.com/imat-exam-dates-2027): expected dates and deadlines
+- [IMAT registration 2027](https://italostudy.com/imat-registration-2027): steps on Universitaly
+- [IMAT cutoff trends](https://italostudy.com/imat-cutoff-trends-2027): scores by university and year
+- [IMAT preparation books](https://italostudy.com/imat-preparation-books): theory and practice books
+- [IMAT vs CEnT-S](https://italostudy.com/imat-vs-cents-2027): which exam your degree asks for
+- [IMAT vs NEET](https://italostudy.com/imat-vs-neet): comparison for students from India
+- [IMAT from India](https://italostudy.com/imat-from-india): country guide
 
-## Platform, Store & Pricing
+## TOLC and studying in Italy
 
-- [Pricing](https://italostudy.com/pricing): Free, Global, and 1-Year Global Plus one-time passes (regional EUR, INR, PKR, BDT pricing)
-- [Video Courses](https://italostudy.com/courses): Subject and exam prep video courses by expert tutors
-- [Free Resources](https://italostudy.com/resources): Revision notes, syllabus sheets, and practice questions
-- [ItaloStudy Store](https://store.italostudy.com/): Physical textbooks, Pulse Mock Series, International Mock Series, and bundles
-- [Student Portal](https://app.italostudy.com/): Interactive timed mock exams, analytics, flashcards, and study library
-- [Blog](https://italostudy.com/blog): Articles on cutoffs, visa steps, scholarships, and exam strategy
+- [TOLC guide 2027](https://italostudy.com/tolc-exam-ultimate-guide-2027): which TOLC your degree asks for
+- [TOLC syllabus 2027](https://italostudy.com/tolc-syllabus-2027): topics by TOLC type
+- [TOLC mock test](https://italostudy.com/tolc-mock-test-free-2027): free practice
+- [Study in Italy guide 2027](https://italostudy.com/study-in-italy-guide-2027): admission, costs and visa
+- [Universitaly pre-enrollment](https://italostudy.com/universitaly-pre-enrollment-guide): steps, documents and dates
+- [Tuition fees and scholarships](https://italostudy.com/study-in-italy/tuition-fees-2027): fees by income and DSU scholarships
+- [Study in Italy without IELTS](https://italostudy.com/study-in-italy/without-ielts): other ways to prove your English
+- [Universities in Italy](https://italostudy.com/study-in-italy/universities-2027): English-taught degrees
+
+## Plans, courses and books
+
+- [Plans and prices](https://italostudy.com/pricing): Explorer (free), Global, and the one-year Global Plus pass
+- [Video courses](https://italostudy.com/courses): CEnT-S Reasoning on Texts and Data is open. IMAT, biology, chemistry, maths and physics are coming soon
+- [ItaloStudy Store](https://store.italostudy.com/): CEnT-S and IMAT 2027 theory books and mock test bundles
+- [ItaloStudy app](https://italostudy.com/app): coming soon on Google Play and the App Store
+- [Free resources](https://italostudy.com/resources): PDFs, notes and practice sheets
+- [Blog](https://italostudy.com/blog): admissions and exam articles
 
 ## About
 
-- [About ItaloStudy](https://italostudy.com/about): Mission, team, and company information
-- [Contact](https://italostudy.com/contact): Support email (info@italostudy.com) and student community links
-- [Italian Landing Page](https://italostudy.com/it): Preparazione gratuita per CEnT-S, IMAT, TOLC
-- [Turkish Landing Page](https://italostudy.com/tr): CEnT-S, IMAT, TOLC hazırlık platformu
+- [About ItaloStudy](https://italostudy.com/about)
+- [Contact](https://italostudy.com/contact): info@italostudy.com
+- [Italian homepage](https://italostudy.com/it)
+- [Turkish homepage](https://italostudy.com/tr)

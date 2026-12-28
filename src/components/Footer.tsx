@@ -147,16 +147,16 @@ export default function Footer() {
 
                 <div className="pt-8 border-t border-[#eaeaea] flex flex-col lg:flex-row justify-between items-center gap-8">
                     <div className="flex flex-col items-center lg:items-start gap-1">
-                        <p className="text-[13px] text-[#888888] font-medium">
+                        <p className="text-[13px] text-[#6b6b6b] font-medium">
                             © {new Date().getFullYear()} ITALOSTUDY PRIVATE LIMITED. ALL RIGHTS RESERVED.
                         </p>
-                        <p className="text-[11px] text-[#999999]">
+                        <p className="text-[11px] text-[#707070]">
                             ItaloStudy is owned and operated by ITALOSTUDY PRIVATE LIMITED.
                         </p>
                         <div className="flex flex-wrap justify-center lg:justify-start gap-6 mt-2">
-                            <Link to="/privacy" className="text-[13px] text-[#888888] hover:text-[#5a4bda] transition-colors">Privacy</Link>
-                            <Link to="/terms" className="text-[13px] text-[#888888] hover:text-[#5a4bda] transition-colors">Terms</Link>
-                            <Link to="/refund" className="text-[13px] text-[#888888] hover:text-[#5a4bda] transition-colors">Refunds</Link>
+                            <Link to="/privacy" className="text-[13px] text-[#6b6b6b] hover:text-[#5a4bda] transition-colors">Privacy</Link>
+                            <Link to="/terms" className="text-[13px] text-[#6b6b6b] hover:text-[#5a4bda] transition-colors">Terms</Link>
+                            <Link to="/refund" className="text-[13px] text-[#6b6b6b] hover:text-[#5a4bda] transition-colors">Refunds</Link>
                         </div>
                     </div>
 
@@ -166,6 +166,7 @@ export default function Footer() {
                             <img 
                                 key={logo}
                                 src={`/payments/${logo}.webp`} 
+                                loading="lazy"
                                 alt={logo} 
                                 className="h-4 md:h-5 w-auto object-contain transition-transform hover:scale-110 opacity-90"
                             />

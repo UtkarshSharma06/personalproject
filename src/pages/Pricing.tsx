@@ -960,6 +960,13 @@ export default function Pricing() {
               </details>
               <details>
                 <summary>
+                  Is there a discount code?
+                  <i />
+                </summary>
+                <p>Yes. The code NEW30 takes 30% off every plan and course. Enter it in the coupon box at checkout.</p>
+              </details>
+              <details>
+                <summary>
                   What is Global Plus, and is it a one-time payment?
                   <i />
                 </summary>

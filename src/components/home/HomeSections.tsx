@@ -106,8 +106,8 @@ export default function HomeSections() {
                     <h2><span>Proctored mock tests.</span> <span>As close as practice gets.</span></h2>
                     <p className="ap-lead">Full CEnT‑S and IMAT simulations with the real timing, the real marking and your camera on.</p>
                     <div className="ap-links">
-                        <More to="/cent-s-mock-test-free-2027">Free CEnT‑S mock test</More>
-                        <More to="/imat-mock-test-free-2027">Free IMAT mock test</More>
+                        <More to="/cent-s-mock">Free CEnT‑S mock test</More>
+                        <More to="/imat-mock">Free IMAT mock test</More>
                         <More to="/pricing#global-plus">All plans</More>
                     </div>
                     <div className="ap-laptop">
@@ -126,7 +126,7 @@ export default function HomeSections() {
             <section className="ap-w ap-sec ap-center">
                 <h2>CEnT‑S and IMAT practice questions. <span className="ap-g">In every form the exam uses.</span></h2>
                 <div className="ap-links">
-                    <More to="/cent-s-free-practice-test">CEnT‑S practice test</More>
+                    <More to="/cent-s-mock">CEnT‑S practice test</More>
                     <More to="/imat-question-bank">IMAT question bank</More>
                 </div>
                 <div className="ap-forms">

@@ -2,7 +2,7 @@ type Links = [label: string, path: string][];
 
 export const homeSeo = {
     title: 'ItaloStudy | Free CEnT-S & IMAT Mock Tests, Papers & Books 2027',
-    description: 'Prepare for the CEnT-S and IMAT 2027 with a free mock test, sample papers, past papers, practice questions, books and video courses. See exam dates and the syllabus.'
+    description: 'Prepare for the CEnT-S and IMAT 2027 with a free mock test, sample papers, past papers, practice questions and books. See exam dates and the syllabus.'
 };
 
 const store = 'https://store.italostudy.com/';
@@ -40,7 +40,7 @@ export const storeUrl = (slug = '') => store + slug;
 
 /** Course covers by database slug. Titles and "Coming soon" come from the courses table. */
 export const courses = [
-    { slug: 'cent-s-2026-video-course', path: '/courses/cent-s-2027-video-course', title: 'CEnT‑S Reasoning on Texts & Data', img: 'cent-s-reasoning-video-course', open: true },
+    { slug: 'cent-s-2026-video-course', path: '/courses/cent-s-2026-video-course', title: 'CEnT‑S Reasoning on Texts & Data', img: 'cent-s-reasoning-video-course', open: true },
     { slug: 'imat-2026-course', path: '/courses', title: 'IMAT 2027 Complete Course', img: 'imat-2027-video-course', open: false },
     { slug: 'biology-cent-s-2026-course', path: '/courses', title: 'CEnT‑S Biology', img: 'cent-s-biology-video-course', open: false },
     { slug: 'chemistry-course', path: '/courses', title: 'CEnT‑S Chemistry', img: 'cent-s-chemistry-video-course', open: false },
@@ -52,7 +52,7 @@ export const guides: { title: string; links: Links }[] = [
     {
         title: 'CEnT‑S 2027',
         links: [
-            ['CEnT‑S guide 2027', '/cent-s-exam-ultimate-guide'],
+            ['CEnT‑S guide 2027', '/cent-s'],
             ['CEnT‑S syllabus 2027', '/cent-s-syllabus-2027'],
             ['CEnT‑S exam pattern', '/cent-s-exam-pattern-2027'],
             ['CEnT‑S exam dates 2027', '/cent-s-important-dates-2027'],
@@ -60,10 +60,9 @@ export const guides: { title: string; links: Links }[] = [
             ['CEnT‑S exam fees', '/cent-s-exam-fees'],
             ['CEnT‑S eligibility', '/cent-s-eligibility-criteria'],
             ['CEnT‑S cutoff trends', '/cent-s-cutoff-2027'],
-            ['CEnT‑S mock test, free', '/cent-s-mock-test-free-2027'],
-            ['CEnT‑S practice test', '/cent-s-free-practice-test'],
+            ['CEnT‑S mock test, free', '/cent-s-mock'],
+            ['CEnT‑S exam questions PDF', '/cent-s-exam-preparation-book-pdf-free-download'],
             ['CEnT‑S sample paper', '/cent-s-previous-year-papers-pdf'],
-            ['CEnT‑S simulations', '/cent-s-mock'],
             ['CEnT‑S best books', '/best-books-for-cent-s-2027'],
             ['6‑month study plan', '/cent-s-preparation-strategy-2027'],
             ['For Turkish students', '/cent-s-for-turkish-students']
@@ -72,7 +71,7 @@ export const guides: { title: string; links: Links }[] = [
     {
         title: 'IMAT 2027',
         links: [
-            ['IMAT guide 2027', '/imat-exam-ultimate-guide-2027'],
+            ['IMAT guide 2027', '/imat'],
             ['IMAT syllabus 2027', '/imat-syllabus-2027'],
             ['IMAT exam pattern', '/imat-exam-pattern-2027'],
             ['IMAT exam dates 2027', '/imat-exam-dates-2027'],
@@ -84,9 +83,8 @@ export const guides: { title: string; links: Links }[] = [
             ['IMAT score calculator', '/imat-score-calculator'],
             ['IMAT past papers', '/imat-past-papers'],
             ['IMAT question bank', '/imat-question-bank'],
-            ['IMAT practice test', '/imat-free-practice-test'],
-            ['IMAT mock test, free', '/imat-mock-test-free-2027'],
-            ['IMAT simulations', '/imat-mock'],
+            ['IMAT mock test, free', '/imat-mock'],
+            ['IMAT vs CEnT‑S', '/imat-vs-cents-2027'],
             ['IMAT preparation books', '/imat-preparation-books'],
             ['90‑day study plan', '/imat-preparation-strategy-2027'],
             ['IMAT vs NEET', '/imat-vs-neet'],
@@ -112,7 +110,6 @@ export const guides: { title: string; links: Links }[] = [
             ['TOLC cutoff trends', '/tolc-cutoff-trends-2027'],
             ['TOLC passing score', '/tolc-passing-score-explained-2027'],
             ['TOLC difficulty', '/tolc-difficulty-analysis-2027'],
-            ['TOLC vs IMAT', '/tolc-vs-imat-2027'],
             ['TIL‑I guide 2027', '/til-i-exam-guide-2027']
         ]
     },
@@ -134,6 +131,8 @@ export const guides: { title: string; links: Links }[] = [
 export const homeFaqs: { question: string; answer: string; link: [string, string] }[] = [
     { question: 'Is there a free CEnT-S mock test?', answer: 'Yes. A free account gives you one full mock test and five practice questions every day.', link: ['CEnT‑S mock test', '/cent-s-mock'] },
     { question: 'Where can I find CEnT-S past papers?', answer: 'CISIA has not released any. The closest thing is a mock test in the same format, with the same sections, timing and marking.', link: ['CEnT‑S sample paper', '/cent-s-previous-year-papers-pdf'] },
+    { question: 'What is the CEnT-S exam?', answer: 'The CEnT-S (CISIA English Test – Science) is the entrance test for English-taught engineering, science and architecture degrees at Italian public universities. It has 65 questions in 140 minutes, and you register on the CISIA website.', link: ['CEnT‑S guide', '/cent-s'] },
+    { question: 'What is the IMAT exam?', answer: 'The IMAT (International Medical Admissions Test) is the entrance exam for English-taught medicine, surgery and dentistry degrees at Italian public universities. It has 60 questions in 100 minutes and takes place once a year, in September.', link: ['IMAT guide', '/imat'] },
     { question: 'When is the IMAT 2027 exam date?', answer: 'It has not been announced. The exam is expected in mid-September 2027, on one day for everyone.', link: ['IMAT exam dates', '/imat-exam-dates-2027'] },
     { question: 'How many questions are in the CEnT-S 2027 exam?', answer: '65 questions in 140 minutes: 10 in reading, 15 in maths, 15 in reasoning, 10 in biology, 10 in chemistry and 5 in physics.', link: ['CEnT‑S exam pattern', '/cent-s-exam-pattern-2027'] },
     { question: 'How is the IMAT score calculated?', answer: 'A right answer adds 1.5 marks, a wrong answer takes away 0.4 and a blank counts 0. With 60 questions, the highest score is 90.', link: ['IMAT score calculator', '/imat-score-calculator'] },
@@ -141,5 +140,7 @@ export const homeFaqs: { question: string; answer: string; link: [string, string
     { question: 'How do I register for the IMAT 2027?', answer: 'You register on the Universitaly website and then pay the exam fee. Registration is expected to open in July 2027. The ministry sets the exact dates in a decree each year.', link: ['IMAT registration', '/imat-registration-2027'] },
     { question: 'When does Universitaly pre-enrollment open for 2027?', answer: 'It is expected between March and July 2027, and each university sets its own dates. Non-EU students living outside Italy need it to apply for a study visa.', link: ['Universitaly pre‑enrollment guide', '/universitaly-pre-enrollment-guide'] },
     { question: 'Can I study in Italy without IELTS?', answer: 'Often, yes. Many universities accept proof that you studied in English, or another English certificate. Check the entry rules of your degree before you apply.', link: ['Study in Italy without IELTS', '/study-in-italy/without-ielts'] },
-    { question: 'Can I study in Italy for free or with a scholarship?', answer: 'Some students do. Fees at public universities depend on family income, and students from lower-income families can apply for a regional DSU scholarship.', link: ['Fees and scholarships', '/study-in-italy/tuition-fees-2027'] }
+    { question: 'Can I study in Italy for free or with a scholarship?', answer: 'Some students do. Fees at public universities depend on family income, and students from lower-income families can apply for a regional DSU scholarship.', link: ['Fees and scholarships', '/study-in-italy/tuition-fees-2027'] },
+    { question: 'Is there an ItaloStudy discount code?', answer: 'Yes. The code NEW30 takes 30% off every plan and course. Enter it in the coupon box at checkout.', link: ['Plans and prices', '/pricing'] },
+    { question: 'What is ItaloStudy?', answer: 'ItaloStudy is an online exam preparation platform for students applying to Italian universities. It has mock tests, practice questions, past papers, books and video courses for the CEnT-S, IMAT and TOLC.', link: ['About ItaloStudy', '/about'] }
 ];

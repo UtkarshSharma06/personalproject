@@ -141,6 +141,7 @@ const PublicRouter = () => (
     <Route path="/reset-password" element={<ExternalRedirect to="https://app.italostudy.com/reset-password" />} />
     <Route path="/pricing" element={<Pricing />} />
     <Route path="/courses" element={<Courses />} />
+    <Route path="/courses/cent-s-2027-video-course" element={<Navigate to="/courses/cent-s-2026-video-course" replace />} />
     <Route path="/courses/:slug" element={<CourseExplore />} />
     <Route path="/institutional" element={<Institutional />} />
     <Route path="/about" element={<About />} />

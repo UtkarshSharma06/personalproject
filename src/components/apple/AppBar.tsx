@@ -27,7 +27,7 @@ export default function AppBar() {
 
     return (
         <aside className="ap-bar" aria-label="ItaloStudy app">
-            <Link to="/app" className="ap-bar-app">
+            <Link to="/app" className="ap-bar-app" aria-label="The ItaloStudy app, Android and iPhone">
                 <img src="/home/italostudy-app-icon.webp" alt="" width="46" height="46" />
                 <span><b>The ItaloStudy app</b>Android and iPhone</span>
             </Link>

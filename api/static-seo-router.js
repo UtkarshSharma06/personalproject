@@ -7,7 +7,7 @@ const PAGE_SEO = {
   // Keep in step with src/data/home.ts and src/components/home/HomeSections.tsx
   '': {
     title: 'ItaloStudy | Free CEnT-S & IMAT Mock Tests, Papers & Books 2027',
-    description: 'Prepare for the CEnT-S and IMAT 2027 with a free mock test, sample papers, past papers, practice questions, books and video courses. See exam dates and the syllabus.',
+    description: 'Prepare for the CEnT-S and IMAT 2027 with a free mock test, sample papers, past papers, practice questions and books. See exam dates and the syllabus.',
     canonical: 'https://italostudy.com/',
     h1: 'CEnT-S and IMAT mock tests. Know the exam before you sit it.',
     intro: 'ItaloStudy has practice tests, sample papers, past papers and books for the 2027 exams. Start with a free CEnT-S or IMAT mock test, then practice the subjects where you lost marks.',
@@ -39,6 +39,18 @@ const PAGE_SEO = {
       { href: '/universitaly-pre-enrollment-guide', label: 'Universitaly Pre-Enrollment Guide' },
       { href: '/pricing', label: 'ItaloStudy Platform Pricing & Free Tier' },
       { href: '/blog', label: 'ItaloStudy Admissions & Preparation Blog' },
+      { href: '/cent-s-important-dates-2027', label: 'CEnT-S Exam Dates 2027' },
+      { href: '/cent-s-registration-process-2027', label: 'CEnT-S Registration 2027' },
+      { href: '/cent-s-exam-pattern-2027', label: 'CEnT-S Exam Pattern 2027' },
+      { href: '/best-books-for-cent-s-2027', label: 'Best Books for CEnT-S 2027' },
+      { href: '/imat-exam-dates-2027', label: 'IMAT Exam Dates 2027' },
+      { href: '/imat-registration-2027', label: 'IMAT Registration 2027' },
+      { href: '/imat-syllabus-2027', label: 'IMAT Syllabus 2027' },
+      { href: '/imat-question-bank', label: 'IMAT Question Bank' },
+      { href: '/imat-preparation-books', label: 'IMAT Preparation Books' },
+      { href: '/imat-vs-cents-2027', label: 'IMAT vs CEnT-S' },
+      { href: '/study-in-italy/without-ielts', label: 'Study in Italy Without IELTS' },
+      { href: '/about', label: 'About ItaloStudy' },
     ],
     keyPoints: [
       'CEnT-S mock test, sample paper and exam questions in the 2027 format',
@@ -96,6 +108,8 @@ const PAGE_SEO = {
     faqs: [
       { question: 'Is there a free CEnT-S mock test?', answer: 'Yes. A free account gives you one full mock test and five practice questions every day.' },
       { question: 'Where can I find CEnT-S past papers?', answer: 'CISIA has not released any. The closest thing is a mock test in the same format, with the same sections, timing and marking.' },
+      { question: 'What is the CEnT-S exam?', answer: 'The CEnT-S (CISIA English Test – Science) is the entrance test for English-taught engineering, science and architecture degrees at Italian public universities. It has 65 questions in 140 minutes, and you register on the CISIA website.' },
+      { question: 'What is the IMAT exam?', answer: 'The IMAT (International Medical Admissions Test) is the entrance exam for English-taught medicine, surgery and dentistry degrees at Italian public universities. It has 60 questions in 100 minutes and takes place once a year, in September.' },
       { question: 'When is the IMAT 2027 exam date?', answer: 'It has not been announced. The exam is expected in mid-September 2027, on one day for everyone.' },
       { question: 'How many questions are in the CEnT-S 2027 exam?', answer: '65 questions in 140 minutes: 10 in reading, 15 in maths, 15 in reasoning, 10 in biology, 10 in chemistry and 5 in physics.' },
       { question: 'How is the IMAT score calculated?', answer: 'A right answer adds 1.5 marks, a wrong answer takes away 0.4 and a blank counts 0. With 60 questions, the highest score is 90.' },
@@ -104,6 +118,8 @@ const PAGE_SEO = {
       { question: 'When does Universitaly pre-enrollment open for 2027?', answer: 'It is expected between March and July 2027, and each university sets its own dates. Non-EU students living outside Italy need it to apply for a study visa.' },
       { question: 'Can I study in Italy without IELTS?', answer: 'Often, yes. Many universities accept proof that you studied in English, or another English certificate. Check the entry rules of your degree before you apply.' },
       { question: 'Can I study in Italy for free or with a scholarship?', answer: 'Some students do. Fees at public universities depend on family income, and students from lower-income families can apply for a regional DSU scholarship.' },
+      { question: 'Is there an ItaloStudy discount code?', answer: 'Yes. The code NEW30 takes 30% off every plan and course. Enter it in the coupon box at checkout.' },
+      { question: 'What is ItaloStudy?', answer: 'ItaloStudy is an online exam preparation platform for students applying to Italian universities. It has mock tests, practice questions, past papers, books and video courses for the CEnT-S, IMAT and TOLC.' },
     ],
   },
   'app': {
@@ -5533,6 +5549,10 @@ const PAGE_SEO = {
     },
     faqs: [
       {
+        question: 'Is there an ItaloStudy discount code?',
+        answer: 'Yes. The code NEW30 takes 30% off every plan and course. Enter it in the coupon box at checkout.',
+      },
+      {
         question: 'What is Global Plus, and is it a one-time payment?',
         answer: 'Global Plus is a 1-year all-access pass paid once with zero auto-renewal. It unlocks everything in Global plus all active and upcoming video courses and included Store books and mock packs.',
       },
@@ -5835,7 +5855,8 @@ export default async function handler(req, res) {
           },
         ],
       };
-      let jsonLdScripts = `\n  <script data-ssr-schema="breadcrumb" type="application/ld+json">${JSON.stringify(breadcrumbsLd)}</script>`;
+      const isHome = rawPath === '';
+      let jsonLdScripts = isHome ? '' : `\n  <script data-ssr-schema="breadcrumb" type="application/ld+json">${JSON.stringify(breadcrumbsLd)}</script>`;
 
       if (pageMeta.faqs && pageMeta.faqs.length > 0) {
         const faqLd = {
@@ -5883,7 +5904,23 @@ export default async function handler(req, res) {
           'logo': { '@type': 'ImageObject', 'url': 'https://italostudy.com/logo.webp' },
         },
       };
-      jsonLdScripts += `\n  <script data-ssr-schema="article" type="application/ld+json">${JSON.stringify(articleLd)}</script>`;
+      const homeLd = {
+        '@context': 'https://schema.org',
+        '@type': 'WebPage',
+        '@id': 'https://italostudy.com/#webpage',
+        'url': 'https://italostudy.com/',
+        'name': pageMeta.title,
+        'description': pageMeta.description,
+        'inLanguage': 'en',
+        'dateModified': '2026-12-28',
+        'isPartOf': { '@id': 'https://italostudy.com/#website' },
+        'publisher': { '@id': 'https://italostudy.com/#organization' },
+        'about': [
+          { '@type': 'Thing', 'name': 'CEnT-S', 'description': 'CISIA English Test – Science, the entrance test for English-taught engineering, science and architecture degrees in Italy', 'url': 'https://italostudy.com/cent-s' },
+          { '@type': 'Thing', 'name': 'IMAT', 'description': 'International Medical Admissions Test, the entrance exam for English-taught medicine, surgery and dentistry degrees in Italy', 'url': 'https://italostudy.com/imat' },
+        ],
+      };
+      jsonLdScripts += `\n  <script data-ssr-schema="${isHome ? 'webpage' : 'article'}" type="application/ld+json">${JSON.stringify(isHome ? homeLd : articleLd)}</script>`;
 
       // SpeakableSpecification for key exam pages (AI search citation)
       const speakablePages = [
@@ -5913,7 +5950,18 @@ export default async function handler(req, res) {
         jsonLdScripts += `\n  <script data-ssr-schema="speakable" type="application/ld+json">${JSON.stringify(speakableLd)}</script>`;
       }
 
-      html = html.replace('</head>', `${jsonLdScripts}\n</head>`);
+      // Only the homepage exists in other languages
+      const hreflang = ['', 'it', 'tr'].includes(rawPath)
+        ? [['en', ''], ['it', 'it'], ['tr', 'tr'], ['x-default', '']]
+          .map(([lang, slug]) => `\n  <link rel="alternate" hreflang="${lang}" href="https://italostudy.com/${slug}" />`).join('')
+        : '';
+
+      // The font of the pages built with src/components/apple
+      const fontPreload = isHome || rawPath === 'app'
+        ? '\n  <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>'
+        : '';
+
+      html = html.replace('</head>', `${fontPreload}${hreflang}${jsonLdScripts}\n</head>`);
 
       // Inject visible SSR content block inside #root before React hydration
       const keyPointsHtml = pageMeta.keyPoints && pageMeta.keyPoints.length > 0
@@ -5951,7 +5999,12 @@ export default async function handler(req, res) {
 
       const authorHtml = `\n    <p class="ssr-byline">By <a href="https://italostudy.com/about">Utkarsh Sharma</a>, ItaloStudy Editorial Team · Last updated December 2026</p>`;
 
-      const ssrContent = `<div id="root">
+      // First slide of src/components/home/PWHeroSlider.tsx, so it shows before the app starts
+      const slideHtml = isHome
+        ? `\n  <div class="ssr-slide"><picture><source media="(max-width: 767px)" srcset="/italostudy-doubtster-slider-mobile.webp" width="900" height="399"><img src="/italostudy-doubtster-slider-desktop.webp" width="1920" height="362" fetchpriority="high" decoding="sync" alt="ItaloStudy × Doubtster - Every Doubt Answered Right Where You Study"></picture></div>`
+        : '';
+
+      const ssrContent = `<div id="root">${slideHtml}
   <article id="ssr-page-content" class="ssr-page-shell">
     <h1>${safeH1}</h1>${authorHtml}
     <p class="ssr-intro">${safeIntro}</p>${keyPointsHtml}${tableHtml}${sectionsHtml}${faqsHtml}${relatedLinksHtml}

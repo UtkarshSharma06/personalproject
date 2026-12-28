@@ -1,12 +1,15 @@
 /* Styles for the homepage sections, the /app page, the store badges and the app bar. */
 @font-face {
     font-family: 'Inter Home';
-    src: url('../../assets/fonts/inter-latin.woff2') format('woff2');
+    src: url('/fonts/inter-latin.woff2') format('woff2');
     font-weight: 100 900;
     font-display: swap;
 }
 
-.ap, .ap-badge, .ap-bar { font-family: 'Inter Home', Inter, system-ui, sans-serif; letter-spacing: -.012em; }
+/* Arial at Inter's width, so nothing moves when the font arrives */
+@font-face { font-family: 'Inter Home Fallback'; src: local('Arial'), local('Roboto'), local('Liberation Sans'); font-weight: 100 500; size-adjust: 103%; ascent-override: 94%; descent-override: 23.4%; line-gap-override: 0%; }
+@font-face { font-family: 'Inter Home Fallback'; src: local('Arial Bold'), local('Roboto Bold'), local('Liberation Sans Bold'); font-weight: 600 900; size-adjust: 95%; ascent-override: 102%; descent-override: 25.4%; line-gap-override: 0%; }
+.ap, .ap-badge, .ap-bar { font-family: 'Inter Home', 'Inter Home Fallback', Inter, system-ui, sans-serif; letter-spacing: -.012em; }
 .ap { --ink: #1d1d1f; --mute: #6e6e73; --soft: #f5f5f7; --line: #d2d2d7; --brand: #5b2ddb; --night: #0e0b18; color: var(--ink); font-size: 19px; line-height: 1.45; -webkit-font-smoothing: antialiased; }
 .ap h1, .ap h2, .ap h3, .ap h4 { font-family: inherit; font-weight: 600; text-wrap: balance; }
 .ap h1 { font-size: clamp(40px, 5.3vw, 76px); line-height: 1.05; letter-spacing: -.036em; }
@@ -120,7 +123,7 @@
 .ap-ticks span { display: flex; gap: 3.5px; }
 .ap-ticks i { width: 6px; height: 74px; border-radius: 2px; background: var(--brand); }
 .ap-ticks b { display: block; margin-top: 18px; font-size: 34px; line-height: 1.15; font-weight: 600; letter-spacing: -.04em; color: var(--ink); }
-.ap-years { display: grid; grid-template-columns: repeat(4, 1fr); row-gap: 4px; width: 100%; margin-top: auto; padding-top: 30px; font-size: 42px; line-height: 1.45; font-weight: 600; letter-spacing: -.045em; color: #cfcbdc; }
+.ap-years { display: grid; grid-template-columns: repeat(4, 1fr); row-gap: 4px; width: 100%; margin-top: auto; padding-top: 30px; font-size: 42px; line-height: 1.45; font-weight: 600; letter-spacing: -.045em; color: #8a85a6; }
 .ap-years span:last-child { color: var(--brand); }
 .ap-marks { width: 100%; margin-top: auto; padding-top: 24px; }
 .ap-marks div { display: flex; justify-content: space-between; align-items: baseline; padding: 11px 0; border-top: 1px solid #ffffff30; }

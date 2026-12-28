@@ -386,6 +386,8 @@ export default function PWNavbar({ subNavigation }: { subNavigation?: React.Reac
                     <div className="block relative" ref={langDropdownRef}>
                         <button
                             onClick={() => setIsLangDropdownOpen(!isLangDropdownOpen)}
+                            aria-label="Change language"
+                            aria-expanded={isLangDropdownOpen}
                             className="flex items-center gap-1 sm:gap-2 text-slate-600 hover:text-[#5a4bda] transition-colors py-1.5 px-1 sm:px-2"
                         >
                             {currentLang === 'EN' ? <FlagUK className="w-5 sm:w-6 lg:w-7 h-auto rounded-[2px] shadow-sm" /> : 
