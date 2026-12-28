@@ -46,7 +46,7 @@ export default async function middleware(request: Request) {
     'cent-s-mock-landing': { title: 'CEnT-S Mock Exams Simulator', description: 'Practice with our realistic CEnT-S exam simulator.' },
 
     'imat-exam-ultimate-guide-2027': { title: 'IMAT Exam 2027 Ultimate Guide', description: 'Your complete guide to passing the IMAT and studying medicine in Italy.' },
-    'imat-syllabus-2027': { title: 'IMAT Syllabus 2027 | Detailed Breakdown', description: 'Comprehensive subject-by-subject breakdown of the IMAT 2027 syllabus.' },
+    'imat-syllabus-2027': { title: 'IMAT Syllabus 2027: Every Topic by Subject', description: 'Every biology, chemistry, physics, maths and logic topic from the ministry\'s official list, in English.' },
     'imat-exam-dates-2027': { title: 'IMAT Exam Dates 2027', description: 'Important dates, deadlines, and timeline for the IMAT 2027 exam.' },
     'imat-registration-2027': { title: 'IMAT Registration 2027 Guide', description: 'How to register for the IMAT exam: Universitaly and payment process.' },
     'imat-exam-pattern-2027': { title: 'IMAT Exam Pattern 2027', description: 'Understand the question format, time limits, and negative marking in IMAT.' },

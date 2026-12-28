@@ -75,11 +75,11 @@ ${e.links.map((l) => `<a href="${url(l.path)}" class="flex items-center gap-2.5 
 <a href="${LOGIN}" data-sc-login class="bg-gradient-to-r from-[#5a4bda] to-indigo-600 hover:from-[#4a3eb3] hover:to-indigo-700 text-white font-bold rounded-lg px-2.5 sm:px-4 xl:px-5 h-9 md:h-[42px] flex items-center justify-center shadow-[0_4px_14px_0_rgba(90,75,218,0.39)] hover:shadow-[0_6px_20px_rgba(90,75,218,0.23)] hover:-translate-y-0.5 transition-all duration-200 text-[12px] sm:text-[13px] lg:text-[14px] whitespace-nowrap"><span class="sm:hidden" data-sc-login-short>Login</span><span class="hidden sm:inline" data-sc-login-label>Login / Register</span></a>
 </div>
 </div>
-<div class="bg-white/95 backdrop-blur-md border-t border-slate-100 h-12"><div class="sc-wrap px-4 lg:px-8 h-full flex items-center">
+${tabs ? `<div class="bg-white/95 backdrop-blur-md border-t border-slate-100 h-12"><div class="sc-wrap px-4 lg:px-8 h-full flex items-center">
 <nav class="sc-tabs flex items-center gap-6 md:gap-10 px-1 py-2 overflow-x-auto whitespace-nowrap" aria-label="On this page">
 ${tabs.map(([label, id], i) => `<a href="#${id}" class="sc-tab relative py-1 text-[11px] font-black uppercase tracking-[0.16em] transition-colors duration-300 text-slate-500 hover:text-slate-900${i ? '' : ' is-active'}" data-sc-tab="${id}">${esc(label)}</a>`).join('\n')}
 </nav></div></div>
-<div class="absolute bottom-0 left-0 right-0 h-[3px] bg-[#fca311] origin-left z-50" style="transform:scaleX(0)" data-sc-progress></div>
+<div class="absolute bottom-0 left-0 right-0 h-[3px] bg-[#fca311] origin-left z-50" style="transform:scaleX(0)" data-sc-progress></div>` : ''}
 </header>
 <div class="xl:hidden fixed inset-0 z-[100] bg-white flex flex-col" role="dialog" aria-modal="true" aria-label="Menu" data-sc-menu hidden>
 <div class="h-[72px] px-4 flex items-center justify-between border-b border-[#eaeaea] shrink-0"><a href="/" class="shrink-0 notranslate" translate="no"><img src="/logo.webp" alt="ItaloStudy Logo" width="136" height="32" class="h-8 w-auto object-contain"></a><button type="button" class="text-[#333333]" aria-label="Close navigation menu" data-sc-menu-close>${icon('X', '', 28)}</button></div>
@@ -126,6 +126,22 @@ ${cross.map(([label, p]) => `<a href="${url(p)}" class="group flex items-center 
 </div>
 <div class="p-6 border-2 border-indigo-600 bg-indigo-50/50 rounded-3xl"><div class="text-base font-black text-indigo-900 mb-2">Ready to see your real score?</div><p class="text-[13px] text-indigo-700 font-medium leading-relaxed mb-4">Take a free full-length mock and find your weak spots before test day.</p><a href="${url(h.mock)}" class="flex items-center justify-between w-full bg-indigo-600 text-white p-3 rounded-xl font-black text-[11px] uppercase tracking-widest hover:bg-slate-900 transition-colors">Take Free Mock Test${icon('ChevronRight', '', 14)}</a><a href="${url(h.books)}" class="inline-block mt-4 text-[13px] font-bold text-indigo-600 hover:text-slate-900 transition-colors">View recommended books</a></div>
 </div></aside>`;
+}
+
+// Link lists at the end of the full-width guide pages.
+export function guideLinks({ sets, links, url, slug }) {
+  const col = (set) => {
+    const h = hubs[set];
+    const seen = new Set(['/' + slug]);
+    const all = [...links[{ 'study-italy': 'italy' }[set] || set].map((l) => [l.label, l.path]), ...h.cross];
+    const list = all.filter(([, p]) => !seen.has(url(p)) && seen.add(url(p)));
+    return `<nav aria-label="${esc(h.title)}"><h3>${esc(h.title)}</h3><ul>
+${list.map(([label, p]) => `<li><a href="${url(p)}">${esc(label)}</a></li>`).join('\n')}
+</ul></nav>`;
+  };
+  return `<section class="ap-guides ap-grey"><div class="ap-w"><h2 class="ap-h2s">Keep going</h2><div>
+${sets.map(col).join('\n')}
+</div></div></section>`;
 }
 
 const badge = (small, name, svg) => `<a href="/app" class="inline-flex items-center gap-2 h-[46px] px-3 rounded-[10px] bg-black text-white font-medium whitespace-nowrap text-[16px] leading-none">${svg}<span><span class="block mb-[3px] text-[10px] leading-none">${small}</span>${name}</span></a>`;

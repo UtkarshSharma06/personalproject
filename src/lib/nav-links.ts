@@ -1,6 +1,6 @@
 export const imatLinks = [
     { key: 'ultimate', label: 'Ultimate Guide 2027', path: '/imat-exam-ultimate-guide-2027' },
-    { key: 'papers_static', label: 'Past Papers (2016-2026)', path: '/imat-past-papers' },
+    { key: 'papers_static', label: 'Past Papers (2011-2026)', path: '/imat-past-papers' },
     { key: 'practice_test', label: 'Free Practice Test', path: '/imat-free-practice-test' },
     { key: 'score_calc', label: 'Score Calculator', path: '/imat-score-calculator' },
     { key: 'cutoff_est', label: 'Cutoff Estimator', path: '/imat-cutoff-estimator' },
@@ -25,7 +25,7 @@ export const imatLinks = [
 
 export const centsLinks = [
     { key: 'ultimate', label: 'Ultimate Guide 2027', path: '/cent-s-exam-ultimate-guide' },
-    { key: 'fees', label: 'Exam Fees (€35 Guide)', path: '/cent-s-exam-fees' },
+    { key: 'fees', label: 'Exam Fees (€55)', path: '/cent-s-exam-fees' },
     { key: 'practice_test', label: 'Free Practice Test', path: '/cent-s-free-practice-test' },
     { key: 'turkish', label: 'For Turkish Students', path: '/cent-s-for-turkish-students' },
     { key: 'syllabus', label: 'Detailed Syllabus 2027', path: '/cent-s-syllabus-2027' },

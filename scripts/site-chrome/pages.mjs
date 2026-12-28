@@ -2,11 +2,15 @@
 // hub:   sidebar link set (imat | cents | study-italy | tolc)
 // trail: breadcrumb links between Home and the current page
 // tabs:  [label, id of the section it jumps to]
+// guide: full-width page (guide.css) with no sidebar; the link lists shown at its end
 const IMAT = ['IMAT', '/imat'];
 const CENTS = ['CEnT-S', '/cent-s'];
 const ITALY = ['Study in Italy', '/study-in-italy-guide-2027'];
 
 export const pages = {
+  'cent-s': { guide: ['cents', 'study-italy'] },
+  imat: { guide: ['imat', 'study-italy'] },
+  'imat-syllabus-2027': { guide: ['imat', 'study-italy'] },
   'cent-s-exam-fees': {
     hub: 'cents', trail: [CENTS], current: 'CEnT-S Exam Fees',
     tabs: [['Overview', 'overview'], ['Total Cost', 'total-cost'], ['Payment', 'payment'], ['Waivers', 'waivers'], ['Refunds', 'refunds'], ['Budget', 'budget'], ['FAQs', 'faqs']],
@@ -31,10 +35,7 @@ export const pages = {
     hub: 'study-italy', trail: [ITALY], current: 'IMAT from India',
     tabs: [['Overview', 'overview'], ['IMAT vs NEET', 'vs-neet'], ['Eligibility', 'eligibility'], ['Costs', 'costs'], ['Application', 'application'], ['Visa', 'visa'], ['Universities', 'universities'], ['FAQs', 'faqs']],
   },
-  'imat-past-papers': {
-    hub: 'imat', trail: [IMAT], current: 'IMAT Past Papers',
-    tabs: [['Overview', 'overview'], ['All Papers', 'papers'], ['By Subject', 'subjects'], ['How to Use', 'how-to-use'], ['Score Trends', 'trends'], ['Mistakes', 'mistakes'], ['FAQs', 'faqs']],
-  },
+  'imat-past-papers': { guide: ['imat', 'study-italy'] },
   'imat-preparation-books': {
     hub: 'imat', trail: [IMAT], current: 'IMAT Preparation Books',
     tabs: [['Overview', 'overview'], ['Biology', 'biology'], ['Chemistry', 'chemistry'], ['Physics & Math', 'physics-math'], ['Logic', 'logic'], ['Study Plan', 'study-plan'], ['FAQs', 'faqs']],
@@ -43,10 +44,7 @@ export const pages = {
     hub: 'imat', trail: [IMAT], current: 'IMAT Question Bank',
     tabs: [['Overview', 'overview'], ['Subjects', 'subjects'], ['Features', 'features'], ['Samples', 'samples'], ['vs Past Papers', 'vs-past-papers'], ['How to Use', 'how-to-use'], ['FAQs', 'faqs']],
   },
-  'imat-score-calculator': {
-    hub: 'imat', trail: [IMAT], current: 'IMAT Score Calculator',
-    tabs: [['Calculator', 'overview'], ['Scoring', 'scoring'], ['Exam Structure', 'structure'], ['Guessing', 'guessing'], ['Targets', 'targets'], ['Time', 'time'], ['Mistakes', 'mistakes'], ['FAQs', 'faqs']],
-  },
+  'imat-score-calculator': { guide: ['imat', 'study-italy'] },
   'imat-scoring-system': {
     hub: 'imat', trail: [IMAT], current: 'IMAT Scoring System',
     tabs: [['Overview', 'overview'], ['How It Works', 'scoring'], ['Score Ranges', 'ranges'], ['Cutoffs', 'cutoffs'], ['Guessing', 'guessing'], ['Rankings', 'rankings'], ['Strategy', 'strategy'], ['FAQs', 'faqs']],

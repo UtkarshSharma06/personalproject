@@ -1,6 +1,7 @@
 // Writes the shared header, sidebar, breadcrumbs and footer into the static guide
-// pages and builds public/site-chrome.css. Run it after changing nav-links.ts,
-// template.mjs, pages.mjs or site-chrome.css:  npm run build:chrome
+// pages and builds public/site-chrome.css and public/guide.css. Run it after changing
+// nav-links.ts, template.mjs, pages.mjs, guide.css, apple.css or site-chrome.css:
+//   npm run build:chrome
 import fs from 'node:fs';
 import path from 'node:path';
 import { createHash } from 'node:crypto';
@@ -35,6 +36,13 @@ const out = new Map();
 for (const [slug, page] of Object.entries(pages)) {
   const file = `public/${slug}.html`;
   let html = read(file);
+  if (page.guide) {
+    html = fill(html, 'header', t.header({ links, url }), file);
+    html = fill(html, 'links', t.guideLinks({ sets: page.guide, links, url, slug }), file);
+    html = fill(html, 'footer', t.footer({ links, url, year }), file);
+    out.set(file, html);
+    continue;
+  }
   for (const [label, id] of page.tabs) {
     if (html.split(`id="${id}"`).length !== 2) throw new Error(`${file}: tab "${label}" needs exactly one id="${id}"`);
   }
@@ -57,7 +65,23 @@ const { css } = await postcss([tailwind({
 const min = transformSync(css, { loader: 'css', minify: true }).code;
 fs.writeFileSync(path.join(root, 'public/site-chrome.css'), min);
 
+// guide.css: the shared Apple-style rules the guide pages use, then their own.
+const guides = Object.keys(pages).filter((slug) => pages[slug].guide).map((slug) => out.get(`public/${slug}.html`)).join('');
+const used = new Set([...guides.matchAll(/class="([^"]*)"/g)].flatMap((m) => m[1].split(/\s+/)));
+const shared = postcss.parse(read('src/components/apple/apple.css'));
+shared.walkRules((rule) => {
+  const keep = rule.selectors.filter((sel) => (sel.match(/\.[a-z][\w-]*/g) || []).every((c) => used.has(c.slice(1))));
+  if (keep.length) rule.selectors = keep; else rule.remove();
+});
+shared.walkAtRules('media', (at) => { if (!at.nodes.length) at.remove(); });
+const guide = transformSync(shared.toString() + fs.readFileSync(path.join(here, 'guide.css'), 'utf8'), { loader: 'css', minify: true }).code;
+fs.writeFileSync(path.join(root, 'public/guide.css'), guide);
+
 const hash = (s) => createHash('sha256').update(s).digest('hex').slice(0, 10);
 const assets = `<link rel="stylesheet" href="/site-chrome.css?v=${hash(min)}">\n<script src="/site-chrome.js?v=${hash(read('public/site-chrome.js'))}" defer></script>`;
-for (const [file, html] of out) fs.writeFileSync(path.join(root, file), fill(html, 'assets', assets, file));
+const guideAssets = `<link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>\n${assets.replace('\n', `\n<link rel="stylesheet" href="/guide.css?v=${hash(guide)}">\n`)}`;
+for (const [file, html] of out) {
+  const isGuide = pages[path.basename(file, '.html')].guide;
+  fs.writeFileSync(path.join(root, file), fill(html, 'assets', isGuide ? guideAssets : assets, file));
+}
 console.log(`Updated ${out.size} pages, site-chrome.css ${(min.length / 1024).toFixed(1)} KB`);

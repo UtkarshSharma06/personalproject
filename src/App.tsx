@@ -56,7 +56,6 @@ const BlogPost = lazy(() => import("./pages/BlogPost"));
 const ResourceDetail = lazy(() => import("./pages/ResourceDetail"));
 
 // Authority Clusters
-const CentsUltimateGuide = lazy(() => import('@/pages/exams/cents-authority/CentsUltimateGuide'));
 const CentsDetailedSyllabus = lazy(() => import('@/pages/exams/cents-authority/CentsDetailedSyllabus'));
 const CentsPatternGuide = lazy(() => import('@/pages/exams/cents-authority/CentsPatternGuide'));
 const CentsCutoffTrends = lazy(() => import('@/pages/exams/cents-authority/CentsCutoffTrends'));
@@ -71,8 +70,6 @@ const CentsDifficultyAnalysis = lazy(() => import('@/pages/exams/cents-authority
 const CentsPassingScore = lazy(() => import('./pages/exams/cents-authority/CentsPassingScore'));
 const CentsMockLanding = lazy(() => import('@/pages/exams/cents-authority/CentsMockLanding'));
 
-const ImatUltimateGuide = lazy(() => import('@/pages/exams/imat-authority/ImatUltimateGuide'));
-const ImatDetailedSyllabus = lazy(() => import('@/pages/exams/imat-authority/ImatDetailedSyllabus'));
 const ImatExamDates = lazy(() => import('@/pages/exams/imat-authority/ImatExamDates'));
 const ImatRegistration = lazy(() => import('@/pages/exams/imat-authority/ImatRegistration'));
 const ImatPrepStrategy = lazy(() => import('@/pages/exams/imat-authority/ImatPrepStrategy'));
@@ -155,8 +152,8 @@ const PublicRouter = () => (
     <Route path="/blog/:slug" element={<BlogPost />} />
     
     {/* Authority Clusters */}
-    <Route path="/cent-s" element={<CentsUltimateGuide />} />
-    <Route path="/cent-s-exam-ultimate-guide" element={<CentsUltimateGuide />} />
+    <Route path="/cent-s" element={<StaticRedirect />} />
+    <Route path="/cent-s-exam-ultimate-guide" element={<Navigate to="/cent-s" replace />} />
     <Route path="/cent-s-syllabus" element={<CentsDetailedSyllabus />} />
     <Route path="/cent-s-syllabus-2027" element={<CentsDetailedSyllabus />} />
     <Route path="/cent-s-exam-pattern-2027" element={<CentsPatternGuide />} />
@@ -175,9 +172,9 @@ const PublicRouter = () => (
     <Route path="/cent-s-passing-score-explained" element={<CentsPassingScore />} />
     <Route path="/cent-s-mock-landing" element={<CentsMockLanding />} />
 
-    <Route path="/imat" element={<ImatUltimateGuide />} />
-    <Route path="/imat-exam-ultimate-guide-2027" element={<ImatUltimateGuide />} />
-    <Route path="/imat-syllabus-2027" element={<ImatDetailedSyllabus />} />
+    <Route path="/imat" element={<StaticRedirect />} />
+    <Route path="/imat-exam-ultimate-guide-2027" element={<Navigate to="/imat" replace />} />
+    <Route path="/imat-syllabus-2027" element={<StaticRedirect />} />
     <Route path="/imat-dates" element={<ImatExamDates />} />
     <Route path="/imat-dates-2027" element={<ImatExamDates />} />
     <Route path="/imat-exam-dates-2027" element={<ImatExamDates />} />

@@ -3,7 +3,7 @@ import { LocalizedLink as Link } from '@/components/LocalizedLink';
 
 /** Pages served as plain HTML files, outside the React app: they need a full page load. */
 const staticPages = new Set([
-    '/imat-past-papers', '/imat-vs-neet', '/universitaly-pre-enrollment-guide', '/cent-s-exam-fees',
+    '/imat', '/cent-s', '/imat-syllabus-2027', '/imat-past-papers', '/imat-vs-neet', '/universitaly-pre-enrollment-guide', '/cent-s-exam-fees',
     '/imat-preparation-books', '/imat-question-bank', '/imat-scoring-system', '/tolc-med-vs-imat',
     '/imat-from-india', '/study-medicine-italy-from-pakistan', '/cent-s-for-turkish-students',
     '/study-medicine-italy-from-bangladesh', '/imat-score-calculator', '/imat-cutoff-estimator',

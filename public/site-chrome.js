@@ -79,6 +79,18 @@
 
   $$('[data-sc-year]').forEach(function (s) { s.textContent = new Date().getFullYear(); });
 
+  // Section list beside the text on the full-width guide pages
+  var toc = $$('.toc a');
+  if (toc.length && window.IntersectionObserver) {
+    var spy = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) toc.forEach(function (a) { a.classList.toggle('is-on', a.hash === '#' + e.target.id); });
+      });
+    }, { rootMargin: '-20% 0px -70% 0px' });
+    toc.forEach(function (a) { var s = document.getElementById(a.hash.slice(1)); if (s) spy.observe(s); });
+  }
+  if (!header.querySelector('.sc-tabs')) return;
+
   // Section tabs and reading progress
   var tabs = $$('[data-sc-tab]', header);
   var strip = header.querySelector('.sc-tabs');

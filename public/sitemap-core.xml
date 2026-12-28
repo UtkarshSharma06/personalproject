@@ -10,7 +10,7 @@
   <!-- CEnT-S Hub -->
   <url>
     <loc>https://italostudy.com/cent-s</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -54,7 +54,7 @@
   <!-- IMAT Hub -->
   <url>
     <loc>https://italostudy.com/imat</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -72,7 +72,7 @@
   </url>
   <url>
     <loc>https://italostudy.com/imat-syllabus-2027</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -110,7 +110,7 @@
   <!-- Navigation -->
   <url>
     <loc>https://italostudy.com/blog</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>

@@ -1,5 +1,6 @@
 import fs from 'fs';
 import path from 'path';
+import { blogPage, byMonth, cleanTitle } from '../src/data/blog-page.js';
 
 // Per-page SEO metadata and initial SSR content (H1, intro, and visible Related Pages)
 const PAGE_SEO = {
@@ -1932,57 +1933,6 @@ const PAGE_SEO = {
       {
         question: 'How long is the Medicine program in Italy?',
         answer: 'The Italian medical program is a 6-year single-cycle degree (Laurea Magistrale a ciclo unico in Medicina e Chirurgia). It is taught entirely in English at participating universities, includes clinical rotations from the third year, and leads directly to an MD-equivalent qualification. After graduation, you can specialize in Italy (through the SSM exam) or abroad.',
-      },
-    ],
-  },
-  'imat-syllabus-2027': {
-    title: 'IMAT Syllabus 2027 | Complete Subject-Wise Topics | ItaloStudy',
-    description: 'Full IMAT 2027 syllabus with detailed topic list for Biology, Chemistry, Physics, Math, and Logical Reasoning.',
-    canonical: 'https://italostudy.com/imat-syllabus-2027',
-    h1: 'IMAT Syllabus 2027 — Complete Subject-Wise Topic List',
-    intro: 'The official IMAT syllabus is published by Cambridge Assessment and the Italian MUR. Understanding every topic is essential for targeted preparation.',
-    relatedLinks: [
-      { href: '/imat', label: 'IMAT Exam Ultimate Guide 2027' },
-      { href: '/imat-exam-pattern-2027', label: 'IMAT Exam Pattern & Format' },
-      { href: '/imat-preparation-books', label: 'Best Books for IMAT 2027' },
-      { href: '/imat-preparation-strategy-2027', label: 'IMAT Preparation Strategy 2027' },
-      { href: '/imat-difficulty-analysis-2027', label: 'IMAT Difficulty Level Analysis' },
-      { href: '/imat-mock', label: 'Free IMAT Mock Test 2027' },
-      { href: '/imat-biology-syllabus-2027', label: 'IMAT Biology Syllabus Guide 2027' },
-      { href: '/imat-logical-reasoning-guide-2027', label: 'IMAT Logical Reasoning Guide 2027' },
-    ],
-    keyPoints: [
-      'Biology: cell biology, genetics, metabolic pathways, the nervous system, ecology',
-      'Chemistry: inorganic and organic chemistry, stoichiometry, chemical equilibrium',
-      'Physics: kinematics, dynamics, thermodynamics, waves and optics, electrostatics',
-      'Mathematics: algebra, geometry, functions, calculus, statistics and probability',
-      'Logical Reasoning: argument analysis, data sufficiency, verbal reasoning',
-      'General Knowledge: science and technology, humanities, current affairs',
-    ],
-    sections: [
-      {
-        heading: 'Biology & Chemistry — The Scoring Core',
-        paragraphs: [
-          'Biology accounts for 18 questions and Chemistry for 12 questions, together making up half the IMAT paper. Biology topics span cell biology, bioenergetics, genetics, molecular biology, anatomy, physiology, and ecology. Chemistry covers atomic structure, the periodic table, chemical bonding, stoichiometry, thermodynamics, acids and bases, organic chemistry, and biochemistry.',
-          'High-scoring students typically master Biology first because it has the highest question count. Use Campbell Biology as your primary reference and cross-check each topic against the official MUR syllabus bulletin to ensure full coverage.',
-        ],
-      },
-      {
-        heading: 'Logical Reasoning, General Knowledge & Mathematics',
-        paragraphs: [
-          'Logical Reasoning contributes 10 questions and General Knowledge 12 questions — together the largest section at 22 questions. Question types include argument analysis, identifying assumptions, drawing conclusions, and data interpretation. General Knowledge covers scientific literacy, history, and social studies.',
-          'Physics and Mathematics share 8 questions. Physics topics include mechanics, thermodynamics, electrostatics, and optics. Mathematics covers algebra, functions, geometry, and basic probability. Although this section has the fewest questions, correct answers here are worth the same +1.5 points each.',
-        ],
-      },
-    ],
-    faqs: [
-      {
-        question: 'How many questions are on the IMAT and how is each section weighted?',
-        answer: 'The IMAT has 60 multiple-choice questions in 100 minutes: 12 General Knowledge, 10 Logical Reasoning, 18 Biology, 12 Chemistry, and 8 Physics & Mathematics. Each correct answer earns +1.5 points, each wrong answer deducts -0.4, and unanswered questions score 0.',
-      },
-      {
-        question: 'Is the IMAT syllabus the same every year?',
-        answer: 'The core topic areas remain consistent, but MUR may adjust specific emphasis each year. Always check the official ministerial decree (Bando) published around April–May for the definitive syllabus.',
       },
     ],
   },
@@ -5625,24 +5575,18 @@ const PAGE_SEO = {
     ],
     keyPoints: [],
   },
+  // Text comes from src/data/blog-page.js; the handler adds the list of articles
   'blog': {
-    title: 'ItaloStudy Blog | IMAT, CEnT-S & Study in Italy Resources',
-    description: 'Expert articles on IMAT preparation, CEnT-S strategy, studying in Italy, and Italian university admissions for international students.',
+    title: blogPage.title,
+    description: blogPage.description,
     canonical: 'https://italostudy.com/blog',
-    h1: 'ItaloStudy Blog — Expert Resources for International Students',
-    intro: 'In-depth articles on IMAT, CEnT-S, studying in Italy, visa processes, university rankings, and student life in Italy.',
+    h1: blogPage.h1.join(' '),
+    intro: blogPage.lead,
     relatedLinks: [
       { href: '/imat', label: 'IMAT Exam Ultimate Guide 2027' },
       { href: '/cent-s', label: 'CEnT-S Exam Ultimate Guide 2027' },
       { href: '/study-in-italy-guide-2027', label: 'Study in Italy 2027 Guide' },
       { href: '/resources', label: 'Free Study Resources' },
-    ],
-    keyPoints: [
-      'IMAT preparation guides and syllabus analysis',
-      'CEnT-S strategy articles and mock test breakdowns',
-      'University rankings and comparison articles',
-      'Student visa guides and Universitaly tutorials',
-      'Life in Italy as an international student',
     ],
   },
   'exams': {
@@ -5739,6 +5683,61 @@ function escapeHtml(str) {
     .replace(/"/g, '&quot;');
 }
 
+/** Every published article with a link, grouped by month like the page itself, plus the exam lists. */
+async function blogContent() {
+  const link = (href, label) => `<a href="${escapeHtml(href)}">${escapeHtml(label)}</a>`;
+  const { which, archive } = blogPage;
+  const whichHtml = `
+    <section class="ssr-section">
+      <h2>${escapeHtml(which.heading)}</h2>
+${which.exams.map(exam => `      <h3>${escapeHtml(exam.name)}</h3>
+      <p>${escapeHtml(exam.text)}</p>
+      <ul>
+${exam.links.map(([label, href, note]) => `        <li>${link(href, label)} (${escapeHtml(note)})</li>`).join('\n')}
+      </ul>`).join('\n')}
+      <p>${escapeHtml(which.more.text)} ${which.more.links.map(([label, href]) => link(href, label)).join(', ')}</p>
+    </section>`;
+
+  try {
+    const base = process.env.VITE_SUPABASE_URL || 'https://jyjhpqtqbwtxxgijxetq.supabase.co';
+    const key = process.env.VITE_SUPABASE_PUBLISHABLE_KEY || 'sb_publishable_LZduUlJ96GYtgyo0l-iTzw_P-8Glk_v';
+    const response = await fetch(`${base}/rest/v1/blog_posts?select=title,slug,excerpt,created_at&order=created_at.desc`, {
+      headers: { apikey: key },
+      signal: AbortSignal.timeout(4000),
+    });
+    if (!response.ok) throw new Error(`blog_posts: ${response.status}`);
+    const posts = await response.json();
+    const recent = posts.slice(0, 10);
+    const url = post => `https://italostudy.com/blog/${post.slug}`;
+
+    return {
+      html: `
+    <section class="ssr-section">
+      <h2>Latest articles</h2>
+${recent.map(post => `      <h3>${link(url(post), cleanTitle(post.title))}</h3>
+      <p>${escapeHtml(post.excerpt || '')}</p>`).join('\n')}
+    </section>${whichHtml}
+    <section class="ssr-section">
+      <h2>${escapeHtml(archive)}</h2>
+${byMonth(posts.slice(10)).map(([month, list]) => `      <h3>${month}</h3>
+      <ul>
+${list.map(post => `        <li>${link(url(post), cleanTitle(post.title))}</li>`).join('\n')}
+      </ul>`).join('\n')}
+    </section>`,
+      extraSchema: {
+        '@context': 'https://schema.org',
+        '@type': 'Blog',
+        name: 'ItaloStudy Blog',
+        url: 'https://italostudy.com/blog',
+        blogPost: recent.map(post => ({ '@type': 'BlogPosting', headline: cleanTitle(post.title), url: url(post), datePublished: post.created_at })),
+      },
+    };
+  } catch (err) {
+    console.error('Error fetching articles for SSR:', err);
+    return { html: whichHtml };
+  }
+}
+
 export default async function handler(req, res) {
   try {
     // Derive the page key from the request URL
@@ -5831,6 +5830,8 @@ export default function () { return null; }
       }
     }
     // ---------------------------------------
+
+    if (rawPath === 'blog') pageMeta = { ...pageMeta, ...(await blogContent()) };
 
     const templatePath = path.join(process.cwd(), 'dist', 'index.html');
     let html = fs.readFileSync(templatePath, 'utf8');
@@ -5978,7 +5979,7 @@ export default function () { return null; }
         : '';
 
       // The font of the pages built with src/components/apple
-      const fontPreload = isHome || rawPath === 'app'
+      const fontPreload = isHome || rawPath === 'app' || rawPath === 'blog'
         ? '\n  <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>'
         : '';
 
@@ -6028,7 +6029,7 @@ export default function () { return null; }
       const ssrContent = `<div id="root">${slideHtml}
   <article id="ssr-page-content" class="ssr-page-shell">
     <h1>${safeH1}</h1>${authorHtml}
-    <p class="ssr-intro">${safeIntro}</p>${keyPointsHtml}${tableHtml}${sectionsHtml}${faqsHtml}${relatedLinksHtml}
+    <p class="ssr-intro">${safeIntro}</p>${pageMeta.html || ''}${keyPointsHtml}${tableHtml}${sectionsHtml}${faqsHtml}${relatedLinksHtml}
   </article>
 </div>`;
 

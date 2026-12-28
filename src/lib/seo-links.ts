@@ -32,7 +32,7 @@ export const IMAT_CLUSTER: SEOLink[] = [
 ];
 
 export const CENTS_CLUSTER: SEOLink[] = [
-  { title: "CEnT-S Exam Fees (€35)", href: "/cent-s-exam-fees", description: "Official CISIA fee breakdown, payment methods, and waivers." },
+  { title: "CEnT-S Exam Fees (€55)", href: "/cent-s-exam-fees", description: "Official CISIA fee breakdown, payment methods, and waivers." },
   { title: "Free CEnT-S Practice Test", href: "/cent-s-free-practice-test", description: "15-question online practice with instant results." },
   { title: "CEnT-S for Turkish Students", href: "/cent-s-for-turkish-students", description: "Italian STEM admission guide for students from Turkey." },
   { title: "CENT-S Syllabus", href: "/cent-s-syllabus-2027", description: "Mastering the 5-section CISIA structure." },
