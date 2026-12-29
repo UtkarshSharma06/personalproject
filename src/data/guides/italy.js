@@ -216,7 +216,7 @@ related: Study in Italy guide | /study-in-italy-guide-2027 ; Universities in Ita
 | University | Certificates | Without a certificate |
 | Padua, 2026/27 | B1 or B2, by degree. IELTS, TOEFL, Cambridge, PTE Academic and others, taken from 2021 on | If your upper secondary school was entirely in English |
 | Bologna, computer science example | At least B2. IELTS, TOEFL, Cambridge, Trinity ISE, Oxford Test | See the call of your degree |
-| Politecnico di Milano, bachelor's in English | IELTS 5, TOEFL iBT 59, TOEIC, Trinity ISE II or Cambridge B2 First | If English is an official language of your country, or your school diploma was awarded in English |
+| Politecnico di Milano, bachelor's in English, 2026/27 | IELTS 5, Cambridge B2 First, Trinity ISE II, Oxford Test 111 or TOEFL iBT 3.5 (59 if taken before 21 January 2026) | If English is an official language of your country, or your school diploma was awarded in English |
 
 Rules change every year and differ between degrees in the same university. Read the call for 2027/28 before you pay for any exam.
 

@@ -867,7 +867,9 @@ The last two lines are good news. One test now opens several doors: a TOLC-I or 
 
 **CEnT-S** is in English. It has 65 questions in six sections. It is meant for international candidates.
 
-Choose the language you read faster. The call explains which candidates can use which test, so check your own case there.
+Choose the language you read faster. Neither test proves your level of English. For a degree taught in English you also need one of the certificates listed in the call.
+
+**SAT** works too, if you have at least 700 in Reading and Writing and at least 700 in Math. Send the official report to code 7679 and enter your scores on the Apply portal between 17 February and 14:00 on 14 May 2027. SAT candidates are placed after everyone with 70 out of 100, and before those with 30 to 69.
 
 ## In person only | Only tests taken in person
 Politecnico accepts TOLC@UNI and CEnT@UNI. It doesn't accept TOLC@CASA or CEnT@CASA (called CEnT@HOME in English), even with a perfect score. If you live outside Italy, this means travelling for the test. You can sit it at any Italian university that offers it, not only in Turin.
@@ -892,17 +894,19 @@ For non-EU candidates who need a visa, the call gives these dates:
 
 | What | Date |
 | CEnT-S tests that count | 26 November 2026 to 13 May 2027 |
-| TOLC-I tests that count | Until 31 May 2027 |
+| TOLC-I tests that count | 1 January 2026 to 31 May 2027 |
+| Application on the Apply portal | 17 February to 14 May 2027, 14:00 |
+| Early enrolment with 70 out of 100 or more | From 13 April 2027 |
 | First ranking list | 8 June 2027 |
 
-Other candidates have more rounds, into the summer. All the dates, and the number of places for each degree, are in the [official call](https://www.polito.it/sites/default/files/2026-12/Bando%20Ingegneria%20comunitari_Extra%20UE%20a.a.%202027-28_def.pdf). It is in Italian. Politecnico's website has the main points in English.
+You can apply before you sit the test. EU candidates, and others treated like them, can apply until 21 July 2027. Their TOLC-I counts up to 20 July and their list comes out on 27 July. For the CEnT-S the last day is 13 May for everybody. All the dates, and the number of places for each degree, are in the [official call](https://www.polito.it/sites/default/files/2026-12/Bando%20Ingegneria%20comunitari_Extra%20UE%20a.a.%202027-28_def.pdf). It is in Italian. Politecnico's website has the main points in English.
 
 ## Steps | How to apply, step by step
 1. Read the call and find your group: EU, non-EU living in Italy, or non-EU needing a visa.
 2. Register on Politecnico's Apply portal and choose your degrees in order.
 3. Make a [CISIA account](/cent-s-registration-process-2027) and book a classroom test.
 4. Sit the test in time for your round. The CEnT-S score arrives only at the end of the test window, so don't choose the last possible day.
-5. Watch the ranking list on Politecnico's site and enrol by the deadline.
+5. Send the application by 14:00 on 14 May 2027 if you need a visa, or 21 July if you don't. Then watch the ranking list on Politecnico's site and enrol by the deadline.
 6. If you need a visa, pre-enrol on [Universitaly](/universitaly-pre-enrollment-guide).
 
 ## Prepare | How to prepare
@@ -928,13 +932,16 @@ This page is about engineering. Architecture, planning and design at Politecnico
 = At least 30 out of 100 to be ranked. With 70 out of 100 you have a guaranteed place in your first choice of engineering degree.
 
 ? Can I use an old TIL-I score?
-= Read the call for your round before you count on it. The tests it names for 2027/28 are the TOLC-I and the CEnT-S.
+= The 2027/28 call doesn't mention the TIL-I at all. It accepts the TOLC-I, the CEnT-S and the SAT.
+
+? Can I get into Politecnico di Torino with the SAT?
+= Yes, for 2027/28, with at least 700 in each of the two sections. It puts you on the list but doesn't guarantee a place.
 
 ? Is biology needed for Politecnico di Torino?
 = No. The CEnT-S includes it, but Politecnico leaves it out of the score for engineering.
 
 ? Can I use the same score for Politecnico di Milano?
-= Politecnico di Milano has its own rules and also accepts the CEnT-S for engineering degrees taught in English. Check [its page](https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/engineering/cent-s) for the minimum and the dates.
+= Politecnico di Milano has its own rules and also accepts the CEnT-S for engineering. It counts maths, reasoning and physics. Check [its page](https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/engineering/cent-s) for the minimum and the dates.
 `,
 };
 
