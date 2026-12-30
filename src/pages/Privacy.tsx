@@ -16,7 +16,7 @@ const sections: Section[] = [
     { number: 1,  color: 'text-indigo-600',  bg: 'bg-indigo-100',  title: 'Information We Collect' },
     { number: 2,  color: 'text-blue-600',    bg: 'bg-blue-100',    title: 'How We Use Your Data' },
     { number: 3,  color: 'text-rose-600',    bg: 'bg-rose-100',    title: 'Camera & Proctored Exams' },
-    { number: 4,  color: 'text-violet-600',  bg: 'bg-violet-100',  title: 'AI & Performance Processing' },
+    { number: 4,  color: 'text-violet-600',  bg: 'bg-violet-100',  title: 'How We Improve the Platform' },
     { number: 5,  color: 'text-green-600',   bg: 'bg-green-100',   title: 'Data Sovereignty & Account Deletion' },
     { number: 6,  color: 'text-amber-600',   bg: 'bg-amber-100',   title: 'Third-Party Services & Billing' },
     { number: 7,  color: 'text-cyan-600',    bg: 'bg-cyan-100',    title: 'Cookies & Tracking Technologies' },

@@ -3,7 +3,7 @@ import SEO from '@/components/SEO';
 import PWNavbar from '@/components/home/PWNavbar';
 import Footer from '@/components/Footer';
 
-const LAST_UPDATED = 'July 1, 2026';
+const LAST_UPDATED = '30 December 2026';
 
 interface Section {
     number: number;
@@ -21,7 +21,7 @@ const sections: Section[] = [
     { number: 6, color: 'text-orange-600', bg: 'bg-orange-100', title: 'Courses & Digital Products' },
     { number: 7, color: 'text-fuchsia-600', bg: 'bg-fuchsia-100', title: 'ItaloStudy Store' },
     { number: 8, color: 'text-rose-600', bg: 'bg-rose-100', title: 'Free / Explorer Plan' },
-    { number: 9, color: 'text-teal-600', bg: 'bg-teal-100', title: 'AI & Machine Learning Features' },
+    { number: 9, color: 'text-teal-600', bg: 'bg-teal-100', title: 'Questions, Scores & Estimates' },
     { number: 10, color: 'text-cyan-600', bg: 'bg-cyan-100', title: 'Academic Integrity' },
     { number: 11, color: 'text-slate-600', bg: 'bg-slate-100', title: 'Intellectual Property' },
     { number: 12, color: 'text-red-600', bg: 'bg-red-100', title: 'Prohibited Conduct' },
@@ -66,7 +66,7 @@ export default function Terms() {
         <div className="min-h-screen bg-white font-sans text-slate-800 flex flex-col">
             <SEO
                 title="Terms of Service | ItaloStudy"
-                description="Read the full Terms of Service for ItaloStudy — covering subscriptions, courses, AI features, intellectual property, account rules, and dispute resolution."
+                description="Read the full Terms of Service for ItaloStudy — covering subscriptions, courses, Google Play purchases, intellectual property, account rules, and dispute resolution."
             />
 
             <PWNavbar />
@@ -118,14 +118,14 @@ export default function Terms() {
                     <section id="section-2">
                         <SectionBadge s={sections[1]} />
                         <p className="mb-3">
-                            ItaloStudy is an independent educational technology platform owned and operated by <strong className="text-slate-900">ITALOSTUDY PRIVATE LIMITED</strong>. We provide exam preparation services for internationally recognised academic entrance exams, including <strong>IMAT, CEnT-S, SAT, and IELTS</strong>.
+                            ItaloStudy is an independent educational technology platform owned and operated by <strong className="text-slate-900">ITALOSTUDY PRIVATE LIMITED</strong>. We provide exam preparation services for internationally recognised academic entrance exams, including <strong>IMAT and CEnT-S</strong>.
                         </p>
                         <p>Our platform includes:</p>
                         <Ul items={[
                             'Expert-crafted practice question banks and mock examinations',
                             'Subject-specific courses and learning bundles',
                             'Downloadable study resources and book PDFs',
-                            'AI tutoring and performance analytics',
+                            'Worked explanations and performance analytics',
                             'Community features and study tools',
                             'ItaloStudy Store — physical and digital educational products at store.italostudy.com',
                         ]} />
@@ -163,7 +163,8 @@ export default function Terms() {
                         <div className="grid gap-3 mb-4">
                             {[
                                 { label: 'Explorer (Free)', desc: 'Limited daily practice questions, one mock attempt, and access to free resources.' },
-                                { label: 'Global (Subscription)', desc: 'Unlimited practice, unlimited mock exams, AI explanations, AI tutor, and priority support.' },
+                                { label: 'Global (Subscription)', desc: 'Unlimited practice, unlimited mock exams, worked explanations, and priority support.' },
+                                { label: 'Global Plus (1 year)', desc: 'Everything in Global, plus the courses, books and mock packs listed on the plan page.' },
                                 { label: 'Courses', desc: 'Subject-specific courses sold as one-time purchases with time-limited access (e.g. 180 or 365 days).' },
                                 { label: 'Book PDFs & Resources', desc: 'Downloadable digital study materials available for one-time purchase.' },
                                 { label: 'ItaloStudy Store', desc: 'Physical and digital educational products available at store.italostudy.com. Operated separately from the main platform.' },
@@ -188,15 +189,15 @@ export default function Terms() {
                             Subscriptions are billed on a recurring basis (monthly, quarterly, or annually) depending on the plan you choose. By subscribing, you explicitly authorise ItaloStudy to charge your payment method at the beginning of each billing period.
                         </p>
                         <Ul items={[
-                            'Subscriptions auto-renew unless cancelled before the renewal date via Account Settings → Billing.',
-                            'Payments are processed by Dodo Payments (international), Razorpay (India/INR), or PayPal. We do not store your card details directly.',
-                            'Prices are displayed in EUR by default; regional pricing in INR or other currencies may be shown based on your location.',
+                            'Subscriptions auto-renew unless cancelled before the renewal date. If you subscribed on our website, cancel in Account Settings → Billing. If you subscribed in the Android app, cancel in Google Play.',
+                            'On our website, payments are processed by Dodo Payments (international), Razorpay (India/INR), or PayPal. In the Android app, payments are processed by Google Play. We do not store your card details directly.',
+                            'Prices are displayed in EUR by default; regional pricing in INR or other currencies may be shown based on your location. In the Android app, Google Play shows the price and the currency, which can differ from our website.',
                             'Promotional pricing and coupon discounts apply only to the first billing cycle unless otherwise stated.',
                             'Plan downgrades take effect at the end of the current billing period. Upgrades take effect immediately.',
                             'We may update subscription prices with at least 14 days\' notice via email.',
                         ]} />
                         <p>
-                            For cancellation and refund terms, please refer to our separate{' '}
+                            Purchases made in the Android app are also subject to the Google Play Terms of Service. Uninstalling the app or deleting your ItaloStudy account does not cancel a Google Play subscription. For cancellation and refund terms, please refer to our separate{' '}
                             <a href="/refund" className="text-indigo-600 hover:underline font-medium">Refund & Cancellation Policy</a>.
                         </p>
                     </section>
@@ -253,7 +254,7 @@ export default function Terms() {
                             The Explorer (Free) plan is provided without charge and is subject to usage limits that may change at our discretion. Free plan features include:
                         </p>
                         <Ul items={[
-                            'Up to 15 practice questions per day across all subjects',
+                            'Up to 5 practice questions per day across all subjects',
                             '1 full mock exam attempt (total, not per day)',
                             'Access to free resources in the resource library',
                         ]} />
@@ -264,23 +265,19 @@ export default function Terms() {
 
                     <hr className="border-slate-100" />
 
-                    {/* 9 — AI */}
+                    {/* 9 — Questions and scores */}
                     <section id="section-9">
                         <SectionBadge s={sections[8]} />
                         <p className="mb-3">
-                            All practice questions, mock exams, and core study materials on ItaloStudy are <strong className="text-slate-900">100% handcrafted by human academic experts</strong> (students who successfully passed the exams, and university professors teaching related content). We strictly do not use AI to generate questions or study content.
-                        </p>
-                        <p className="mb-3">
-                            However, we do use AI and machine learning systems exclusively for <strong>performance analytics, personalization, and interactive tutoring</strong>. By using these features, you acknowledge:
+                            All practice questions, mock exams, and core study materials on ItaloStudy are <strong className="text-slate-900">100% handcrafted by human academic experts</strong> (students who successfully passed the exams, and university professors teaching related content).
                         </p>
                         <Ul items={[
-                            'Our AI tutor is an interactive guide, but its responses should always be cross-referenced with official syllabi and authoritative sources.',
-                            'Predicted scores, difficulty calibrations, and performance analytics are estimates, not guarantees of actual exam results.',
-                            'We do not use your personal data to train AI models in a way that identifies you individually; all training data is anonymised.',
-                            'AI tutor conversations are logged for quality assurance and safety monitoring purposes.',
+                            'Scores, analytics and study plans are estimates based on your answers. They are not a guarantee of your result in the real exam.',
+                            'Always check exam rules, dates and syllabi with the official source, such as CISIA or the Italian Ministry of University and Research.',
+                            'If you think a question or an explanation is wrong, report it from the question page and we will check it.',
                         ]} />
                         <p>
-                            ItaloStudy is not responsible for any academic decisions made based on interactions with the AI tutor or predictive analytics.
+                            ItaloStudy is not affiliated with CISIA, the Ministry or any university. We are not responsible for academic decisions made on the basis of these estimates alone.
                         </p>
                     </section>
 
@@ -309,7 +306,7 @@ export default function Terms() {
                     <section id="section-11">
                         <SectionBadge s={sections[10]} />
                         <p className="mb-3">
-                            All content on the ItaloStudy platform — including but not limited to question banks, mock exam papers, AI explanations, course videos, book PDFs, user interface designs, branding, and proprietary algorithms — is the exclusive intellectual property of ItaloStudy.
+                            All content on the ItaloStudy platform — including but not limited to question banks, mock exam papers, explanations, course videos, book PDFs, user interface designs, branding, and proprietary algorithms — is the exclusive intellectual property of ItaloStudy.
                         </p>
                         <Ul items={[
                             'You may not reproduce, copy, distribute, scrape, or create derivative works from any platform content without prior written consent.',
@@ -361,7 +358,7 @@ export default function Terms() {
                             'Data associated with your account may be retained for legal, fraud prevention, or audit purposes.',
                         ]} />
                         <p>
-                            You may delete your own account at any time from Account Settings. Account deletion does not automatically entitle you to a refund.
+                            You may ask us to delete your account at any time from the Settings of the Android app or by email at info@italostudy.com. If you have a Google Play subscription, cancel it in Google Play first. Account deletion does not automatically entitle you to a refund.
                         </p>
                     </section>
 
@@ -378,8 +375,7 @@ export default function Terms() {
                         <Ul items={[
                             'We do not guarantee that the platform will be available 100% of the time. Scheduled maintenance and unexpected downtime may occur.',
                             'We do not guarantee any specific improvement in exam scores or academic outcomes as a result of using ItaloStudy.',
-                            'AI-generated content is provided without warranty of accuracy. It should not be used as the sole basis for academic decisions.',
-                            'Third-party integrations (payment gateways, AI APIs, cloud providers) are subject to their own availability and terms.',
+                            'Third-party integrations (payment gateways, Google Play, cloud providers) are subject to their own availability and terms.',
                         ]} />
                     </section>
 

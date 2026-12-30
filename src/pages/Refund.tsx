@@ -3,7 +3,7 @@ import SEO from '@/components/SEO';
 import PWNavbar from '@/components/home/PWNavbar';
 import Footer from '@/components/Footer';
 
-const LAST_UPDATED = 'July 1, 2026';
+const LAST_UPDATED = '30 December 2026';
 
 const validReasons = [
     {
@@ -118,6 +118,14 @@ export default function Refund() {
                                 </li>
                             ))}
                         </ul>
+
+                        <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 mt-6">
+                            <p className="font-bold text-slate-900 mb-1">If you paid in the Android app</p>
+                            <p>
+                                Plans, courses and books bought in the app are paid through Google Play. Cancel a subscription in Google Play, under Payments &amp; subscriptions. Uninstalling the app doesn't cancel it. You can ask Google for a refund at{' '}
+                                <a href="https://play.google.com/store/account/orderhistory" rel="noopener" className="text-indigo-600 hover:underline font-medium">your Google Play order history</a>, and Google's refund policy applies. When a purchase is refunded, access to it ends. If a purchase doesn't open in your account, write to info@italostudy.com and we will fix it.
+                            </p>
+                        </div>
                     </section>
 
                     <hr className="border-slate-100" />
