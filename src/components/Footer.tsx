@@ -4,15 +4,15 @@ import { Instagram, MessageCircle, Linkedin } from 'lucide-react';
 import { imatLinks, centsLinks, studyItalyLinks } from '@/lib/nav-links';
 import { useLocation } from 'react-router-dom';
 import StoreBadges from '@/components/apple/StoreBadges';
-import { inTurkish, links as turkishLinks, turkishPages } from '@/data/nav-tr';
+import { languageOf, nav, versions, word } from '@/data/nav';
 
 export default function Footer() {
     const { pathname } = useLocation();
-    const isTurkishPage = /^\/tr(\/|$)/.test(pathname);
-    const w = (text: string): string => (isTurkishPage ? inTurkish(text) : text);
-    const otherLanguage = isTurkishPage
-        ? { label: 'English', path: '/' }
-        : { label: 'Türkçe', path: (turkishPages as Record<string, string>)[pathname.replace(/(.)\/$/, '$1')] || '/tr' };
+    const lang = languageOf(pathname) as 'it' | 'tr' | undefined;
+    const w = (text: string): string => word(lang, text);
+    const own = lang ? nav[lang].links : { imat: imatLinks, cents: centsLinks, italy: studyItalyLinks };
+    const at = versions(pathname.replace(/(.)\/$/, '$1'));
+    const otherLanguages = [['en', 'English', at.en], ['it', 'Italiano', at.it], ['tr', 'Türkçe', at.tr]].filter(([l]) => l !== (lang || 'en'));
 
     const footerColumns = [
         {
@@ -28,15 +28,15 @@ export default function Footer() {
         },
         {
             title: w('CENT-S 2027'),
-            links: (isTurkishPage ? turkishLinks.cents : centsLinks).slice(0, 6)
+            links: own.cents.slice(0, 6)
         },
         {
             title: 'IMAT 2027',
-            links: (isTurkishPage ? turkishLinks.imat : imatLinks).slice(0, 6)
+            links: own.imat.slice(0, 6)
         },
         {
             title: w('Study in Italy'),
-            links: (isTurkishPage ? turkishLinks.italy : studyItalyLinks).slice(0, 6)
+            links: own.italy.slice(0, 6)
         }
     ];
 
@@ -46,7 +46,7 @@ export default function Footer() {
                 <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-10 mb-12">
                     {/* Brand Column */}
                     <div className="col-span-2 md:col-span-3 lg:col-span-1 flex flex-col items-start gap-5 shrink-0">
-                        <Link to={isTurkishPage ? '/tr' : '/'} className="notranslate block shrink-0" translate="no">
+                        <Link to={lang ? `/${lang}` : '/'} className="notranslate block shrink-0" translate="no">
                             <img
                                 src="/logo.webp"
                                 alt="Italostudy Logo"
@@ -95,7 +95,7 @@ export default function Footer() {
                                 <Linkedin className="w-5 h-5" />
                             </motion.a>
                         </div>
-                        <StoreBadges size="sm" turkish={isTurkishPage} />
+                        <StoreBadges size="sm" lang={lang} />
                     </div>
 
                     {/* Navigation Columns */}
@@ -110,6 +110,7 @@ export default function Footer() {
                                         {link.path ? (
                                             (() => {
                                                 const staticPaths = [
+                                                    '/it/imat', '/it/simulazione-imat', '/it/medicina-in-inglese', '/it/cent-s', '/it/simulazione-cent-s',
                                                     '/tr/imat', '/tr/italyada-tip-okumak', '/tr/cents-sinavi-sorulari', '/tr/cents-deneme-sinavi', '/tr/cents-sinav-tarihleri',
                                                     '/resources', '/cent-s-exam-preparation-book-pdf', '/status', '/roadmap', '/updates', 
                                                     '/method', '/imat', '/cent-s', '/exams', '/blog', 
@@ -163,7 +164,9 @@ export default function Footer() {
                             <Link to="/privacy" className="text-[13px] text-[#6b6b6b] hover:text-[#5a4bda] transition-colors">{w('Privacy')}</Link>
                             <Link to="/terms" className="text-[13px] text-[#6b6b6b] hover:text-[#5a4bda] transition-colors">{w('Terms')}</Link>
                             <Link to="/refund" className="text-[13px] text-[#6b6b6b] hover:text-[#5a4bda] transition-colors">{w('Refunds')}</Link>
-                            <a href={otherLanguage.path} className="text-[13px] text-[#6b6b6b] hover:text-[#5a4bda] transition-colors">{otherLanguage.label}</a>
+                            {otherLanguages.map(([l, name, path]) => (
+                                <a key={l} href={path} className="text-[13px] text-[#6b6b6b] hover:text-[#5a4bda] transition-colors">{name}</a>
+                            ))}
                         </div>
                     </div>
 

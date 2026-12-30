@@ -1,7 +1,7 @@
 import { useState, useEffect, useRef } from 'react';
 import { createPortal } from 'react-dom';
 import { useParams, Link, useNavigate } from 'react-router-dom';
-import { turkishArticles, turkishGuides } from '@/data/nav-tr';
+import { nav } from '@/data/nav';
 import { supabase } from '@/integrations/supabase/client';
 import Layout from '@/components/Layout';
 import PWNavbar from '@/components/home/PWNavbar';
@@ -649,6 +649,9 @@ const AutoInjectedCTAs = ({ ctas, rawContent }: { ctas: CTAConfig[], rawContent:
 
 export default function BlogPostPage() {
     const { slug } = useParams();
+    // Italian and Turkish articles link to the guides in their own language
+    const articleLang = (['it', 'tr'] as const).find((l) => nav[l].articles.includes(slug || ''));
+    const ownGuides = articleLang && nav[articleLang];
     const navigate = useNavigate();
     const { toast } = useToast();
     const [post, setPost] = useState<BlogPost | null>(null);
@@ -1117,11 +1120,11 @@ export default function BlogPostPage() {
                     </article>
                 </>
                 )}
-                            {turkishArticles.includes(slug || '') && (
-                                <nav lang="tr" aria-label="Türkçe rehberler" className="mx-4 my-12 p-6 md:p-10 bg-white border border-slate-200 rounded-3xl">
-                                    <h2 className="text-2xl font-bold text-slate-900 mb-4">Sıradaki sayfalar</h2>
+                            {ownGuides && (
+                                <nav lang={articleLang} aria-label={ownGuides.linksHeading} className="mx-4 my-12 p-6 md:p-10 bg-white border border-slate-200 rounded-3xl">
+                                    <h2 className="text-2xl font-bold text-slate-900 mb-4">{ownGuides.linksHeading}</h2>
                                     <ul>
-                                        {turkishGuides.map(({ href, label }) => (
+                                        {ownGuides.guides.map(({ href, label }) => (
                                             <li key={href} className="border-t border-slate-200">
                                                 <a href={href} className="flex items-center justify-between py-4 text-[17px] font-semibold text-slate-900 hover:text-indigo-600 transition-colors">
                                                     {label}<ChevronRight className="w-5 h-5 text-slate-400 shrink-0" aria-hidden="true" />

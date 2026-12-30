@@ -52,18 +52,19 @@ import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
 import { motion, useScroll, AnimatePresence } from 'framer-motion';
 import { imatLinks, centsLinks, tolcLinks } from '@/lib/nav-links';
-import { examPaths, inTurkish, links as turkishLinks, turkishPages, words } from '@/data/nav-tr';
+import { languageOf, nav, versions, word } from '@/data/nav';
 
 export default function PWNavbar({ subNavigation }: { subNavigation?: React.ReactNode }) {
     const { t: translate } = useTranslation();
     const { user } = useAuth();
     const location = useLocation();
-    // The Turkish homepage has its own menu words and links
-    const isTurkishPage = /^\/tr(\/|$)/.test(location.pathname);
-    const w = (text: string): string => (isTurkishPage ? inTurkish(text) : text);
+    // The Italian and Turkish homepages have their own menu words and links
+    const lang = languageOf(location.pathname) as 'it' | 'tr' | undefined;
+    const own = lang && nav[lang];
+    const w = (text: string): string => word(lang, text);
     const t = (key: string, fallback: string, options?: any): string =>
-        isTurkishPage && (words as any)[fallback] ? w(fallback) : (translate(key, fallback, options) as unknown as string);
-    const homePath = isTurkishPage ? '/tr' : '/';
+        own && (own.words as any)[fallback] ? w(fallback) : (translate(key, fallback, options) as unknown as string);
+    const homePath = lang ? `/${lang}` : '/';
     const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
     const [mobileMenuView, setMobileMenuView] = useState<'main' | 'exams'>('main');
     const [isExamsDropdownOpen, setIsExamsDropdownOpen] = useState(false);
@@ -98,41 +99,33 @@ export default function PWNavbar({ subNavigation }: { subNavigation?: React.Reac
             id: 'imat',
             name: t('nav.exam_items.imat', 'IMAT (Medicine)'),
             icon: <Stethoscope className="w-5 h-5" />,
-            links: isTurkishPage ? turkishLinks.imat : imatLinks,
-            path: isTurkishPage ? examPaths.imat : '/imat-exam-ultimate-guide-2027'
+            links: own ? own.links.imat : imatLinks,
+            path: own ? own.examPaths.imat : '/imat-exam-ultimate-guide-2027'
         },
         {
             id: 'cents',
             name: t('nav.exam_items.cents', 'CEnT-S'),
             icon: <FileText className="w-5 h-5" />,
-            links: isTurkishPage ? turkishLinks.cents : centsLinks,
-            path: isTurkishPage ? examPaths.cents : '/cent-s-exam-ultimate-guide'
+            links: own ? own.links.cents : centsLinks,
+            path: own ? own.examPaths.cents : '/cent-s-exam-ultimate-guide'
         },
         {
             id: 'tolc',
             name: t('nav.exam_items.tolc', 'TOLC (CISIA)'),
             icon: <GraduationCap className="w-5 h-5" />,
-            links: isTurkishPage ? turkishLinks.tolc : tolcLinks,
+            links: own ? own.links.tolc : tolcLinks,
             path: '/tolc-exam-ultimate-guide-2027'
         }
     ];
 
     const activeExam = allExamsData.find(e => e.id === activeExamId) || allExamsData[0];
 
-    const cookieString = document.cookie;
-    const isTrCookie = cookieString.includes('googtrans=/en/tr') || cookieString.includes('googtrans=/auto/tr');
-    const isItCookie = cookieString.includes('googtrans=/en/it') || cookieString.includes('googtrans=/auto/it');
-    const isTr = location.pathname.startsWith('/tr') || isTrCookie;
-    const isIt = location.pathname.startsWith('/it') || isItCookie;
-    const currentLang = isTr ? 'TR' : isIt ? 'IT' : 'EN';
+    const currentLang = (lang || 'en').toUpperCase();
 
     // Each language opens this page in that language, or that language's homepage
     const path = location.pathname.replace(/(.)\/$/, '$1');
-    const languageLinks = {
-        EN: isTurkishPage || path.startsWith('/it') ? '/' : path,
-        IT: '/it',
-        TR: (turkishPages as Record<string, string>)[path] || '/tr'
-    };
+    const at = versions(path);
+    const languageLinks = { EN: at.en, IT: at.it, TR: at.tr };
 
     const handleLanguageChange = (event: React.MouseEvent, lang: 'EN' | 'IT' | 'TR') => {
         if (lang === currentLang) {
@@ -190,7 +183,7 @@ export default function PWNavbar({ subNavigation }: { subNavigation?: React.Reac
                     <div className="hidden xl:block relative" ref={dropdownRef}>
                         <button
                             onClick={() => setIsExamsDropdownOpen(!isExamsDropdownOpen)}
-                            className={`flex items-center gap-2 border border-indigo-200/70 px-5 py-2.5 rounded-lg text-[#5a4bda] font-bold shadow-sm hover:shadow hover:bg-indigo-50/50 transition-all bg-white ${isTr || isIt ? "text-[14px] xl:text-[15px] px-4" : "text-[15px]"}`}
+                            className={`flex items-center gap-2 border border-indigo-200/70 px-5 py-2.5 rounded-lg text-[#5a4bda] font-bold shadow-sm hover:shadow hover:bg-indigo-50/50 transition-all bg-white ${lang ? "text-[14px] xl:text-[15px] px-4" : "text-[15px]"}`}
                         >
                             <span>{t('nav.exams', 'Exams')}</span>
                             <ChevronDown className={cn("w-4 h-4 transition-transform", isExamsDropdownOpen && "rotate-180")} />
@@ -262,7 +255,7 @@ export default function PWNavbar({ subNavigation }: { subNavigation?: React.Reac
                                             >
                                                 <div className="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-indigo-500 transition-colors shrink-0" />
                                                 <span className="text-[13px] font-semibold text-slate-900 group-hover:text-indigo-700 leading-tight">
-                                                    {isTurkishPage ? link.label : t(`nav.links.${link.label}`, link.label)}
+                                                    {own ? link.label : t(`nav.links.${link.label}`, link.label)}
                                                 </span>
                                             </Link>
                                         ))}
@@ -273,7 +266,7 @@ export default function PWNavbar({ subNavigation }: { subNavigation?: React.Reac
                     </div>
 
                     {/* Desktop Nav Links */}
-                    <nav className={cn("hidden xl:flex items-center", isTr || isIt ? "gap-3 2xl:gap-4" : "gap-3.5 2xl:gap-5")}>
+                    <nav className={cn("hidden xl:flex items-center", lang ? "gap-3 2xl:gap-4" : "gap-3.5 2xl:gap-5")}>
                         {/* Mocks Dropdown */}
                         <div className="relative" ref={mocksDropdownRef}>
                             <button
@@ -551,7 +544,7 @@ export default function PWNavbar({ subNavigation }: { subNavigation?: React.Reac
                                                                 onClick={() => setIsMobileMenuOpen(false)}
                                                                 className="flex items-center justify-center gap-2 px-4 py-3 bg-indigo-600 text-white rounded-lg font-bold mb-3"
                                                             >
-                                                                {isTurkishPage ? w('View Main Guide \u2192') : t('nav.view_main_exam_guide', 'View Main {{exam}} Guide \u2192', { exam: exam.name })}
+                                                                {own ? w('View Main Guide \u2192') : t('nav.view_main_exam_guide', 'View Main {{exam}} Guide \u2192', { exam: exam.name })}
                                                             </Link>
                                                             <div className="grid grid-cols-1 gap-1">
                                                                 {exam.links.map((link, i) => (
@@ -562,7 +555,7 @@ export default function PWNavbar({ subNavigation }: { subNavigation?: React.Reac
                                                                         className="flex items-center gap-3 px-4 py-3 text-[#555555] font-medium rounded-lg hover:bg-slate-100 transition-colors"
                                                                     >
                                                                         <div className="w-1.5 h-1.5 rounded-full bg-[#cbd5e1]" />
-                                                                        {isTurkishPage ? link.label : t(`nav.links.${link.label}`, link.label)}
+                                                                        {own ? link.label : t(`nav.links.${link.label}`, link.label)}
                                                                     </Link>
                                                                 ))}
                                                             </div>

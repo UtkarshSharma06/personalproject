@@ -16,6 +16,7 @@ export const blogPage = {
                     ['How the 29 September paper went', '/blog/imat-2026-exam-analysis-how-it-went', 'Analysis'],
                     ['IMAT syllabus, every topic', '/imat-syllabus-2027', 'Syllabus'],
                     ['IMAT 2027: the complete guide', '/imat', 'Guide'],
+                    ['Test IMAT 2027', '/it/imat', 'Italiano'],
                     ['IMAT sınavı 2027', '/tr/imat', 'Türkçe']
                 ]
             },
@@ -27,6 +28,7 @@ export const blogPage = {
                     ['CEnT-S exam 2027: dates, fees and syllabus', '/cent-s', 'Guide'],
                     ['CEnT-S exam questions, free PDF', '/blog/CEnT-S-exam-questions-pdf', 'Practice'],
                     ['Books and mock tests for 2027', '/blog/cent-s-preparation-books-mock-tests-2027', 'Six books'],
+                    ['Test CEnT-S 2027', '/it/cent-s', 'Italiano'],
                     ['CEnT-S (cents sınavı) 2027 rehberi', '/blog/cent-s-2027-sinavi-rehberi', 'Türkçe']
                 ]
             }
@@ -38,6 +40,7 @@ export const blogPage = {
                 ['Politecnico di Torino', '/blog/politecnico-di-torino-admission-test-2027'],
                 ['Italian universities in English', '/study-in-italy/universities-2027'],
                 ['Study in Italy guide', '/study-in-italy-guide-2027'],
+                ['Medicina in inglese', '/it/medicina-in-inglese'],
                 ['Türkçe sınav rehberleri', '/tr']
             ]
         }

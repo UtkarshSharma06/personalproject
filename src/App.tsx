@@ -94,6 +94,12 @@ const PublicRouter = () => (
     <Route path="/tr/cents-sinav-tarihleri" element={<StaticRedirect />} />
     <Route path="/tr/*" element={<IndexTurkey />} />
 
+    {/* Italian guides: plain HTML files in public/it */}
+    <Route path="/it/imat" element={<StaticRedirect />} />
+    <Route path="/it/simulazione-imat" element={<StaticRedirect />} />
+    <Route path="/it/medicina-in-inglese" element={<StaticRedirect />} />
+    <Route path="/it/cent-s" element={<StaticRedirect />} />
+    <Route path="/it/simulazione-cent-s" element={<StaticRedirect />} />
     <Route path="/it/*" element={<IndexItaly />} />
     <Route path="/auth" element={<ExternalRedirect to="https://app.italostudy.com/auth" />} />
     <Route path="/reset-password" element={<ExternalRedirect to="https://app.italostudy.com/reset-password" />} />

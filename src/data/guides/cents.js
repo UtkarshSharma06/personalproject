@@ -10,7 +10,8 @@ h1: CEnT-S Syllabus 2027: Every Topic in All 6 Sections
 intro: This is the official CISIA syllabus rewritten in plain English, with the number of questions behind each section and the topics that are not on it. The level is the end of secondary school.
 stats: 65 | questions ; 6 | sections ; 140 min | test time ; 30 | maths and reasoning questions
 sources: CISIA structure and syllabus | https://www.cisiaonline.it/cent/cent-s/struttura-della-prova-e-sillabo
-related: CEnT-S exam guide | /cent-s ; CEnT-S exam pattern | /cent-s-exam-pattern-2027 ; Free CEnT-S mock test | /cent-s-mock ; CEnT-S sample papers | /cent-s-previous-year-papers-pdf ; CEnT-S study plan | /cent-s-preparation-strategy-2027 ; Best books for the CEnT-S | /best-books-for-cent-s-2027 ; CEnT-S difficulty by section | /cent-s-difficulty-level-analysis ; CEnT-S soruları (Türkçe) | /tr/cents-sinavi-sorulari
+related: CEnT-S exam guide | /cent-s ; CEnT-S exam pattern | /cent-s-exam-pattern-2027 ; Free CEnT-S mock test | /cent-s-mock ; CEnT-S sample papers | /cent-s-previous-year-papers-pdf ; CEnT-S study plan | /cent-s-preparation-strategy-2027 ; Best books for the CEnT-S | /best-books-for-cent-s-2027 ; CEnT-S difficulty by section | /cent-s-difficulty-level-analysis ; CEnT-S soruları (Türkçe) | /tr/cents-sinavi-sorulari ; Simulazione CEnT-S (in italiano) | /it/simulazione-cent-s
+italian: /it/simulazione-cent-s
 turkish: /tr/cents-sinavi-sorulari
 ---
 The CEnT-S has six sections. Reading and comprehension joined in November 2026, so a syllabus with five sections, or 55 questions, is out of date.
@@ -172,7 +173,8 @@ h1: CEnT-S Exam Pattern 2027: Format, Structure and Marking Scheme
 intro: The CEnT-S has 65 multiple-choice questions in 140 minutes, on a computer, split into six sections that each have their own clock. A right answer gives 1 point and a wrong one takes away 0.25.
 stats: 65 | questions ; 140 min | test time ; +1 / -0.25 | right / wrong ; €55 | per test
 sources: CISIA structure and scoring | https://www.cisiaonline.it/cent/cent-s/struttura-della-prova-e-sillabo
-related: CEnT-S exam guide | /cent-s ; CEnT-S syllabus 2027 | /cent-s-syllabus-2027 ; Free CEnT-S mock test | /cent-s-mock ; What score you need | /cent-s-passing-score-explained ; CEnT-S dates | /cent-s-important-dates-2027 ; CEnT-S deneme sınavı (Türkçe) | /tr/cents-deneme-sinavi
+related: CEnT-S exam guide | /cent-s ; CEnT-S syllabus 2027 | /cent-s-syllabus-2027 ; Free CEnT-S mock test | /cent-s-mock ; What score you need | /cent-s-passing-score-explained ; CEnT-S dates | /cent-s-important-dates-2027 ; CEnT-S deneme sınavı (Türkçe) | /tr/cents-deneme-sinavi ; Simulazione CEnT-S (in italiano) | /it/simulazione-cent-s
+italian: /it/simulazione-cent-s
 turkish: /tr/cents-deneme-sinavi
 ---
 | Section | Questions | Minutes | Time per question |
@@ -266,7 +268,8 @@ h1: CEnT-S Dates 2027: Exam Calendar and Key Deadlines
 intro: For entry in autumn 2027 there are five test windows, from November 2026 to September 2027. You can sit the CEnT-S once in each of them.
 stats: 5 | test windows ; 29 Jan | first results ; 14:00 | when booking closes ; €55 | per test
 sources: CISIA structure and results dates | https://www.cisiaonline.it/cent/cent-s/struttura-della-prova-e-sillabo ; CISIA test calendar | https://testcisia.it/calendario.php?tolc=cents&l=gb&lingua=inglese ; Universitaly rules for non-EU students | https://www.universitaly.it/studenti-stranieri
-related: CEnT-S exam guide | /cent-s ; How to register | /cent-s-registration-process-2027 ; CEnT-S fees | /cent-s-exam-fees ; Universitaly pre-enrolment | /universitaly-pre-enrollment-guide ; Free CEnT-S mock test | /cent-s-mock ; CEnT-S sınav tarihleri (Türkçe) | /tr/cents-sinav-tarihleri
+related: CEnT-S exam guide | /cent-s ; How to register | /cent-s-registration-process-2027 ; CEnT-S fees | /cent-s-exam-fees ; Universitaly pre-enrolment | /universitaly-pre-enrollment-guide ; Free CEnT-S mock test | /cent-s-mock ; CEnT-S sınav tarihleri (Türkçe) | /tr/cents-sinav-tarihleri ; Test CEnT-S 2027 (in italiano) | /it/cent-s
+italian: /it/cent-s
 turkish: /tr/cents-sinav-tarihleri
 ---
 | Window | Test days | Final results by |
@@ -341,7 +344,8 @@ h1: CEnT-S Registration 2027: Complete CISIA Portal Guide
 intro: You register for the CEnT-S on the CISIA website, not with your university. It takes about 20 minutes if your ID and a photo are ready, and it costs €55.
 stats: €55 | each test ; 1 | booking at a time ; 14:00 | when booking closes ; 0 | cost of pre-enrolment
 sources: CISIA questions and answers | https://www.cisiaonline.it/cent/tutto-sul-CEnT/faq-CEnT ; CISIA test calendar | https://testcisia.it/calendario.php?tolc=cents&l=gb&lingua=inglese ; Universitaly rules for non-EU students | https://www.universitaly.it/studenti-stranieri
-related: CEnT-S exam guide | /cent-s ; CEnT-S dates 2027 | /cent-s-important-dates-2027 ; CEnT-S fees and refunds | /cent-s-exam-fees ; Who can take the CEnT-S | /cent-s-eligibility-criteria ; Universitaly pre-enrolment | /universitaly-pre-enrollment-guide ; How to apply in Italy | /study-in-italy/how-to-apply ; Free CEnT-S mock test | /cent-s-mock ; CEnT-S sınav tarihleri (Türkçe) | /tr/cents-sinav-tarihleri
+related: CEnT-S exam guide | /cent-s ; CEnT-S dates 2027 | /cent-s-important-dates-2027 ; CEnT-S fees and refunds | /cent-s-exam-fees ; Who can take the CEnT-S | /cent-s-eligibility-criteria ; Universitaly pre-enrolment | /universitaly-pre-enrollment-guide ; How to apply in Italy | /study-in-italy/how-to-apply ; Free CEnT-S mock test | /cent-s-mock ; CEnT-S sınav tarihleri (Türkçe) | /tr/cents-sinav-tarihleri ; Test CEnT-S 2027 (in italiano) | /it/cent-s
+italian: /it/cent-s
 turkish: /tr/cents-sinav-tarihleri
 ---
 > Registering for the test is not the same as applying to a university. After the CEnT-S you still have to apply for each degree you want, on that university's own portal.
@@ -440,7 +444,7 @@ related: CEnT-S exam guide | /cent-s ; How to register | /cent-s-registration-pr
 - Anyone who has already finished school, at any age
 - Any nationality, living in any country
 
-Students in their second-to-last year can't take it. CISIA says so clearly, because a score only counts for the next academic year. This is different from the Italian TOLC, which is open a year earlier.
+Students in their second-to-last year usually can't use it, because most universities only count a score from the application year. Politecnico di Milano is an exception: its own page accepts a CEnT-S taken in the second-to-last year. Read the call of your university first. The Italian TOLC is open a year earlier everywhere.
 
 You don't need an Italian tax code, a visa or an English certificate to book.
 
@@ -486,7 +490,7 @@ The CEnT-S opens the door to English-taught degrees in engineering, economics, p
 6. CEnT-S result, which you download from your CISIA account.
 
 ? Is there an age limit for the CEnT-S?
-= There is no upper limit. At the lower end you must be in your last year of school or have finished.
+= There is no upper limit. At the lower end you should be in your last year of school or have finished. Politecnico di Milano also accepts a test taken a year earlier.
 
 ? Can I take the CEnT-S before I finish school?
 = Yes, in your final year. You need the diploma by the time you enrol.
@@ -717,7 +721,8 @@ h1: CEnT-S Preparation Strategy 2027: Study Plan and Tips
 intro: Start with a mock test, study the sections your degree counts, and spend the last month on full tests with the timers on. Below are plans for six months, three months and four weeks.
 stats: 30 | maths and reasoning questions ; 1 h | a day for 3 months ; 2 | full tests a week at the end ; 65 | questions in the new format
 sources: CISIA syllabus | https://www.cisiaonline.it/cent/cent-s/struttura-della-prova-e-sillabo
-related: CEnT-S exam guide | /cent-s ; CEnT-S syllabus 2027 | /cent-s-syllabus-2027 ; Free CEnT-S mock test | /cent-s-mock ; Best books for the CEnT-S | /best-books-for-cent-s-2027 ; CEnT-S sample papers | /cent-s-previous-year-papers-pdf ; CEnT-S dates | /cent-s-important-dates-2027 ; CEnT-S deneme sınavı (Türkçe) | /tr/cents-deneme-sinavi
+related: CEnT-S exam guide | /cent-s ; CEnT-S syllabus 2027 | /cent-s-syllabus-2027 ; Free CEnT-S mock test | /cent-s-mock ; Best books for the CEnT-S | /best-books-for-cent-s-2027 ; CEnT-S sample papers | /cent-s-previous-year-papers-pdf ; CEnT-S dates | /cent-s-important-dates-2027 ; CEnT-S deneme sınavı (Türkçe) | /tr/cents-deneme-sinavi ; Simulazione CEnT-S (in italiano) | /it/simulazione-cent-s
+italian: /it/simulazione-cent-s
 turkish: /tr/cents-deneme-sinavi
 ---
 ## First hour | Do this in the first hour

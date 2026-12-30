@@ -54,13 +54,13 @@ export default function IndexTurkey() {
                 <PWHeroSlider />
             </div>
 
-            <HomeSections text={homeTr as any} turkish />
+            <HomeSections text={homeTr as any} lang="tr" />
 
             <Suspense fallback={null}>
                 <Footer />
             </Suspense>
             <div className="ap-bar-space" />
-            <AppBar turkish />
+            <AppBar lang="tr" />
 
             {isEditMode && (
                 <Suspense fallback={null}>

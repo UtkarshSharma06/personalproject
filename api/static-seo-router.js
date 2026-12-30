@@ -8,6 +8,7 @@ import tolc from '../src/data/guides/tolc.js';
 import italy from '../src/data/guides/italy.js';
 import { homeItSeo } from '../src/data/home-it.js';
 import { homeTrSeo } from '../src/data/home-tr.js';
+import { alternates } from '../src/data/nav.js';
 import { emptyShell, HOME_HEAD, HOME_ROOT } from '../src/data/page-shell.js';
 
 // Per-page SEO metadata and initial SSR content (H1, intro, and visible Related Pages)
@@ -60,6 +61,7 @@ const PAGE_SEO = {
       { href: '/imat-vs-cents-2027', label: 'IMAT vs CEnT-S' },
       { href: '/study-in-italy/without-ielts', label: 'Study in Italy Without IELTS' },
       { href: '/about', label: 'About ItaloStudy' },
+      { href: '/it', label: 'Italiano: simulazioni IMAT e CEnT-S' },
       { href: '/tr', label: 'Türkçe: CEnT-S ve IMAT deneme sınavları' },
     ],
     keyPoints: [
@@ -175,6 +177,7 @@ const PAGE_SEO = {
       { href: '/cent-s', label: 'CEnT-S Exam Ultimate Guide 2027' },
       { href: '/cent-s-syllabus-2027', label: 'CEnT-S Syllabus 2027' },
       { href: '/pricing', label: 'Global Plus All-Access Pass' },
+      { href: '/it/simulazione-cent-s', label: 'Simulazione CEnT-S e domande svolte (italiano)' },
       { href: '/tr/cents-sinavi-sorulari', label: 'CEnT-S sınavı soruları PDF (Türkçe)' },
     ],
     keyPoints: [
@@ -716,11 +719,11 @@ export default function () { return null; }
         ],
       };
       const isHome = rawPath === '';
-      // /tr is the homepage in Turkish
-      const isTurkish = rawPath === 'tr';
-      const isAnyHome = isHome || isTurkish;
+      // /it and /tr are the homepage in Italian and Turkish
+      const lang = rawPath === 'it' || rawPath === 'tr' ? rawPath : 'en';
+      const isAnyHome = isHome || lang !== 'en';
       const labels = pageMeta.labels || {};
-      if (isTurkish) html = html.replace('<html lang="en"', '<html lang="tr"');
+      if (lang !== 'en') html = html.replace('<html lang="en"', `<html lang="${lang}"`);
       let jsonLdScripts = isAnyHome ? '' : `\n  <script data-ssr-schema="breadcrumb" type="application/ld+json">${JSON.stringify(breadcrumbsLd)}</script>`;
 
       if (pageMeta.faqs && pageMeta.faqs.length > 0) {
@@ -776,7 +779,7 @@ export default function () { return null; }
         'url': pageMeta.canonical,
         'name': pageMeta.title,
         'description': pageMeta.description,
-        'inLanguage': isTurkish ? 'tr' : 'en',
+        'inLanguage': lang,
         'dateModified': '2026-12-28',
         'isPartOf': { '@id': 'https://italostudy.com/#website' },
         'publisher': { '@id': 'https://italostudy.com/#organization' },
@@ -815,22 +818,15 @@ export default function () { return null; }
         jsonLdScripts += `\n  <script data-ssr-schema="speakable" type="application/ld+json">${JSON.stringify(speakableLd)}</script>`;
       }
 
-      // Only the homepage and these two pages (React) exist in other languages; the static pages carry their own tags
-      const turkish = {
-        'cent-s-previous-year-papers-pdf': 'tr/cents-sinavi-sorulari',
-        'cent-s-important-dates-2027': 'tr/cents-sinav-tarihleri',
-      }[rawPath];
-      const languages = ['', 'it', 'tr'].includes(rawPath)
-        ? [['en', ''], ['it', 'it'], ['tr', 'tr'], ['x-default', '']]
-        : turkish ? [['en', rawPath], ['tr', turkish], ['x-default', rawPath]] : null;
+      // The homepage and the React pages with an Italian or Turkish version. The static pages carry their own tags
+      const languages = alternates(`/${rawPath}`);
       const hreflang = languages
-        ? languages
-          .map(([lang, slug]) => `\n  <link rel="alternate" hreflang="${lang}" href="https://italostudy.com/${slug}" />`).join('')
+        ? languages.map(([l, page]) => `\n  <link rel="alternate" hreflang="${l}" href="https://italostudy.com${page}" />`).join('')
         : '';
 
       // The font of the pages built with src/components/apple
       const fontPreload = isAnyHome || rawPath === 'app' || rawPath === 'blog'
-        ? '\n  <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>' + (isTurkish ? '\n  <link rel="preload" href="/fonts/inter-turkish.woff2" as="font" type="font/woff2" crossorigin>' : '')
+        ? '\n  <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>' + (lang === 'tr' ? '\n  <link rel="preload" href="/fonts/inter-turkish.woff2" as="font" type="font/woff2" crossorigin>' : '')
         : '';
 
       const headHtml = `${fontPreload}${hreflang}${jsonLdScripts}\n`;

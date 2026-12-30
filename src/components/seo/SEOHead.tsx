@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import { Helmet } from "react-helmet-async";
 import { CORE_KEYWORDS } from '@/lib/seo-keywords';
+import { alternates } from '@/data/nav';
 
 /* ─── Types ─── */
 
@@ -44,12 +45,6 @@ export interface SEOHeadProps {
 
 /* ─── Component ─── */
 
-/** English pages with a real Turkish version (plain HTML files in public/tr) */
-const turkishPages: Record<string, string> = {
-    '/cent-s-previous-year-papers-pdf': '/tr/cents-sinavi-sorulari',
-    '/cent-s-important-dates-2027': '/tr/cents-sinav-tarihleri',
-};
-
 const SEOHead = ({
     title,
     description,
@@ -87,6 +82,11 @@ const SEOHead = ({
 
 
     const derivedCanonical = canonicalUrl || `https://italostudy.com${cleanCurrentPath}`;
+
+    /* The matching Italian and Turkish pages, or the address the other languages would have */
+    const suffix = cleanBasePath === '/' ? '' : cleanBasePath;
+    const hreflang: string[][] = alternates(cleanCurrentPath) ||
+        [['en', suffix], ['it', `/it${suffix}`], ['tr', `/tr${suffix}`], ['x-default', suffix]];
 
     /* Language code for <html lang> */
     const langCode = locale.split('_')[0];
@@ -199,13 +199,10 @@ const SEOHead = ({
             <meta name="apple-mobile-web-app-capable" content="yes" />
             <meta name="apple-mobile-web-app-title" content="ItaloStudy" />
 
-            {/* hreflang — multilingual SEO */}
-            <link rel="alternate" hrefLang="en" href={`https://italostudy.com${cleanBasePath === '/' ? '' : cleanBasePath}`} />
-            {!turkishPages[cleanBasePath] && (
-                <link rel="alternate" hrefLang="it" href={`https://italostudy.com/it${cleanBasePath === '/' ? '' : cleanBasePath}`} />
-            )}
-            <link rel="alternate" hrefLang="tr" href={`https://italostudy.com${turkishPages[cleanBasePath] || `/tr${cleanBasePath === '/' ? '' : cleanBasePath}`}`} />
-            <link rel="alternate" hrefLang="x-default" href={`https://italostudy.com${cleanBasePath === '/' ? '' : cleanBasePath}`} />
+            {/* hreflang */}
+            {hreflang.map(([lang, path]) => (
+                <link key={lang} rel="alternate" hrefLang={lang} href={`https://italostudy.com${path}`} />
+            ))}
 
             {/* FAQ Schema */}
             {faqSchema && (

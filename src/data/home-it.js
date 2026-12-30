@@ -15,19 +15,19 @@ export const homeIt = {
     },
     shortcutsLabel: 'Pagine più usate',
     shortcuts: [
-        ['timer', 'Simulazione IMAT', '/imat-mock'],
-        ['papers', 'Prove IMAT passate', '/imat-past-papers'],
-        ['calculator', 'Calcolo punteggio IMAT', '/imat-score-calculator'],
-        ['list', 'Programma IMAT', '/imat-syllabus-2027'],
-        ['mock', 'Simulazione CEnT‑S', '/cent-s-mock'],
-        ['paper', 'Esempi di domande CEnT‑S', '/cent-s-previous-year-papers-pdf'],
-        ['dates', 'Date CEnT‑S 2027', '/cent-s-important-dates-2027'],
+        ['timer', 'Simulazione IMAT', '/it/simulazione-imat'],
+        ['papers', 'Prove IMAT passate', '/it/simulazione-imat#prove-anni-passati'],
+        ['calculator', 'Calcolo punteggio IMAT', '/it/imat#calcolo-punteggio'],
+        ['list', 'Medicina in inglese', '/it/medicina-in-inglese'],
+        ['mock', 'Simulazione CEnT‑S', '/it/simulazione-cent-s'],
+        ['paper', 'Domande CEnT‑S svolte', '/it/simulazione-cent-s#domande-svolte'],
+        ['dates', 'Date CEnT‑S 2027', '/it/cent-s#date'],
         ['book', 'Libri CEnT‑S in PDF', '/cent-s-exam-preparation-book-pdf-free-download']
     ],
     exam: {
         title: ['Simulazioni con webcam accesa.', 'Il tempo scorre come al test.'],
         text: 'CEnT‑S e IMAT dall’inizio alla fine, con i tempi e i punteggi veri.',
-        links: [['Simulazione CEnT‑S gratis', '/cent-s-mock'], ['Simulazione IMAT gratis', '/imat-mock'], ['Tutti i piani', '/pricing#global-plus']],
+        links: [['Simulazione CEnT‑S gratis', '/it/simulazione-cent-s'], ['Simulazione IMAT gratis', '/it/simulazione-imat'], ['Tutti i piani', '/pricing#global-plus']],
         alts: [
             'Una simulazione CEnT-S su ItaloStudy: domanda di ragionamento con figura, tempo rimasto ed elenco delle domande',
             'Pannello di controllo della simulazione con webcam, volto, telefono e schermo'
@@ -62,14 +62,14 @@ export const homeIt = {
         cents: {
             title: 'Esempi di domande CEnT‑S.',
             text: 'Il CISIA non ha pubblicato prove CEnT‑S degli anni passati. Usa le domande di esempio nel formato 2027.',
-            links: [['Esempi di domande', '/cent-s-previous-year-papers-pdf'], ['Domande in PDF', '/cent-s-exam-preparation-book-pdf-free-download']],
+            links: [['Domande svolte in italiano', '/it/simulazione-cent-s#domande-svolte'], ['Domande in PDF', '/cent-s-exam-preparation-book-pdf-free-download']],
             sections: ['Lettura', 'Matematica', 'Ragionamento', 'Biologia', 'Chimica', 'Fisica']
         },
-        imat: { title: 'Prove IMAT dal 2011 al 2026.', text: 'I PDF ufficiali di ogni anno, con le risposte.', link: ['Apri le prove', '/imat-past-papers'] },
+        imat: { title: 'Prove IMAT dal 2011 al 2026.', text: 'I PDF ufficiali di ogni anno, con le risposte.', link: ['Apri le prove', '/it/simulazione-imat#prove-anni-passati'] },
         score: {
             title: 'Calcolo del punteggio IMAT.',
             text: 'Inserisci risposte giuste e sbagliate e confronta il punteggio con i minimi del 2026.',
-            link: ['Calcola il punteggio', '/imat-score-calculator'],
+            link: ['Calcola il punteggio', '/it/imat#calcolo-punteggio'],
             marks: [['Giusta', '+1,5'], ['Sbagliata', '−0,4'], ['In bianco', '0']]
         },
         tolc: {
@@ -165,20 +165,20 @@ export const homeIt = {
         note: 'Recensioni tradotte dall’inglese.'
     },
     guides: {
-        title: ['Guide gratuite, in inglese.', 'Dall’iscrizione al test alle tasse.'],
+        title: ['Guide gratuite.', 'Dall’iscrizione al test alle tasse.'],
         groups: [
             {
                 title: 'IMAT 2027',
                 links: [
-                    ['Guida IMAT 2027', '/imat'],
+                    ['Test IMAT 2027', '/it/imat'],
+                    ['Simulazione IMAT e prove passate', '/it/simulazione-imat'],
+                    ['Medicina in inglese', '/it/medicina-in-inglese'],
                     ['Programma IMAT', '/imat-syllabus-2027'],
                     ['Struttura del test IMAT', '/imat-exam-pattern-2027'],
                     ['Data IMAT 2027', '/imat-exam-dates-2027'],
                     ['Iscrizione IMAT', '/imat-registration-2027'],
                     ['Punteggi minimi IMAT', '/imat-cutoff-trends-2027'],
-                    ['Prove IMAT passate', '/imat-past-papers'],
-                    ['Simulazione IMAT', '/imat-mock'],
-                    ['Calcolo punteggio IMAT', '/imat-score-calculator'],
+                    ['Calcolatrice IMAT per materia', '/imat-score-calculator'],
                     ['Libri per l’IMAT', '/imat-preparation-books'],
                     ['Cosa c’è al posto del TOLC‑MED', '/tolc-med-vs-imat']
                 ]
@@ -186,14 +186,14 @@ export const homeIt = {
             {
                 title: 'CEnT‑S 2027',
                 links: [
-                    ['Guida CEnT‑S 2027', '/cent-s'],
+                    ['Test CEnT‑S 2027', '/it/cent-s'],
+                    ['Simulazione CEnT‑S e domande svolte', '/it/simulazione-cent-s'],
                     ['Programma CEnT‑S', '/cent-s-syllabus-2027'],
                     ['Struttura del test CEnT‑S', '/cent-s-exam-pattern-2027'],
                     ['Date CEnT‑S 2027', '/cent-s-important-dates-2027'],
                     ['Iscrizione CEnT‑S', '/cent-s-registration-process-2027'],
                     ['Costo del CEnT‑S', '/cent-s-exam-fees'],
                     ['Punteggi minimi CEnT‑S', '/cent-s-cutoff-2027'],
-                    ['Simulazione CEnT‑S', '/cent-s-mock'],
                     ['Libri per il CEnT‑S', '/best-books-for-cent-s-2027'],
                     ['IMAT o CEnT‑S?', '/imat-vs-cents-2027']
                 ]
@@ -227,18 +227,18 @@ export const homeIt = {
         title: 'Le domande degli studenti',
         link: 'Scrivici',
         items: [
-            { question: 'C’è una simulazione IMAT gratis?', answer: 'Sì. Con un account gratuito fai una simulazione completa e cinque domande al giorno. In più trovi le prove ufficiali degli anni passati in PDF, dal 2011 al 2026.', link: ['Simulazione IMAT', '/imat-mock'] },
-            { question: 'Che cos’è l’IMAT?', answer: 'È il test per i corsi di medicina, odontoiatria e veterinaria in inglese nelle università statali italiane. Sono 60 domande in 100 minuti e si fa una volta l’anno, a settembre.', link: ['Guida IMAT', '/imat'] },
+            { question: 'C’è una simulazione IMAT gratis?', answer: 'Sì. Con un account gratuito fai una simulazione completa e cinque domande al giorno. In più trovi le prove ufficiali degli anni passati in PDF, dal 2011 al 2026.', link: ['Simulazione IMAT', '/it/simulazione-imat'] },
+            { question: 'Che cos’è l’IMAT?', answer: 'È il test per i corsi di medicina, odontoiatria e veterinaria in inglese nelle università statali italiane. Sono 60 domande in 100 minuti e si fa una volta l’anno, a settembre.', link: ['Test IMAT', '/it/imat'] },
             { question: 'Quando si fa l’IMAT 2027?', answer: 'La data non è ancora uscita. È probabile settembre 2027. Nel 2026 il test è stato il 29 settembre e il decreto con la data è uscito il 6 agosto.', link: ['Date IMAT', '/imat-exam-dates-2027'] },
-            { question: 'Che cos’è il CEnT-S?', answer: 'È il test CISIA per i corsi in inglese di ingegneria, economia, farmacia e scienze. Ha 65 domande in 140 minuti, costa 55 euro e ci si iscrive sul sito del CISIA. Da novembre 2025 ha preso il posto dei TOLC in inglese.', link: ['Guida CEnT‑S', '/cent-s'] },
-            { question: 'CEnT-S o TOLC: quale devo fare?', answer: 'Dipende dalla lingua del corso. Per un corso in inglese di solito serve il CEnT-S, per un corso in italiano il TOLC. Controlla il bando: alcuni corsi accettano tutti e due.', link: ['Guida al TOLC', '/tolc-exam-ultimate-guide-2027'] },
-            { question: 'Il CEnT-S vale per medicina?', answer: 'No. Per medicina in inglese serve l’IMAT nelle università statali, mentre quelle private hanno un loro test. Per medicina in italiano c’è il semestre filtro.', link: ['IMAT o CEnT‑S?', '/imat-vs-cents-2027'] },
+            { question: 'Che cos’è il CEnT-S?', answer: 'È il test CISIA per i corsi in inglese di ingegneria, economia, farmacia e scienze. Ha 65 domande in 140 minuti, costa 55 euro e ci si iscrive sul sito del CISIA. Da novembre 2025 ha preso il posto dei TOLC in inglese.', link: ['Test CEnT‑S', '/it/cent-s'] },
+            { question: 'CEnT-S o TOLC: quale devo fare?', answer: 'Dipende dalla lingua del corso. Per un corso in inglese di solito serve il CEnT-S, per un corso in italiano il TOLC. Controlla il bando: alcuni corsi accettano tutti e due.', link: ['CEnT‑S o TOLC', '/it/cent-s#cent-s-o-tolc'] },
+            { question: 'Il CEnT-S vale per medicina?', answer: 'No. Per medicina in inglese serve l’IMAT nelle università statali, mentre quelle private hanno un loro test. Per medicina in italiano c’è il semestre filtro.', link: ['Medicina in inglese', '/it/medicina-in-inglese'] },
             { question: 'Il TOLC-MED esiste ancora?', answer: 'No. Per i corsi di medicina in italiano dal 2025/26 c’è il semestre filtro: il primo semestre è aperto a tutti e si entra in graduatoria con tre esami nazionali di biologia, chimica e fisica.', link: ['Cosa c’è al posto del TOLC‑MED', '/tolc-med-vs-imat'] },
-            { question: 'Come si calcola il punteggio IMAT?', answer: 'Ogni risposta giusta vale 1,5 punti, ogni errore toglie 0,4 e una risposta in bianco vale 0. Il massimo è 90.', link: ['Calcolo punteggio IMAT', '/imat-score-calculator'] },
-            { question: 'Quanti punti servono per entrare a medicina in inglese?', answer: 'Nella prima graduatoria del 2026, per i posti UE, i minimi andavano da 65,1 a Cagliari a 74,9 a Milano, su 90. Ogni anno cambiano.', link: ['Punteggi minimi IMAT', '/imat-cutoff-trends-2027'] },
-            { question: 'Dove trovo le prove CEnT-S degli anni passati?', answer: 'Il CISIA non le ha pubblicate. La cosa più vicina è una simulazione con le stesse sezioni, gli stessi tempi e lo stesso punteggio.', link: ['Esempi di domande CEnT‑S', '/cent-s-previous-year-papers-pdf'] },
+            { question: 'Come si calcola il punteggio IMAT?', answer: 'Ogni risposta giusta vale 1,5 punti, ogni errore toglie 0,4 e una risposta in bianco vale 0. Il massimo è 90.', link: ['Calcolo punteggio IMAT', '/it/imat#calcolo-punteggio'] },
+            { question: 'Quanti punti servono per entrare a medicina in inglese?', answer: 'Nella prima graduatoria del 2026, per i posti UE, i minimi andavano da 65,1 a Cagliari a 74,9 a Milano, su 90. Ogni anno cambiano.', link: ['Punteggi minimi IMAT', '/it/imat#punteggio-minimo'] },
+            { question: 'Dove trovo le prove CEnT-S degli anni passati?', answer: 'Il CISIA non le ha pubblicate. La cosa più vicina è una simulazione con le stesse sezioni, gli stessi tempi e lo stesso punteggio.', link: ['Domande CEnT‑S svolte', '/it/simulazione-cent-s'] },
             { question: 'Quanto costa l’università in Italia?', answer: 'Nelle università statali dipende dall’ISEE. Sotto i 22.000 euro non si paga il contributo universitario, e diversi atenei hanno una soglia più alta. Restano la tassa regionale e il bollo.', link: ['Tasse e borse di studio', '/study-in-italy/tuition-fees-2027'] },
-            { question: 'Il sito è in italiano?', answer: 'Questa pagina sì. Le domande, le simulazioni, i libri e le guide sono in inglese, perché CEnT-S e IMAT si fanno in inglese.', link: ['Tutte le guide', '/resources'] },
+            { question: 'Il sito è in italiano?', answer: 'In parte. Questa pagina e le guide principali a IMAT e CEnT-S sono in italiano. Le domande, le simulazioni e i libri sono in inglese, perché i due test si fanno in inglese.', link: ['Tutte le guide', '/resources'] },
             { question: 'C’è un codice sconto?', answer: 'Sì. NEW30 toglie il 30% da tutti i piani e i corsi. Scrivilo nella casella del coupon quando paghi.', link: ['Piani e prezzi', '/pricing'] },
             { question: 'Che cos’è ItaloStudy?', answer: 'È una piattaforma online per preparare i test d’ingresso delle università italiane. Ha simulazioni, domande, prove passate, libri e video corsi per CEnT-S e IMAT, e guide per il TOLC.', link: ['Chi siamo', '/about'] }
         ]

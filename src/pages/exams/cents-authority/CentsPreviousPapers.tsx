@@ -28,7 +28,7 @@ import CmsPageWrapper from '@/components/cms/CmsPageWrapper';
 import EditableText from '@/components/cms/EditableText';
 import EditableFile from '@/components/cms/EditableFile';
 import KnowledgeHubSidebar from '@/components/exams/KnowledgeHubSidebar';
-import TurkishLinks from '@/components/seo/TurkishLinks';
+import LanguageLinks from '@/components/seo/LanguageLinks';
 import PageNavigation from '@/components/exams/PageNavigation';
 import { centsLinks } from '@/lib/nav-links';
 import { getBreadcrumbSchema } from '@/utils/seo-schemas';
@@ -256,7 +256,7 @@ export default function CentsPreviousPapers() {
                                             </div>
                                         ))}
                                     </div>
-                                    <TurkishLinks first="/tr/cents-sinavi-sorulari" className="mt-6" />
+                                    <LanguageLinks it="/it/simulazione-cent-s" tr="/tr/cents-sinavi-sorulari" className="mt-6" />
                                 </section>
 
                                 {/* Online Simulation CTA */}

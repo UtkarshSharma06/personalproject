@@ -12,16 +12,16 @@ import tailwind from 'tailwindcss';
 import loadConfig from 'tailwindcss/loadConfig.js';
 import { pages } from './pages.mjs';
 import * as t from './template.mjs';
-import * as tr from './tr.mjs';
-import { turkishPages } from '../../src/data/nav-tr.js';
+import { translate } from './translate.mjs';
+import { alternates, languageOf, nav, versions } from '../../src/data/nav.js';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(here, '../..');
 const read = (p) => fs.readFileSync(path.join(root, p), 'utf8');
 
 const js = transformSync(read('src/lib/nav-links.ts'), { loader: 'ts', format: 'esm' }).code;
-const nav = await import('data:text/javascript;base64,' + Buffer.from(js).toString('base64'));
-const links = { imat: nav.imatLinks, cents: nav.centsLinks, tolc: nav.tolcLinks, italy: nav.studyItalyLinks };
+const menu = await import('data:text/javascript;base64,' + Buffer.from(js).toString('base64'));
+const links = { imat: menu.imatLinks, cents: menu.centsLinks, tolc: menu.tolcLinks, italy: menu.studyItalyLinks };
 
 // Link straight to the final address of anything vercel.json redirects.
 const redirects = new Map(JSON.parse(read('vercel.json')).redirects.map((r) => [r.source, r.destination]));
@@ -33,34 +33,44 @@ const fill = (html, name, content, file) => {
   return html.replace(re, () => `<!-- site:${name} -->\n${content}\n<!-- /site:${name} -->`);
 };
 
+// The page's hreflang tags, from the page pairs in src/data/nav-it.js and nav-tr.js
+const hreflang = (html, pairs, file) => {
+  const tags = /( *)<link rel="alternate" hreflang="[^>]*>(\s*<link rel="alternate" hreflang="[^>]*>)*/;
+  if (!tags.test(html)) throw new Error(`${file}: expected hreflang tags`);
+  return html.replace(tags, (_, indent) => pairs.map(([l, p]) => `${indent}<link rel="alternate" hreflang="${l}" href="https://italostudy.com${p}">`).join('\n'));
+};
+
 const year = new Date().getFullYear();
 const out = new Map();
 for (const [slug, page] of Object.entries(pages)) {
   const file = `public/${slug}.html`;
   let html = read(file);
-  const turkish = turkishPages[`/${slug}`];
-  if (page.lang === 'tr') {
-    const opts = { links: tr.links, url, lang: 'tr', alt: page.alt, examPaths: tr.examPaths };
-    html = fill(html, 'header', tr.translate(t.header(opts)), file);
-    html = fill(html, 'links', t.linkColumns({ heading: 'Sıradaki sayfalar', columns: page.guide.map((k) => tr.columns[k]), url, slug }), file);
-    html = fill(html, 'footer', tr.translate(t.footer({ links: tr.links, url, year, lang: 'tr', alt: page.alt })), file);
+  const at = versions(`/${slug}`);
+  const lang = languageOf(`/${slug}`);
+  const pairs = alternates(`/${slug}`);
+  if (pairs) html = hreflang(html, pairs, file);
+  if (lang) {
+    const { columns, examPaths, links: own, linksHeading } = nav[lang];
+    html = fill(html, 'header', translate(t.header({ links: own, url, lang, at, examPaths }), lang), file);
+    html = fill(html, 'links', t.linkColumns({ heading: linksHeading, columns: page.guide.map((k) => columns[k]), url, slug }), file);
+    html = fill(html, 'footer', translate(t.footer({ links: own, url, year, lang, at }), lang), file);
     out.set(file, html);
     continue;
   }
   if (page.guide) {
-    html = fill(html, 'header', t.header({ links, url, turkish }), file);
+    html = fill(html, 'header', t.header({ links, url, at }), file);
     html = fill(html, 'links', t.guideLinks({ sets: page.guide, links, url, slug }), file);
-    html = fill(html, 'footer', t.footer({ links, url, year, turkish }), file);
+    html = fill(html, 'footer', t.footer({ links, url, year, at }), file);
     out.set(file, html);
     continue;
   }
   for (const [label, id] of page.tabs) {
     if (html.split(`id="${id}"`).length !== 2) throw new Error(`${file}: tab "${label}" needs exactly one id="${id}"`);
   }
-  html = fill(html, 'header', t.header({ links, url, turkish, tabs: page.tabs }), file);
+  html = fill(html, 'header', t.header({ links, url, at, tabs: page.tabs }), file);
   html = fill(html, 'sidebar', t.sidebar({ hub: page.hub, links, url, slug }), file);
   html = fill(html, 'breadcrumbs', t.breadcrumbs({ ...page, url }), file);
-  html = fill(html, 'footer', t.footer({ links, url, year, turkish }), file);
+  html = fill(html, 'footer', t.footer({ links, url, year, at }), file);
   out.set(file, html);
 }
 

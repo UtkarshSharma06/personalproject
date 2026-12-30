@@ -53,7 +53,7 @@ const bar = `<!-- promo:start (scripts/promo, npm run build:promo) -->
 <script>${js}</script>
 <!-- promo:end -->`;
 
-const pages = ['index.html', ...['public', 'public/tr'].flatMap((d) => fs.readdirSync(path.join(root, d)).filter((f) => f.endsWith('.html')).map((f) => `${d}/${f}`))];
+const pages = ['index.html', ...['public', 'public/it', 'public/tr'].flatMap((d) => fs.readdirSync(path.join(root, d)).filter((f) => f.endsWith('.html')).map((f) => `${d}/${f}`))];
 let n = 0;
 for (const file of pages) {
   const html = read(file);

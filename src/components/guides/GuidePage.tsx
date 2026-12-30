@@ -4,7 +4,7 @@ import { ChevronRight, HelpCircle } from 'lucide-react';
 import Layout from '@/components/Layout';
 import SEOHead from '@/components/seo/SEOHead';
 import FAQSchema from '@/components/seo/FAQSchema';
-import TurkishLinks from '@/components/seo/TurkishLinks';
+import LanguageLinks from '@/components/seo/LanguageLinks';
 import CTASection from '@/components/exams/CTASection';
 import KnowledgeHubSidebar from '@/components/exams/KnowledgeHubSidebar';
 import PageNavigation from '@/components/exams/PageNavigation';
@@ -25,6 +25,7 @@ export interface Guide {
     label: string;
     h1: string;
     intro: string;
+    italian?: string;
     turkish?: string;
     stats: string[][];
     sources: string[][];
@@ -152,7 +153,7 @@ export default function GuidePage({ guides, cluster }: { guides: Record<string, 
                                     </div>
                                 )}
                                 {guide.lead.map((block, i) => <BlockView key={i} block={block} />)}
-                                {guide.turkish && <TurkishLinks first={guide.turkish} />}
+                                {(guide.italian || guide.turkish) && <LanguageLinks it={guide.italian} tr={guide.turkish} />}
                             </section>
 
                             {guide.sections.map(({ id, heading, blocks }) => (

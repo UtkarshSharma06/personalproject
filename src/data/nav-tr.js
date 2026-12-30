@@ -44,6 +44,7 @@ const italy = [
 const as = (list) => list.map(([label, path]) => ({ label, path }));
 export const links = { imat: as(imat), cents: as(cents), tolc: as(tolc), italy: as(italy) };
 export const examPaths = { imat: '/tr/imat', cents: HUB, tolc: '/tolc-exam-ultimate-guide-2027' };
+export const linksHeading = 'Sıradaki sayfalar';
 export const columns = { imat: ['IMAT ve tıp', [...imat, ['Universitaly ön kayıt', '/universitaly-pre-enrollment-guide'], ['Harçlar ve burslar', '/study-in-italy/tuition-fees-2027']]], cents: ['CEnT-S', cents], italy: ['İtalya’da okumak', italy] };
 
 /** Turkish for the words in the shared header and footer, by their English text */
@@ -69,22 +70,23 @@ export const labels = {
   'Doubtster video explanations': 'Doubtster video çözümleri',
 };
 
-/** English pages that have a Turkish version. The language menu switches between the two. */
-export const turkishPages = {
+/** English page → the same page in Turkish. These two carry hreflang tags. */
+export const pages = {
+  '/': '/tr',
   '/imat': '/tr/imat',
-  '/cent-s': HUB,
   '/cent-s-free-practice-test': '/tr/cents-deneme-sinavi',
   '/cent-s-previous-year-papers-pdf': '/tr/cents-sinavi-sorulari',
   '/cent-s-important-dates-2027': '/tr/cents-sinav-tarihleri',
+};
+/** English page → the closest Turkish page. Only for the language menu. */
+export const related = {
+  '/cent-s': HUB,
   '/cent-s-for-turkish-students': HUB,
   '/study-in-italy-guide-2027': '/tr/italyada-tip-okumak',
 };
 
-/** Turkish for a word of the shared header or footer; unknown words stay as they are */
-export const inTurkish = (text) => words[text] ?? labels[text] ?? text;
-
 /** The Turkish pages, for link rows on related English pages and Turkish articles */
-export const turkishGuides = [
+export const guides = [
   { href: '/tr/cents-sinavi-sorulari', label: 'CEnT-S soruları PDF' },
   { href: '/tr/cents-deneme-sinavi', label: 'CEnT-S deneme sınavı' },
   { href: '/tr/cents-sinav-tarihleri', label: 'CEnT-S sınav tarihleri' },
@@ -93,4 +95,4 @@ export const turkishGuides = [
 ];
 
 /** Blog articles written in Turkish */
-export const turkishArticles = ['cent-s-2027-sinavi-rehberi', 'turkiye-den-italya-da-okumak-2026-turk-ogrenciler-tam-rehber'];
+export const articles = ['cent-s-2027-sinavi-rehberi', 'turkiye-den-italya-da-okumak-2026-turk-ogrenciler-tam-rehber'];

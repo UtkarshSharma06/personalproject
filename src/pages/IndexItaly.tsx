@@ -52,13 +52,13 @@ export default function IndexItaly() {
                 <PWHeroSlider />
             </div>
 
-            <HomeSections text={homeIt as any} />
+            <HomeSections text={homeIt as any} lang="it" />
 
             <Suspense fallback={null}>
                 <Footer />
             </Suspense>
             <div className="ap-bar-space" />
-            <AppBar />
+            <AppBar lang="it" />
 
             {isEditMode && (
                 <Suspense fallback={null}>

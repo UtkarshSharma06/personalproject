@@ -430,7 +430,7 @@ The TOLC is only one part. A student with a foreign diploma also needs:
 ## Early test | Taking it a year early
 Italian students often sit a TOLC in their fourth year to see where they stand. A result is accepted everywhere at least for the calendar year in which you took it. Some universities also accept it for the next intake. The call has to say so in writing.
 
-The CEnT-S is stricter: you can't take it in your second-to-last year at all.
+The CEnT-S is stricter. Most universities want a score from your last year of school or later. Politecnico di Milano is an exception and accepts one from the year before.
 
 ? Can foreign students take the TOLC?
 = Yes. There is no nationality rule. The test is in Italian.

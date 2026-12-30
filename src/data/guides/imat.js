@@ -10,7 +10,8 @@ h1: IMAT Exam Dates 2027: When Is the IMAT?
 intro: The Italian ministry hasn't published the IMAT 2027 date yet. September 2027 is likely, with the official decree in early August. In 2026 the test was on 29 September.
 stats: Sept | expected month ; Early Aug | decree expected ; 13:30 | start in Italy in 2026 ; 1 | test a year
 sources: MUR decree 1005 of 6 August 2026 | https://www.mur.gov.it/it/atti-e-normativa/decreto-ministeriale-n-1005-del-06-08-2026 ; Universitaly | https://www.universitaly.it/studenti-stranieri
-related: IMAT exam guide | /imat ; IMAT registration | /imat-registration-2027 ; IMAT cut-offs | /imat-cutoff-trends-2027 ; IMAT past papers | /imat-past-papers ; Universitaly pre-enrolment | /universitaly-pre-enrollment-guide ; IMAT sınavı (Türkçe) | /tr/imat
+related: IMAT exam guide | /imat ; IMAT registration | /imat-registration-2027 ; IMAT cut-offs | /imat-cutoff-trends-2027 ; IMAT past papers | /imat-past-papers ; Universitaly pre-enrolment | /universitaly-pre-enrollment-guide ; IMAT sınavı (Türkçe) | /tr/imat ; Test IMAT 2027 (in italiano) | /it/imat
+italian: /it/imat
 turkish: /tr/imat
 ---
 | Year | IMAT date |
@@ -97,7 +98,8 @@ h1: IMAT Registration 2027: Complete Step-by-Step Guide
 intro: You register for the IMAT on Universitaly, the ministry's website, in late August and early September. In 2026 it was open for 15 days and cost €130. The 2027 dates and fee will be in the decree expected in August.
 stats: 15 days | registration window in 2026 ; €130 | fee in 2026 ; 17 | test universities in Italy ; 25 | places abroad
 sources: MUR decree 1005 of 6 August 2026 | https://www.mur.gov.it/it/atti-e-normativa/decreto-ministeriale-n-1005-del-06-08-2026 ; Universitaly rules for non-EU students | https://www.universitaly.it/studenti-stranieri
-related: IMAT exam guide | /imat ; IMAT dates 2027 | /imat-exam-dates-2027 ; Who can take the IMAT | /imat-eligibility-criteria-2027 ; IMAT cut-offs | /imat-cutoff-trends-2027 ; Universitaly pre-enrolment | /universitaly-pre-enrollment-guide ; IMAT from India | /imat-from-india ; Medicine from Pakistan | /study-medicine-italy-from-pakistan ; Medicine from Bangladesh | /study-medicine-italy-from-bangladesh ; IMAT sınavı (Türkçe) | /tr/imat
+related: IMAT exam guide | /imat ; IMAT dates 2027 | /imat-exam-dates-2027 ; Who can take the IMAT | /imat-eligibility-criteria-2027 ; IMAT cut-offs | /imat-cutoff-trends-2027 ; Universitaly pre-enrolment | /universitaly-pre-enrollment-guide ; IMAT from India | /imat-from-india ; Medicine from Pakistan | /study-medicine-italy-from-pakistan ; Medicine from Bangladesh | /study-medicine-italy-from-bangladesh ; IMAT sınavı (Türkçe) | /tr/imat ; Test IMAT 2027 (in italiano) | /it/imat
+italian: /it/imat
 turkish: /tr/imat
 ---
 > Two things on Universitaly have similar names. **Pre-enrolment** is for the visa and only non-EU students living abroad do it. **IMAT registration** is for the test and everybody does it. Doing one doesn't do the other.
@@ -181,7 +183,8 @@ h1: IMAT Eligibility Criteria 2027: Complete Requirements Checklist
 intro: To take the IMAT you need a school diploma that lets you enter university in your own country, normally after 12 years of school. There is no upper age limit and no minimum school grade set by the ministry.
 stats: 12 | years of school, as a rule ; None | upper age limit ; 0 | attempts limit ; 1 | university for non-EU candidates
 sources: MUR decree 1005 of 6 August 2026 | https://www.mur.gov.it/it/atti-e-normativa/decreto-ministeriale-n-1005-del-06-08-2026 ; Universitaly rules for non-EU students | https://www.universitaly.it/studenti-stranieri
-related: IMAT exam guide | /imat ; IMAT registration | /imat-registration-2027 ; IMAT from India | /imat-from-india ; Medicine from Pakistan | /study-medicine-italy-from-pakistan ; Medicine from Bangladesh | /study-medicine-italy-from-bangladesh ; Türkiye'den İtalya'da tıp | /tr/italyada-tip-okumak
+related: IMAT exam guide | /imat ; IMAT registration | /imat-registration-2027 ; IMAT from India | /imat-from-india ; Medicine from Pakistan | /study-medicine-italy-from-pakistan ; Medicine from Bangladesh | /study-medicine-italy-from-bangladesh ; Türkiye'den İtalya'da tıp | /tr/italyada-tip-okumak ; Medicina in inglese (in italiano) | /it/medicina-in-inglese
+italian: /it/medicina-in-inglese
 turkish: /tr/italyada-tip-okumak
 ---
 ## Diploma | Your school diploma
@@ -255,7 +258,8 @@ h1: IMAT Exam Pattern 2027: Format, Structure and Marking Scheme
 intro: The IMAT has 60 multiple-choice questions in 100 minutes, on paper. Biology and chemistry are 38 of them. You get 1.5 points for a right answer and lose 0.4 for a wrong one.
 stats: 60 | questions ; 100 min | test time ; 90 | highest score ; +1.5 / -0.4 | right / wrong
 sources: MUR decree 1005 of 6 August 2026 | https://www.mur.gov.it/it/atti-e-normativa/decreto-ministeriale-n-1005-del-06-08-2026 ; IMAT 2026 syllabus | https://www.mur.gov.it/sites/default/files/2026-08/Decreto%20Ministeriale%20n.%201005%20Allegato%20A.pdf
-related: IMAT exam guide | /imat ; IMAT syllabus 2027 | /imat-syllabus-2027 ; IMAT past papers | /imat-past-papers ; IMAT score calculator | /imat-score-calculator ; Free IMAT mock test | /imat-mock ; IMAT sınavı (Türkçe) | /tr/imat
+related: IMAT exam guide | /imat ; IMAT syllabus 2027 | /imat-syllabus-2027 ; IMAT past papers | /imat-past-papers ; IMAT score calculator | /imat-score-calculator ; Free IMAT mock test | /imat-mock ; IMAT sınavı (Türkçe) | /tr/imat ; Test IMAT 2027 (in italiano) | /it/imat
+italian: /it/imat
 turkish: /tr/imat
 ---
 | Section | Questions | Points |
@@ -347,7 +351,8 @@ h1: IMAT Cutoff Scores 2027: University-Wise Data
 intro: In the first round of 2026, EU cut-offs for medicine went from 65.1 in Cagliari to 74.9 in Milan. That is about ten points more than in 2025. Here is every university, with seats and non-EU scores.
 stats: 74.9 | highest EU cut-off 2026 ; 65.1 | lowest EU cut-off 2026 ; 51.2 | median score 2026 ; 18,368 | people sat it
 sources: MUR decree 1005 of 6 August 2026 | https://www.mur.gov.it/it/atti-e-normativa/decreto-ministeriale-n-1005-del-06-08-2026
-related: IMAT exam guide | /imat ; IMAT score calculator | /imat-score-calculator ; What score gets you in | /imat-passing-score-explained-2027 ; IMAT cut-off estimator | /imat-cutoff-estimator ; IMAT difficulty | /imat-difficulty-analysis-2027 ; IMAT taban puanları (Türkçe) | /tr/imat
+related: IMAT exam guide | /imat ; IMAT score calculator | /imat-score-calculator ; What score gets you in | /imat-passing-score-explained-2027 ; IMAT cut-off estimator | /imat-cutoff-estimator ; IMAT difficulty | /imat-difficulty-analysis-2027 ; IMAT taban puanları (Türkçe) | /tr/imat ; Test IMAT 2027 (in italiano) | /it/imat
+italian: /it/imat
 turkish: /tr/imat
 ---
 | University | EU 2026 | EU 2025 | Non-EU 2026 | Seats EU / non-EU |
@@ -422,7 +427,8 @@ h1: IMAT Passing Score Explained: What Score Gets You Into Medical School?
 intro: The IMAT has a minimum of 20 points to be ranked, but nobody gets into medicine with 20. In 2026 you needed between 65.1 and 74.9 for a first-round EU seat. Prepare for 70.
 stats: 20 | minimum to be ranked (EU) ; 70 | what to aim for ; 51.2 | median in 2026 ; 90 | highest score
 sources: MUR decree 1005 of 6 August 2026 | https://www.mur.gov.it/it/atti-e-normativa/decreto-ministeriale-n-1005-del-06-08-2026
-related: IMAT exam guide | /imat ; IMAT cut-offs by university | /imat-cutoff-trends-2027 ; IMAT score calculator | /imat-score-calculator ; IMAT scoring system | /imat-scoring-system ; Free IMAT mock test | /imat-mock
+related: IMAT exam guide | /imat ; IMAT cut-offs by university | /imat-cutoff-trends-2027 ; IMAT score calculator | /imat-score-calculator ; IMAT scoring system | /imat-scoring-system ; Free IMAT mock test | /imat-mock ; Test IMAT 2027 (in italiano) | /it/imat
+italian: /it/imat
 turkish: /tr/imat
 ---
 ## Three numbers | Three numbers people mix up
@@ -489,7 +495,8 @@ h1: IMAT Difficulty Analysis 2027: How Hard Is the Exam, Really?
 intro: Half of the people who sat the IMAT in 2026 scored 51.2 points or less out of 90. The topics are school science. The hard part is the depth in biology and chemistry, at 100 seconds a question, with one chance a year.
 stats: 51.2 | median score 2026 ; 9.1% | scored 70 or more in 2026 ; 3.2% | scored 70 or more in 2025 ; 100 s | per question
 sources: MUR decree 1005 of 6 August 2026 | https://www.mur.gov.it/it/atti-e-normativa/decreto-ministeriale-n-1005-del-06-08-2026
-related: IMAT exam guide | /imat ; IMAT cut-offs | /imat-cutoff-trends-2027 ; IMAT past papers | /imat-past-papers ; IMAT vs NEET | /imat-vs-neet ; IMAT vs CEnT-S | /imat-vs-cents-2027 ; IMAT study plan | /imat-preparation-strategy-2027
+related: IMAT exam guide | /imat ; IMAT cut-offs | /imat-cutoff-trends-2027 ; IMAT past papers | /imat-past-papers ; IMAT vs NEET | /imat-vs-neet ; IMAT vs CEnT-S | /imat-vs-cents-2027 ; IMAT study plan | /imat-preparation-strategy-2027 ; Test IMAT 2027 (in italiano) | /it/imat
+italian: /it/imat
 turkish: /tr/imat
 ---
 ## By year | How hard each year was
@@ -646,7 +653,8 @@ h1: IMAT Preparation Strategy 2027: Complete Study Plan
 intro: Put your hours where the points are. Biology and chemistry are 57 of the 90 points, physics and maths 19.5. Below are a six-month plan and a 90-day plan built on the current split, and a way to use past papers that works.
 stats: 57 | points in biology and chemistry ; 2 h | a day for six months ; 70 | score to prepare for ; 23 | biology questions
 sources: IMAT 2026 syllabus | https://www.mur.gov.it/sites/default/files/2026-08/Decreto%20Ministeriale%20n.%201005%20Allegato%20A.pdf
-related: IMAT exam guide | /imat ; IMAT syllabus 2027 | /imat-syllabus-2027 ; IMAT past papers | /imat-past-papers ; Free IMAT mock test | /imat-mock ; IMAT books | /imat-preparation-books ; IMAT biology | /imat-biology-syllabus-2027 ; IMAT logical reasoning | /imat-logical-reasoning-guide-2027 ; IMAT question bank | /imat-question-bank ; IMAT score calculator | /imat-score-calculator ; IMAT sınavı (Türkçe) | /tr/imat
+related: IMAT exam guide | /imat ; IMAT syllabus 2027 | /imat-syllabus-2027 ; IMAT past papers | /imat-past-papers ; Free IMAT mock test | /imat-mock ; IMAT books | /imat-preparation-books ; IMAT biology | /imat-biology-syllabus-2027 ; IMAT logical reasoning | /imat-logical-reasoning-guide-2027 ; IMAT question bank | /imat-question-bank ; IMAT score calculator | /imat-score-calculator ; IMAT sınavı (Türkçe) | /tr/imat ; Test IMAT 2027 (in italiano) | /it/imat
+italian: /it/imat
 turkish: /tr/imat
 ---
 ## Where the points are | Where the points are

@@ -90,7 +90,7 @@ const Links = ({ items }: { items: string[][] }) => <>{items.map(([label, to]) =
 /** A heading whose second half is grey */
 const Two = ({ of }: { of: string[] }) => <>{of[0]} <span className="ap-g">{of[1]}</span></>;
 
-export default function HomeSections({ text: x = homeText, turkish }: { text?: HomeText; turkish?: boolean }) {
+export default function HomeSections({ text: x = homeText, lang }: { text?: HomeText; lang?: 'it' | 'tr' }) {
     const price = useStorePrices(x.shop.price);
     const courseList = useCourses();
     const { exam, practice, explain, papers, shop, table, app, students } = x;
@@ -271,7 +271,7 @@ export default function HomeSections({ text: x = homeText, turkish }: { text?: H
                     <div>
                         <h2>{app.title}</h2>
                         <p>{app.text}</p>
-                        <StoreBadges turkish={turkish} />
+                        <StoreBadges lang={lang} />
                         <More to="/app">{app.link}</More>
                     </div>
                     <div className="ap-pair">
