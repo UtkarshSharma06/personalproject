@@ -3,7 +3,7 @@ import SEO from '@/components/SEO';
 import PWNavbar from '@/components/home/PWNavbar';
 import Footer from '@/components/Footer';
 
-const LAST_UPDATED = 'July 1, 2026';
+const LAST_UPDATED = '30 December 2026';
 
 interface Section {
     number: number;
@@ -148,6 +148,9 @@ export default function Privacy() {
                                 Proctored mocks are completely processed <strong className="font-bold">on your device (client-side)</strong>. We <strong>do not record video, we do not take pictures, and we do not transmit or save any visual data to our servers</strong>. The camera access is strictly used in real-time by your local browser to detect motion or tab-switching, acting solely as a focus enforcement tool during the test. Once the test ends, the video feed disappears instantly.
                             </p>
                         </div>
+                        <p className="mt-4">
+                            Live speaking sessions use your camera and microphone for the call with the other person. We do not record these calls. Your device asks for your permission first, and you can turn it off in its settings.
+                        </p>
                     </section>
 
                     <hr className="border-slate-100" />
@@ -179,7 +182,7 @@ export default function Privacy() {
                         <div className="bg-green-50 border border-green-100 rounded-xl p-4 mt-4">
                             <p className="font-bold text-green-800 text-[14px] uppercase tracking-wide mb-1">Account Deletion Requests</p>
                             <p className="text-green-900 text-[14px]">
-                                To request the deletion of your account and personal data, please email <strong className="font-bold">info@italostudy.com</strong> from the email address associated with your account. For security reasons, we will verify your identity before processing the request. Please note that we may be legally required to retain certain transactional data (such as past billing records) for tax and compliance purposes.
+                                To request the deletion of your account and personal data, please email <strong className="font-bold">info@italostudy.com</strong> from the email address associated with your account. In the Android app you can also open Settings and tap Delete account. For security reasons, we will verify your identity before processing the request. Please note that we may be legally required to retain certain transactional data (such as past billing records) for tax and compliance purposes.
                             </p>
                         </div>
                     </section>
@@ -194,7 +197,7 @@ export default function Privacy() {
                         </p>
                         <Ul items={[
                             'Database & Authentication: Hosted on Supabase, ensuring enterprise-grade encryption.',
-                            'Payments: Processed securely by Stripe, Dodo Payments, PayPal, or Razorpay. We do not store or process your credit card numbers on our servers.',
+                            'Payments: Processed securely by Stripe, Dodo Payments, PayPal, or Razorpay. In the Android app, payments go through Google Play. We keep a record of what you bought and when. We do not store or process your credit card numbers on our servers.',
                             'Hosting: Our application is securely hosted on Vercel.',
                         ]} />
                     </section>
