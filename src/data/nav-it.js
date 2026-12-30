@@ -75,9 +75,9 @@ export const labels = {
 export const pages = {
   '/': '/it',
   '/imat': '/it/imat',
-  '/imat-free-practice-test': '/it/simulazione-imat',
+  '/imat-mock': '/it/simulazione-imat',
   '/cent-s': '/it/cent-s',
-  '/cent-s-free-practice-test': '/it/simulazione-cent-s',
+  '/cent-s-mock': '/it/simulazione-cent-s',
 };
 /** English page → the closest Italian page. Only for the language menu. */
 export const related = {

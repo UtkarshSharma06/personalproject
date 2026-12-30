@@ -74,7 +74,7 @@ export const labels = {
 export const pages = {
   '/': '/tr',
   '/imat': '/tr/imat',
-  '/cent-s-free-practice-test': '/tr/cents-deneme-sinavi',
+  '/cent-s-mock': '/tr/cents-deneme-sinavi',
   '/cent-s-previous-year-papers-pdf': '/tr/cents-sinavi-sorulari',
   '/cent-s-important-dates-2027': '/tr/cents-sinav-tarihleri',
 };
