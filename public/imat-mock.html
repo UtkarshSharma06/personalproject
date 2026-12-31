@@ -31,16 +31,6 @@
     
     <!-- Performance: Preload Critical Assets -->
     <link rel="preload" href="/logo.webp" as="image" type="image/webp" fetchpriority="high">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: { sans: ['Inter', 'sans-serif'] },
-                }
-            }
-        }
-    </script>
     <style>
         body { background-color: #FDFDFD; }
         .tab-btn.active { background: white; box-shadow: 0 4px 20px -5px rgba(0,0,0,0.05); color: #000; border-bottom: 2px solid #3B82F6; }
@@ -111,6 +101,7 @@
     <link rel="alternate" hreflang="it" href="https://italostudy.com/it/simulazione-imat">
     <link rel="alternate" hreflang="x-default" href="https://italostudy.com/imat-mock">
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","author":{"@type":"Organization","name":"ItaloStudy Editorial Team","url":"https://italostudy.com/about"},"publisher":{"@type":"Organization","name":"ItaloStudy","url":"https://italostudy.com","logo":{"@type":"ImageObject","url":"https://italostudy.com/logo.webp"}},"dateModified":"2026-12-21"}</script>
+<link rel="stylesheet" href="/css/imat-mock.css?v=84a6d6fda1">
 </head>
 <body class="antialiased text-slate-900 bg-white">
 <!-- promo:start (scripts/promo, npm run build:promo) -->
@@ -563,6 +554,19 @@
         </a>
     </section>
 
+        <section aria-labelledby="also" class="relative z-10 bg-white border-t border-slate-200 py-16 px-6">
+        <div class="max-w-6xl mx-auto text-left">
+          <h2 id="also" class="text-2xl font-black text-slate-900 mb-6">Practise and plan</h2>
+          <ul class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <li><a href="/resources/free-imat-mock-test" class="block h-full p-6 bg-white border border-slate-200 rounded-2xl hover:border-indigo-400 transition-colors"><span class="block text-base font-bold text-slate-900">IMAT mock test PDF</span><span class="block mt-1 text-sm text-slate-600">60 questions and answer key, to print</span></a></li>
+            <li><a href="/imat-past-papers" class="block h-full p-6 bg-white border border-slate-200 rounded-2xl hover:border-indigo-400 transition-colors"><span class="block text-base font-bold text-slate-900">IMAT past papers</span><span class="block mt-1 text-sm text-slate-600">2011 to 2026, with answers</span></a></li>
+            <li><a href="/imat-score-calculator" class="block h-full p-6 bg-white border border-slate-200 rounded-2xl hover:border-indigo-400 transition-colors"><span class="block text-base font-bold text-slate-900">IMAT score calculator</span><span class="block mt-1 text-sm text-slate-600">Your points out of 90</span></a></li>
+            <li><a href="/imat-syllabus-2027" class="block h-full p-6 bg-white border border-slate-200 rounded-2xl hover:border-indigo-400 transition-colors"><span class="block text-base font-bold text-slate-900">IMAT syllabus 2027</span><span class="block mt-1 text-sm text-slate-600">Every topic by subject</span></a></li>
+            <li><a href="/imat-cutoff-trends-2027" class="block h-full p-6 bg-white border border-slate-200 rounded-2xl hover:border-indigo-400 transition-colors"><span class="block text-base font-bold text-slate-900">IMAT cut-offs</span><span class="block mt-1 text-sm text-slate-600">Scores by university</span></a></li>
+            <li><a href="/imat-preparation-strategy-2027" class="block h-full p-6 bg-white border border-slate-200 rounded-2xl hover:border-indigo-400 transition-colors"><span class="block text-base font-bold text-slate-900">IMAT study plan</span><span class="block mt-1 text-sm text-slate-600">Six months or 90 days</span></a></li>
+          </ul>
+        </div>
+      </section>
         <footer class="py-12 bg-slate-50 border-t border-slate-200 relative z-10 overflow-hidden text-left">
         <div class="container mx-auto px-6">
             <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-10 mb-12">
@@ -707,19 +711,6 @@
         }
     </script>
 
-<!-- SEO: Hidden internal links for crawlers. Invisible to users via CSS. -->
-<nav aria-label="related-pages" style="position:absolute;opacity:0;height:0;overflow:hidden;pointer-events:none;" aria-hidden="true">
-  <ul>
-    <li><a href="https://italostudy.com/imat">IMAT Exam Ultimate Guide 2027</a></li>
-    <li><a href="https://italostudy.com/imat-syllabus-2027">IMAT Syllabus 2027</a></li>
-    <li><a href="https://italostudy.com/imat-cutoff-trends-2027">IMAT Cutoff Scores by University</a></li>
-    <li><a href="https://italostudy.com/imat-preparation-strategy-2027">IMAT Preparation Strategy 2027</a></li>
-    <li><a href="https://italostudy.com/imat-past-papers">IMAT Previous Year Papers PDF</a></li>
-    <li><a href="https://italostudy.com/cent-s-mock">Free CEnT-S Mock Test 2027</a></li>
-    <li><a href="https://italostudy.com/resources">Free Study Resources - ItaloStudy</a></li>
-    <li><a href="https://italostudy.com/study-in-italy-guide-2027">Study in Italy 2027 Guide</a></li>
-  </ul>
-</nav>
 </body>
 </html>
 

@@ -4,6 +4,7 @@ import { supabase } from '@/integrations/supabase/client';
 import Layout from '@/components/Layout';
 import PWNavbar from '@/components/home/PWNavbar';
 import SEO from '@/components/SEO';
+import { resourceText } from '@/data/resource-text.js';
 import { Button } from '@/components/ui/button';
 import { useToast } from '@/hooks/use-toast';
 import { motion } from 'framer-motion';
@@ -36,6 +37,7 @@ interface Resource {
 
 export default function ResourceDetail() {
     const { slug } = useParams();
+    const text = resourceText[slug as keyof typeof resourceText];
     const navigate = useNavigate();
     const { toast } = useToast();
     const { user: currentUser } = useAuth();
@@ -111,8 +113,8 @@ export default function ResourceDetail() {
     return (
         <Layout showHeader={false}>
             <SEO
-                title={`${resource.title} | Study Resources`}
-                description={resource.description || `Download ${resource.title} and other free study materials for ${resource.exam_type.toUpperCase()} on ItaloStudy.`}
+                title={text ? text.title.replace(' | ItaloStudy', '') : `${resource.title} | Study Resources`}
+                description={text?.description || resource.description || `Download ${resource.title} and other free study materials for ${resource.exam_type.toUpperCase()} on ItaloStudy.`}
                 type="article"
             />
             <div className="min-h-screen bg-[#FAFAFA] pb-32 pt-[80px]">
@@ -146,7 +148,7 @@ export default function ResourceDetail() {
                                 <div className="bg-white border-2 border-slate-100 rounded-[3.5rem] p-8 lg:p-12 shadow-xl shadow-slate-200/10">
                                     <div className="flex items-center gap-3 mb-6">
                                         <span className="bg-indigo-100 text-indigo-700 px-3 py-1.5 rounded-2xl text-[10px] font-black uppercase tracking-widest border border-indigo-200">
-                                            {resource.exam_type.replace(/-/g, ' ')}
+                                            {text?.label || resource.exam_type.replace(/-/g, ' ')}
                                         </span>
                                         <div className="h-4 w-[1px] bg-slate-100 mx-2" />
                                         <div className="flex items-center gap-2 text-xs font-bold text-slate-400 uppercase tracking-widest">
@@ -156,21 +158,27 @@ export default function ResourceDetail() {
                                     </div>
 
                                     <h1 className="text-4xl lg:text-5xl font-black text-slate-900 tracking-tight leading-tight mb-6">
-                                        {resource.title}
+                                        {text?.h1 || resource.title}
                                     </h1>
 
                                     <p className="text-lg text-slate-600 leading-relaxed mb-8 font-medium">
-                                        {resource.description || "This resource is designed to help you excel in your examination. High-quality prep material provided free by ItaloStudy."}
+                                        {text?.intro || resource.description || "This resource is designed to help you excel in your examination. High-quality prep material provided free by ItaloStudy."}
                                     </p>
 
                                     {/* PDF Previewer - Primary Position */}
                                     <div className="pt-4 border-t border-slate-50">
                                         <ResourcePreview
                                             fileUrl={resource.file_url}
-                                            title={resource.title}
+                                            title={text?.h1 || resource.title}
                                             onDownload={() => handleDownloadClick({ preventDefault: () => {} } as any)}
                                         />
                                     </div>
+                                    {text && (
+                                        <div
+                                            className="mt-10 pt-8 border-t border-slate-100 text-slate-600 leading-relaxed [&_h2]:text-2xl [&_h2]:font-black [&_h2]:text-slate-900 [&_h2]:mt-8 [&_h2]:mb-3 [&_ul]:list-disc [&_ul]:pl-5 [&_li]:mt-1.5 [&_p]:mt-3 [&_a]:font-semibold [&_a]:text-indigo-600 [&_a]:underline"
+                                            dangerouslySetInnerHTML={{ __html: text.html }}
+                                        />
+                                    )}
                                 </div>
                             </div>
 
@@ -207,9 +215,9 @@ export default function ResourceDetail() {
                                                     <div className="w-10 h-10 rounded-2xl bg-white flex items-center justify-center shadow-sm text-emerald-500">
                                                         <ShieldCheck className="w-5 h-5" />
                                                     </div>
-                                                    <span className="text-[10px] font-black uppercase text-slate-500">Verified</span>
+                                                    <span className="text-[10px] font-black uppercase text-slate-500">Published by</span>
                                                 </div>
-                                                <div className="text-[10px] font-bold text-emerald-600 bg-emerald-50 px-2 py-1 rounded-lg uppercase">Official</div>
+                                                <div className="text-[10px] font-bold text-emerald-600 bg-emerald-50 px-2 py-1 rounded-lg uppercase">ItaloStudy</div>
                                             </div>
                                             <div className="p-4 rounded-3xl bg-slate-50 border border-slate-100 flex items-center justify-between">
                                                 <div className="flex items-center gap-3">

@@ -8,7 +8,6 @@ import {
     Clock,
     CheckCircle2,
     ArrowRight,
-    Sparkles,
     HelpCircle,
     ChevronRight,
     AlertCircle,
@@ -26,7 +25,6 @@ import GlobalPlusPassPromo from '@/components/pricing/GlobalPlusPassPromo';
 import { usePageContent } from '@/hooks/usePageContent';
 import CmsPageWrapper from '@/components/cms/CmsPageWrapper';
 import EditableText from '@/components/cms/EditableText';
-import EditableFile from '@/components/cms/EditableFile';
 import KnowledgeHubSidebar from '@/components/exams/KnowledgeHubSidebar';
 import LanguageLinks from '@/components/seo/LanguageLinks';
 import PageNavigation from '@/components/exams/PageNavigation';
@@ -41,41 +39,15 @@ import {
     ALL_CENTS_CATALOG,
     normalizeCentsSlug,
 } from '@/data/centsCatalog';
+import { pdfGroups, samplePaper, samplePapersFaqs as faqs, samplePapersSeo as seo } from '@/data/cents-pdfs.js';
 
 const sections = [
-    { id: 'overview', label: 'Notice & Overview' },
-    { id: 'simulation', label: 'Free Digital Mock' },
+    { id: 'overview', label: 'Sample Paper' },
+    { id: 'pdfs', label: 'All Free PDFs' },
+    { id: 'simulation', label: 'Online Mock' },
     { id: 'mock-series', label: 'Mock Test Series' },
     { id: 'books', label: '6 Theory Books' },
-    { id: 'samples', label: 'Reference Samples' },
     { id: 'faqs', label: 'FAQs' },
-];
-
-const faqs = [
-    {
-        question: 'Has CISIA published CEnT-S previous year question papers?',
-        answer: 'No. CISIA has not published past year CEnT-S test papers publicly. Because CEnT-S tests are computer-based and administered from a closed CISIA question bank, official previous year exam booklets are not released for PDF download.',
-    },
-    {
-        question: 'How should I practice if CISIA has not released past year CEnT-S papers?',
-        answer: 'Start with the free practice tests in CISIA’s own practice area. Then take our free mock test (/cent-s-mock), which has the real format: 65 questions, 140 minutes, six timed sections. For more full tests, the CEnT-S Mock Ladder has five in the same format.',
-    },
-    {
-        question: 'What CEnT-S 2027 books replace scattered past paper PDFs?',
-        answer: 'The Complete CEnT-S 2027 Theory Book Library includes 6 dedicated English textbooks (707 pages, 95 syllabus chapters, and 465+ solved questions) covering Reading & Comprehension, Reasoning on Texts & Data, Mathematics, Biology, Chemistry, and Physics.',
-    },
-    {
-        question: 'Where can I take a free online CEnT-S mock test?',
-        answer: 'You can start a free computer-based CEnT-S mock simulation on ItaloStudy (/cent-s-mock) or in the student portal (app.italostudy.com), complete with timed section transitions and score breakdowns.',
-    },
-    {
-        question: 'Are ItaloStudy CEnT-S mock tests and books included in Global Plus?',
-        answer: 'Yes. The 1-Year Global Plus Pass unlocks all 6 CEnT-S 2027 theory textbooks, all CEnT-S Pulse and International mock bundles, video courses, and the online mock exams, with one payment.',
-    },
-    {
-        question: 'What is the marking scheme on CEnT-S mock tests?',
-        answer: 'Every full-length simulation follows CISIA rules: +1 point for a correct answer, -0.25 points for a wrong answer, and 0 points for unanswered questions.',
-    },
 ];
 
 export default function CentsPreviousPapers() {
@@ -154,21 +126,6 @@ export default function CentsPreviousPapers() {
         })),
     };
 
-    const referenceSheets = [
-        {
-            title: 'CEnT-S Syllabus & Format Overview',
-            year: '2027 Reference',
-            type: 'Test Structure',
-            fieldKey: 'paper_1',
-        },
-        {
-            title: 'CEnT-S Question Template & Marking Guide',
-            year: '2027 Prep Notes',
-            type: '+1 / -0.25 Guide',
-            fieldKey: 'paper_2',
-        },
-    ];
-
     return (
         <CmsPageWrapper slug="cent-s-previous-papers-2027">
             <Layout
@@ -182,9 +139,9 @@ export default function CentsPreviousPapers() {
                 }
             >
                 <SEOHead
-                    title="CEnT-S Past Papers Status (2027): Books & Mock Tests | ItaloStudy"
-                    description="CISIA hasn't published any CEnT-S past papers. Practise with free official tests, a free mock in the 2027 format (65 questions, 140 minutes), sample papers and books."
-                    keywords="cent-s past papers, cent-s previous year question paper, cisia cent-s sample paper, cent-s mock test, cent-s books 2027, cisia cent-s preparation"
+                    title={seo.title}
+                    description={seo.description}
+                    keywords="cent-s sample paper pdf, cent-s exam questions pdf, cent-s exam sample paper, cent-s mock test pdf, cent-s past papers, cisia cent-s sample test 2027"
                     canonicalUrl="https://italostudy.com/cent-s-previous-year-papers-pdf"
                     schemas={[breadcrumbSchema, itemListSchema]}
                 />
@@ -192,7 +149,7 @@ export default function CentsPreviousPapers() {
                 <FAQSchema items={faqs} />
 
                 <div className="bg-slate-50 dark:bg-slate-950 min-h-screen">
-                    <main className="container mx-auto px-4 pt-0 pb-12">
+                    <main className="container mx-auto px-4 pt-14 pb-12">
                         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
                             {/* Sidebar Hub */}
                             <div className="lg:col-span-4 hidden lg:block">
@@ -204,42 +161,41 @@ export default function CentsPreviousPapers() {
                             <div className="lg:col-span-8 space-y-16">
                                 {/* Hero + Clear CISIA Past Paper Status */}
                                 <section id="overview" className="scroll-mt-[120px]">
-                                    <div className="inline-flex items-center gap-2 px-3 py-1 bg-white border border-indigo-100 rounded-full text-indigo-600 text-[10px] font-black uppercase tracking-widest mb-6 shadow-sm">
-                                        <Sparkles size={12} className="text-indigo-600" />
-                                        Official CEnT-S 2027 Preparation Notice
-                                    </div>
-
                                     <EditableText
                                         fieldKey="hero_headline"
                                         as="h1"
                                         className="text-4xl md:text-5xl lg:text-6xl font-black text-slate-900 leading-[1.08] mb-6"
                                     >
-                                        {getField(
-                                            'hero_headline',
-                                            'CEnT-S Past Papers, Books & Mock Tests (2027)'
-                                        )}
+                                        {getField('hero_headline', seo.h1)}
                                     </EditableText>
+                                    <p className="text-lg md:text-xl text-slate-600 leading-relaxed font-medium mb-8">{seo.intro}</p>
 
-                                    {/* Prominent Honest CISIA Notice */}
-                                    <div className="bg-amber-50 border border-amber-200 rounded-2xl p-6 mb-8 flex items-start gap-4">
-                                        <AlertCircle className="text-amber-700 shrink-0 mt-0.5" size={22} />
+                                    <div className="bg-white border border-slate-200 rounded-3xl p-6 md:p-8 mb-6 flex flex-col md:flex-row md:items-center justify-between gap-6 shadow-sm">
                                         <div>
-                                            <h2 className="text-base font-black text-amber-950 mb-1">
-                                                Important: CISIA has NOT published past year CEnT-S test papers
-                                            </h2>
-                                            <p className="text-sm text-amber-900/90 leading-relaxed font-medium">
-                                                The questions come from a private bank and are used again, so CISIA doesn’t release them. The IMAT is different: its papers are public. Be cautious of sites claiming &ldquo;leaked official CEnT-S past year papers.&rdquo; What you can use instead: the free practice tests on the CISIA website, our{' '}
-                                                <Link to="/cent-s-mock" className="underline font-bold">
-                                                    free timed CEnT-S digital mock
-                                                </Link>
-                                                , and the <strong>books and mock packs</strong> below.
-                                            </p>
+                                            <h2 className="text-xl md:text-2xl font-black text-slate-900 mb-2">{samplePaper.title}</h2>
+                                            <p className="text-slate-600 font-medium leading-relaxed">{samplePaper.note}</p>
                                         </div>
+                                        <a
+                                            href={samplePaper.href}
+                                            target="_blank"
+                                            rel="noopener"
+                                            className="shrink-0 inline-flex items-center justify-center gap-2 h-12 px-7 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-black transition-colors"
+                                        >
+                                            <Download size={18} />
+                                            Download PDF
+                                        </a>
+                                    </div>
+
+                                    <div className="bg-amber-50 border border-amber-200 rounded-2xl p-5 mb-8 flex items-start gap-4">
+                                        <AlertCircle className="text-amber-700 shrink-0 mt-0.5" size={20} />
+                                        <p className="text-sm text-amber-950 leading-relaxed font-medium">
+                                            <strong>Looking for real past papers?</strong> CISIA hasn’t published any. The questions come from a private bank and are used again. Its own free practice tests are on the CISIA website after you register. The PDFs here are practice questions written by ItaloStudy.
+                                        </p>
                                     </div>
 
                                     <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
                                         {[
-                                            { label: 'CISIA Past Papers', value: 'Not Released', icon: AlertCircle },
+                                            { label: 'Free PDFs', value: '16 Files', icon: FileText },
                                             { label: 'Online Simulation', value: 'Free Mock', icon: MonitorPlay },
                                             { label: 'Theory Library', value: '6 Books (707p)', icon: BookOpen },
                                             { label: 'Current Format', value: '65 Q, 140 Min', icon: Layers },
@@ -257,6 +213,40 @@ export default function CentsPreviousPapers() {
                                         ))}
                                     </div>
                                     <LanguageLinks it="/it/simulazione-cent-s" tr="/tr/cents-sinavi-sorulari" className="mt-6" />
+                                </section>
+
+                                {/* Free PDFs */}
+                                <section id="pdfs" className="scroll-mt-[120px] space-y-10">
+                                    <h2 className="text-3xl font-black text-slate-900">All free CEnT-S PDFs</h2>
+                                    {pdfGroups.map((group) => (
+                                        <div key={group.heading}>
+                                            <h3 className="text-xl font-black text-slate-900 mb-1">{group.heading}</h3>
+                                            <p className="text-slate-600 font-medium leading-relaxed mb-4">{group.text}</p>
+                                            <ul className="bg-white rounded-2xl border border-slate-200 divide-y divide-slate-100 overflow-hidden">
+                                                {group.items.map((item) => (
+                                                    <li key={item.href}>
+                                                        <a
+                                                            href={item.href}
+                                                            className="group flex items-center gap-4 px-5 py-4 hover:bg-slate-50 transition-colors"
+                                                            {...(item.href.endsWith('.pdf') && { target: '_blank', rel: 'noopener' })}
+                                                        >
+                                                            <FileText className="text-indigo-600 shrink-0" size={20} />
+                                                            <span className="min-w-0 flex-1">
+                                                                <span className="block font-bold text-slate-900 group-hover:text-indigo-700">{item.title}</span>
+                                                                <span className="block text-sm text-slate-500 font-medium">{item.note}</span>
+                                                            </span>
+                                                            {item.href.endsWith('.pdf')
+                                                                ? <Download className="text-slate-400 shrink-0 group-hover:text-indigo-600" size={18} />
+                                                                : <ChevronRight className="text-slate-400 shrink-0 group-hover:text-indigo-600" size={18} />}
+                                                        </a>
+                                                    </li>
+                                                ))}
+                                            </ul>
+                                        </div>
+                                    ))}
+                                    <p className="text-slate-600 font-medium leading-relaxed">
+                                        Not sure what to study first? The <a href="/cent-s-syllabus-2027" className="text-indigo-600 font-semibold underline underline-offset-2">CEnT-S syllabus</a> lists every topic, and the <a href="/cent-s-exam-pattern-2027" className="text-indigo-600 font-semibold underline underline-offset-2">exam pattern</a> explains the sections and the marking.
+                                    </p>
                                 </section>
 
                                 {/* Online Simulation CTA */}
@@ -517,44 +507,6 @@ export default function CentsPreviousPapers() {
                                                 </Card>
                                             );
                                         })}
-                                    </div>
-                                </section>
-
-                                {/* Reference Sheets (CMS Optional Uploads) */}
-                                <section id="samples" className="scroll-mt-[120px]">
-                                    <div className="flex items-center gap-4 mb-6">
-                                        <div className="bg-slate-200 p-3 rounded-2xl">
-                                            <FileText className="text-slate-700" size={24} />
-                                        </div>
-                                        <div>
-                                            <h2 className="text-2xl font-black text-slate-900">Syllabus &amp; Prep Reference Sheets</h2>
-                                            <p className="text-sm text-slate-500 font-medium">
-                                                Short guides to the format and the marking, made by ItaloStudy.
-                                            </p>
-                                        </div>
-                                    </div>
-                                    <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                                        {referenceSheets.map((sheet, i) => (
-                                            <Card key={i} className="p-5 bg-white border border-slate-200/80 shadow-sm rounded-2xl flex items-center justify-between gap-4">
-                                                <div className="flex items-center gap-3.5">
-                                                    <div className="bg-slate-50 p-3 rounded-xl">
-                                                        <FileText className="text-slate-500" size={20} />
-                                                    </div>
-                                                    <div>
-                                                        <div className="text-[10px] font-black text-indigo-600 uppercase tracking-widest mb-0.5">
-                                                            {sheet.type}
-                                                        </div>
-                                                        <h4 className="font-bold text-slate-900 text-sm">{sheet.title}</h4>
-                                                        <div className="text-xs text-slate-400 font-medium">{sheet.year}</div>
-                                                    </div>
-                                                </div>
-                                                <EditableFile fieldKey={sheet.fieldKey} currentUrl={getField(sheet.fieldKey, '')}>
-                                                    <Button size="icon" variant="ghost" className="rounded-full text-slate-400 hover:text-indigo-600">
-                                                        <Download size={18} />
-                                                    </Button>
-                                                </EditableFile>
-                                            </Card>
-                                        ))}
                                     </div>
                                 </section>
 

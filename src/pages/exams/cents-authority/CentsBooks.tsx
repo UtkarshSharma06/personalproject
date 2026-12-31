@@ -198,7 +198,7 @@ export default function CentsBooks() {
                 <FAQSchema items={faqs} />
 
                 <div className="bg-slate-50 dark:bg-slate-950 min-h-screen">
-                    <main className="container mx-auto px-4 pt-0 pb-12">
+                    <main className="container mx-auto px-4 pt-14 pb-12">
                         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
                             {/* Sidebar Hub */}
                             <div className="lg:col-span-4 hidden lg:block">

@@ -398,11 +398,6 @@
             "permanent": true
         },
         {
-            "source": "/resources/free-imat-mock-test",
-            "destination": "/imat-mock",
-            "permanent": true
-        },
-        {
             "source": "/best-books-for-cent-s-2026",
             "destination": "/best-books-for-cent-s-2027",
             "permanent": true

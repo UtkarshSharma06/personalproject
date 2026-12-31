@@ -70,7 +70,7 @@ With the residence permit you can work up to 20 hours a week and 1,040 hours a y
 | When | What |
 | November 2026 to February 2027 | Choose degrees. Book the CEnT-S. Start with documents |
 | February to May 2027 | First admission rounds. Sit the CEnT-S or TOLC |
-| Spring 2027 | Pre-enrolment opens on Universitaly |
+| Spring 2027 | [Pre-enrolment opens on Universitaly](/blog/Universitaly-pre-enrollment-2026-2027-for-non-EU-students) |
 | June to September 2027 | Scholarship applications. Visa appointment |
 | September 2027 | IMAT, if it keeps last year's timing |
 | September to October 2027 | Lessons start |
@@ -397,7 +397,7 @@ The admission call, *bando* in Italian, has everything: the test, the minimum sc
 Universities publish calls for 2027/28 between December and spring. Engineering in Turin came out in December 2026.
 
 ## 2. Test | Step 2: sit the test
-- [CEnT-S](/cent-s-registration-process-2027) for many English-taught degrees. Five windows between November 2026 and September 2027
+- [CEnT-S](/cent-s-registration-process-2027) for many English-taught degrees ([syllabus](/cent-s-syllabus-2027)). Five windows between November 2026 and September 2027
 - [IMAT](/imat-registration-2027) for medicine and dentistry in English. Expected in September 2027
 - [TOLC](/tolc-registration-2027) for degrees in Italian
 
@@ -424,7 +424,7 @@ This is for non-EU students who live abroad. It is the only official way, and it
 4. Upload your documents and send
 5. Wait for the university to check and confirm
 
-After the university confirms, the portal sends the file to the consulate. Each university has its own deadline. For 2026/27 it was 15 July in Turin and Padua, 31 July in Florence and 30 September in Pisa, Bari and Venice. Our [Universitaly guide](/universitaly-pre-enrollment-guide) goes through every screen.
+After the university confirms, the portal sends the file to the consulate. Each university has its own deadline. For 2026/27 it was 15 July in Turin and Padua, 31 July in Florence and 30 September in Pisa, Bari and Venice. Our [Universitaly guide](/universitaly-pre-enrollment-guide) has the documents, and the article for [non-EU students](/blog/Universitaly-pre-enrollment-2026-2027-for-non-EU-students) goes through the form.
 
 ## 5. Visa | Step 5: apply for the visa
 Book the appointment as soon as the pre-enrolment is confirmed. Consulates are busiest from July to September. For 2027/28 the last day for applications is 31 October 2027.

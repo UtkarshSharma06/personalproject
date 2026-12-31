@@ -2,6 +2,7 @@ import { createClient } from '@supabase/supabase-js';
 import fs from 'fs';
 import path from 'path';
 import { emptyShell } from '../src/data/page-shell.js';
+import { resourceText } from '../src/data/resource-text.js';
 
 export default async function handler(req, res) {
   const { slug } = req.query;
@@ -30,8 +31,9 @@ export default async function handler(req, res) {
     const templatePath = path.join(process.cwd(), 'dist', 'index.html');
     let html = emptyShell(fs.readFileSync(templatePath, 'utf8'));
 
-    const title = resource.title || 'ItaloStudy Resource';
-    const excerpt = resource.description || `Download ${title} at ItaloStudy.`;
+    const text = resourceText[slug];
+    const title = text?.title || resource.title || 'ItaloStudy Resource';
+    const excerpt = text?.description || resource.description || `Download ${title} at ItaloStudy.`;
     
     // Determine the preview image
     let previewImage = 'https://italostudy.com/square%20png.png';
@@ -61,6 +63,8 @@ export default async function handler(req, res) {
     html = html.replace(/<meta property="twitter:description" content=".*?"\s*\/>/, '<meta property="twitter:description" content="' + safeDesc + '" />');
     html = html.replace(/<meta name="twitter:image" content=".*?"\s*\/>/, '<meta name="twitter:image" content="' + safeImage + '" />');
     
+    if (text) html = html.replace('<div id="root"></div>', () => `<div id="root"><article class="ssr-page-shell"><h1>${text.h1}</h1><p>${text.intro}</p>${text.html}</article></div>`);
+
     // Replace preloaded logo
     html = html.replace(/<link rel="preload" href="\/logo\.webp"/g, '<link rel="preload" href="' + safeImage + '"');
 

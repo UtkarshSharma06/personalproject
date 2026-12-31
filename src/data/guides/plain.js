@@ -129,7 +129,7 @@ You register on the CISIA website. Without an Italian tax code, choose "STATO ES
 | When | What |
 | November 2026 to September 2027 | Five CEnT-S windows. One try in each |
 | Winter and spring | Universities publish calls. Many close early for non-EU students |
-| Spring to summer | Pre-enrolment on Universitaly |
+| Spring to summer | [Pre-enrolment on Universitaly](/blog/Universitaly-pre-enrollment-2026-2027-for-non-EU-students) |
 | June | YKS. Sit both TYT and AYT |
 | 31 October 2027 | Last day to apply for a study visa for 2027/28 |
 
@@ -165,7 +165,7 @@ For medicine the limit is the first 50,000 in SAY. For your own degree, check th
 
 ## Visa | The student visa
 1. Get admission, or permission to sit the test, from the university.
-2. Pre-enrol on Universitaly and wait for the confirmation.
+2. [Pre-enrol on Universitaly](/universitaly-pre-enrollment-guide) and wait for the confirmation.
 3. Book the appointment and prepare the file: passport, pre-enrolment summary, TYT and AYT results, B2 certificate, diploma papers, money, housing, insurance and travel.
 4. After you arrive, ask for the residence permit within eight working days.
 
@@ -320,6 +320,8 @@ Upload what you have. Many universities let you pre-enrol while the diploma or t
 6. **Upload the documents** as readable PDF files.
 7. **Send it and save the summary.** You will need this paper for the visa.
 
+For each field of the form, and what to write in it, see [Universitaly pre-enrollment for non-EU students](/blog/Universitaly-pre-enrollment-2026-2027-for-non-EU-students). If you want medicine, check the [IMAT pre-enrollment deadlines by university](/blog/imat-2026-pre-enrollment-deadlines-university-guide) too.
+
 ## After you send it | What happens next
 The university reads your file. It can confirm it, ask for something, or refuse it. When it confirms, the portal passes the file to the consulate you chose. That isn't the visa yet. You still book an appointment and hand in the papers yourself.
 
@@ -417,7 +419,7 @@ The DSU scholarship is open to Indian students. For 2026/27 it pays up to €7,1
 1. **Choose one university.** Look at its non-EU seats, last year's cut-off and its closing date. The [cut-off table](/imat-cutoff-trends-2027) has all of them.
 2. **Apply on the university's own portal** if it has a pre-evaluation. Some close as early as June.
 3. **Prepare your papers.** Class 10 and 12 certificates, apostille from the Ministry of External Affairs, translation if asked, and a CIMEA statement or Declaration of Value.
-4. **Pre-enrol on Universitaly** before your university's deadline. In 2026 Turin and Padua closed on 15 July.
+4. [Pre-enrol on Universitaly](/blog/Universitaly-pre-enrollment-2026-2027-for-non-EU-students) before your university's deadline. In 2026 Turin and Padua closed on 15 July.
 5. **Register for the IMAT** on Universitaly. In 2026 it was open from 26 August to 9 September. India had a test centre.
 6. **Sit the test.** In 2026 it started at 17:00 in India.
 7. **Follow the ranking** and confirm your interest after every update.
@@ -527,7 +529,7 @@ You will need income, property and family papers, with apostille and Italian tra
 2. Apply on the university's portal if it has a pre-evaluation.
 3. Get your matric and FSc papers apostilled. Since 18 November 2024 the Italian embassy in Islamabad accepts only apostilled documents.
 4. Order a CIMEA statement or ask for a Declaration of Value, whichever your university takes.
-5. Pre-enrol on Universitaly before the university closes.
+5. [Pre-enrol on Universitaly](/blog/Universitaly-pre-enrollment-2026-2027-for-non-EU-students) before the university closes.
 6. Register for the IMAT. In 2026 it was open from 26 August to 9 September, and Pakistan had a test centre.
 7. Sit the test. In 2026 it began at 16:30 in Pakistan.
 8. Follow the ranking and confirm your interest after each update.
@@ -640,7 +642,7 @@ Income and property papers need an apostille and a translation too. Do them toge
 | When | What |
 | January to March | Check passport and names. Start biology and chemistry |
 | April to June | Apostille, translation, university portal, first full mock tests |
-| June to July | Pre-enrol on Universitaly. Some universities closed on 15 July in 2026 |
+| June to July | [Pre-enrol on Universitaly](/blog/Universitaly-pre-enrollment-2026-2027-for-non-EU-students). Some universities closed on 15 July in 2026 |
 | August | Read the decree. Choose a test centre. Book travel |
 | Late August to early September | Register for the IMAT |
 | September | The exam, on a date still to come |

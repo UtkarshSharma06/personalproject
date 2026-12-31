@@ -31,11 +31,11 @@ function getRelatedLinks(slug) {
       links.push({ href: '/cent-s-exam-pattern-2027', label: 'CEnT-S Exam Pattern 2027' });
     }
     if (s.includes('mock') || s.includes('practice') || s.includes('test')) {
-      links.push({ href: '/cent-s-previous-year-papers-pdf', label: 'CEnT-S Previous Year Papers PDF' });
+      links.push({ href: '/cent-s-previous-year-papers-pdf', label: 'CEnT-S Sample Paper and Questions PDF' });
     }
     if (s.includes('registr') || s.includes('date') || s.includes('deadline')) {
       links.push({ href: '/cent-s-registration-process-2027', label: 'CEnT-S Registration Process 2027' });
-      links.push({ href: '/cent-s-important-dates-2027', label: 'CEnT-S Important Dates 2027' });
+      links.push({ href: '/cent-s-important-dates-2027', label: 'CEnT-S Exam Dates 2027' });
     }
     if (s.includes('book') || s.includes('resource') || s.includes('material')) {
       links.push({ href: '/best-books-for-cent-s-2027', label: 'Best Books for CEnT-S 2027' });
@@ -64,6 +64,12 @@ function getRelatedLinks(slug) {
     if (s.includes('neet') || s.includes('vs') || s.includes('compar')) {
       links.push({ href: '/imat-vs-cents-2027', label: 'IMAT vs CEnT-S Comparison' });
     }
+  }
+
+  // Pre-enrolment for the visa
+  if (s.includes('non-eu') || s.includes('enrol')) {
+    if (!s.startsWith('universitaly')) links.splice(3, 0, { href: '/blog/Universitaly-pre-enrollment-2026-2027-for-non-EU-students', label: 'Universitaly Pre-Enrollment for Non-EU Students' });
+    links.splice(3, 0, { href: '/universitaly-pre-enrollment-guide', label: 'Universitaly Pre-Enrollment Guide 2027' });
   }
 
   // Study in Italy cluster

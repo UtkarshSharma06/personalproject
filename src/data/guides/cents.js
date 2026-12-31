@@ -3,8 +3,8 @@ import { parseGuide } from './format.js';
 
 const text = {
   'cent-s-syllabus-2027': `
-title: CEnT-S Syllabus 2027: Complete Topic-by-Topic Breakdown of All 6 Sections
-description: The CEnT-S syllabus for 2027, topic by topic: Reading, Mathematics, Reasoning on texts and data, Biology, Chemistry and Physics. 65 questions, 140 minutes, no calculus.
+title: CEnT-S Syllabus 2027: All Topics by Section (Free PDF)
+description: The CEnT-S syllabus 2027 topic by topic, with a free PDF checklist: reading, maths, reasoning, biology, chemistry and physics. 65 questions, 140 minutes, no calculus.
 label: CEnT-S Syllabus 2027
 h1: CEnT-S Syllabus 2027: Every Topic in All 6 Sections
 intro: This is the official CISIA syllabus rewritten in plain English, with the number of questions behind each section and the topics that are not on it. The level is the end of secondary school.
@@ -15,6 +15,8 @@ italian: /it/simulazione-cent-s
 turkish: /tr/cents-sinavi-sorulari
 ---
 The CEnT-S has six sections. Reading and comprehension joined in November 2026, so a syllabus with five sections, or 55 questions, is out of date.
+
+[Download the CEnT-S syllabus 2027 as a PDF](/pdf/cent-s-syllabus-2027.pdf). It is this list as a checklist, four pages, free.
 
 | Section | Questions | Minutes | Share of the test |
 | Reading and comprehension | 10 | 30 | 15% |
@@ -144,7 +146,7 @@ We wrote these four in the style of the test. Try them without a calculator, two
 4. Add chemistry and biology, one topic at a time, with questions on the same day.
 5. Leave physics and reading for the last third, then sit full tests with the section timers.
 
-Our [study plan](/cent-s-preparation-strategy-2027) turns this into weeks. For printed practice, use the [CEnT-S sample papers](/cent-s-previous-year-papers-pdf).
+Our [study plan](/cent-s-preparation-strategy-2027) turns this into weeks. For printed practice, use the free [CEnT-S sample paper with answers](/cent-s-previous-year-papers-pdf).
 
 ? What subjects are in the CEnT-S?
 = Six: reading and comprehension, mathematics, reasoning on texts and data, biology, chemistry and physics.
@@ -162,7 +164,7 @@ Our [study plan](/cent-s-preparation-strategy-2027) turns this into weeks. For p
 = You sit all six, but your university may count only some of them. Check the admission call of your degree.
 
 ? Is there a PDF of the CEnT-S syllabus?
-= CISIA publishes the syllabus on its website. We have [sample papers in PDF](/cent-s-previous-year-papers-pdf) that follow the topics.
+= Yes. Our [syllabus PDF](/pdf/cent-s-syllabus-2027.pdf) lists every topic on four pages. CISIA has the official version on its website. To practise, use the [CEnT-S sample paper PDF](/cent-s-previous-year-papers-pdf).
 `,
 
   'cent-s-exam-pattern-2027': `
@@ -186,7 +188,7 @@ turkish: /tr/cents-deneme-sinavi
 | Physics | 5 | 10 | 2 min |
 | **Total** | **65** | **140** | |
 
-> A page or a mock test that says 55 questions and 110 minutes describes the test as it was until October 2026.
+> A page or a mock test that says 55 questions and 110 minutes describes the test as it was until October 2026. The topics of each section are in the [CEnT-S syllabus](/cent-s-syllabus-2027).
 
 ## The timers | How the section timers work
 Each section opens with its own countdown. When it reaches zero, the test moves on, even if you are in the middle of a question. If you finish early you can move on yourself, but the minutes you saved are gone. You can't go back to a section you have closed.
@@ -261,10 +263,10 @@ Scoring and the €55 fee stayed the same.
 `,
 
   'cent-s-important-dates-2027': `
-title: CEnT-S Important Dates 2027 | Exam Calendar & Deadlines
+title: CEnT-S Exam Dates 2027: Test Windows, Booking & Results
 description: CEnT-S dates for 2027/28: five test windows from November 2026 to September 2027, when results arrive, when booking closes and which window to choose if you need a visa.
 label: CEnT-S Dates 2027
-h1: CEnT-S Dates 2027: Exam Calendar and Key Deadlines
+h1: CEnT-S Exam Dates 2027: Calendar and Deadlines
 intro: For entry in autumn 2027 there are five test windows, from November 2026 to September 2027. You can sit the CEnT-S once in each of them.
 stats: 5 | test windows ; 29 Jan | first results ; 14:00 | when booking closes ; €55 | per test
 sources: CISIA structure and results dates | https://www.cisiaonline.it/cent/cent-s/struttura-della-prova-e-sillabo ; CISIA test calendar | https://testcisia.it/calendario.php?tolc=cents&l=gb&lingua=inglese ; Universitaly rules for non-EU students | https://www.universitaly.it/studenti-stranieri
@@ -311,9 +313,9 @@ If you need a visa, passing the test is one step of three.
 
 ## Year plan | A simple calendar for autumn 2027 entry
 | When | What to do |
-| January to March 2027 | Read the admission calls, make a CISIA account, sit a first test |
+| January to March 2027 | Read the admission calls, make a CISIA account, go through the [syllabus](/cent-s-syllabus-2027), sit a first test |
 | April and May | Second test, university applications |
-| May to July | Universitaly pre-enrolment, ask for recognition documents |
+| May to July | [Universitaly pre-enrolment](/blog/Universitaly-pre-enrollment-2026-2027-for-non-EU-students), ask for recognition documents |
 | July to September | Visa appointment, last test windows for late rounds |
 | September and October | Arrive, enrol, ask for the residence permit within 8 working days |
 
@@ -414,7 +416,7 @@ The €55 isn't refunded. If you miss a test you can book once more without payi
 = Yes. Choose "STATO ESTERO" as your place of birth and tick the box that says you don't have a tax code.
 
 ? Do I register for the CEnT-S on Universitaly?
-= No. The CEnT-S is booked on the CISIA site. Universitaly is for the visa pre-enrolment of non-EU students and for the IMAT.
+= No. The CEnT-S is booked on the CISIA site. Universitaly is for the [visa pre-enrolment of non-EU students](/blog/Universitaly-pre-enrollment-2026-2027-for-non-EU-students) and for the IMAT.
 
 ? What is the CEnT-S registration deadline?
 = Each test day has its own. Booking closes at 14:00 Italian time some days before, and the calendar shows the exact day.
@@ -472,7 +474,7 @@ The test is identical. The admission is not.
 | | EU citizens, or non-EU citizens living in Italy | Non-EU citizens living abroad |
 | Places | General places | A separate number of reserved places |
 | Rounds | Often several, into the summer | Often one or two, in spring |
-| Universitaly pre-enrolment | Not needed | Needed for the visa |
+| [Universitaly pre-enrolment](/universitaly-pre-enrollment-guide) | Not needed | Needed for the visa |
 | Study visa | Not needed | Needed |
 
 ## Where it is used | Which universities accept the CEnT-S
@@ -653,7 +655,7 @@ sources: CISIA syllabus | https://www.cisiaonline.it/cent/cent-s/struttura-della
 related: CEnT-S exam guide | /cent-s ; CEnT-S syllabus 2027 | /cent-s-syllabus-2027 ; CEnT-S study plan | /cent-s-preparation-strategy-2027 ; IMAT vs CEnT-S | /imat-vs-cents-2027 ; TOLC difficulty | /tolc-difficulty-analysis-2027 ; Free CEnT-S mock test | /cent-s-mock
 ---
 ## By section | Difficulty by section
-The ratings are ours. We based them on the syllabus and on the time you get, because CISIA hasn't published results for each CEnT-S section.
+The ratings are ours. We based them on the [CEnT-S syllabus](/cent-s-syllabus-2027) and on the time you get, because CISIA hasn't published results for each CEnT-S section.
 
 | Section | Topics | Time pressure | Who struggles |
 | Reading and comprehension | Easy | Medium | Anyone below B2 English |
@@ -751,7 +753,7 @@ For students who have maths and science now. About an hour a day.
 | 9 to 12 | Two full tests a week. The days between are for the topics you got wrong |
 
 ## Four weeks | If you have only four weeks
-Don't try to cover the syllabus. Week 1: maths basics and logic. Week 2: the science topics you half remember, since they come back fastest. Weeks 3 and 4: a full test every second day, and the mistakes in between. Then book a second test in the next window, because you will improve.
+Don't try to cover the [whole syllabus](/cent-s-syllabus-2027). Week 1: maths basics and logic. Week 2: the science topics you half remember, since they come back fastest. Weeks 3 and 4: a full test every second day, and the mistakes in between. Then book a second test in the next window, because you will improve.
 
 ## By section | What works in each section
 **Maths.** Work by hand from the first day. Keep a page with the rules for powers, roots and logarithms and rewrite it from memory once a week. Calculus isn't in the [syllabus](/cent-s-syllabus-2027), so skip it.
@@ -797,7 +799,7 @@ Check that your mock tests follow the current format: 65 questions, 140 minutes,
 = Yes, biology, chemistry, physics and maths overlap. The IMAT needs far more biology, the CEnT-S more maths and data questions.
 
 ? Can I prepare for free?
-= Yes. Use the CISIA syllabus, our [sample papers](/cent-s-previous-year-papers-pdf) and the [free mock test](/cent-s-mock). Paid books save you time looking for material.
+= Yes. Use the [syllabus PDF](/pdf/cent-s-syllabus-2027.pdf), our [sample paper](/cent-s-previous-year-papers-pdf) and the [free mock test](/cent-s-mock). Paid books save you time looking for material.
 `,
 };
 

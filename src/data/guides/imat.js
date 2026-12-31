@@ -20,7 +20,7 @@ turkish: /tr/imat
 | 2026 | 29 September |
 | 2027 | Not announced. September is likely |
 
-> If a website gives you an exact date for the IMAT 2027 today, it is a guess. The only source that counts is the ministry's decree.
+> If a website gives you an exact date for the IMAT 2027 today, it is a guess. The only source that counts is the ministry's decree. Why the 2026 test moved twice before it was held is in our article on the [IMAT 2026 exam date](/blog/IMAT-2026-exam-date).
 
 ## 2026 calendar | The full 2026 calendar
 The 2027 one will probably look similar, so this is the best model for planning.
@@ -41,9 +41,9 @@ Registration was open for only 15 days. If you are travelling at the end of Augu
 Non-EU students who live outside Italy have earlier deadlines than everyone else, and they come from the university, not from the ministry.
 
 1. **Winter and spring.** Universities publish their admission rules. Some open an application for non-EU candidates.
-2. **Spring to summer.** You apply to your one university, then pre-enrol on [Universitaly](/universitaly-pre-enrollment-guide) for the visa. Closing dates are different everywhere. For 2026/27 Turin closed on 15 July and Florence on 31 July.
+2. **Spring to summer.** You apply to your one university, then pre-enrol on [Universitaly](/universitaly-pre-enrollment-guide) for the visa. Closing dates are different everywhere. For 2026/27 Turin closed on 15 July and Florence on 31 July. We keep a list of the [deadlines of every medical university](/blog/italy-medicine-application-deadlines-2026).
 3. **August.** The decree comes out with the test date, the fee, the seats and the list of test cities.
-4. **Late August to early September.** You register for the IMAT itself on Universitaly.
+4. **Late August to early September.** You [register for the IMAT](/imat-registration-2027) itself on Universitaly.
 
 Missing step 2 usually means no visa in time, even with a great score.
 
@@ -117,10 +117,10 @@ The IMAT has nothing to do with CISIA. If a site tells you to book it on the CIS
 ## Non-EU steps | Step one for non-EU students: the university
 1. **Pick your university.** You get one. Look at its non-EU seats, last year's [cut-off](/imat-cutoff-trends-2027) and its deadline.
 2. **Apply on the university's own portal.** Most have a pre-evaluation. Dates run from winter to summer. For 2026/27 some closed in June.
-3. **Pre-enrol on Universitaly.** It is free. Upload what the university asks for and choose the consulate where you will apply for the visa.
+3. **Pre-enrol on Universitaly.** It is free. The article on [pre-enrolment for non-EU students](/blog/Universitaly-pre-enrollment-2026-2027-for-non-EU-students) explains every field. Upload what the university asks for and choose the consulate where you will apply for the visa.
 4. **Wait for the university to confirm it.** Then you can move on with the visa.
 
-The [pre-enrolment guide](/universitaly-pre-enrollment-guide) shows each screen.
+The [pre-enrolment guide](/universitaly-pre-enrollment-guide) has the documents and the deadlines.
 
 ## Register | Registering for the test
 1. Log in to Universitaly when registration opens. You will need an account with your name exactly as on your passport.
@@ -229,7 +229,7 @@ Moving into a later year at an Italian university doesn't go through the IMAT ra
 - Translation, and apostille or legalisation as the Italian embassy asks
 - CIMEA statement or Declaration of Value, requested early
 - National entrance exam result, if your country has one
-- For non-EU students: pre-enrolment on Universitaly done and confirmed
+- For non-EU students: [pre-enrolment on Universitaly](/universitaly-pre-enrollment-guide) done and confirmed
 
 ? Is there an age limit for the IMAT?
 = No upper limit. You can apply at 18 or at 40.
@@ -463,7 +463,7 @@ For non-EU candidates abroad, look only at the row of your university in the [cu
 ## Mock scores | Reading your mock scores
 Compare a past paper with the cut-offs of its own year. A 60 on the 2025 paper is a strong result. A 60 on the 2026 paper is not yet enough.
 
-Take the average of your last three timed papers, not the best one. Nerves and the answer sheet can cost you a few points on the day.
+Take the average of your last three timed papers, not the best one. Our [IMAT mock test PDF](/resources/free-imat-mock-test) works for this too. Nerves and the answer sheet can cost you a few points on the day.
 
 ## If you fall short | If you fall short
 - **Stay on the list.** If you are waiting, confirm your interest after each update until the list closes.
@@ -714,7 +714,7 @@ For students who have biology and chemistry at school now. Three hours a day.
 1. Always with a timer and a printed answer sheet.
 2. Check the same day. For each wrong answer write one line: didn't know, miscalculated or misread.
 3. Do the wrong ones again after a week, without looking.
-4. Use papers from 2023 on for full tests, because they have the current split. Older ones are good for practising science questions.
+4. Use papers from 2023 on for full tests, because they have the current split. When they run out, print our [IMAT mock test PDF](/resources/free-imat-mock-test). Older ones are good for practising science questions.
 5. Work out the score with the [calculator](/imat-score-calculator) and compare it with that year's cut-offs, not with the last one.
 
 ## Books | Books

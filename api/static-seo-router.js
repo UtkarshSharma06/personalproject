@@ -10,6 +10,7 @@ import { homeItSeo } from '../src/data/home-it.js';
 import { homeTrSeo } from '../src/data/home-tr.js';
 import { alternates } from '../src/data/nav.js';
 import { emptyShell, HOME_HEAD, HOME_ROOT } from '../src/data/page-shell.js';
+import { pdfGroups, samplePaper, samplePapersFaqs, samplePapersSeo } from '../src/data/cents-pdfs.js';
 
 // Per-page SEO metadata and initial SSR content (H1, intro, and visible Related Pages)
 const PAGE_SEO = {
@@ -165,11 +166,8 @@ const PAGE_SEO = {
   'tr': homeTrSeo,
   // ─── CEnT-S Cluster ───────────────────────────────────────────────
   'cent-s-previous-year-papers-pdf': {
-    title: 'CEnT-S Past Papers Status (2027): Books & Mock Tests | ItaloStudy',
-    description: 'CISIA hasn’t published any CEnT-S past papers. Practise with free official tests, a free mock in the 2027 format (65 questions, 140 minutes), sample papers and books.',
+    ...samplePapersSeo,
     canonical: 'https://italostudy.com/cent-s-previous-year-papers-pdf',
-    h1: 'CEnT-S Past Papers, Books & Mock Tests (2027)',
-    intro: 'CISIA has not published any CEnT-S past papers, because the questions come from a private bank and are used again. You can practise with CISIA’s own free tests, our free mock test in the 2027 format, sample papers and books.',
     relatedLinks: [
       { href: '/cent-s-mock', label: 'Free Online CEnT-S Mock Simulation' },
       { href: '/best-books-for-cent-s-2027', label: 'Best Books for CEnT-S 2027 (6 Theory Books + 20 Mocks)' },
@@ -180,14 +178,12 @@ const PAGE_SEO = {
       { href: '/it/simulazione-cent-s', label: 'Simulazione CEnT-S e domande svolte (italiano)' },
       { href: '/tr/cents-sinavi-sorulari', label: 'CEnT-S sınavı soruları PDF (Türkçe)' },
     ],
-    keyPoints: [
-      'CISIA has not published any CEnT-S past papers',
-      'CISIA has free practice tests on its website, after registration',
-      'Free ItaloStudy mock test: 65 questions, 140 minutes, six timed sections',
-      'Mock Ladder: five more full tests in the current format, with explanations',
-      'Pulse and International packs: 55 questions per test, the earlier format, useful for extra questions',
-      'Six theory books in English: 707 pages, 95 chapters, 465+ solved questions',
-    ],
+    html: `
+<p><strong><a href="${samplePaper.href}">Download the ${samplePaper.title} (PDF)</a></strong>. ${samplePaper.note}</p>
+<h2>All free CEnT-S PDFs</h2>
+${pdfGroups.map((group) => `<h3>${group.heading}</h3>
+<p>${group.text}</p>
+<ul>${group.items.map((item) => `<li><a href="${item.href}">${item.title}</a>: ${item.note}</li>`).join('')}</ul>`).join('\n')}`,
     sections: [
       {
         heading: 'Why there are no CEnT-S past papers',
@@ -205,20 +201,7 @@ const PAGE_SEO = {
         ],
       },
     ],
-    faqs: [
-      {
-        question: 'Are there any official CEnT-S past papers?',
-        answer: 'No. CISIA has not published any. It has free practice tests on its website instead.',
-      },
-      {
-        question: 'Where can I take a free CEnT-S mock test?',
-        answer: 'On ItaloStudy at /cent-s-mock, and in the practice area of the CISIA website after you register.',
-      },
-      {
-        question: 'Which CEnT-S mock tests have the 2027 format?',
-        answer: 'The free online mock and the Mock Ladder: 65 questions in 140 minutes. The Pulse and International packs have 55 questions per test.',
-      },
-    ],
+    faqs: samplePapersFaqs,
   },
   'best-books-for-cent-s-2027': {
     title: 'Best CEnT-S Preparation Books 2027: 6 Theory Books & 20 Mock Tests | ItaloStudy',
