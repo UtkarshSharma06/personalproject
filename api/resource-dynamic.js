@@ -67,7 +67,9 @@ export default async function handler(req, res) {
     html = html.replace(/<meta property="twitter:description" content=".*?"\s*\/>/, '<meta property="twitter:description" content="' + safeDesc + '" />');
     html = html.replace(/<meta name="twitter:image" content=".*?"\s*\/>/, '<meta name="twitter:image" content="' + safeImage + '" />');
     
-    if (text) html = html.replace('<div id="root"></div>', () => `<div id="root"><article class="ssr-page-shell"><h1>${text.h1}</h1><p>${text.intro}</p>${text.html}</article></div>`);
+    const plain = (value) => String(value || '').replace(/&/g, '&amp;').replace(/</g, '&lt;');
+    const body = `<h1>${plain(text?.h1 || resource.title)}</h1><p>${plain(text?.intro || resource.description)}</p>${text?.html || ''}`;
+    html = html.replace('<div id="root"></div>', () => `<div id="root"><article class="ssr-page-shell">${body}</article></div>`);
 
     // ResourceDetail.tsx shows this while (or if) it cannot load the resource itself
     const { id, description, file_url, exam_type, created_at } = resource;

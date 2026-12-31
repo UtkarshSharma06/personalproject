@@ -203,7 +203,7 @@ export default function ResourceDetail() {
                                     </div>
                                     {text && (
                                         <div
-                                            className="mt-10 pt-8 border-t border-slate-100 text-slate-600 leading-relaxed [&_h2]:text-2xl [&_h2]:font-black [&_h2]:text-slate-900 [&_h2]:mt-8 [&_h2]:mb-3 [&_ul]:list-disc [&_ul]:pl-5 [&_li]:mt-1.5 [&_p]:mt-3 [&_a]:font-semibold [&_a]:text-indigo-600 [&_a]:underline"
+                                            className="mt-10 pt-8 border-t border-slate-100 text-slate-600 leading-relaxed [&_h2]:text-2xl [&_h2]:font-black [&_h2]:text-slate-900 [&_h2]:mt-8 [&_h2]:mb-3 [&_ul]:list-disc [&_ul]:pl-5 [&_li]:mt-1.5 [&_p]:mt-3 [&_a]:font-semibold [&_a]:text-indigo-600 [&_a]:underline [&_h3]:mt-6 [&_h3]:font-bold [&_h3]:text-slate-900 [&_strong]:text-slate-900 [&_.res-table]:mt-4 [&_.res-table]:overflow-x-auto [&_table]:w-full [&_table]:border-collapse [&_table]:text-left [&_table]:text-[15px] [&_th]:border-b [&_th]:border-slate-300 [&_th]:py-2 [&_th]:pr-4 [&_th]:font-bold [&_th]:text-slate-900 [&_td]:border-b [&_td]:border-slate-100 [&_td]:py-2.5 [&_td]:pr-4 [&_td]:align-top"
                                             dangerouslySetInnerHTML={{ __html: text.html }}
                                         />
                                     )}
