@@ -68,6 +68,36 @@
             "permanent": true
         },
         {
+            "source": "/imat-exam-ultimate-guide",
+            "destination": "/imat",
+            "permanent": true
+        },
+        {
+            "source": "/cent-s-exam-preparation-book-pdf",
+            "destination": "/cent-s-exam-preparation-book-pdf-free-download",
+            "permanent": true
+        },
+        {
+            "source": "/blog/cents-exam-preparation-guide",
+            "destination": "/blog/cent-s-exam-2027-complete-guide",
+            "permanent": true
+        },
+        {
+            "source": "/blog/cent-s-mathematics-preparation",
+            "destination": "/resources/cent-s-mathematics-exam-preparation-book-pdf-2027",
+            "permanent": true
+        },
+        {
+            "source": "/blog/imat-2026-test-centers-cities-not-announced",
+            "destination": "/blog/imat-2026-test-centers-cities",
+            "permanent": true
+        },
+        {
+            "source": "/blog/imat-2026-exam-date-update-september-30",
+            "destination": "/blog/imat-2026-exam-date",
+            "permanent": true
+        },
+        {
             "source": "/blog/imat-2026-complete-preparation-guide",
             "destination": "/blog/imat-preparation-guide-2026",
             "permanent": true

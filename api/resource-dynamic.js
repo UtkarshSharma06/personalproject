@@ -21,10 +21,14 @@ export default async function handler(req, res) {
       .select('*')
       .eq('slug', slug)
       .eq('is_active', true)
+      .abortSignal(AbortSignal.timeout(5000))
       .single();
 
-    if (error || !resource) {
-      console.error('Resource not found:', slug, error);
+    // Only "no such row" is a 404. Any other error is temporary and must not tell Google the page is gone.
+    if (error && error.code !== 'PGRST116') throw error;
+
+    if (!resource) {
+      console.error('Resource not found:', slug);
       return res.status(404).send('Resource not found');
     }
 
@@ -65,6 +69,11 @@ export default async function handler(req, res) {
     
     if (text) html = html.replace('<div id="root"></div>', () => `<div id="root"><article class="ssr-page-shell"><h1>${text.h1}</h1><p>${text.intro}</p>${text.html}</article></div>`);
 
+    // ResourceDetail.tsx shows this while (or if) it cannot load the resource itself
+    const { id, description, file_url, exam_type, created_at } = resource;
+    const saved = JSON.stringify({ id, title: resource.title, description, file_url, slug, exam_type, created_at }).replace(/</g, '\\u003c');
+    html = html.replace('</head>', () => `<script id="ssr-resource" type="application/json">${saved}</script>\n</head>`);
+
     // Replace preloaded logo
     html = html.replace(/<link rel="preload" href="\/logo\.webp"/g, '<link rel="preload" href="' + safeImage + '"');
 
@@ -77,7 +86,9 @@ export default async function handler(req, res) {
     try {
       const fallback = emptyShell(fs.readFileSync(path.join(process.cwd(), 'dist', 'index.html'), 'utf8'));
       res.setHeader('Content-Type', 'text/html; charset=utf-8');
-      return res.status(200).send(fallback);
+      // 503 tells Google to come back soon instead of indexing an empty page
+      res.setHeader('Retry-After', '30');
+      return res.status(503).send(fallback);
     } catch {
       return res.status(500).send('Internal Server Error');
     }

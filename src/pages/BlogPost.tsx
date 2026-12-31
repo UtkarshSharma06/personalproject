@@ -1,4 +1,6 @@
 import { useState, useEffect, useRef } from 'react';
+import { firstArticle, isMissing } from '@/lib/first-page';
+import LoadFailed from '@/components/LoadFailed';
 import { createPortal } from 'react-dom';
 import { useParams, Link, useNavigate } from 'react-router-dom';
 import { nav } from '@/data/nav';
@@ -664,6 +666,7 @@ export default function BlogPostPage() {
     const [adProducts, setAdProducts] = useState<any[]>([]);
     const [adCourses, setAdCourses] = useState<any[]>([]);
     const [isLoading, setIsLoading] = useState(true);
+    const [loadFailed, setLoadFailed] = useState(false);
     const [scrollProgress, setScrollProgress] = useState(0);
 
     // Track scroll for progress bar
@@ -702,14 +705,26 @@ export default function BlogPostPage() {
 
     const fetchPost = async () => {
         setIsLoading(true);
-        const { data, error } = await supabase
+        setLoadFailed(false);
+        const load = () => (supabase as any)
             .from('blog_posts')
             .select('*')
             .eq('slug', slug)
             .single();
 
-        if (error || !data) {
+        let { data, error } = await load();
+        if (error && !isMissing(error)) {
+            await new Promise((done) => setTimeout(done, 1500));
+            ({ data, error } = await load());
+        }
+
+        if (isMissing(error)) {
             navigate('/blog');
+            return;
+        }
+        // Stay on this address: search engines read a jump to /blog as a redirect
+        if (error || !data) {
+            setLoadFailed(true);
             return;
         }
 
@@ -737,6 +752,31 @@ export default function BlogPostPage() {
         // Increment view count safely
         await (supabase as any).rpc('increment_blog_view', { post_id: data.id });
     };
+
+    const savedArticle = isLoading ? firstArticle(slug) : '';
+
+    if (savedArticle) {
+        return (
+            <Layout showHeader={false}>
+                <PWNavbar />
+                <article
+                    className={savedArticle.includes('<style') ? 'pt-[80px]' : 'ssr-page-shell'}
+                    dangerouslySetInnerHTML={{
+                        __html: DOMPurify.sanitize(savedArticle, { ADD_ATTR: ['style', 'class', 'target'], ADD_TAGS: ['iframe', 'style'], FORCE_BODY: true })
+                    }}
+                />
+            </Layout>
+        );
+    }
+
+    if (loadFailed) {
+        return (
+            <Layout showHeader={false}>
+                <PWNavbar />
+                <LoadFailed what="article" retry={fetchPost} back="/blog" backLabel="All articles" />
+            </Layout>
+        );
+    }
 
     if (isLoading) {
         return (

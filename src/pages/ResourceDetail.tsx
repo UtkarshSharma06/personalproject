@@ -1,4 +1,6 @@
 import { useState, useEffect } from 'react';
+import { firstResource, isMissing } from '@/lib/first-page';
+import LoadFailed from '@/components/LoadFailed';
 import { useParams, Link, useNavigate } from 'react-router-dom';
 import { supabase } from '@/integrations/supabase/client';
 import Layout from '@/components/Layout';
@@ -43,6 +45,7 @@ export default function ResourceDetail() {
     const { user: currentUser } = useAuth();
     const [resource, setResource] = useState<Resource | null>(null);
     const [isLoading, setIsLoading] = useState(true);
+    const [loadFailed, setLoadFailed] = useState(false);
 
     // Auth-gate state
 
@@ -64,16 +67,32 @@ export default function ResourceDetail() {
     }, [currentUser, resource]);
 
     const fetchResource = async () => {
-        setIsLoading(true);
-        const { data, error } = await supabase
+        setLoadFailed(false);
+        // The server puts the resource in the page, so show it at once and refresh it below
+        const saved = firstResource(slug);
+        if (saved) setResource(saved);
+        setIsLoading(!saved);
+
+        const load = () => supabase
             .from('exam_resources')
             .select('*')
             .eq('slug', slug)
             .single();
 
+        let { data, error } = await load();
+        if (error && !isMissing(error)) {
+            await new Promise((done) => setTimeout(done, 1500));
+            ({ data, error } = await load());
+        }
+
+        if (isMissing(error)) {
+            window.location.href = '/resources';
+            return;
+        }
+        // Stay on this address: search engines read a jump to /resources as a redirect
         if (error || !data) {
             console.error('Error fetching resource:', error);
-            window.location.href = '/resources';
+            setLoadFailed(!saved);
             return;
         }
 
@@ -96,6 +115,15 @@ export default function ResourceDetail() {
         window.location.href = `https://app.italostudy.com/auth?return_url=${returnUrl}`;
     };
 
+
+    if (loadFailed) {
+        return (
+            <Layout showHeader={false}>
+                <PWNavbar />
+                <LoadFailed what="resource" retry={fetchResource} back="/resources" backLabel="All resources" />
+            </Layout>
+        );
+    }
 
     if (isLoading) {
         return (

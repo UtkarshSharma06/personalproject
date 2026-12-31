@@ -139,8 +139,11 @@ export default async function handler(req, res) {
       5000
     );
 
-    if (error || !post) {
-      console.error('Post not found:', slug, error);
+    // Only "no such row" is a 404. Any other error is temporary and must not tell Google the page is gone.
+    if (error && error.code !== 'PGRST116') throw error;
+
+    if (!post) {
+      console.error('Post not found:', slug);
       return res.status(404).send('Post not found');
     }
 
@@ -183,6 +186,8 @@ export default async function handler(req, res) {
     };
     const body = recursiveUnwrap(post.content);
     // Strip stray <head>, <title>, <link rel=canonical> from CMS body to avoid dual canonicals
+    // but keep the article's own <style> blocks, so the text looks right before React starts
+    const headStyles = ((body.match(/<head[\s>][\s\S]*?<\/head>/i) || [''])[0].match(/<style[\s>][\s\S]*?<\/style>/gi) || []).join('\n');
     let cleanBody = body
       .replace(/<head[\s>][\s\S]*?<\/head>/gi, '')
       .replace(/<title[\s>][\s\S]*?<\/title>/gi, '')
@@ -249,13 +254,18 @@ export default async function handler(req, res) {
         '\n      </ul>\n    </section>'
       : '';
 
+    // The default text styles (ssr-page-shell) would override the colours of an article with its own design
+    const ownDesign = /<style[\s>]/i.test(headStyles + processedContent);
+    const shell = ' class="ssr-page-shell"';
     const ssrContent =
       '<div id="root">\n' +
-      '  <article id="ssr-blog-content" class="ssr-page-shell">\n' +
+      '  <article id="ssr-blog-content"' + (ownDesign ? '' : shell) + '>\n' +
+      (ownDesign ? '    <div' + shell + '>\n' : '') +
       '    <h1>' + title + '</h1>\n' +
       '    <p>By ItaloStudy Team &bull; ' + publishDate + ' &bull; ' + readTime + ' min read &bull; ' + categoryName + '</p>\n' +
       '    ' + featuredImgTag + '\n' +
-      '    <div>' + processedContent + '</div>\n' +
+      (ownDesign ? '    </div>\n' : '') +
+      '    <div class="ssr-article-body">' + headStyles + processedContent + '</div>\n' +
       '    ' + relatedLinksHtml + '\n' +
       '  </article>\n' +
       '</div>';

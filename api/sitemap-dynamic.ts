@@ -1,6 +1,9 @@
 import type { VercelRequest, VercelResponse } from '@vercel/node';
 import { createClient } from '@supabase/supabase-js';
 
+// Published articles whose address redirects to a newer one in vercel.json. Google wants only final addresses here.
+const redirected = ['imat-2026-complete-preparation-guide'];
+
 export default async function handler(req: VercelRequest, res: VercelResponse) {
   res.setHeader('Content-Type', 'text/xml');
   res.setHeader('Cache-Control', 's-maxage=3600, stale-while-revalidate=86400');
@@ -24,7 +27,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
         .eq('status', 'published');
 
       if (!error && posts && posts.length > 0) {
-        posts.forEach((post) => {
+        posts.filter((post) => !redirected.includes(post.slug)).forEach((post) => {
           const lastMod = post.updated_at || post.created_at || new Date().toISOString();
           xml += `\n  <url>\n    <loc>https://italostudy.com/blog/${post.slug}</loc>\n    <lastmod>${new Date(lastMod).toISOString().split('T')[0]}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.8</priority>\n  </url>`;
         });
