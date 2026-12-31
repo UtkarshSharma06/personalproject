@@ -2,6 +2,7 @@ import { useState, useEffect, useRef } from 'react';
 import { createPortal } from 'react-dom';
 import { useParams, Link, useNavigate } from 'react-router-dom';
 import { nav } from '@/data/nav';
+import { bocconiLinks } from '@/lib/nav-links';
 import { supabase } from '@/integrations/supabase/client';
 import Layout from '@/components/Layout';
 import PWNavbar from '@/components/home/PWNavbar';
@@ -651,7 +652,12 @@ export default function BlogPostPage() {
     const { slug } = useParams();
     // Italian and Turkish articles link to the guides in their own language
     const articleLang = (['it', 'tr'] as const).find((l) => nav[l].articles.includes(slug || ''));
-    const ownGuides = articleLang && nav[articleLang];
+    const ownGuides = articleLang
+        ? nav[articleLang]
+        : slug === 'bocconi-test-2027' && {
+            linksHeading: 'More on the Bocconi test',
+            guides: bocconiLinks.slice(1).map(({ path, label }) => ({ href: path, label: label.replace(/^(Free )?/, '$1Bocconi ') }))
+        };
     const navigate = useNavigate();
     const { toast } = useToast();
     const [post, setPost] = useState<BlogPost | null>(null);

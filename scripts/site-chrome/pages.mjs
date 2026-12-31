@@ -1,5 +1,5 @@
 // Pages in /public that use the shared header, sidebar, breadcrumbs and footer.
-// hub:   sidebar link set (imat | cents | study-italy | tolc)
+// hub:   sidebar link set (imat | cents | study-italy | tolc | bocconi)
 // trail: breadcrumb links between Home and the current page
 // tabs:  [label, id of the section it jumps to]
 // guide: full-width page (guide.css) with no sidebar; the link lists shown at its end
@@ -17,6 +17,11 @@ export const pages = {
   'cent-s': { guide: ['cents', 'study-italy'] },
   imat: { guide: ['imat', 'study-italy'] },
   'imat-syllabus-2027': { guide: ['imat', 'study-italy'] },
+  'bocconi-mock-test': { guide: ['bocconi', 'study-italy'] },
+  'bocconi-test-sample-questions-pdf': { guide: ['bocconi', 'study-italy'] },
+  'bocconi-test-math-syllabus': { guide: ['bocconi', 'study-italy'] },
+  'bocconi-sat-score': { guide: ['bocconi', 'study-italy'] },
+  'bocconi-acceptance-rate': { guide: ['bocconi', 'study-italy'] },
   'it/imat': { guide: ['imat', 'cents'] },
   'it/simulazione-imat': { guide: ['imat', 'cents'] },
   'it/medicina-in-inglese': { guide: ['imat', 'cents'] },

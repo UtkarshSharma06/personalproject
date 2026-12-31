@@ -14,7 +14,8 @@ import {
     ChevronRight,
     ChevronLeft,
     LayoutDashboard,
-    FileText
+    FileText,
+    Landmark
 } from 'lucide-react';
 
 const FlagUK = ({ className }: { className?: string }) => (
@@ -51,7 +52,7 @@ const FlagTR = ({ className }: { className?: string }) => (
 import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
 import { motion, useScroll, AnimatePresence } from 'framer-motion';
-import { imatLinks, centsLinks, tolcLinks } from '@/lib/nav-links';
+import { imatLinks, centsLinks, tolcLinks, bocconiLinks } from '@/lib/nav-links';
 import { languageOf, nav, versions, word } from '@/data/nav';
 
 export default function PWNavbar({ subNavigation }: { subNavigation?: React.ReactNode }) {
@@ -115,7 +116,15 @@ export default function PWNavbar({ subNavigation }: { subNavigation?: React.Reac
             icon: <GraduationCap className="w-5 h-5" />,
             links: own ? own.links.tolc : tolcLinks,
             path: '/tolc-exam-ultimate-guide-2027'
-        }
+        },
+        // The Italian and Turkish menus have no Bocconi links yet
+        ...(own ? [] : [{
+            id: 'bocconi',
+            name: 'Bocconi Test',
+            icon: <Landmark className="w-5 h-5" />,
+            links: bocconiLinks,
+            path: '/blog/bocconi-test-2027'
+        }])
     ];
 
     const activeExam = allExamsData.find(e => e.id === activeExamId) || allExamsData[0];

@@ -168,7 +168,7 @@ Two Sicilian universities with English medicine: 116 places in Messina and 80 in
 
 ## Private | Private universities
 ### Bocconi University, Milan
-Economics, business, law and data. €17,000 a year for most bachelor's degrees in 2026/27. It uses its own test or the SAT.
+Economics, business, law and data. €17,000 a year for most bachelor's degrees in 2026/27. It uses its [own test](/blog/bocconi-test-2027) or the [SAT and ACT](/bocconi-sat-score).
 
 ### Humanitas University, Milan
 Medicine in English with its own test. For 2026/27 EU students paid €10,206 to €23,206 by income, and non-EU students €23,206.

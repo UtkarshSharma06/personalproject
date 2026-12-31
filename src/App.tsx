@@ -191,6 +191,11 @@ const PublicRouter = () => (
     <Route path="/imat-vs-neet" element={<StaticRedirect />} />
     <Route path="/universitaly-pre-enrollment-guide" element={<StaticRedirect />} />
     <Route path="/cent-s-exam-fees" element={<StaticRedirect />} />
+    <Route path="/bocconi-mock-test" element={<StaticRedirect />} />
+    <Route path="/bocconi-test-sample-questions-pdf" element={<StaticRedirect />} />
+    <Route path="/bocconi-test-math-syllabus" element={<StaticRedirect />} />
+    <Route path="/bocconi-sat-score" element={<StaticRedirect />} />
+    <Route path="/bocconi-acceptance-rate" element={<StaticRedirect />} />
     <Route path="/imat-preparation-books" element={<StaticRedirect />} />
     <Route path="/imat-question-bank" element={<StaticRedirect />} />
     <Route path="/imat-scoring-system" element={<StaticRedirect />} />

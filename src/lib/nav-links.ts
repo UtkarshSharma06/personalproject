@@ -66,3 +66,12 @@ export const tolcLinks = [
     { key: 'vs', label: 'IMAT vs CEnT-S', path: '/imat-vs-cents-2027' },
     { key: 'tili', label: 'Politecnico di Torino 2027', path: '/til-i-exam-guide-2027' }
 ];
+
+export const bocconiLinks = [
+    { key: 'guide', label: 'Full Test Guide 2027/28', path: '/blog/bocconi-test-2027' },
+    { key: 'mock', label: 'Free Mock Test', path: '/bocconi-mock-test' },
+    { key: 'samples', label: 'Sample Questions + PDF', path: '/bocconi-test-sample-questions-pdf' },
+    { key: 'syllabus', label: 'Math Questions & Syllabus', path: '/bocconi-test-math-syllabus' },
+    { key: 'sat', label: 'SAT & ACT Score', path: '/bocconi-sat-score' },
+    { key: 'rate', label: 'Acceptance Rate', path: '/bocconi-acceptance-rate' }
+];

@@ -26,6 +26,8 @@ export function header({ links, url, tabs, lang = 'en', at, examPaths = {} }) {
     { id: 'imat', name: 'IMAT (Medicine)', icon: 'Stethoscope', links: links.imat, path: '/imat' },
     { id: 'cents', name: 'CEnT-S', icon: 'FileText', links: links.cents, path: '/cent-s' },
     { id: 'tolc', name: 'TOLC (CISIA)', icon: 'GraduationCap', links: links.tolc, path: '/tolc-exam-ultimate-guide-2027' },
+    // The Italian and Turkish menus have no Bocconi links yet
+    ...(links.bocconi ? [{ id: 'bocconi', name: 'Bocconi Test', icon: 'Landmark', links: links.bocconi, path: '/blog/bocconi-test-2027' }] : []),
   ];
   for (const e of exams) e.path = examPaths[e.id] || e.path;
   const nav = 'text-[14px] 2xl:text-[15px] font-semibold text-slate-900 hover:text-[#5a4bda] transition-colors whitespace-nowrap';
@@ -112,6 +114,7 @@ const hubs = {
   cents: { title: 'CEnT-S Knowledge Hub', mock: '/cent-s-mock', books: '/best-books-for-cent-s-2027', cross: [['Universitaly Pre-Enrollment Guide', '/universitaly-pre-enrollment-guide'], ['Tuition Fees & DSU Scholarships', '/study-in-italy/tuition-fees-2027'], ['CEnT-S Exam Fees Guide', '/cent-s-exam-fees'], ['Study Engineering & STEM in Italy', '/study-in-italy-guide-2027'], ['IMAT vs CEnT-S Comparison', '/imat-vs-cents-2027']] },
   'study-italy': { title: 'Study in Italy Hub', mock: '/imat-mock', books: '/imat-preparation-books', cross: [['IMAT Medicine Entrance Guide', '/imat'], ['CEnT-S Science Entrance Guide', '/cent-s'], ['TOLC Engineering & Economics', '/tolc-exam-ultimate-guide-2027'], ['How to Apply, Step by Step', '/study-in-italy/how-to-apply'], ['Tuition Fees & DSU Scholarships', '/study-in-italy/tuition-fees-2027']] },
   tolc: { title: 'TOLC Knowledge Hub', mock: '/tolc-mock-test-free-2027', books: '/tolc-best-books-2027', cross: [['Universitaly Pre-Enrollment Guide', '/universitaly-pre-enrollment-guide'], ['Study in Italy Without IELTS', '/study-in-italy/without-ielts'], ['Politecnico di Torino 2027', '/til-i-exam-guide-2027'], ['IMAT vs CEnT-S Comparison', '/imat-vs-cents-2027'], ['CEnT-S Science & STEM Guide', '/cent-s']] },
+  bocconi: { title: 'Bocconi Test Hub', mock: '/bocconi-mock-test', books: '/bocconi-test-sample-questions-pdf', cross: [['Top Italian Universities', '/study-in-italy/universities-2027'], ['Tuition Fees & Scholarships', '/study-in-italy/tuition-fees-2027'], ['CEnT-S for Public Universities', '/cent-s']] },
 };
 
 export function sidebar({ hub, links, url, slug }) {

@@ -12,6 +12,15 @@ function getRelatedLinks(slug) {
   const s = (slug || '').toLowerCase();
   const links = [];
 
+  // Bocconi cluster
+  if (s.includes('bocconi')) {
+    links.push({ href: '/bocconi-mock-test', label: 'Bocconi mock test' });
+    links.push({ href: '/bocconi-test-sample-questions-pdf', label: 'Bocconi test sample questions' });
+    links.push({ href: '/bocconi-test-math-syllabus', label: 'Bocconi test syllabus and math questions' });
+    links.push({ href: '/bocconi-sat-score', label: 'Bocconi SAT and ACT score' });
+    links.push({ href: '/bocconi-acceptance-rate', label: 'Bocconi acceptance rate' });
+  }
+
   // CEnT-S cluster
   if (s.includes('cent-s') || s.includes('cents') || s.includes('cent_s')) {
     links.push({ href: '/cent-s', label: 'CEnT-S Exam Ultimate Guide 2027' });

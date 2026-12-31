@@ -28,6 +28,17 @@ The IMAT (International Medical Admissions Test) is the entrance exam for medici
 - Registration: on Universitaly. In 2026 it was open from 26 August to 9 September and cost €130
 - 2026 cut-offs, first ranking, EU places: from 65.1 (Cagliari) to 74.9 (Milan) out of 90
 
+## Bocconi test facts, 2027/28 entry
+
+The Bocconi online test is Bocconi University's own admission test for bachelor and Law programs. Bocconi also accepts the SAT and the ACT.
+
+- 50 questions in 75 minutes: mathematics 24, reading comprehension 11, numerical reasoning 6, critical thinking 9
+- Marking: +1 for a right answer, 0 for a blank, -0.2 for a wrong answer, -0.33 on critical thinking questions with three options
+- Minimum: 17 out of 50. No calculator. No going back to an earlier screen
+- Selection: 55% test, 45% grades from the third-last and second-last school years
+- SAT minimum: 1040, with 520 in each section. ACT minimum: 19
+- Bocconi does not publish an acceptance rate. It received 13,528 undergraduate applications for 2026/27 and offers about 3,000 places
+
 ## CEnT-S
 
 - [CEnT-S guide 2027](https://italostudy.com/cent-s): what the exam is, format, syllabus and registration
@@ -44,6 +55,15 @@ The IMAT (International Medical Admissions Test) is the entrance exam for medici
 - [Best books for CEnT-S 2027](https://italostudy.com/best-books-for-cent-s-2027): theory books and mock test bundles
 - [CEnT-S study plan](https://italostudy.com/cent-s-preparation-strategy-2027): how to prepare
 - [CEnT-S for Turkish students](https://italostudy.com/cent-s-for-turkish-students): country guide
+
+## Bocconi
+
+- [Bocconi test guide 2027/28](https://italostudy.com/blog/bocconi-test-2027): format, scoring, dates, test rules and how selection works
+- [Bocconi mock test](https://italostudy.com/bocconi-mock-test): free timed test, 50 questions in 75 minutes with a score by area and solutions
+- [Bocconi test sample questions](https://italostudy.com/bocconi-test-sample-questions-pdf): 29 practice questions with worked answers, also as a free PDF
+- [Bocconi test syllabus and math questions](https://italostudy.com/bocconi-test-math-syllabus): the 12 math topics, formulas to learn, 24 questions with solutions, syllabus PDF
+- [Bocconi SAT and ACT score](https://italostudy.com/bocconi-sat-score): SAT and ACT minimums, percentiles, no superscore, how to send a score
+- [Bocconi acceptance rate](https://italostudy.com/bocconi-acceptance-rate): applications and places published by Bocconi, places by program, requirements
 
 ## IMAT
 
