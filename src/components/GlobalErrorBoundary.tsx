@@ -3,6 +3,7 @@ import { supabase } from '@/integrations/supabase/client';
 import { Button } from '@/components/ui/button';
 import { RefreshCw, AlertTriangle, Home } from 'lucide-react';
 import { motion } from 'framer-motion';
+import { freshReload, isStaleFileError } from '@/lib/fresh-reload';
 
 interface Props {
   children: ReactNode;
@@ -24,6 +25,7 @@ class GlobalErrorBoundary extends React.Component<Props, State> {
   }
 
   componentDidCatch(error: Error, errorInfo: ErrorInfo) {
+    if (isStaleFileError(error) && freshReload()) return;
     this.logErrorToSupabase(error, errorInfo);
   }
 

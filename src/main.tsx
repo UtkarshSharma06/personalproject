@@ -3,22 +3,14 @@ import { hydrateRoot } from "react-dom/client";
 import { HelmetProvider } from 'react-helmet-async';
 import App from "./App.tsx";
 import "./index.css";
+import { freshReload } from "./lib/fresh-reload";
 
 // i18n is deferred — React mounts immediately, translations load async in background.
 // This prevents 134KB of inline translation data from blocking First Contentful Paint.
 import("./i18n.ts");
 
 // Auto-recover from Vite chunk loading errors (stale cache after new deployments)
-window.addEventListener('vite:preloadError', () => {
-  const key = 'vite-reload-count';
-  const count = Number(sessionStorage.getItem(key) || 0);
-  if (count < 1) {
-    sessionStorage.setItem(key, String(count + 1));
-    window.location.reload();
-  } else {
-    console.warn('Vite preload error: reload already attempted, not reloading again.');
-  }
-});
+window.addEventListener('vite:preloadError', () => { freshReload(); });
 
 // Patch DOM methods to prevent React from crashing when Google Translate modifies the DOM
 if (typeof Node === 'function' && Node.prototype) {
