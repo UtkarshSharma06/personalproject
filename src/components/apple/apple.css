@@ -147,6 +147,8 @@ footer .ap-badges-sm .ap-badge { flex: none; }
 .ap-row { display: grid; grid-template-columns: repeat(6, 1fr); gap: 16px; margin-top: 28px; }
 .ap-row5 { grid-template-columns: repeat(5, 1fr); gap: 20px; }
 .ap-row a, .ap-courses a { display: block; }
+.ap-row .ap-all { display: flex; flex-direction: column; justify-content: flex-end; aspect-ratio: 2 / 3; padding: 22px; border-radius: 14px; background: #5a2fd0; color: #fff; font-size: 18px; line-height: 1.25; }
+.ap-row .ap-all b { font-size: clamp(40px, 4.6vw, 66px); line-height: 1; letter-spacing: -.045em; margin-bottom: 10px; font-weight: 600; }
 .ap-row img, .ap-courses img { width: 100%; height: auto; transition: transform .35s cubic-bezier(.2, .7, .3, 1); }
 .ap-row a:hover img, .ap-courses a:hover img { transform: scale(1.02); }
 .ap-row img { border-radius: 14px; }

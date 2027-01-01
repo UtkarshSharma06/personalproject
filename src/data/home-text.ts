@@ -97,6 +97,13 @@ export const homeText = {
             link: 'See all mock bundles',
             alt: (name: string) => `CEnT-S ${name} mock test bundle`
         },
+        bocconi: {
+            title: 'Bocconi test 2027 books',
+            text: (each: string, all: string) => `One book for each part of the Bocconi online test. 266 pages, 322 questions and 7 section tests. ${each} each, or ${all} for all four.`,
+            links: ['Get all four', 'Bocconi exam guide'],
+            alt: (name: string) => `Bocconi online test 2027 ${name} book`,
+            set: 'All four books'
+        },
         imat: {
             title: 'IMAT 2027 books',
             text: (each: string, all: string) => `Five theory books. 543 pages and 1,016 questions. ${each} each, or ${all} for all five.`,

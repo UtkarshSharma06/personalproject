@@ -4,7 +4,7 @@ import { getOptimizedImageUrl } from '@/lib/image-optimizer';
 import FAQSchema from '@/components/seo/FAQSchema';
 import StoreBadges from '@/components/apple/StoreBadges';
 import { A, Img, More, Phone, Stars } from '@/components/apple/ui';
-import { centsBooks, centsBundle, courses, imatBooks, imatBundle, mockPacks, storeUrl } from '@/data/home';
+import { bocconiBooks, bocconiBundle, centsBooks, centsBundle, courses, imatBooks, imatBundle, mockPacks, storeUrl } from '@/data/home';
 import { homeText, type HomeText } from '@/data/home-text';
 
 const START = 'https://app.italostudy.com/auth';
@@ -218,6 +218,17 @@ export default function HomeSections({ text: x = homeText, lang }: { text?: Home
                                     <h4>{p.name}</h4><p>{shop.packs[p.slug] || p.text}</p><p className="ap-price">{price(p.slug, p.price)}</p>
                                 </A>
                             ))}
+                        </div>
+                    </div>
+
+                    <div className="ap-shelf">
+                        <div className="ap-head">
+                            <div><h3>{shop.bocconi.title}</h3><p>{shop.bocconi.text(price(bocconiBooks[0].slug, 9), price(bocconiBundle, 29))}</p></div>
+                            <div className="ap-links"><More to={storeUrl(bocconiBundle)}>{shop.bocconi.links[0]}</More><More to="/bocconi">{shop.bocconi.links[1]}</More></div>
+                        </div>
+                        <div className="ap-row ap-row5">
+                            {bocconiBooks.map((b) => <A key={b.slug} to={storeUrl(b.slug)}><Img src={b.img} alt={shop.bocconi.alt(b.name)} w={440} h={660} /></A>)}
+                            <A to={storeUrl(bocconiBundle)} className="ap-all"><b>{price(bocconiBundle, 29)}</b><span>{shop.bocconi.set}</span></A>
                         </div>
                     </div>
 

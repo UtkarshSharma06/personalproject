@@ -46,6 +46,7 @@ const PAGE_SEO = {
       { href: 'https://store.italostudy.com/', label: 'ItaloStudy Store — CEnT-S & IMAT 2027 Books & Mock Packs' },
       { href: 'https://store.italostudy.com/cent-s-2027-complete-theory-book-bundle', label: 'CEnT-S 2027 Complete Theory Textbook Bundle (6 Subjects)' },
       { href: 'https://store.italostudy.com/imat-2027-complete-book-bundle', label: 'IMAT 2027 Complete Book Bundle' },
+      { href: 'https://store.italostudy.com/bocconi-online-test-2027-subject-bundle', label: 'Bocconi Online Test 2027 Books (4 PDFs)' },
       { href: 'https://store.italostudy.com/guide/cent-s-preparation-guide-2027', label: 'CEnT-S 2027 Preparation Guide & Recommended Books' },
       { href: 'https://store.italostudy.com/guide/imat-preparation-guide-2027', label: 'IMAT 2027 Preparation Guide & Study Materials' },
       { href: 'https://store.italostudy.com/guide/cent-s-vs-imat-comparison-2027', label: 'CEnT-S vs IMAT: What Changed & What to Buy' },
@@ -78,7 +79,7 @@ const PAGE_SEO = {
       'Bocconi mock test, sample questions with answers and the math syllabus',
       'IMAT score calculator and cutoff estimator',
       'CEnT-S and IMAT 2027 exam dates, syllabus and registration guides',
-      'CEnT-S and IMAT preparation books and mock test bundles',
+      'CEnT-S, IMAT and Bocconi preparation books and mock test bundles',
       'A free account with one full mock test and five practice questions every day',
     ],
     table: {
@@ -118,6 +119,7 @@ const PAGE_SEO = {
         heading: 'Preparation books and mock test bundles',
         paragraphs: [
           'CEnT-S mock test bundles have 5 to 20 full-length mock tests in PDF, with answer keys and solutions. There are five IMAT 2027 theory books and six CEnT-S 2027 theory books.',
+          'There are four Bocconi test 2027 books, one for each part of the online test: mathematics, reading comprehension, numerical reasoning and critical thinking. Together they have 266 pages, 322 questions and 7 section tests.',
         ],
       },
       {

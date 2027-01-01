@@ -99,6 +99,13 @@ export const homeTr = {
             link: 'Tüm deneme paketleri',
             alt: (name) => `CEnT-S ${name} deneme paketi`
         },
+        bocconi: {
+            title: 'Bocconi sınavı 2027 kitapları',
+            text: (each, all) => `Sınavın her bölümü için bir kitap, İngilizce. Toplam 266 sayfa, 322 soru ve 7 bölüm testi. Tanesi ${each}, dördü birden ${all}.`,
+            links: ['Dördünü birden al', 'Bocconi rehberi (İngilizce)'],
+            alt: (name) => `Bocconi sınavı 2027 kitabı: ${name}`,
+            set: 'Dört kitap birden'
+        },
         imat: {
             title: 'IMAT 2027 kitapları',
             text: (each, all) => `Beş konu kitabı, İngilizce. Toplam 543 sayfa ve 1.016 soru. Tanesi ${each}, beşi birden ${all}.`,

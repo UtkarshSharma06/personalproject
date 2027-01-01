@@ -34,6 +34,14 @@ export const centsBooks = [
     { slug: 'ItaloStudy-CEnT-S-Physics-Theory-Textbook', name: 'Physics', img: 'cent-s-physics-book-2027' }
 ];
 
+export const bocconiBooks = [
+    { slug: 'bocconi-online-test-2027-mathematics', name: 'Mathematics', img: 'bocconi-mathematics-book-2027' },
+    { slug: 'bocconi-online-test-2027-reading-comprehension', name: 'Reading comprehension', img: 'bocconi-reading-comprehension-book-2027' },
+    { slug: 'bocconi-online-test-2027-numerical-reasoning', name: 'Numerical reasoning', img: 'bocconi-numerical-reasoning-book-2027' },
+    { slug: 'bocconi-online-test-2027-critical-thinking', name: 'Critical thinking', img: 'bocconi-critical-thinking-book-2027' }
+];
+
+export const bocconiBundle = 'bocconi-online-test-2027-subject-bundle';
 export const imatBundle = 'imat-2027-complete-book-bundle';
 export const centsBundle = 'cent-s-2027-complete-theory-book-bundle';
 export const storeUrl = (slug = '') => store + slug;

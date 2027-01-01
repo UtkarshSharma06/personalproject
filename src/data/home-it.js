@@ -96,6 +96,13 @@ export const homeIt = {
             link: 'Tutti i pacchetti',
             alt: (name) => `Pacchetto di simulazioni CEnT-S ${name}`
         },
+        bocconi: {
+            title: 'Libri per il test Bocconi 2027',
+            text: (each, all) => `Un libro in inglese per ogni parte del test. 266 pagine, 322 domande e 7 test di sezione. ${each} l’uno, ${all} tutti e quattro.`,
+            links: ['Prendili tutti e quattro', 'Guida al test (in inglese)'],
+            alt: (name) => `Libro per il test Bocconi 2027: ${name}`,
+            set: 'Tutti e quattro'
+        },
         imat: {
             title: 'Libri IMAT 2027',
             text: (each, all) => `Cinque libri di teoria in inglese, 543 pagine e 1.016 domande. ${each} l’uno, ${all} tutti e cinque.`,
