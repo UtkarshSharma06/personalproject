@@ -10,7 +10,15 @@ export default function PWHeroSlider() {
     const [emblaRef, emblaApi] = useEmblaCarousel({ loop: true, align: 'center' });
     const [selectedIndex, setSelectedIndex] = useState(0);
 
+    // The first slide is also in index.html (preload) and api/static-seo-router.js (slideHtml)
     const banners = [
+        {
+            id: 8,
+            title: "Bocconi test prep now live on ItaloStudy: practice questions, chapter notes and full mock tests",
+            imageMobile: "/mobile-bocconi-live.webp",
+            imageDesktop: "/desktop-bocconi-live.webp",
+            link: "https://app.italostudy.com/auth?mode=signup&utm_source=website&utm_medium=slider&utm_campaign=bocconi-live"
+        },
         {
             id: 1,
             title: "ItaloStudy × Doubtster - Every Doubt Answered Right Where You Study",
@@ -106,13 +114,13 @@ export default function PWHeroSlider() {
                                     <source
                                         media="(max-width: 767px)"
                                         srcSet={banner.imageMobile}
-                                        width={index === 0 ? 900 : 1080}
-                                        height={index === 0 ? 399 : 479}
+                                        width={banner.id === 1 ? 900 : 1080}
+                                        height={banner.id === 1 ? 399 : 479}
                                     />
                                     <img 
                                         src={banner.imageDesktop} 
-                                        width={index === 0 ? 1920 : 2560}
-                                        height={index === 0 ? 362 : 483}
+                                        width={banner.id === 1 ? 1920 : 2560}
+                                        height={banner.id === 1 ? 362 : 483}
                                         className="w-full h-auto object-contain block transition-transform duration-300 group-hover:scale-[1.002]"
                                         fetchPriority={index === 0 ? "high" : "auto"}
                                         loading={index === 0 ? "eager" : "lazy"}
