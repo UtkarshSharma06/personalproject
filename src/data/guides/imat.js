@@ -718,7 +718,7 @@ For students who have biology and chemistry at school now. Three hours a day.
 5. Work out the score with the [calculator](/imat-score-calculator) and compare it with that year's cut-offs, not with the last one.
 
 ## Books | Books
-You need one good theory source for each subject and a lot of questions. Three books on the same topic don't teach you three times as much. Our honest list is on the [IMAT books page](/imat-preparation-books).
+You need one good theory source for each subject and a lot of questions. Three books on the same topic don't teach you three times as much. Our honest list is on the [IMAT books page](/imat-preparation-books). It also compares our own [IMAT book bundle](https://store.italostudy.com/imat-2027-complete-book-bundle), five PDFs with 1,016 questions.
 
 ## Last week | The last week
 - Check the ID, the receipt, the address and the travel time.
@@ -828,7 +828,7 @@ Ecology. Many guides, and an older version of this page, include food webs, popu
 Do ten questions on a topic the same day you study it. Every two weeks, sit one of the [papers from 2023 on](/imat-past-papers). Those have 23 biology questions like yours will. Before that, there were fewer.
 
 ## Books | Which book to use
-One school-level biology book is enough: A level, IB Higher Level, or your own if it covers the list above. University books go too deep. Some options are on our [IMAT books page](/imat-preparation-books).
+One school-level biology book is enough: A level, IB Higher Level, or your own if it covers the list above. University books go too deep. Some options are on our [IMAT books page](/imat-preparation-books). If you want one written only for this test, we sell an [IMAT 2027 biology book](https://store.italostudy.com/imat-2027-biology-book-pdf) with 320 questions.
 
 ? How many biology questions are in the IMAT?
 = 23 of 60. They are worth 34.5 of the 90 points.
@@ -908,7 +908,7 @@ Don't spend weeks on general knowledge. One good article in English a day helps 
 | IMAT paper 2016 | 20 logic questions |
 | Your own mistakes | Write down why the wrong option looked right |
 
-The older papers, written by Cambridge, have more questions about assumptions and flaws in an argument. They are good training for the mind, but less like the questions of today.
+The older papers, written by Cambridge, have more questions about assumptions and flaws in an argument. They are good training for the mind, but less like the questions of today. For the rules of logic step by step, there is our [IMAT logical reasoning book](https://store.italostudy.com/imat-2027-logical-reasoning-problem-solving-book-pdf).
 
 ## On the day | When to do them in the exam
 The IMAT has no section timers. Many students do biology and chemistry first, because an answer there is quick or not at all. Keep about 15 minutes for these nine. A wrong answer costs 0.4 and a right one gives 1.5, so if you can rule out even one option, answer.

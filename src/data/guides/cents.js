@@ -146,7 +146,7 @@ We wrote these four in the style of the test. Try them without a calculator, two
 4. Add chemistry and biology, one topic at a time, with questions on the same day.
 5. Leave physics and reading for the last third, then sit full tests with the section timers.
 
-Our [study plan](/cent-s-preparation-strategy-2027) turns this into weeks. For printed practice, use the free [CEnT-S sample paper with answers](/cent-s-previous-year-papers-pdf).
+Our [study plan](/cent-s-preparation-strategy-2027) turns this into weeks. For printed practice, use the free [CEnT-S sample paper with answers](/cent-s-previous-year-papers-pdf). If you need the theory too, our [CEnT-S theory books](https://store.italostudy.com/cent-s-2027-complete-theory-book-bundle) have one PDF for each section.
 
 ? What subjects are in the CEnT-S?
 = Six: reading and comprehension, mathematics, reasoning on texts and data, biology, chemistry and physics.
@@ -774,7 +774,7 @@ A mock test without a review is a wasted evening. After each one, put every wron
 - **I knew it but was too slow.** More timed sets of 15 questions.
 - **I misread it.** Slow down on the question, not on the calculation.
 
-Check that your mock tests follow the current format: 65 questions, 140 minutes, six sections. Tests made before November 2026 have 55 and no reading section. They are still good for practising the five other subjects.
+Check that your mock tests follow the current format: 65 questions, 140 minutes, six sections. Tests made before November 2026 have 55 and no reading section. They are still good for practising the five other subjects. Our [CEnT-S Mock Ladder](https://store.italostudy.com/cent-s-mock-ladder-5-full-length-mock-tests-2027) has five printable tests in the current format.
 
 ## Last week | The last week
 - One full test early in the week, at the same time of day as the real one.
