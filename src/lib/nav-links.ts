@@ -68,6 +68,7 @@ export const tolcLinks = [
 ];
 
 export const bocconiLinks = [
+    { key: 'ultimate', label: 'Entrance Exam 2027', path: '/bocconi' },
     { key: 'guide', label: 'Full Test Guide 2027/28', path: '/blog/bocconi-test-2027' },
     { key: 'mock', label: 'Free Mock Test', path: '/bocconi-mock-test' },
     { key: 'samples', label: 'Sample Questions + PDF', path: '/bocconi-test-sample-questions-pdf' },

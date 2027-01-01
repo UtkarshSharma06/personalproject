@@ -1,8 +1,8 @@
 type Links = [label: string, path: string][];
 
 export const homeSeo = {
-    title: 'ItaloStudy | Free CEnT-S & IMAT Mock Tests, Papers & Books 2027',
-    description: 'Prepare for the CEnT-S and IMAT 2027 with a free mock test, sample papers, past papers, practice questions and books. See exam dates and the syllabus.'
+    title: 'ItaloStudy | Free CEnT-S, IMAT & Bocconi Mock Tests & Papers 2027',
+    description: 'Free mock tests for the CEnT-S, IMAT and Bocconi test 2027, with practice questions, sample papers, past papers and books. See exam dates and the syllabus.'
 };
 
 const store = 'https://store.italostudy.com/';
@@ -95,6 +95,18 @@ export const guides: { title: string; links: Links }[] = [
         ]
     },
     {
+        title: 'Bocconi 2027',
+        links: [
+            ['Bocconi entrance exam 2027', '/bocconi'],
+            ['Bocconi mock test, free', '/bocconi-mock-test'],
+            ['Bocconi sample questions PDF', '/bocconi-test-sample-questions-pdf'],
+            ['Bocconi test syllabus', '/bocconi-test-math-syllabus'],
+            ['Bocconi SAT score', '/bocconi-sat-score'],
+            ['Bocconi acceptance rate', '/bocconi-acceptance-rate'],
+            ['Bocconi test guide 2027/28', '/blog/bocconi-test-2027']
+        ]
+    },
+    {
         title: 'TOLC 2027',
         links: [
             ['TOLC guide 2027', '/tolc-exam-ultimate-guide-2027'],
@@ -133,6 +145,8 @@ export const homeFaqs: { question: string; answer: string; link: [string, string
     { question: 'Where can I find CEnT-S past papers?', answer: 'CISIA has not released any. The closest thing is a mock test in the same format, with the same sections, timing and marking.', link: ['CEnT‑S sample paper', '/cent-s-previous-year-papers-pdf'] },
     { question: 'What is the CEnT-S exam?', answer: 'The CEnT-S (CISIA English Test – Science) is the entrance test for degrees taught in English at Italian public universities: engineering, economics, pharmacy and science. It has 65 questions in 140 minutes, and you register on the CISIA website for €55.', link: ['CEnT‑S guide', '/cent-s'] },
     { question: 'What is the IMAT exam?', answer: 'The IMAT (International Medical Admissions Test) is the entrance exam for medicine, dentistry and veterinary medicine taught in English at Italian public universities. It has 60 questions in 100 minutes and takes place once a year, in September.', link: ['IMAT guide', '/imat'] },
+    { question: 'What is the Bocconi entrance exam?', answer: 'It’s Bocconi University’s own test for bachelor and Law programs: 50 questions in 75 minutes, taken at home, €60 for each attempt. It counts for 55% of the selection, and your school grades for the other 45%. Bocconi also accepts the SAT and the ACT.', link: ['Bocconi entrance exam', '/bocconi'] },
+    { question: 'Is there a free Bocconi mock test?', answer: 'Yes, and you don’t need an account. It has 50 questions in 75 minutes, three on each screen and no going back, like the real test. You get a score for each area and an explanation for every question.', link: ['Bocconi mock test', '/bocconi-mock-test'] },
     { question: 'When is the IMAT 2027 exam date?', answer: 'It has not been announced. September 2027 is likely. The 2026 exam was on 29 September, and its date came out in a decree on 6 August.', link: ['IMAT exam dates', '/imat-exam-dates-2027'] },
     { question: 'How many questions are in the CEnT-S 2027 exam?', answer: '65 questions in 140 minutes: 10 in reading, 15 in maths, 15 in reasoning, 10 in biology, 10 in chemistry and 5 in physics.', link: ['CEnT‑S exam pattern', '/cent-s-exam-pattern-2027'] },
     { question: 'How is the IMAT score calculated?', answer: 'A right answer adds 1.5 marks, a wrong answer takes away 0.4 and a blank counts 0. With 60 questions, the highest score is 90.', link: ['IMAT score calculator', '/imat-score-calculator'] },
@@ -142,5 +156,5 @@ export const homeFaqs: { question: string; answer: string; link: [string, string
     { question: 'Can I study in Italy without IELTS?', answer: 'Often, yes. Many universities accept another English certificate, and some accept a school diploma earned in English. The admission call of your degree has the rule.', link: ['Study in Italy without IELTS', '/study-in-italy/without-ielts'] },
     { question: 'Can I study in Italy for free or with a scholarship?', answer: 'Some students do. Public universities charge no tuition if your family’s ISEE income is under €22,000. Students from lower-income families can also apply for a regional DSU scholarship.', link: ['Fees and scholarships', '/study-in-italy/tuition-fees-2027'] },
     { question: 'Is there an ItaloStudy discount code?', answer: 'Yes. The code NEW30 takes 30% off every plan and course. Enter it in the coupon box at checkout.', link: ['Plans and prices', '/pricing'] },
-    { question: 'What is ItaloStudy?', answer: 'ItaloStudy is an online exam preparation platform for students applying to Italian universities. It has mock tests, practice questions, past papers, books and video courses for the CEnT-S, IMAT and TOLC.', link: ['About ItaloStudy', '/about'] }
+    { question: 'What is ItaloStudy?', answer: 'ItaloStudy is an online exam preparation platform for students applying to Italian universities. It has mock tests, practice questions, past papers, books and video courses for the CEnT-S, IMAT, Bocconi test and TOLC.', link: ['About ItaloStudy', '/about'] }
 ];

@@ -17,6 +17,7 @@ export const pages = {
   'cent-s': { guide: ['cents', 'study-italy'] },
   imat: { guide: ['imat', 'study-italy'] },
   'imat-syllabus-2027': { guide: ['imat', 'study-italy'] },
+  bocconi: { guide: ['bocconi', 'study-italy'] },
   'bocconi-mock-test': { guide: ['bocconi', 'study-italy'] },
   'bocconi-test-sample-questions-pdf': { guide: ['bocconi', 'study-italy'] },
   'bocconi-test-math-syllabus': { guide: ['bocconi', 'study-italy'] },

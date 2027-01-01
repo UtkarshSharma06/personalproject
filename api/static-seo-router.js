@@ -17,11 +17,11 @@ const PAGE_SEO = {
   // ─── Homepage & Localization ──────────────────────────────────────
   // Keep in step with src/data/home.ts and src/components/home/HomeSections.tsx
   '': {
-    title: 'ItaloStudy | Free CEnT-S & IMAT Mock Tests, Papers & Books 2027',
-    description: 'Prepare for the CEnT-S and IMAT 2027 with a free mock test, sample papers, past papers, practice questions and books. See exam dates and the syllabus.',
+    title: 'ItaloStudy | Free CEnT-S, IMAT & Bocconi Mock Tests & Papers 2027',
+    description: 'Free mock tests for the CEnT-S, IMAT and Bocconi test 2027, with practice questions, sample papers, past papers and books. See exam dates and the syllabus.',
     canonical: 'https://italostudy.com/',
-    h1: 'CEnT-S and IMAT mock tests. Know the exam before you sit it.',
-    intro: 'ItaloStudy has practice tests, sample papers, past papers and books for the 2027 exams. Start with a free CEnT-S or IMAT mock test, then practice the subjects where you lost marks.',
+    h1: 'CEnT-S, IMAT and Bocconi mock tests. Know the exam before you sit it.',
+    intro: 'ItaloStudy has practice tests, sample papers, past papers and books for the 2027 exams. Start with a free CEnT-S, IMAT or Bocconi mock test, then practice the subjects where you lost marks.',
     relatedLinks: [
       { href: '/cent-s', label: 'CEnT-S Exam Ultimate Guide' },
       { href: '/cent-s-mock', label: 'Free CEnT-S Mock Test Simulator' },
@@ -30,6 +30,13 @@ const PAGE_SEO = {
       { href: '/imat-mock', label: 'Free IMAT Mock Exam Simulator' },
       { href: '/imat-past-papers', label: 'IMAT Past Papers with Answers' },
       { href: '/imat-cutoff-trends-2027', label: 'IMAT Cutoff Trends & Analysis' },
+      { href: '/bocconi', label: 'Bocconi Entrance Exam 2027' },
+      { href: '/bocconi-mock-test', label: 'Free Bocconi Mock Test' },
+      { href: '/bocconi-test-sample-questions-pdf', label: 'Bocconi Test Sample Questions PDF' },
+      { href: '/bocconi-test-math-syllabus', label: 'Bocconi Test Syllabus and Math Questions' },
+      { href: '/bocconi-sat-score', label: 'Bocconi SAT Score' },
+      { href: '/bocconi-acceptance-rate', label: 'Bocconi Acceptance Rate' },
+      { href: '/blog/bocconi-test-2027', label: 'Bocconi Test Guide 2027/28' },
       { href: '/tolc-exam-ultimate-guide-2027', label: 'TOLC Exam Ultimate Guide' },
       { href: '/til-i-exam-guide-2027', label: 'Politecnico di Torino Admission 2027' },
       { href: '/courses', label: 'ItaloStudy Live & Video Prep Courses' },
@@ -68,32 +75,33 @@ const PAGE_SEO = {
     keyPoints: [
       'CEnT-S mock test, sample paper and exam questions in the 2027 format',
       'IMAT mock test, question bank and past papers from 2016 to 2026',
+      'Bocconi mock test, sample questions with answers and the math syllabus',
       'IMAT score calculator and cutoff estimator',
       'CEnT-S and IMAT 2027 exam dates, syllabus and registration guides',
       'CEnT-S and IMAT preparation books and mock test bundles',
       'A free account with one full mock test and five practice questions every day',
     ],
     table: {
-      caption: 'CEnT-S 2027 and IMAT 2027: dates, syllabus and format',
-      headers: ['', 'CEnT-S 2027', 'IMAT 2027'],
+      caption: 'CEnT-S, IMAT and Bocconi 2027: dates, syllabus and format',
+      headers: ['', 'CEnT-S', 'IMAT', 'Bocconi'],
       rows: [
-        ['For degrees in', 'Engineering, economics, pharmacy, science', 'Medicine, dentistry, veterinary medicine'],
-        ['Exam dates', 'January to September 2027, in five windows', 'September 2027, expected. Date not announced yet'],
-        ['Registration', 'Open on the CISIA website, €55 for each test', 'On Universitaly. In 2026: 26 August to 9 September, €130'],
-        ['Exam pattern', '65 questions in 140 minutes', '60 questions in 100 minutes'],
-        ['Marking', '+1 right, -0.25 wrong, 0 blank', '+1.5 right, -0.4 wrong, 0 blank'],
-        ['Syllabus', 'Reading, maths, reasoning, biology, chemistry, physics', 'Biology, chemistry, physics, maths, logic, reading and general knowledge'],
+        ['For degrees in', 'Engineering, economics, pharmacy, science', 'Medicine, dentistry, veterinary medicine', 'Economics, business, AI and law at Bocconi'],
+        ['Exam dates', 'January to September 2027, in five windows', 'September 2027, expected. Date not announced yet', 'Until 21 January 2027. Applicants from Italy: until 22 April'],
+        ['Registration', 'Open on the CISIA website, €55 for each test', 'On Universitaly. In 2026: 26 August to 9 September, €130', 'On Bocconi’s website, €60 for each attempt'],
+        ['Exam pattern', '65 questions in 140 minutes', '60 questions in 100 minutes', '50 questions in 75 minutes'],
+        ['Marking', '+1 right, -0.25 wrong, 0 blank', '+1.5 right, -0.4 wrong, 0 blank', '+1 right, -0.2 wrong, 0 blank. -0.33 with three options'],
+        ['Syllabus', 'Reading, maths, reasoning, biology, chemistry, physics', 'Biology, chemistry, physics, maths, logic, reading and general knowledge', 'Math, reading, numerical reasoning, critical thinking'],
       ],
     },
     sections: [
       {
         heading: 'Proctored mock tests',
         paragraphs: [
-          'Full CEnT-S and IMAT simulations with the real timing, the real marking and your camera on. The camera check watches for a phone, a second person or an empty chair. At the end you see your marks by subject and where you lost them.',
+          'Full CEnT-S, IMAT and Bocconi simulations with the real timing, the real marking and your camera on. The camera check watches for a phone, a second person or an empty chair. At the end you see your marks by subject and where you lost them.',
         ],
       },
       {
-        heading: 'CEnT-S and IMAT practice questions',
+        heading: 'CEnT-S, IMAT and Bocconi practice questions',
         paragraphs: [
           'Practice every form the exam uses: diagrams, reading passages, and tables and data. Each question has a detailed explanation, step by step, and shows why the option you picked was wrong.',
         ],
@@ -102,6 +110,7 @@ const PAGE_SEO = {
         heading: 'Sample papers, past papers and exam guides',
         paragraphs: [
           'CISIA has not released any past CEnT-S papers, so practice with sample questions in the 2027 format instead. IMAT past papers from 2016 to 2026 are available as PDFs with answers.',
+          'The Bocconi entrance exam has 50 questions in 75 minutes: 24 in math, 11 in reading, 6 in numerical reasoning and 9 in critical thinking. You see three on each screen and can’t go back. Take the free mock test before you pay €60 for the real one.',
           'The TOLC 2027 guide helps you find the TOLC your degree asks for: TOLC-I for engineering, TOLC-E for economics, TOLC-F for pharmacy, TOLC-SU for humanities and TOLC-B for biology.',
         ],
       },
@@ -129,6 +138,8 @@ const PAGE_SEO = {
       { question: 'Where can I find CEnT-S past papers?', answer: 'CISIA has not released any. The closest thing is a mock test in the same format, with the same sections, timing and marking.' },
       { question: 'What is the CEnT-S exam?', answer: 'The CEnT-S (CISIA English Test – Science) is the entrance test for degrees taught in English at Italian public universities: engineering, economics, pharmacy and science. It has 65 questions in 140 minutes, and you register on the CISIA website for €55.' },
       { question: 'What is the IMAT exam?', answer: 'The IMAT (International Medical Admissions Test) is the entrance exam for medicine, dentistry and veterinary medicine taught in English at Italian public universities. It has 60 questions in 100 minutes and takes place once a year, in September.' },
+      { question: 'What is the Bocconi entrance exam?', answer: 'It’s Bocconi University’s own test for bachelor and Law programs: 50 questions in 75 minutes, taken at home, €60 for each attempt. It counts for 55% of the selection, and your school grades for the other 45%. Bocconi also accepts the SAT and the ACT.' },
+      { question: 'Is there a free Bocconi mock test?', answer: 'Yes, and you don’t need an account. It has 50 questions in 75 minutes, three on each screen and no going back, like the real test. You get a score for each area and an explanation for every question.' },
       { question: 'When is the IMAT 2027 exam date?', answer: 'It has not been announced. September 2027 is likely. The 2026 exam was on 29 September, and its date came out in a decree on 6 August.' },
       { question: 'How many questions are in the CEnT-S 2027 exam?', answer: '65 questions in 140 minutes: 10 in reading, 15 in maths, 15 in reasoning, 10 in biology, 10 in chemistry and 5 in physics.' },
       { question: 'How is the IMAT score calculated?', answer: 'A right answer adds 1.5 marks, a wrong answer takes away 0.4 and a blank counts 0. With 60 questions, the highest score is 90.' },
@@ -138,7 +149,7 @@ const PAGE_SEO = {
       { question: 'Can I study in Italy without IELTS?', answer: 'Often, yes. Many universities accept another English certificate, and some accept a school diploma earned in English. The admission call of your degree has the rule.' },
       { question: 'Can I study in Italy for free or with a scholarship?', answer: 'Some students do. Public universities charge no tuition if your family’s ISEE income is under €22,000. Students from lower-income families can also apply for a regional DSU scholarship.' },
       { question: 'Is there an ItaloStudy discount code?', answer: 'Yes. The code NEW30 takes 30% off every plan and course. Enter it in the coupon box at checkout.' },
-      { question: 'What is ItaloStudy?', answer: 'ItaloStudy is an online exam preparation platform for students applying to Italian universities. It has mock tests, practice questions, past papers, books and video courses for the CEnT-S, IMAT and TOLC.' },
+      { question: 'What is ItaloStudy?', answer: 'ItaloStudy is an online exam preparation platform for students applying to Italian universities. It has mock tests, practice questions, past papers, books and video courses for the CEnT-S, IMAT, Bocconi test and TOLC.' },
     ],
   },
   'app': {
@@ -412,14 +423,15 @@ ${pdfGroups.map((group) => `<h3>${group.heading}</h3>
     ],
   },
   'exams': {
-    title: 'Italian Entrance Exams 2027: IMAT, CEnT-S and TOLC | ItaloStudy',
-    description: 'Which entrance exam does your degree in Italy ask for? IMAT for medicine, CEnT-S for other degrees in English, TOLC for degrees in Italian. Format and guides.',
+    title: 'Italian Entrance Exams 2027: IMAT, CEnT-S, Bocconi and TOLC',
+    description: 'Which entrance exam does your degree in Italy ask for? IMAT for medicine, CEnT-S for other degrees in English, TOLC for degrees in Italian, and Bocconi’s own test.',
     canonical: 'https://italostudy.com/exams',
     h1: 'Italian University Entrance Exams 2027',
-    intro: 'The IMAT is for medicine in English. The CEnT-S is for other degrees in English, such as engineering, economics, pharmacy and science. The TOLC is for degrees taught in Italian. Your admission call says which one counts.',
+    intro: 'The IMAT is for medicine in English. The CEnT-S is for other degrees in English, such as engineering, economics, pharmacy and science. The TOLC is for degrees taught in Italian. Bocconi University has its own test. Your admission call says which one counts.',
     relatedLinks: [
       { href: '/imat', label: 'IMAT — Medicine in Italy' },
       { href: '/cent-s', label: 'CEnT-S — Sciences in Italy' },
+      { href: '/bocconi', label: 'Bocconi Entrance Exam 2027' },
       { href: '/tolc-exam-ultimate-guide-2027', label: 'TOLC Exam Guide 2027' },
       { href: '/til-i-exam-guide-2027', label: 'Politecnico di Torino Admission 2027' },
       { href: '/study-in-italy-guide-2027', label: 'Study in Italy 2027 Guide' },
@@ -427,6 +439,7 @@ ${pdfGroups.map((group) => `<h3>${group.heading}</h3>
     keyPoints: [
       'IMAT: medicine, dentistry and veterinary medicine in English. 60 questions in 100 minutes, once a year in September, booked on Universitaly',
       'CEnT-S: engineering, economics, pharmacy and science in English. 65 questions in 140 minutes, five windows from November 2026 to September 2027, €55',
+      'Bocconi test: bachelor and Law programs at Bocconi University. 50 questions in 75 minutes, taken at home, €60',
       'TOLC-E: economics and business degrees in Italian. CISIA test, €35',
       'TOLC-I: engineering and computer science degrees in Italian. CISIA test, €35',
       'TIL-I: ended. Politecnico di Torino now takes the TOLC-I or the CEnT-S',

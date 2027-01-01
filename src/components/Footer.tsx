@@ -1,7 +1,7 @@
 import { LocalizedLink as Link } from '@/components/LocalizedLink';
 import { motion } from 'framer-motion';
 import { Instagram, MessageCircle, Linkedin } from 'lucide-react';
-import { imatLinks, centsLinks, studyItalyLinks } from '@/lib/nav-links';
+import { imatLinks, centsLinks, bocconiLinks, studyItalyLinks } from '@/lib/nav-links';
 import { useLocation } from 'react-router-dom';
 import StoreBadges from '@/components/apple/StoreBadges';
 import { languageOf, nav, versions, word } from '@/data/nav';
@@ -34,6 +34,8 @@ export default function Footer() {
             title: 'IMAT 2027',
             links: own.imat.slice(0, 6)
         },
+        // The Italian and Turkish sites have no Bocconi pages yet
+        ...(lang ? [] : [{ title: 'Bocconi 2027', links: bocconiLinks.slice(0, 6) }]),
         {
             title: w('Study in Italy'),
             links: own.italy.slice(0, 6)
@@ -43,7 +45,7 @@ export default function Footer() {
     return (
         <footer className="py-12 bg-[#fcfcfc] border-t border-[#eaeaea] relative z-10 overflow-hidden text-left">
             <div className="container mx-auto px-6">
-                <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-10 mb-12">
+                <div className={`grid grid-cols-2 md:grid-cols-3 ${lang ? 'lg:grid-cols-5' : 'lg:grid-cols-6'} gap-10 mb-12`}>
                     {/* Brand Column */}
                     <div className="col-span-2 md:col-span-3 lg:col-span-1 flex flex-col items-start gap-5 shrink-0">
                         <Link to={lang ? `/${lang}` : '/'} className="notranslate block shrink-0" translate="no">
@@ -113,7 +115,7 @@ export default function Footer() {
                                                     '/it/imat', '/it/simulazione-imat', '/it/medicina-in-inglese', '/it/cent-s', '/it/simulazione-cent-s',
                                                     '/tr/imat', '/tr/italyada-tip-okumak', '/tr/cents-sinavi-sorulari', '/tr/cents-deneme-sinavi', '/tr/cents-sinav-tarihleri',
                                                     '/resources', '/cent-s-exam-preparation-book-pdf', '/status', '/roadmap', '/updates', 
-                                                    '/method', '/imat', '/cent-s', '/exams', '/blog', 
+                                                    '/method', '/imat', '/cent-s', '/bocconi', '/exams', '/blog', 
                                                     '/cent-s-mock', '/imat-mock', '/it', '/tr'
                                                 ];
                                                 const isStatic = staticPaths.includes(link.path.split('?')[0]);

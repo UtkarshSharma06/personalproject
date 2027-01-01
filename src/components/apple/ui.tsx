@@ -9,6 +9,7 @@ const staticPages = new Set([
     '/study-medicine-italy-from-bangladesh', '/imat-score-calculator', '/imat-cutoff-estimator',
     '/imat-free-practice-test', '/cent-s-free-practice-test', '/resources', '/cent-s-mock', '/imat-mock',
     '/cent-s-exam-preparation-book-pdf-free-download', '/doubtster-ai-video-explanations',
+    '/bocconi', '/bocconi-mock-test', '/bocconi-test-sample-questions-pdf', '/bocconi-test-math-syllabus', '/bocconi-sat-score', '/bocconi-acceptance-rate',
     '/it/imat', '/it/simulazione-imat', '/it/medicina-in-inglese', '/it/cent-s', '/it/simulazione-cent-s',
     '/tr/imat', '/tr/italyada-tip-okumak', '/tr/cents-sinavi-sorulari',
     '/tr/cents-deneme-sinavi', '/tr/cents-sinav-tarihleri'

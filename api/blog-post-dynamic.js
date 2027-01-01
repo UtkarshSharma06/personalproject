@@ -14,6 +14,7 @@ function getRelatedLinks(slug) {
 
   // Bocconi cluster
   if (s.includes('bocconi')) {
+    links.push({ href: '/bocconi', label: 'Bocconi entrance exam 2027' });
     links.push({ href: '/bocconi-mock-test', label: 'Bocconi mock test' });
     links.push({ href: '/bocconi-test-sample-questions-pdf', label: 'Bocconi test sample questions' });
     links.push({ href: '/bocconi-test-math-syllabus', label: 'Bocconi test syllabus and math questions' });

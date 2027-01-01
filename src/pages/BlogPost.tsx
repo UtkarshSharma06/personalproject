@@ -658,7 +658,7 @@ export default function BlogPostPage() {
         ? nav[articleLang]
         : slug === 'bocconi-test-2027' && {
             linksHeading: 'More on the Bocconi test',
-            guides: bocconiLinks.slice(1).map(({ path, label }) => ({ href: path, label: label.replace(/^(Free )?/, '$1Bocconi ') }))
+            guides: bocconiLinks.filter(({ key }) => key !== 'guide').map(({ path, label }) => ({ href: path, label: label.replace(/^(Free )?/, '$1Bocconi ') }))
         };
     const navigate = useNavigate();
     const { toast } = useToast();

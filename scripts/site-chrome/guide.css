@@ -414,3 +414,13 @@ body.guide { margin: 0; background: #fff; }
   .uni7 > li { grid-template-columns: 1fr 48px; gap: 4px 12px; padding: 11px 0; }
   .uni7 i { grid-column: 1 / -1; order: 3; }
 }
+
+/* Bocconi main page */
+.win4 { grid-template-columns: repeat(4, 1fr); }
+.pts4 { grid-template-columns: repeat(4, 1fr); }
+.subj .q { margin: 4px 0 14px; font-size: 21px; line-height: 1.38; letter-spacing: -.014em; color: var(--ink); text-wrap: pretty; }
+.qs details { margin: auto 0 16px; }
+.qs summary { width: max-content; padding: 6px 0; font-size: 17px; cursor: pointer; }
+.qs details p { margin: 6px 0 0; }
+.qs .ap-more { margin-top: 0; }
+@media (max-width: 767px) { .win4 { grid-template-columns: 1fr; } .pts4 { grid-template-columns: 1fr 1fr; gap: 24px 14px; } #compare table { font-size: 14px; } #compare :is(th, td) { padding-right: 8px; font-size: 13.5px; letter-spacing: -.015em; } .subj .q { font-size: 19px; } }

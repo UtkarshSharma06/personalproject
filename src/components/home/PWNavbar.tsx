@@ -110,21 +110,21 @@ export default function PWNavbar({ subNavigation }: { subNavigation?: React.Reac
             links: own ? own.links.cents : centsLinks,
             path: own ? own.examPaths.cents : '/cent-s-exam-ultimate-guide'
         },
-        {
-            id: 'tolc',
-            name: t('nav.exam_items.tolc', 'TOLC (CISIA)'),
-            icon: <GraduationCap className="w-5 h-5" />,
-            links: own ? own.links.tolc : tolcLinks,
-            path: '/tolc-exam-ultimate-guide-2027'
-        },
         // The Italian and Turkish menus have no Bocconi links yet
         ...(own ? [] : [{
             id: 'bocconi',
             name: 'Bocconi Test',
             icon: <Landmark className="w-5 h-5" />,
             links: bocconiLinks,
-            path: '/blog/bocconi-test-2027'
-        }])
+            path: '/bocconi'
+        }]),
+        {
+            id: 'tolc',
+            name: t('nav.exam_items.tolc', 'TOLC (CISIA)'),
+            icon: <GraduationCap className="w-5 h-5" />,
+            links: own ? own.links.tolc : tolcLinks,
+            path: '/tolc-exam-ultimate-guide-2027'
+        }
     ];
 
     const activeExam = allExamsData.find(e => e.id === activeExamId) || allExamsData[0];
@@ -302,6 +302,15 @@ export default function PWNavbar({ subNavigation }: { subNavigation?: React.Reac
                                     >
                                         {w('CEnT-S Mocks')}
                                     </Link>
+                                    {!own && (
+                                        <Link 
+                                            to="/bocconi-mock-test" 
+                                            onClick={() => setIsMocksDropdownOpen(false)}
+                                            className="px-4 py-2 hover:bg-slate-50 text-[14px] font-medium text-slate-900 hover:text-indigo-600 transition-colors"
+                                        >
+                                            Bocconi Mocks
+                                        </Link>
+                                    )}
                                 </div>
                             )}
                         </div>
@@ -500,6 +509,7 @@ export default function PWNavbar({ subNavigation }: { subNavigation?: React.Reac
                                     {[
                                         { name: w('IMAT Mocks'), path: "/imat-mock" },
                                         { name: w('CEnT-S Mocks'), path: "/cent-s-mock" },
+                                        ...(own ? [] : [{ name: 'Bocconi Mocks', path: "/bocconi-mock-test" }]),
                                         { name: t('nav.resources', 'Resources'), path: "/resources", badge: w('Free') },
                                         { name: t('nav.pricing', 'Pricing'), path: "/pricing" },
                                         { name: w('Courses'), path: "/courses" },

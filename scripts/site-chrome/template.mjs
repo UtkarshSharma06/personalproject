@@ -25,9 +25,9 @@ export function header({ links, url, tabs, lang = 'en', at, examPaths = {} }) {
   const exams = [
     { id: 'imat', name: 'IMAT (Medicine)', icon: 'Stethoscope', links: links.imat, path: '/imat' },
     { id: 'cents', name: 'CEnT-S', icon: 'FileText', links: links.cents, path: '/cent-s' },
-    { id: 'tolc', name: 'TOLC (CISIA)', icon: 'GraduationCap', links: links.tolc, path: '/tolc-exam-ultimate-guide-2027' },
     // The Italian and Turkish menus have no Bocconi links yet
-    ...(links.bocconi ? [{ id: 'bocconi', name: 'Bocconi Test', icon: 'Landmark', links: links.bocconi, path: '/blog/bocconi-test-2027' }] : []),
+    ...(links.bocconi ? [{ id: 'bocconi', name: 'Bocconi Test', icon: 'Landmark', links: links.bocconi, path: '/bocconi' }] : []),
+    { id: 'tolc', name: 'TOLC (CISIA)', icon: 'GraduationCap', links: links.tolc, path: '/tolc-exam-ultimate-guide-2027' },
   ];
   for (const e of exams) e.path = examPaths[e.id] || e.path;
   const nav = 'text-[14px] 2xl:text-[15px] font-semibold text-slate-900 hover:text-[#5a4bda] transition-colors whitespace-nowrap';
@@ -58,7 +58,7 @@ ${e.links.map((l) => `<a href="${url(l.path)}" class="flex items-center gap-2.5 
 <nav class="hidden xl:flex items-center gap-3.5 2xl:gap-5" aria-label="Main">
 <div class="relative" data-sc-dropdown>
 <button type="button" class="flex items-center gap-1 ${nav}" aria-expanded="false" data-sc-toggle>Mocks${icon('ChevronDown', 'sc-caret w-4 h-4 transition-transform')}</button>
-<div class="absolute top-full left-0 mt-3 w-48 bg-white border border-slate-200 shadow-xl rounded-xl overflow-hidden z-50 flex flex-col py-2" data-sc-panel hidden><a href="/imat-mock" class="${drop}">IMAT Mocks</a><a href="/cent-s-mock" class="${drop}">CEnT-S Mocks</a></div>
+<div class="absolute top-full left-0 mt-3 w-48 bg-white border border-slate-200 shadow-xl rounded-xl overflow-hidden z-50 flex flex-col py-2" data-sc-panel hidden><a href="/imat-mock" class="${drop}">IMAT Mocks</a><a href="/cent-s-mock" class="${drop}">CEnT-S Mocks</a>${links.bocconi ? `<a href="/bocconi-mock-test" class="${drop}">Bocconi Mocks</a>` : ''}</div>
 </div>
 <a href="/resources" class="${nav} flex items-center gap-1.5">Resources${free(9)}</a>
 <a href="/pricing" class="${nav}">Pricing</a>
@@ -91,7 +91,7 @@ ${tabs.map(([label, id], i) => `<a href="#${id}" class="sc-tab relative py-1 tex
 <div class="h-[72px] px-4 flex items-center justify-between border-b border-[#eaeaea] shrink-0"><a href="${home(lang)}" class="shrink-0 notranslate" translate="no"><img src="/logo.webp" alt="ItaloStudy Logo" width="136" height="32" class="h-8 w-auto object-contain"></a><button type="button" class="text-[#333333]" aria-label="Close navigation menu" data-sc-menu-close>${icon('X', '', 28)}</button></div>
 <div class="flex-1 overflow-y-auto flex flex-col">
 ${exams.map((e) => `<details class="border-b border-[#eaeaea]"><summary class="flex items-center justify-between p-4 hover:bg-slate-50 transition-colors cursor-pointer"><span class="flex items-center gap-3"><span class="w-10 h-10 rounded-lg bg-indigo-50 text-indigo-600 flex items-center justify-center shrink-0">${icon(e.icon, 'w-5 h-5')}</span><span class="font-bold text-[#333333] text-[16px]">${e.name}</span></span>${icon('ChevronDown', 'sc-caret w-5 h-5 text-[#777777] transition-transform')}</summary><div class="p-4 border-t border-[#eaeaea] bg-slate-50 flex flex-col gap-1" data-sc-mobile-hub="${e.id}"><a href="${url(e.path)}" class="flex items-center justify-center px-4 py-3 bg-indigo-600 text-white rounded-lg font-bold mb-3">View Main ${e.name} Guide &rarr;</a></div></details>`).join('\n')}
-${[['IMAT Mocks', '/imat-mock'], ['CEnT-S Mocks', '/cent-s-mock'], ['Resources', '/resources', 1], ['Pricing', '/pricing'], ['Courses', '/courses'], ['Blog', '/blog'], ['About Us', '/about'], ['Store', 'https://store.italostudy.com'], ['Contact', '/contact'], ['Doubtster', '/doubtster-ai-video-explanations']].map(([n, p, f]) => `<a href="${p}" class="${row}"><span class="flex items-center gap-2 font-bold text-[#333333] text-[16px]">${n}${f ? free(10) : ''}</span></a>`).join('\n')}
+${[['IMAT Mocks', '/imat-mock'], ['CEnT-S Mocks', '/cent-s-mock'], ...(links.bocconi ? [['Bocconi Mocks', '/bocconi-mock-test']] : []), ['Resources', '/resources', 1], ['Pricing', '/pricing'], ['Courses', '/courses'], ['Blog', '/blog'], ['About Us', '/about'], ['Store', 'https://store.italostudy.com'], ['Contact', '/contact'], ['Doubtster', '/doubtster-ai-video-explanations']].map(([n, p, f]) => `<a href="${p}" class="${row}"><span class="flex items-center gap-2 font-bold text-[#333333] text-[16px]">${n}${f ? free(10) : ''}</span></a>`).join('\n')}
 <div class="px-4 mt-6 mb-6"><div class="text-xs font-bold text-slate-500 uppercase tracking-wider mb-3">Language</div><div class="grid grid-cols-3 gap-2 text-center text-sm font-bold">${languages.map(([l]) => (l === lang ? `<span class="py-2 rounded-lg border bg-indigo-50 border-indigo-200 text-indigo-700">${l.toUpperCase()}</span>` : `<a href="${at[l]}" data-sc-lang="${l.toUpperCase()}" class="py-2 rounded-lg border bg-white border-slate-200 text-slate-600">${l.toUpperCase()}</a>`)).join('')}</div></div>
 </div>
 <div class="p-4 bg-white border-t border-[#eaeaea] shrink-0 flex justify-center"><a href="${LOGIN}" data-sc-login class="px-10 bg-[#5a4bda] text-white font-bold rounded-[6px] h-11 flex items-center justify-center text-[15px]"><span data-sc-login-label>Login / Register</span></a></div>
@@ -168,13 +168,14 @@ export function footer({ links, url, year, lang = 'en', at }) {
     ['Company', [['About Us', '/about'], ['Blog & News', '/blog'], ['ItaloStudy Store', 'https://store.italostudy.com'], ['Pricing Plans', '/pricing'], ['Contact Us', '/contact'], ['Status', '/status']]],
     ['CENT-S 2027', links.cents.slice(0, 6).map((l) => [l.label, l.path])],
     ['IMAT 2027', links.imat.slice(0, 6).map((l) => [l.label, l.path])],
+    ...(links.bocconi ? [['Bocconi 2027', links.bocconi.slice(0, 6).map((l) => [l.label, l.path])]] : []),
     ['Study in Italy', links.italy.slice(0, 6).map((l) => [l.label, l.path])],
   ];
   const a = 'text-[13px] text-[#555555] hover:text-[#5a4bda] transition-colors';
   const social = 'w-10 h-10 rounded-[4px] bg-white flex items-center justify-center text-[#555555] hover:text-[#5a4bda] transition-all border border-[#eaeaea] shadow-sm hover:border-[#5a4bda]/30';
   return `<div class="sc" data-sc-footer>
 <footer class="py-12 bg-[#fcfcfc] border-t border-[#eaeaea] relative z-10 overflow-hidden text-left"><div class="sc-wrap px-6">
-<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-10 mb-12">
+<div class="grid grid-cols-2 md:grid-cols-3 ${links.bocconi ? 'lg:grid-cols-6' : 'lg:grid-cols-5'} gap-10 mb-12">
 <div class="col-span-2 md:col-span-3 lg:col-span-1 flex flex-col items-start gap-5">
 <a href="${home(lang)}" class="notranslate block shrink-0" translate="no"><img src="/logo.webp" alt="ItaloStudy Logo" width="140" height="33" loading="lazy" class="h-8 w-auto object-contain"></a>
 <p class="text-[13px] text-[#555555] max-w-xs leading-relaxed">Empowering students for Italian entrance exams with expert-led preparation and strategic guidance for success.</p>

@@ -69,6 +69,7 @@ footer .ap-badges-sm .ap-badge { flex: none; }
 .ap-intro p { font-size: 18px; color: var(--mute); }
 .ap-intro .ap-btn { margin: 20px 0 14px; white-space: nowrap; }
 .ap-short { display: grid; grid-template-columns: repeat(8, 1fr); gap: 0 12px; border-top: 1px solid #e4e4e9; padding-top: 28px; }
+.ap-s12 { grid-template-columns: repeat(6, 1fr); row-gap: 26px; }
 .ap-short a { padding: 6px 4px; text-align: center; font-size: 15.5px; line-height: 1.3; text-wrap: balance; }
 .ap-short a:hover { color: var(--brand); }
 .ap-short svg { display: block; margin: 0 auto 12px; }
@@ -116,6 +117,8 @@ footer .ap-badges-sm .ap-badge { flex: none; }
 .ap-2 { grid-column: span 2; }
 .ap-3 { grid-column: span 3; }
 .ap-4 { grid-column: span 4; }
+.ap-6 { grid-column: span 6; }
+.ap-tile.ap-6 { min-height: 420px; }
 .ap-purple { background: var(--brand); color: #fff; }
 .ap-purple > p { color: #ffffffd0; }
 .ap-purple .ap-more { color: #fff; }
@@ -165,6 +168,10 @@ footer .ap-badges-sm .ap-badge { flex: none; }
 .ap-table td { padding: 20px 30px 20px 0; font-size: 22px; line-height: 1.32; letter-spacing: -.018em; vertical-align: top; }
 .ap-table small { display: block; margin-top: 3px; font-size: 17px; letter-spacing: -.01em; color: var(--mute); }
 .ap-table .ap-more { margin-right: 24px; }
+.ap-t3 tr > :first-child { width: 168px; }
+.ap-t3 td { font-size: 19.5px; }
+.ap-t3 small { font-size: 16px; }
+.ap-t3 .ap-more { display: flex; margin: 0; }
 
 /* students */
 .ap-rating { display: flex; align-items: center; gap: 14px; flex: none; padding-bottom: 10px; font-size: 20px; }
@@ -362,6 +369,14 @@ footer .ap-badges-sm .ap-badge { flex: none; }
     .ap-table td { padding: 0 0 16px; font-size: 17px; }
     .ap-table small { font-size: 15px; }
     .ap-table .ap-more { display: flex; margin: 0; }
+    .ap-t3 tr { grid-template-columns: repeat(3, 1fr); column-gap: 12px; }
+    .ap-t3 tr > :first-child { width: auto; }
+    .ap-t3 th[scope=row] { grid-column: span 3; }
+    .ap-t3 th[scope=col] { font-size: 20px; }
+    .ap-t3 td { font-size: 15px; }
+    .ap-t3 small { font-size: 13.5px; }
+    .ap-tile.ap-6 { min-height: 0; }
+    .ap-6 .ap-ticks { grid-template-columns: 1.6fr 1fr; }
     .ap-rating { flex-wrap: wrap; gap: 8px 12px; padding: 0; font-size: 18px; }
     .ap-unis { flex-wrap: wrap; justify-content: center; gap: 26px 32px; }
     .ap-story { grid-template-columns: 1fr; gap: 32px; margin-top: 38px; padding: 30px 24px 24px; }

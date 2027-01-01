@@ -37,6 +37,7 @@ export const blogPage = {
             text: 'Applying somewhere else?',
             links: [
                 ['Bocconi test 2027', '/blog/bocconi-test-2027'],
+                ['Bocconi entrance exam', '/bocconi'],
                 ['Free Bocconi mock test', '/bocconi-mock-test'],
                 ['Bocconi acceptance rate', '/bocconi-acceptance-rate'],
                 ['Politecnico di Torino', '/blog/politecnico-di-torino-admission-test-2027'],

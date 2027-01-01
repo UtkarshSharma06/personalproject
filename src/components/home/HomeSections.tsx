@@ -108,7 +108,7 @@ export default function HomeSections({ text: x = homeText, lang }: { text?: Home
                 </div>
             </section>
 
-            <nav className="ap-w ap-short" aria-label={x.shortcutsLabel}>
+            <nav className={`ap-w ap-short ap-s${x.shortcuts.length}`} aria-label={x.shortcutsLabel}>
                 {x.shortcuts.map(([icon, label, to]) => (
                     <A key={label} to={to}>
                         <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.35" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{icons[icon]}</svg>
@@ -181,6 +181,18 @@ export default function HomeSections({ text: x = homeText, lang }: { text?: Home
                             {papers.score.marks.map(([name, mark]) => <div key={name}><dt>{name}</dt><dd>{mark}</dd></div>)}
                         </dl>
                     </div>
+                    {papers.bocconi && (
+                        <div className="ap-tile ap-6">
+                            <h3>{papers.bocconi.title}</h3>
+                            <p>{papers.bocconi.text}</p>
+                            <div className="ap-links"><Links items={papers.bocconi.links} /></div>
+                            <ul className="ap-ticks">
+                                {papers.bocconi.sections.map(([name, n]) => (
+                                    <li key={name}><span aria-hidden="true">{Array.from({ length: n }, (_, i) => <i key={i} />)}</span><b>{n}</b>{name}</li>
+                                ))}
+                            </ul>
+                        </div>
+                    )}
                     <div className="ap-tile ap-4">
                         <h3>{papers.tolc.title}</h3>
                         <p>{papers.tolc.text}</p>
@@ -252,7 +264,7 @@ export default function HomeSections({ text: x = homeText, lang }: { text?: Home
 
             <section className="ap-w ap-sec">
                 <h2><Two of={table.title} /></h2>
-                <table className="ap-table">
+                <table className={`ap-table ap-t${table.head.length}`}>
                     <thead><tr><td />{table.head.map((name) => <th key={name} scope="col">{name}</th>)}</tr></thead>
                     <tbody>
                         {table.rows.map(([name, ...cells]) => (

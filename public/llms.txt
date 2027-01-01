@@ -35,6 +35,8 @@ The Bocconi online test is Bocconi University's own admission test for bachelor 
 - 50 questions in 75 minutes: mathematics 24, reading comprehension 11, numerical reasoning 6, critical thinking 9
 - Marking: +1 for a right answer, 0 for a blank, -0.2 for a wrong answer, -0.33 on critical thinking questions with three options
 - Minimum: 17 out of 50. No calculator. No going back to an earlier screen
+- Cost: €60 for each attempt, up to four a year. Application: €100
+- Winter session, the last one for international applicants: book by 19 January 2027, last test 21 January, applications close 26 January
 - Selection: 55% test, 45% grades from the third-last and second-last school years
 - SAT minimum: 1040, with 520 in each section. ACT minimum: 19
 - Bocconi does not publish an acceptance rate. It received 13,528 undergraduate applications for 2026/27 and offers about 3,000 places
@@ -58,6 +60,7 @@ The Bocconi online test is Bocconi University's own admission test for bachelor 
 
 ## Bocconi
 
+- [Bocconi entrance exam 2027](https://italostudy.com/bocconi): dates, cost, scoring, how to book, SAT and CEnT-S compared, a three-week plan
 - [Bocconi test guide 2027/28](https://italostudy.com/blog/bocconi-test-2027): format, scoring, dates, test rules and how selection works
 - [Bocconi mock test](https://italostudy.com/bocconi-mock-test): free timed test, 50 questions in 75 minutes with a score by area and solutions
 - [Bocconi test sample questions](https://italostudy.com/bocconi-test-sample-questions-pdf): 29 practice questions with worked answers, also as a free PDF

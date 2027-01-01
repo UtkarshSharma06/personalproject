@@ -15,6 +15,7 @@ import {
     Infinity as InfinityIcon,
     CheckCircle2,
     Calculator,
+    Landmark,
     Microscope,
     Zap,
     BookOpen
@@ -29,8 +30,8 @@ const Syllabus = () => {
     return (
         <div className="min-h-screen bg-white text-slate-900 font-sans selection:bg-indigo-100 selection:text-indigo-900">
             <SEO
-                title="Italian Entrance Exams 2027: IMAT, CEnT-S and TOLC | ItaloStudy"
-                description="Which entrance exam does your degree in Italy ask for? IMAT for medicine, CEnT-S for other degrees in English, TOLC for degrees in Italian. Format and guides."
+                title="Italian Entrance Exams 2027: IMAT, CEnT-S, Bocconi and TOLC"
+                description="Which entrance exam does your degree in Italy ask for? IMAT for medicine, CEnT-S for other degrees in English, TOLC for degrees in Italian, and Bocconi’s own test."
             />
 
             <PWNavbar />
@@ -49,7 +50,7 @@ const Syllabus = () => {
                                 in <span className="text-indigo-600">Italy</span>
                             </h1>
                             <p className="text-sm md:text-base text-slate-500 font-bold mb-8 max-w-lg leading-relaxed">
-                                The IMAT is for medicine in English. The CEnT-S is for other degrees in English. See the format of each, then try a mock test.
+                                The IMAT is for medicine in English. The CEnT-S is for other degrees in English. Bocconi has its own test. See the format of each, then try a mock test.
                             </p>
 
                             <div className="flex flex-wrap gap-3">
@@ -84,7 +85,7 @@ const Syllabus = () => {
                 <main className="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-24 py-8">
                     <h2 className="text-2xl font-black text-center mb-8 text-slate-900 tracking-tight">Choose Your Exam</h2>
                     
-                    <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-16">
+                    <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-16">
                         {/* IMAT Card */}
                         <Link to="/imat" className="block group">
                             <div className="flex flex-col bg-white border border-slate-100 rounded-[2rem] overflow-hidden shadow-2xl shadow-indigo-500/5 group-hover:border-indigo-200 group-hover:shadow-indigo-500/10 transition-all duration-300 h-full">
@@ -185,6 +186,59 @@ const Syllabus = () => {
                                     <div className="mt-auto">
                                         <Button className="w-full h-11 md:h-12 bg-emerald-600 group-hover:bg-emerald-700 text-white rounded-xl font-black uppercase tracking-[0.25em] text-[9px] transition-all flex items-center justify-center gap-2 group-hover:scale-[1.02]">
                                             Explore CEnT-S Guide <ChevronRight size={14} />
+                                        </Button>
+                                    </div>
+                                </div>
+                            </div>
+                        </Link>
+
+                        {/* Bocconi Card */}
+                        <Link to="/bocconi" className="block group">
+                            <div className="flex flex-col bg-white border border-slate-100 rounded-[2rem] overflow-hidden shadow-2xl shadow-violet-500/5 group-hover:border-violet-200 group-hover:shadow-violet-500/10 transition-all duration-300 h-full">
+                                <div className="h-2 bg-violet-600" />
+                                <div className="p-6 md:p-8 flex flex-col flex-1">
+                                    <div className="flex items-start justify-between mb-6">
+                                        <div className="flex items-center gap-4">
+                                            <div className="w-10 h-10 md:w-12 md:h-12 bg-violet-600 rounded-xl flex items-center justify-center text-white shadow-xl shadow-violet-100">
+                                                <Landmark size={20} className="md:w-6 md:h-6" />
+                                            </div>
+                                            <div>
+                                                <h3 className="text-lg md:text-xl font-black text-slate-900 leading-none mb-1">Bocconi 2027</h3>
+                                                <div className="text-[8px] font-black text-violet-600 uppercase tracking-[0.15em]">Bocconi University Test</div>
+                                            </div>
+                                        </div>
+                                        <div className="px-2 py-0.5 bg-violet-50 rounded-full text-[8px] font-black text-violet-600 uppercase tracking-widest">Private</div>
+                                    </div>
+                                    
+                                    <p className="text-xs text-slate-500 font-bold mb-6 leading-relaxed">For economics, business, finance, AI and law at Bocconi University in Milan.</p>
+                                    
+                                    <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-6 pb-6 border-b border-slate-50">
+                                        {[
+                                            { icon: <CheckCircle2 size={14} />, label: "FORMAT", val: "50 Qs" },
+                                            { icon: <Clock size={14} />, label: "TIME", val: "75 Min" },
+                                            { icon: <Calendar size={14} />, label: "ATTEMPTS", val: "Up to 4" },
+                                            { icon: <Globe size={14} />, label: "LANG", val: "EN or IT" }
+                                        ].map((item, idx) => (
+                                            <div key={idx} className="flex flex-col items-center text-center">
+                                                <div className="text-violet-600 mb-2">{item.icon}</div>
+                                                <div className="text-[7px] font-black text-slate-400 uppercase tracking-widest mb-0.5">{item.label}</div>
+                                                <div className="text-[9px] font-black text-slate-900">{item.val}</div>
+                                            </div>
+                                        ))}
+                                    </div>
+
+                                    <div className="flex items-center gap-3 mb-8">
+                                        <span className="text-[8px] font-black text-slate-900 uppercase tracking-widest">Sections:</span>
+                                        <div className="flex flex-wrap gap-1.5">
+                                            {["Math", "Reading", "Numerical reasoning", "Critical thinking"].map((s, idx) => (
+                                                <span key={idx} className="px-2 py-0.5 bg-slate-50 text-[8px] font-bold text-slate-600 rounded-md">{s}</span>
+                                            ))}
+                                        </div>
+                                    </div>
+
+                                    <div className="mt-auto">
+                                        <Button className="w-full h-11 md:h-12 bg-violet-600 group-hover:bg-violet-700 text-white rounded-xl font-black uppercase tracking-[0.25em] text-[9px] transition-all flex items-center justify-center gap-2 group-hover:scale-[1.02]">
+                                            Explore Bocconi Guide <ChevronRight size={14} />
                                         </Button>
                                     </div>
                                 </div>

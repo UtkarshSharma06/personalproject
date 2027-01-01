@@ -20,6 +20,8 @@ export const PUBLIC_ROUTES = [
     '/exams',
     '/imat',
     '/cent-s',
+    '/bocconi',
+    '/bocconi-',
     '/download-app',
     '/app',
     '/privacy',

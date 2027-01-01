@@ -40,6 +40,10 @@ function start() {
     list.querySelectorAll('[data-x=cents]').forEach(function (li) { list.appendChild(li); });
   }
 
+  if (/bocconi/.test(path)) {
+    list.querySelectorAll('li:not([data-x=bocconi])').forEach(function (li) { list.appendChild(li); });
+  }
+
   // A second copy closes the loop. Search engines and screen readers get one.
   var lane = list.parentNode;
   if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {

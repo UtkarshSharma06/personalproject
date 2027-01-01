@@ -4,7 +4,7 @@ import { guides, homeFaqs, homeSeo } from '@/data/home';
 export const homeText = {
     seo: homeSeo,
     intro: {
-        title: ['CEnT‑S and IMAT mock tests.', 'Know the exam before you sit it.'],
+        title: ['CEnT‑S, IMAT and Bocconi mock tests.', 'Know the exam before you sit it.'],
         text: 'Practice tests, sample papers, past papers and books for the 2027 exams.',
         button: 'Start a free mock test',
         whatsapp: 'Join our WhatsApp group'
@@ -18,26 +18,30 @@ export const homeText = {
         ['timer', 'IMAT mock test', '/imat-mock'],
         ['papers', 'IMAT past papers', '/imat-past-papers'],
         ['calculator', 'IMAT score calculator', '/imat-score-calculator'],
-        ['list', 'IMAT syllabus', '/imat-syllabus-2027']
+        ['list', 'IMAT syllabus', '/imat-syllabus-2027'],
+        ['mock', 'Bocconi mock test', '/bocconi-mock-test'],
+        ['paper', 'Bocconi sample questions', '/bocconi-test-sample-questions-pdf'],
+        ['dates', 'Bocconi test dates', '/bocconi#dates'],
+        ['list', 'Bocconi math syllabus', '/bocconi-test-math-syllabus']
     ],
     exam: {
         title: ['Proctored mock tests.', 'As close as practice gets.'],
-        text: 'Full CEnT‑S and IMAT simulations with the real timing, the real marking and your camera on.',
-        links: [['Free CEnT‑S mock test', '/cent-s-mock'], ['Free IMAT mock test', '/imat-mock'], ['All plans', '/pricing#global-plus']],
+        text: 'Full CEnT‑S, IMAT and Bocconi simulations with the real timing, the real marking and your camera on.',
+        links: [['Free CEnT‑S mock test', '/cent-s-mock'], ['Free IMAT mock test', '/imat-mock'], ['Free Bocconi mock test', '/bocconi-mock-test'], ['All plans', '/pricing#global-plus']],
         alts: [
             'A CEnT-S mock test on ItaloStudy: a reasoning question with a diagram, the exam timer and the question list',
             'Exam proctoring panel showing the camera, face, phone and screen checks'
         ],
         facts: [
             ['Camera check', 'It watches for a phone, a second person or an empty chair.'],
-            ['Exam timing', '140 minutes for CEnT‑S. 100 minutes for IMAT.'],
+            ['Exam timing', '140 minutes for CEnT‑S, 100 for IMAT, 75 for Bocconi.'],
             ['Negative marking', 'A wrong answer costs marks, so you learn when to skip.'],
             ['Your score at the end', 'See your marks by subject and where you lost them.']
         ]
     },
     practice: {
-        title: ['CEnT‑S and IMAT practice questions.', 'In every form the exam uses.'],
-        links: [['CEnT‑S practice test', '/cent-s-mock'], ['IMAT question bank', '/imat-question-bank']],
+        title: ['CEnT‑S, IMAT and Bocconi practice questions.', 'In every form the exam uses.'],
+        links: [['CEnT‑S practice test', '/cent-s-mock'], ['IMAT question bank', '/imat-question-bank'], ['Bocconi sample questions', '/bocconi-test-sample-questions-pdf']],
         forms: [
             ['Diagrams', 'Family trees, graphs, circuits and cells.', 'CEnT-S practice question with a family tree diagram'],
             ['Reading passages', 'A paragraph to read, then the question.', 'CEnT-S reading comprehension question with its passage'],
@@ -68,6 +72,13 @@ export const homeText = {
             link: ['Work out your score', '/imat-score-calculator'],
             marks: [['Right', '+1.5'], ['Wrong', '−0.4'], ['Blank', '0']]
         },
+        /** Only on the English page */
+        bocconi: {
+            title: 'Bocconi entrance exam.',
+            text: '50 questions in 75 minutes, three on each screen, and no way back. Try it free before you pay €60 for the real one.',
+            links: [['Bocconi exam guide', '/bocconi'], ['Free mock test', '/bocconi-mock-test'], ['Math syllabus', '/bocconi-test-math-syllabus']],
+            sections: [['Math', 24], ['Reading', 11], ['Numerical', 6], ['Critical thinking', 9]]
+        } as { title: string; text: string; links: string[][]; sections: [string, number][] } | undefined,
         tolc: {
             title: 'TOLC 2027. Guide, syllabus and exam dates.',
             text: 'Find the TOLC your degree asks for, then plan the exam.',
@@ -109,21 +120,22 @@ export const homeText = {
         names: {} as Record<string, string>
     },
     table: {
-        title: ['CEnT‑S 2027 and IMAT 2027.', 'Dates, syllabus and format.'],
-        head: ['CEnT‑S 2027', 'IMAT 2027'],
+        title: ['CEnT‑S, IMAT and Bocconi 2027.', 'Dates, syllabus and format.'],
+        head: ['CEnT‑S', 'IMAT', 'Bocconi'],
         /** Row name, then for each exam the text and an optional small line */
         rows: [
-            ['For degrees in', ['Engineering, economics, pharmacy, science'], ['Medicine, dentistry, veterinary medicine']],
-            ['Exam dates', ['January to September 2027', 'Five windows, one try in each'], ['September 2027, expected', 'Once a year. Date not announced yet']],
-            ['Registration', ['Open on the CISIA website', '€55 for each test'], ['On Universitaly', '26 August to 9 September in 2026, €130']],
-            ['Exam pattern', ['65 questions in 140 minutes'], ['60 questions in 100 minutes']],
-            ['Marking', ['+1 right, −0.25 wrong, 0 blank'], ['+1.5 right, −0.4 wrong, 0 blank']],
-            ['Syllabus', ['Reading, maths, reasoning, biology, chemistry, physics'], ['Biology, chemistry, physics, maths, logic, reading and general knowledge']]
-        ] as [string, string[], string[]][],
+            ['For degrees in', ['Engineering, economics, pharmacy, science'], ['Medicine, dentistry, veterinary medicine'], ['Economics, business, AI and law at Bocconi']],
+            ['Exam dates', ['January to September 2027', 'Five windows, one try in each'], ['September 2027, expected', 'Once a year. Date not announced yet'], ['Until 21 January 2027', 'Applicants from Italy: until 22 April']],
+            ['Registration', ['Open on the CISIA website', '€55 for each test'], ['On Universitaly', '26 August to 9 September in 2026, €130'], ['On Bocconi’s website', '€60 for each attempt']],
+            ['Exam pattern', ['65 questions in 140 minutes'], ['60 questions in 100 minutes'], ['50 questions in 75 minutes']],
+            ['Marking', ['+1 right, −0.25 wrong, 0 blank'], ['+1.5 right, −0.4 wrong, 0 blank'], ['+1 right, −0.2 wrong, 0 blank', '−0.33 with three options']],
+            ['Syllabus', ['Reading, maths, reasoning, biology, chemistry, physics'], ['Biology, chemistry, physics, maths, logic, reading and general knowledge'], ['Math, reading, numerical reasoning, critical thinking']]
+        ] as [string, ...string[][]][],
         more: 'Read more',
         links: [
             [['Syllabus', '/cent-s-syllabus-2027'], ['Exam dates', '/cent-s-important-dates-2027'], ['Registration', '/cent-s-registration-process-2027']],
-            [['Syllabus', '/imat-syllabus-2027'], ['Exam dates', '/imat-exam-dates-2027'], ['Registration', '/imat-registration-2027']]
+            [['Syllabus', '/imat-syllabus-2027'], ['Exam dates', '/imat-exam-dates-2027'], ['Registration', '/imat-registration-2027']],
+            [['Syllabus', '/bocconi-test-math-syllabus'], ['Exam dates', '/bocconi#dates'], ['Registration', '/bocconi#registration']]
         ]
     },
     app: {
