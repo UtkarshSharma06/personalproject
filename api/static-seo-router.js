@@ -866,7 +866,7 @@ export default function () { return null; }
 
       // First slide of src/components/home/PWHeroSlider.tsx, so it shows before the app starts
       const slideHtml = isAnyHome
-        ? `\n  <div class="ssr-slide"><picture><source media="(max-width: 767px)" srcset="/mobile-bocconi-live.webp" width="1080" height="479"><img src="/desktop-bocconi-live.webp" width="2560" height="483" fetchpriority="high" decoding="sync" alt="Bocconi test prep now live on ItaloStudy: practice questions, chapter notes and full mock tests"></picture></div>`
+        ? `\n  <div class="ssr-slide"><picture><source media="(max-width: 767px)" srcset="/italostudy-doubtster-slider-mobile.webp" width="900" height="399"><img src="/italostudy-doubtster-slider-desktop.webp" width="1920" height="362" fetchpriority="high" decoding="sync" alt="ItaloStudy × Doubtster - Every Doubt Answered Right Where You Study"></picture></div>`
         : '';
 
       const ssrContent = `<div id="root">${slideHtml}

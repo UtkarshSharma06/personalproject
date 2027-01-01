@@ -4,21 +4,42 @@ import { ChevronLeft, ChevronRight } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { LocalizedLink as Link } from '@/components/LocalizedLink';
 import { useTranslation } from 'react-i18next';
+import { supabase } from '@/integrations/supabase/client';
+
+const bocconiSlide = {
+    id: 8,
+    title: "Bocconi test prep now live on ItaloStudy: practice questions, chapter notes and full mock tests",
+    imageMobile: "/mobile-bocconi-live.webp",
+    imageDesktop: "/desktop-bocconi-live.webp",
+    link: "https://app.italostudy.com/auth?mode=signup&utm_source=website&utm_medium=slider&utm_campaign=bocconi-live"
+};
+
+/** True once Bocconi is set to "Is Live" in the admin panel (Exam Model) and its slide has loaded */
+function useBocconiLive() {
+    const [live, setLive] = useState(false);
+    useEffect(() => {
+        let active = true;
+        (async () => {
+            const { data } = await (supabase as any).from('exams').select('is_live').eq('slug', 'Bocconi-prep').maybeSingle();
+            if (!active || !data?.is_live) return;
+            const img = new Image();
+            img.onload = () => { if (active) setLive(true); };
+            img.src = window.matchMedia('(max-width: 767px)').matches ? bocconiSlide.imageMobile : bocconiSlide.imageDesktop;
+        })().catch(() => { /* the other slides stay */ });
+        return () => { active = false; };
+    }, []);
+    return live;
+}
 
 export default function PWHeroSlider() {
     const { t } = useTranslation();
     const [emblaRef, emblaApi] = useEmblaCarousel({ loop: true, align: 'center' });
     const [selectedIndex, setSelectedIndex] = useState(0);
+    const bocconiLive = useBocconiLive();
 
-    // The first slide is also in index.html (preload) and api/static-seo-router.js (slideHtml)
+    // The first slide here is also in index.html (preload) and api/static-seo-router.js (slideHtml)
     const banners = [
-        {
-            id: 8,
-            title: "Bocconi test prep now live on ItaloStudy: practice questions, chapter notes and full mock tests",
-            imageMobile: "/mobile-bocconi-live.webp",
-            imageDesktop: "/desktop-bocconi-live.webp",
-            link: "https://app.italostudy.com/auth?mode=signup&utm_source=website&utm_medium=slider&utm_campaign=bocconi-live"
-        },
+        ...(bocconiLive ? [bocconiSlide] : []),
         {
             id: 1,
             title: "ItaloStudy × Doubtster - Every Doubt Answered Right Where You Study",
