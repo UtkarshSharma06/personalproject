@@ -21,7 +21,7 @@ const read = (p) => fs.readFileSync(path.join(root, p), 'utf8');
 
 const js = transformSync(read('src/lib/nav-links.ts'), { loader: 'ts', format: 'esm' }).code;
 const menu = await import('data:text/javascript;base64,' + Buffer.from(js).toString('base64'));
-const links = { imat: menu.imatLinks, cents: menu.centsLinks, tolc: menu.tolcLinks, bocconi: menu.bocconiLinks, italy: menu.studyItalyLinks };
+const links = { imat: menu.imatLinks, cents: menu.centsLinks, tolc: menu.tolcLinks, bocconi: menu.bocconiLinks, italian: menu.italianLinks, italy: menu.studyItalyLinks };
 
 // Link straight to the final address of anything vercel.json redirects.
 const redirects = new Map(JSON.parse(read('vercel.json')).redirects.map((r) => [r.source, r.destination]));

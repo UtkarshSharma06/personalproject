@@ -28,6 +28,7 @@ export function header({ links, url, tabs, lang = 'en', at, examPaths = {} }) {
     // The Italian and Turkish menus have no Bocconi links yet
     ...(links.bocconi ? [{ id: 'bocconi', name: 'Bocconi Test', icon: 'Landmark', links: links.bocconi, path: '/bocconi' }] : []),
     { id: 'tolc', name: 'TOLC (CISIA)', icon: 'GraduationCap', links: links.tolc, path: '/tolc-exam-ultimate-guide-2027' },
+    ...(links.italian ? [{ id: 'italian', name: 'Italian Language', icon: 'Languages', links: links.italian, path: '/learn-italian' }] : []),
   ];
   for (const e of exams) e.path = examPaths[e.id] || e.path;
   const nav = 'text-[14px] 2xl:text-[15px] font-semibold text-slate-900 hover:text-[#5a4bda] transition-colors whitespace-nowrap';
@@ -114,6 +115,7 @@ const hubs = {
   cents: { title: 'CEnT-S Knowledge Hub', mock: '/cent-s-mock', books: '/best-books-for-cent-s-2027', cross: [['Universitaly Pre-Enrollment Guide', '/universitaly-pre-enrollment-guide'], ['Tuition Fees & DSU Scholarships', '/study-in-italy/tuition-fees-2027'], ['CEnT-S Exam Fees Guide', '/cent-s-exam-fees'], ['Study Engineering & STEM in Italy', '/study-in-italy-guide-2027'], ['IMAT vs CEnT-S Comparison', '/imat-vs-cents-2027']] },
   'study-italy': { title: 'Study in Italy Hub', mock: '/imat-mock', books: '/imat-preparation-books', cross: [['IMAT Medicine Entrance Guide', '/imat'], ['CEnT-S Science Entrance Guide', '/cent-s'], ['TOLC Engineering & Economics', '/tolc-exam-ultimate-guide-2027'], ['How to Apply, Step by Step', '/study-in-italy/how-to-apply'], ['Tuition Fees & DSU Scholarships', '/study-in-italy/tuition-fees-2027']] },
   tolc: { title: 'TOLC Knowledge Hub', mock: '/tolc-mock-test-free-2027', books: '/tolc-best-books-2027', cross: [['Universitaly Pre-Enrollment Guide', '/universitaly-pre-enrollment-guide'], ['Study in Italy Without IELTS', '/study-in-italy/without-ielts'], ['Politecnico di Torino 2027', '/til-i-exam-guide-2027'], ['IMAT vs CEnT-S Comparison', '/imat-vs-cents-2027'], ['CEnT-S Science & STEM Guide', '/cent-s']] },
+  italian: { title: 'Learn Italian', mock: '/ita-l2-test', books: '/italian-worksheets-pdf', cross: [['Italian Verb Tables PDF', '/pdf/italian-verb-conjugation-tables.pdf'], ['Italian Level Check', '/learn-italian#level'], ['CEnT-S, Degrees in English', '/cent-s'], ['IMAT, Medicine in English', '/imat']] },
   bocconi: { title: 'Bocconi Test Hub', mock: '/bocconi-mock-test', books: '/bocconi-test-sample-questions-pdf', cross: [['Top Italian Universities', '/study-in-italy/universities-2027'], ['Tuition Fees & Scholarships', '/study-in-italy/tuition-fees-2027'], ['CEnT-S for Public Universities', '/cent-s']] },
 };
 
@@ -169,7 +171,7 @@ export function footer({ links, url, year, lang = 'en', at }) {
     ['CENT-S 2027', links.cents.slice(0, 6).map((l) => [l.label, l.path])],
     ['IMAT 2027', links.imat.slice(0, 6).map((l) => [l.label, l.path])],
     ...(links.bocconi ? [['Bocconi 2027', links.bocconi.slice(0, 6).map((l) => [l.label, l.path])]] : []),
-    ['Study in Italy', links.italy.slice(0, 6).map((l) => [l.label, l.path])],
+    ['Study in Italy', links.italy.slice(0, links.bocconi ? 8 : 6).map((l) => [l.label, l.path])],
   ];
   const a = 'text-[13px] text-[#555555] hover:text-[#5a4bda] transition-colors';
   const social = 'w-10 h-10 rounded-[4px] bg-white flex items-center justify-center text-[#555555] hover:text-[#5a4bda] transition-all border border-[#eaeaea] shadow-sm hover:border-[#5a4bda]/30';

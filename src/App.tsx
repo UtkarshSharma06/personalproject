@@ -197,6 +197,9 @@ const PublicRouter = () => (
     <Route path="/bocconi-test-math-syllabus" element={<StaticRedirect />} />
     <Route path="/bocconi-sat-score" element={<StaticRedirect />} />
     <Route path="/bocconi-acceptance-rate" element={<StaticRedirect />} />
+    <Route path="/learn-italian" element={<StaticRedirect />} />
+    <Route path="/ita-l2-test" element={<StaticRedirect />} />
+    <Route path="/italian-worksheets-pdf" element={<StaticRedirect />} />
     <Route path="/imat-preparation-books" element={<StaticRedirect />} />
     <Route path="/imat-question-bank" element={<StaticRedirect />} />
     <Route path="/imat-scoring-system" element={<StaticRedirect />} />

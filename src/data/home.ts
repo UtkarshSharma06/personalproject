@@ -144,6 +144,15 @@ export const guides: { title: string; links: Links }[] = [
             ['How to apply', '/study-in-italy/how-to-apply'],
             ['Student visa', '/study-in-italy-guide-2027#visa']
         ]
+    },
+    {
+        title: 'Italian language',
+        links: [
+            ['Learn Italian online, A1 to C2', '/learn-italian'],
+            ['Italian level test', '/learn-italian#level'],
+            ['ITA L2 test', '/ita-l2-test'],
+            ['Italian worksheets PDF', '/italian-worksheets-pdf']
+        ]
     }
 ];
 

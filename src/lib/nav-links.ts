@@ -40,6 +40,8 @@ export const centsLinks = [
 export const studyItalyLinks = [
     { key: 'guide', label: 'Study in Italy Guide 2027', path: '/study-in-italy-guide-2027' },
     { key: 'universitaly', label: 'Universitaly Pre-Enrollment Guide', path: '/universitaly-pre-enrollment-guide' },
+    { key: 'italian', label: 'Learn Italian, A1 to C2', path: '/learn-italian' },
+    { key: 'ital2', label: 'ITA L2 Italian Test', path: '/ita-l2-test' },
     { key: 'pakistan', label: 'Study from Pakistan', path: '/study-medicine-italy-from-pakistan' },
     { key: 'bangladesh', label: 'Study from Bangladesh', path: '/study-medicine-italy-from-bangladesh' },
     { key: 'india', label: 'Study from India', path: '/imat-from-india' },
@@ -65,6 +67,12 @@ export const tolcLinks = [
     { key: 'dates', label: 'Important Exam Dates', path: '/tolc-exam-dates-2027' },
     { key: 'vs', label: 'IMAT vs CEnT-S', path: '/imat-vs-cents-2027' },
     { key: 'tili', label: 'Politecnico di Torino 2027', path: '/til-i-exam-guide-2027' }
+];
+
+export const italianLinks = [
+    { key: 'ultimate', label: 'Learn Italian, A1 to C2', path: '/learn-italian' },
+    { key: 'mock', label: 'ITA L2 Test & Samples', path: '/ita-l2-test' },
+    { key: 'papers', label: 'Free Worksheets PDF', path: '/italian-worksheets-pdf' }
 ];
 
 export const bocconiLinks = [

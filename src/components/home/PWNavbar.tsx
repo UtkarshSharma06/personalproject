@@ -15,7 +15,8 @@ import {
     ChevronLeft,
     LayoutDashboard,
     FileText,
-    Landmark
+    Landmark,
+    Languages
 } from 'lucide-react';
 
 const FlagUK = ({ className }: { className?: string }) => (
@@ -52,7 +53,7 @@ const FlagTR = ({ className }: { className?: string }) => (
 import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
 import { motion, useScroll, AnimatePresence } from 'framer-motion';
-import { imatLinks, centsLinks, tolcLinks, bocconiLinks } from '@/lib/nav-links';
+import { imatLinks, centsLinks, tolcLinks, bocconiLinks, italianLinks } from '@/lib/nav-links';
 import { languageOf, nav, versions, word } from '@/data/nav';
 
 export default function PWNavbar({ subNavigation }: { subNavigation?: React.ReactNode }) {
@@ -124,7 +125,14 @@ export default function PWNavbar({ subNavigation }: { subNavigation?: React.Reac
             icon: <GraduationCap className="w-5 h-5" />,
             links: own ? own.links.tolc : tolcLinks,
             path: '/tolc-exam-ultimate-guide-2027'
-        }
+        },
+        ...(own ? [] : [{
+            id: 'italian',
+            name: 'Italian Language',
+            icon: <Languages className="w-5 h-5" />,
+            links: italianLinks,
+            path: '/learn-italian'
+        }])
     ];
 
     const activeExam = allExamsData.find(e => e.id === activeExamId) || allExamsData[0];

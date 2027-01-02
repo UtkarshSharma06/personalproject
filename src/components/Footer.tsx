@@ -38,7 +38,7 @@ export default function Footer() {
         ...(lang ? [] : [{ title: 'Bocconi 2027', links: bocconiLinks.slice(0, 6) }]),
         {
             title: w('Study in Italy'),
-            links: own.italy.slice(0, 6)
+            links: own.italy.slice(0, lang ? 6 : 8)
         }
     ];
 
